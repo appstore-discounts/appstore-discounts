@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 6746649752,
+    "region": "pt",
+    "timestamp": 1795878397808,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "1,99 €",
+        "to": "Gratuito",
+        "range": "[Gratuito ~ 3,99 €]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Gratuito",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6746649752",
+    "trackName": "MagicKit Pro: AI Smart Toolbox",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 6469419567,
+    "region": "pt",
+    "timestamp": 1795878397808,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "1,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 1,99 €]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "0,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6469419567",
+    "trackName": "Overwinter Survival",
+    "firstRecordedAt": 1761797674362
+  },
+  {
     "trackId": 1504760106,
     "region": "pt",
     "timestamp": 1795835123378,

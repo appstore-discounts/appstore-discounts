@@ -120093,6 +120093,14 @@
     "history": [
       [
         {
+          "timestamp": 1795878397808,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1786509981459,
           "price": 1.99,
           "formattedPrice": "1,99 €",
@@ -138322,6 +138330,19 @@
       "Advanced Pack": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795878397808,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "Premium Pack": "3,99 €",
+            "Standard Pack": "0,99 €",
+            "Elite Pack": "5,99 €",
+            "Advanced Pack": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795762516171,
@@ -164611,14 +164632,22 @@
     "trackName": "다이아몬드 이어스: 야구선수 시뮬레이터",
     "region": "pt",
     "maxPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "1,99 €"
+      "price": 2.99,
+      "formattedPrice": "2,99 €"
     },
     "minPriceInfo": {
       "price": 1.99,
       "formattedPrice": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795878397808,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795625467723,
@@ -164797,6 +164826,29 @@
           "timestamp": 1795804914527,
           "price": 6.99,
           "formattedPrice": "6,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6823045499": {
+    "trackId": 6823045499,
+    "trackName": "IvyPod",
+    "region": "pt",
+    "maxPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "2,99 €"
+    },
+    "minPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "2,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1795878397808,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
           "inAppPurchases": {}
         }
       ]

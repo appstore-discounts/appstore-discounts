@@ -96280,6 +96280,23 @@
     "history": [
       [
         {
+          "timestamp": 1795878397808,
+          "price": 60,
+          "formattedPrice": "$60.00",
+          "inAppPurchases": {
+            "白金方案（每三個月續訂）": "$360.00",
+            "白金方案（每月續訂）": "$150.00",
+            "支線第一章": "$120.00",
+            "一瓶迴響之核": "$160.00",
+            "擴充章節 R": "$120.00",
+            "擴充章節B": "$120.00",
+            "擴充章節 U": "$120.00",
+            "擴充章節 I": "$120.00",
+            "支線第二章": "$120.00",
+            "擴充章節H": "$120.00"
+          }
+        },
+        {
           "timestamp": 1795804914527,
           "price": 60,
           "formattedPrice": "$60.00",
@@ -115027,6 +115044,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1795878397808,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {
+            "Open the box to get the rocket": "$30.00",
+            "Get coffin password": "$30.00",
+            "Get the main entrance lighthouse passcode": "$30.00",
+            "Pyramid obtain dial pointer display mode": "$30.00",
+            "Props Tip: Pyramid": "$30.00",
+            "Props Tip: Temple corner": "$30.00",
+            "Props Tip: flower": "$30.00",
+            "Get inside the temple door password": "$30.00",
+            "Rockets get the door unlocking": "$30.00",
+            "Get the factory door unlock": "$30.00"
+          }
+        },
         {
           "timestamp": 1795835123378,
           "price": 30,
@@ -158109,6 +158143,16 @@
     "history": [
       [
         {
+          "timestamp": 1795878397808,
+          "price": 290,
+          "formattedPrice": "$290.00",
+          "inAppPurchases": {
+            "1. Expansion": "$120.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795726836879,
           "price": 120,
           "formattedPrice": "$120.00",
@@ -177869,6 +177913,14 @@
       "formattedPrice": "$60.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795878397808,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1794604319311,
@@ -199155,14 +199207,22 @@
     "trackName": "Mindcell",
     "region": "tw",
     "maxPriceInfo": {
-      "price": 10,
-      "formattedPrice": "$10.00"
+      "price": 30,
+      "formattedPrice": "$30.00"
     },
     "minPriceInfo": {
       "price": 10,
       "formattedPrice": "$10.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795878397808,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795476365275,
@@ -215228,6 +215288,14 @@
       "formattedPrice": "$10.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795878397808,
+          "price": 90,
+          "formattedPrice": "$90.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795118369176,
@@ -309819,6 +309887,14 @@
     "history": [
       [
         {
+          "timestamp": 1795878397808,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1786509981459,
           "price": 60,
           "formattedPrice": "$60.00",
@@ -328503,6 +328579,14 @@
     "history": [
       [
         {
+          "timestamp": 1795878397808,
+          "price": 120,
+          "formattedPrice": "$120.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795726836879,
           "price": 60,
           "formattedPrice": "$60.00",
@@ -332874,6 +332958,25 @@
       "組合・灰鱗追獵隊": "$220.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795878397808,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {
+            "付費角色・艾德瑞克": "$30.00",
+            "付費角色・墨蘭": "$30.00",
+            "組合・光之騎士團": "$320.00",
+            "付費角色・伊蕾娜": "$30.00",
+            "付費角色・薩爾古爾": "$30.00",
+            "付費角色・菲涅": "$30.00",
+            "付費角色・艾洛溫": "$30.00",
+            "付費角色・雲虛": "$30.00",
+            "付費角色・蘿潔爾": "$30.00",
+            "組合・灰鱗追獵隊": "$220.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795694171051,
@@ -338282,6 +338385,29 @@
           "timestamp": 1795804914527,
           "price": 190,
           "formattedPrice": "$190.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6823045499": {
+    "trackId": 6823045499,
+    "trackName": "IvyPod",
+    "region": "tw",
+    "maxPriceInfo": {
+      "price": 90,
+      "formattedPrice": "$90.00"
+    },
+    "minPriceInfo": {
+      "price": 90,
+      "formattedPrice": "$90.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1795878397808,
+          "price": 90,
+          "formattedPrice": "$90.00",
           "inAppPurchases": {}
         }
       ]
