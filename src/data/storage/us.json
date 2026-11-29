@@ -37958,7 +37958,7 @@
     ]
   },
   "480517945": {
-    "name": "X-Anatomy Pro",
+    "name": "X-Anatomy Pro: CT anatomy",
     "maxPriceInfo": {
       "price": 9.99,
       "formattedPrice": "$9.99"
@@ -66667,6 +66667,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1795908252995,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {
+            "Toyota 2021 Enhanced": "$14.99",
+            "Toyota 2007 Enhanced Diagnostics": "$14.99",
+            "Toyota 2008 Enhanced Diagnostics": "$14.99",
+            "Toyota 2006 Enhanced Diagnostics": "$14.99",
+            "Ford 2006 Enhanced Diagnostics": "$14.99",
+            "Toyota 2015 Enhanced Diagnostics": "$14.99",
+            "Toyota 2016 Enhanced Diagnostics": "$14.99",
+            "Ford 2005 Enhanced Diagnostics": "$14.99",
+            "Toyota 2017 Enhanced Diagnostics": "$14.99",
+            "Ford 2013 Enhanced Diagnostics": "$14.99"
+          }
+        },
         {
           "timestamp": 1795878397808,
           "price": 9.99,
@@ -231056,6 +231073,25 @@
     "history": [
       [
         {
+          "timestamp": 1795908252995,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Midnight Deck": "$9.99",
+            "Welcome Offer": "$9.99",
+            "Holiday Thanksgiving Pack": "$1.99",
+            "Generations Gen Z Pack": "$1.99",
+            "Unlock Taboo Premium": "$2.99",
+            "Mystery Mix Pack 1": "$1.99",
+            "Word Bonanza Bundle": "$19.99",
+            "Midnight Bedroom Pack": "$2.99",
+            "Midnight Night Out Pack": "$2.99",
+            "Midnight Mix Pack 1": "$2.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795804914527,
           "price": 1.99,
           "formattedPrice": "$1.99",
@@ -308807,6 +308843,19 @@
     "history": [
       [
         {
+          "timestamp": 1795908252995,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "Elite Pack": "$4.99",
+            "Standard Pack": "$0.99",
+            "Premium Pack": "$3.99",
+            "Advanced Pack": "$1.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795762516171,
           "price": 1.99,
           "formattedPrice": "$1.99",
@@ -374570,14 +374619,22 @@
   "6828326158": {
     "name": "Diamond YEARS",
     "maxPriceInfo": {
-      "price": 2.99,
-      "formattedPrice": "$2.99"
+      "price": 3.99,
+      "formattedPrice": "$3.99"
     },
     "minPriceInfo": {
       "price": 1.99,
       "formattedPrice": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795908252995,
+          "price": 3.99,
+          "formattedPrice": "$3.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795804914527,
@@ -374813,6 +374870,27 @@
       [
         {
           "timestamp": 1795878397808,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6832498796": {
+    "name": "Ten Thousand Foes",
+    "maxPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "$2.99"
+    },
+    "minPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "$2.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1795908252995,
           "price": 2.99,
           "formattedPrice": "$2.99",
           "inAppPurchases": {}

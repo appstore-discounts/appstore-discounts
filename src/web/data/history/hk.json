@@ -34656,7 +34656,7 @@
   },
   "480517945": {
     "trackId": 480517945,
-    "trackName": "X-Anatomy Pro",
+    "trackName": "X-Anatomy Pro: CT anatomy",
     "region": "hk",
     "maxPriceInfo": {
       "price": 88,
@@ -270141,6 +270141,19 @@
     "history": [
       [
         {
+          "timestamp": 1795908252995,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "Elite Pack": "HK$ 38.00",
+            "Premium Pack": "HK$ 32.00",
+            "Advanced Pack": "HK$ 18.00",
+            "Standard Pack": "HK$ 8.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795762516171,
           "price": 18,
           "formattedPrice": "HK$ 18.00",
@@ -325211,6 +325224,29 @@
       [
         {
           "timestamp": 1795878397808,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6832498796": {
+    "trackId": 6832498796,
+    "trackName": "漢末萬人敵",
+    "region": "hk",
+    "maxPriceInfo": {
+      "price": 22,
+      "formattedPrice": "HK$ 22.00"
+    },
+    "minPriceInfo": {
+      "price": 22,
+      "formattedPrice": "HK$ 22.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1795908252995,
           "price": 22,
           "formattedPrice": "HK$ 22.00",
           "inAppPurchases": {}

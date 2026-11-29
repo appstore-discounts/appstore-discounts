@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 432850619,
+    "region": "tr",
+    "timestamp": 1795908252995,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "FL Cloud Mobile",
+        "from": "₺799,99",
+        "to": "₺129,99",
+        "range": "[₺129,99 ~ ₺799,99]"
+      }
+    ],
+    "price": 199.99,
+    "formattedPrice": "₺199,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id432850619",
+    "trackName": "FL Studio Mobile",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 1447509164,
+    "region": "tr",
+    "timestamp": 1795908252995,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺249,99",
+        "to": "₺149,99",
+        "range": "[₺129,99 ~ ₺249,99]"
+      }
+    ],
+    "price": 149.99,
+    "formattedPrice": "₺149,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1447509164",
+    "trackName": "Freya • Surge Timer",
+    "firstRecordedAt": 1745398953972
+  },
+  {
     "trackId": 6746649752,
     "region": "tr",
     "timestamp": 1795878397808,

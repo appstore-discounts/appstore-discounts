@@ -78267,6 +78267,16 @@
     "history": [
       [
         {
+          "timestamp": 1795908252995,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {
+            "1. Expansion": "4,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795762516171,
           "price": 3.99,
           "formattedPrice": "3,99 €",
@@ -80420,10 +80430,18 @@
       "formattedPrice": "5,99 €"
     },
     "minPriceInfo": {
-      "price": 5.99,
-      "formattedPrice": "5,99 €"
+      "price": 2.99,
+      "formattedPrice": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795908252995,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1761797674362,
@@ -81732,6 +81750,14 @@
       "formattedPrice": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795908252995,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1794632787864,
@@ -156289,6 +156315,14 @@
     "history": [
       [
         {
+          "timestamp": 1795908252995,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795762516171,
           "price": 1.99,
           "formattedPrice": "1,99 €",
@@ -164847,6 +164881,29 @@
       [
         {
           "timestamp": 1795878397808,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6832498796": {
+    "trackId": 6832498796,
+    "trackName": "漢末萬人敵",
+    "region": "pt",
+    "maxPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "2,99 €"
+    },
+    "minPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "2,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1795908252995,
           "price": 2.99,
           "formattedPrice": "2,99 €",
           "inAppPurchases": {}
