@@ -155086,10 +155086,21 @@
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
-      "Pro Lifetime": "₺199,99",
+      "Pro Lifetime": "₺99,99",
       "Pro 14-Day Pass": "₺19,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795964879867,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Pro 14-Day Pass": "₺19,99",
+            "Pro Lifetime": "₺99,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794977944693,
@@ -238931,6 +238942,25 @@
     "history": [
       [
         {
+          "timestamp": 1795964879867,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Base Game": "₺2.599,00",
+            "Separate Ways": "₺349,00",
+            "Extra DLC Pack": "₺769,00",
+            "Attaché Case: 'Gold'": "₺35,99",
+            "Charm: 'Handgun Ammo'": "₺35,99",
+            "Weapon Upgrade Ticket x5 (A)": "₺349,00",
+            "Weapon Upgrade Ticket x3 (A)": "₺254,99",
+            "Weapon Upgrade Ticket x1 (A)": "₺105,00",
+            "Attaché Case: 'Classic'": "₺35,99",
+            "Charm: 'Green Herb'": "₺35,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795762516171,
           "price": 0,
           "formattedPrice": "Free",
@@ -255680,6 +255710,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1795964879867,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "₺249,99",
+            "Boeing 777-300ER": "₺99,99",
+            "Boeing 737 MAX 9": "₺99,99",
+            "Airbus A380": "₺99,99",
+            "The Aircraft Bundle": "₺1.299,99",
+            "Airbus A321": "₺99,99",
+            "Boeing 747-400": "₺99,99",
+            "Global scenery - 3 months": "₺399,99",
+            "Global scenery - 12 months": "₺999,99",
+            "Boeing 737-900": "₺99,99"
+          }
+        },
         {
           "timestamp": 1795931335808,
           "price": 199.99,
@@ -282743,10 +282790,10 @@
     "maxPriceInfo": {
       "price": 79.99,
       "formattedPrice": "₺79,99",
-      "Küçük Altın Çantası": "₺9,99",
-      "Büyük Altın Sandığı": "₺69,99",
-      "Orta Altın Sandığı": "₺39,99",
-      "Mega Altın Hazinesi": "₺199,99"
+      "Küçük Altın Çantası": "₺29,99",
+      "Büyük Altın Sandığı": "₺199,99",
+      "Orta Altın Sandığı": "₺79,99",
+      "Mega Altın Hazinesi": "₺349,99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -282757,6 +282804,19 @@
       "Mega Altın Hazinesi": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795964879867,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "Orta Altın Sandığı": "₺79,99",
+            "Küçük Altın Çantası": "₺29,99",
+            "Mega Altın Hazinesi": "₺349,99",
+            "Büyük Altın Sandığı": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1791936574895,

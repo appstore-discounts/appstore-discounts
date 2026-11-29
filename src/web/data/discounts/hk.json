@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 1441522083,
+    "region": "hk",
+    "timestamp": 1795964879867,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Pro 終身版",
+        "from": "HK$ 32.00",
+        "to": "HK$ 18.00",
+        "range": "[HK$ 18.00 ~ HK$ 32.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id1441522083",
+    "trackName": "LED跑馬燈・字幕跑馬燈・走馬燈・大字報",
+    "firstRecordedAt": 1745568184983
+  },
+  {
+    "trackId": 6762582312,
+    "region": "hk",
+    "timestamp": 1795964879867,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 2.00",
+        "to": "免費",
+        "range": "[免費 ~ HK$ 38.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id6762582312",
+    "trackName": "破軍：三國 - RTS+MOBA策略手遊",
+    "firstRecordedAt": 1783756500773
+  },
+  {
     "trackId": 6469419567,
     "region": "hk",
     "timestamp": 1795908252995,
