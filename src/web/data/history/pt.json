@@ -79827,10 +79827,21 @@
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Gratuito",
-      "Pro Lifetime": "3,99 €",
+      "Pro Lifetime": "1,99 €",
       "Pro 14-Day Pass": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795931335808,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Pro 14-Day Pass": "0,99 €",
+            "Pro Lifetime": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794977944693,
