@@ -102449,7 +102449,10 @@
       "SF2SEPack55": "USD 54.99",
       "SF2SEPack40": "USD 39.99",
       "SF2SEPack38": "USD 37.99",
-      "SF2SEPack23": "USD 22.99"
+      "SF2SEPack23": "USD 22.99",
+      "Pile of Coins": "USD 0.99",
+      "SF2SEPack2": "USD 1.99",
+      "SF2SEPack3": "USD 2.99"
     },
     "minPriceInfo": {
       "price": 4.99,
@@ -102483,9 +102486,31 @@
       "SF2SEPack55": "USD 54.99",
       "SF2SEPack40": "USD 39.99",
       "SF2SEPack38": "USD 37.99",
-      "SF2SEPack23": "USD 22.99"
+      "SF2SEPack23": "USD 22.99",
+      "Pile of Coins": "USD 0.99",
+      "SF2SEPack2": "USD 1.99",
+      "SF2SEPack3": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796019955009,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {
+            "金幣堆": "USD 0.99",
+            "金幣袋": "USD 4.99",
+            "金幣箱": "USD 19.99",
+            "寶石堆": "USD 2.99",
+            "寶石箱": "USD 9.99",
+            "宝石箱": "USD 49.99",
+            "寶石袋": "USD 19.99",
+            "Pile of Coins": "USD 0.99",
+            "SF2SEPack2": "USD 1.99",
+            "SF2SEPack3": "USD 2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1785552251363,
@@ -112807,6 +112832,25 @@
       "魔王覺醒伊利亞卡牌包": "USD 4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796019955009,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
+          "inAppPurchases": {
+            "DLC \"卡牌遊戲\"": "USD 3.99",
+            "茶具魔王皮膚卡牌包 C": "USD 4.99",
+            "茶具魔王皮膚卡牌包 B": "USD 4.99",
+            "茶具魔王皮膚卡牌包 A": "USD 4.99",
+            "小墮落勇士造型卡牌包": "USD 25.99",
+            "小勇士造型卡牌包": "USD 25.99",
+            "黑暗的魔王皮膚卡牌包": "USD 7.99",
+            "光芒的魔王皮膚卡牌包": "USD 7.99",
+            "魔王覺醒蛇女卡牌包": "USD 4.99",
+            "神話完整卡牌包": "USD 39.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794632787864,
@@ -127062,6 +127106,14 @@
       "formattedPrice": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796019955009,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795931335808,
