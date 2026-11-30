@@ -26356,7 +26356,7 @@
       "PsyTrance": "$2.99",
       "Drumaxx": "$1.99",
       "SFX": "$0.00",
-      "FL Cloud Mobile": "$4.99"
+      "FL Cloud Mobile": "$29.99"
     },
     "minPriceInfo": {
       "price": 7.49,
@@ -26386,6 +26386,25 @@
       "FL Cloud Mobile": "$4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795995821572,
+          "price": 7.49,
+          "formattedPrice": "$7.49",
+          "inAppPurchases": {
+            "Tuned 808 Bass": "$0.99",
+            "Varazdin Orchestral Mobile": "$3.99",
+            "Synth Lead": "$1.99",
+            "Amped Guitar & Bass": "$2.99",
+            "Voices": "$0.99",
+            "Sliced Beats": "$0.99",
+            "Acoustic Guitars": "$0.99",
+            "Synth Plucks": "$1.99",
+            "Groove Machine Synth": "$0.00",
+            "FL Cloud Mobile": "$29.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795434690588,
@@ -38032,6 +38051,25 @@
       "Pack of 50 Super Cops": "$12.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1795995821572,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "Hot Chrome paint job for all vehicles": "$2.99",
+            "Seoul Rider paint job for all vehicles": "$0.99",
+            "Autobahn paint job for all vehicles": "$0.99",
+            "The Met paint job for all vehicles": "$0.99",
+            "East Side paint job for all vehicles": "$0.99",
+            "Donut Finder": "$2.99",
+            "Pack of 50 Super Cops": "$12.99",
+            "Pack of 10 Super Cops": "$2.99",
+            "Pack of 3 Super Cops": "$0.99",
+            "Unlock All Vehicles": "$9.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1790999952664,
@@ -66667,6 +66705,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1795995821572,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {
+            "Toyota 2021 Enhanced": "$14.99",
+            "Toyota 2007 Enhanced Diagnostics": "$14.99",
+            "Toyota 2008 Enhanced Diagnostics": "$14.99",
+            "Toyota 2006 Enhanced Diagnostics": "$14.99",
+            "Ford 2006 Enhanced Diagnostics": "$14.99",
+            "Toyota 2016 Enhanced Diagnostics": "$14.99",
+            "Ford 2013 Enhanced Diagnostics": "$14.99",
+            "Ford 2005 Enhanced Diagnostics": "$14.99",
+            "Toyota 2013 Enhanced Diagnostics": "$14.99",
+            "Toyota 2019 Enhanced": "$14.99"
+          }
+        },
         {
           "timestamp": 1795964879867,
           "price": 9.99,
@@ -375112,6 +375167,27 @@
           "timestamp": 1795908252995,
           "price": 2.99,
           "formattedPrice": "$2.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6763747722": {
+    "name": "Knight & Dragon Side Story",
+    "maxPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "$1.99"
+    },
+    "minPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "$1.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1795995821572,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
           "inAppPurchases": {}
         }
       ]
