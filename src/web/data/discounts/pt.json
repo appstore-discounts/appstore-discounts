@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 1481853033,
+    "region": "pt",
+    "timestamp": 1796075969051,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "89,99 €",
+        "to": "71,99 €",
+        "range": "[64,99 € ~ 149,99 €]"
+      }
+    ],
+    "price": 71.99,
+    "formattedPrice": "71,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1481853033",
+    "trackName": "Strongbox Pro",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 6778029370,
+    "region": "pt",
+    "timestamp": 1796075969051,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "4,99 €",
+        "to": "3,49 €",
+        "range": "[3,49 € ~ 4,99 €]"
+      }
+    ],
+    "price": 3.49,
+    "formattedPrice": "3,49 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6778029370",
+    "trackName": "Order Automatica",
+    "firstRecordedAt": 1788647953625
+  },
+  {
     "trackId": 6757755170,
     "region": "pt",
     "timestamp": 1796019955009,
@@ -6924,7 +6964,7 @@
         "name": "Price",
         "from": "4,99 €",
         "to": "3,79 €",
-        "range": "[3,79 € ~ 4,99 €]"
+        "range": "[3,49 € ~ 4,99 €]"
       }
     ],
     "price": 3.79,

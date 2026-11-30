@@ -1,5 +1,65 @@
 [
   {
+    "trackId": 1481853033,
+    "region": "us",
+    "timestamp": 1796075969051,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$99.99",
+        "to": "$79.99",
+        "range": "[$74.99 ~ $124.99]"
+      }
+    ],
+    "price": 79.99,
+    "formattedPrice": "$79.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1481853033",
+    "trackName": "Strongbox Pro",
+    "firstRecordedAt": 1742264150416
+  },
+  {
+    "trackId": 6757755170,
+    "region": "us",
+    "timestamp": 1796075969051,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$0.99",
+        "to": "Free",
+        "range": "[Free ~ $3.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6757755170",
+    "trackName": "Inkblade Idlers: Wuxia RPG",
+    "firstRecordedAt": 1769373119503
+  },
+  {
+    "trackId": 6778029370,
+    "region": "us",
+    "timestamp": 1796075969051,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$5.99",
+        "to": "$4.19",
+        "range": "[$4.19 ~ $5.99]"
+      }
+    ],
+    "price": 4.19,
+    "formattedPrice": "$4.19",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6778029370",
+    "trackName": "Order Automatica",
+    "firstRecordedAt": 1788647953625
+  },
+  {
     "trackId": 510119487,
     "region": "us",
     "timestamp": 1796019955009,
@@ -18,26 +78,6 @@
     "trackViewUrl": "https://apps.apple.com/us/app/id510119487",
     "trackName": "AnatomyMapp",
     "firstRecordedAt": 1745398953972
-  },
-  {
-    "trackId": 6762582312,
-    "region": "us",
-    "timestamp": 1796019955009,
-    "discounts": [
-      {
-        "type": "price",
-        "name": "Price",
-        "from": "$0.29",
-        "to": "Free",
-        "range": "[Free ~ $4.99]"
-      }
-    ],
-    "price": 0,
-    "formattedPrice": "Free",
-    "currency": "USD",
-    "trackViewUrl": "https://apps.apple.com/us/app/id6762582312",
-    "trackName": "Po Jun: Three Kingdoms - RTS",
-    "firstRecordedAt": 1783756500773
   },
   {
     "trackId": 1441522083,
@@ -6795,7 +6835,7 @@
         "name": "Price",
         "from": "$5.99",
         "to": "$4.49",
-        "range": "[$4.49 ~ $5.99]"
+        "range": "[$4.19 ~ $5.99]"
       }
     ],
     "price": 4.49,

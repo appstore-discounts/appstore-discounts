@@ -1,5 +1,65 @@
 [
   {
+    "trackId": 1481853033,
+    "region": "tr",
+    "timestamp": 1796075969051,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺3.999,99",
+        "to": "₺3.199,99",
+        "range": "[₺2.999,99 ~ ₺6.999,99]"
+      }
+    ],
+    "price": 3199.99,
+    "formattedPrice": "₺3.199,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1481853033",
+    "trackName": "Strongbox Pro",
+    "firstRecordedAt": 1742264150416
+  },
+  {
+    "trackId": 6757755170,
+    "region": "tr",
+    "timestamp": 1796075969051,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺49,99",
+        "to": "Free",
+        "range": "[Free ~ ₺199,99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6757755170",
+    "trackName": "Inkblade Idlers: Wuxia RPG",
+    "firstRecordedAt": 1769373119503
+  },
+  {
+    "trackId": 6778029370,
+    "region": "tr",
+    "timestamp": 1796075969051,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺299,99",
+        "to": "₺209,99",
+        "range": "[₺209,99 ~ ₺299,99]"
+      }
+    ],
+    "price": 209.99,
+    "formattedPrice": "₺209,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6778029370",
+    "trackName": "Order Automatica",
+    "firstRecordedAt": 1788647953625
+  },
+  {
     "trackId": 1441522083,
     "region": "tr",
     "timestamp": 1795964879867,
@@ -2225,7 +2285,7 @@
         "name": "Price",
         "from": "₺99,99",
         "to": "₺49,99",
-        "range": "[₺49,99 ~ ₺99,99]"
+        "range": "[₺49,99 ~ ₺249,99]"
       }
     ],
     "price": 49.99,
@@ -6847,7 +6907,7 @@
         "name": "Price",
         "from": "₺299,99",
         "to": "₺224,99",
-        "range": "[₺224,99 ~ ₺299,99]"
+        "range": "[₺209,99 ~ ₺299,99]"
       }
     ],
     "price": 224.99,

@@ -1,5 +1,85 @@
 [
   {
+    "trackId": 1481853033,
+    "region": "tw",
+    "timestamp": 1796075969051,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2,990.00",
+        "to": "$2,390.00",
+        "range": "[$2,250.00 ~ $3,990.00]"
+      }
+    ],
+    "price": 2390,
+    "formattedPrice": "$2,390.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1481853033",
+    "trackName": "Strongbox Pro",
+    "firstRecordedAt": 1742264150416
+  },
+  {
+    "trackId": 1644917705,
+    "region": "tw",
+    "timestamp": 1796075969051,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$150.00",
+        "to": "$90.00",
+        "range": "[$60.00 ~ $150.00]"
+      }
+    ],
+    "price": 90,
+    "formattedPrice": "$90.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1644917705",
+    "trackName": "無處遁形：全網公敵",
+    "firstRecordedAt": 1721960142187
+  },
+  {
+    "trackId": 6757755170,
+    "region": "tw",
+    "timestamp": 1796075969051,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$30.00",
+        "to": "免費",
+        "range": "[免費 ~ $120.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6757755170",
+    "trackName": "水墨武俠：放置江湖",
+    "firstRecordedAt": 1769373119503
+  },
+  {
+    "trackId": 6778029370,
+    "region": "tw",
+    "timestamp": 1796075969051,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$135.00",
+        "to": "$95.00",
+        "range": "[$95.00 ~ $135.00]"
+      }
+    ],
+    "price": 95,
+    "formattedPrice": "$95.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6778029370",
+    "trackName": "九格生死战",
+    "firstRecordedAt": 1788647953625
+  },
+  {
     "trackId": 1441522083,
     "region": "tw",
     "timestamp": 1795964879867,
@@ -2161,7 +2241,7 @@
         "name": "Price",
         "from": "$60.00",
         "to": "$30.00",
-        "range": "[$30.00 ~ $60.00]"
+        "range": "[$30.00 ~ $150.00]"
       }
     ],
     "price": 30,
@@ -6687,7 +6767,7 @@
         "name": "Price",
         "from": "$135.00",
         "to": "$100.00",
-        "range": "[$100.00 ~ $135.00]"
+        "range": "[$95.00 ~ $135.00]"
       }
     ],
     "price": 100,
