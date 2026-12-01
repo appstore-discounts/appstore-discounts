@@ -1,5 +1,163 @@
 [
   {
+    "trackId": 944118456,
+    "region": "cn",
+    "timestamp": 1796135398116,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥48.00",
+        "to": "¥15.00",
+        "range": "[免费 ~ ¥48.00]"
+      }
+    ],
+    "price": 15,
+    "formattedPrice": "¥15.00",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id944118456",
+    "trackName": "EXIF Viewer：照片元数据",
+    "firstRecordedAt": 1759940107332
+  },
+  {
+    "trackId": 6550914957,
+    "region": "cn",
+    "timestamp": 1796135398116,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥18.00",
+        "to": "¥9.00",
+        "range": "[¥9.00 ~ ¥18.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "DLC：英雄对决",
+        "from": "¥8.00",
+        "to": "¥5.00",
+        "range": "[¥5.00 ~ ¥8.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "DLC：怪物联盟",
+        "from": "¥12.00",
+        "to": "¥8.00",
+        "range": "[¥8.00 ~ ¥12.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "DLC：龙之神庙",
+        "from": "¥9.00",
+        "to": "¥6.00",
+        "range": "[¥6.00 ~ ¥9.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "DLC：贪婪洞窟",
+        "from": "¥6.00",
+        "to": "¥3.00",
+        "range": "[¥3.00 ~ ¥6.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "DLC：外星入侵",
+        "from": "¥8.00",
+        "to": "¥5.00",
+        "range": "[¥5.00 ~ ¥8.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "DLC：异界",
+        "from": "¥8.00",
+        "to": "¥5.00",
+        "range": "[¥5.00 ~ ¥8.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "DLC：邪恶之心",
+        "from": "¥12.00",
+        "to": "¥8.00",
+        "range": "[¥8.00 ~ ¥12.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "奇境森林",
+        "from": "¥15.00",
+        "to": "¥12.00",
+        "range": "[¥12.00 ~ ¥15.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "DLC：孤山世界",
+        "from": "¥12.00",
+        "to": "¥8.00",
+        "range": "[¥8.00 ~ ¥12.00]"
+      }
+    ],
+    "price": 9,
+    "formattedPrice": "¥9.00",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id6550914957",
+    "trackName": "打造世界-经典沙盒建造",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 6444508254,
+    "region": "cn",
+    "timestamp": 1796135398116,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "宝物编辑器",
+        "from": "¥6.00",
+        "to": "¥4.00",
+        "range": "[¥2.00 ~ ¥6.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "汉末地图重制版",
+        "from": "¥18.00",
+        "to": "¥13.00",
+        "range": "[¥12.00 ~ ¥20.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "出类拔萃",
+        "from": "¥28.00",
+        "to": "¥10.00",
+        "range": "[¥9.00 ~ ¥28.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "山河归一",
+        "from": "¥28.00",
+        "to": "¥10.00",
+        "range": "[¥9.00 ~ ¥28.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "华夏九州-水浒英雄传",
+        "from": "¥25.00",
+        "to": "¥16.00",
+        "range": "[¥15.00 ~ ¥25.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "大明：远洋宏图",
+        "from": "¥28.00",
+        "to": "¥23.00",
+        "range": "[¥23.00 ~ ¥28.00]"
+      }
+    ],
+    "price": 88,
+    "formattedPrice": "¥88.00",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id6444508254",
+    "trackName": "汉末霸业",
+    "firstRecordedAt": 1779826154618
+  },
+  {
     "trackId": 1481853033,
     "region": "cn",
     "timestamp": 1796075969051,
@@ -5107,49 +5265,49 @@
         "name": "DLC：英雄对决",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "奇境森林",
         "from": "¥15.00",
         "to": "¥13.00",
-        "range": "[¥13.00 ~ ¥15.00]"
+        "range": "[¥12.00 ~ ¥15.00]"
       }
     ],
     "price": 12,
@@ -7647,28 +7805,28 @@
         "name": "DLC：英雄对决",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：龙之神庙",
         "from": "¥9.00",
         "to": "¥7.00",
-        "range": "[¥7.00 ~ ¥9.00]"
+        "range": "[¥6.00 ~ ¥9.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
@@ -7682,21 +7840,21 @@
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       }
     ],
     "price": 12,
@@ -7864,42 +8022,42 @@
         "name": "DLC：英雄对决",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：龙之神庙",
         "from": "¥9.00",
         "to": "¥7.00",
-        "range": "[¥7.00 ~ ¥9.00]"
+        "range": "[¥6.00 ~ ¥9.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
@@ -7913,7 +8071,7 @@
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       }
     ],
     "price": 12,
@@ -10373,63 +10531,63 @@
         "name": "DLC：英雄对决",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：龙之神庙",
         "from": "¥9.00",
         "to": "¥7.00",
-        "range": "[¥7.00 ~ ¥9.00]"
+        "range": "[¥6.00 ~ ¥9.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：孤山世界",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "奇境森林",
         "from": "¥15.00",
         "to": "¥13.00",
-        "range": "[¥13.00 ~ ¥15.00]"
+        "range": "[¥12.00 ~ ¥15.00]"
       }
     ],
     "price": 12,
@@ -12039,49 +12197,49 @@
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：孤山世界",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "奇境森林",
         "from": "¥15.00",
         "to": "¥13.00",
-        "range": "[¥13.00 ~ ¥15.00]"
+        "range": "[¥12.00 ~ ¥15.00]"
       }
     ],
     "price": 12,
@@ -14234,63 +14392,63 @@
         "name": "DLC：英雄对决",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：龙之神庙",
         "from": "¥9.00",
         "to": "¥7.00",
-        "range": "[¥7.00 ~ ¥9.00]"
+        "range": "[¥6.00 ~ ¥9.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：孤山世界",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "奇境森林",
         "from": "¥15.00",
         "to": "¥13.00",
-        "range": "[¥13.00 ~ ¥15.00]"
+        "range": "[¥12.00 ~ ¥15.00]"
       }
     ],
     "price": 12,
@@ -15424,56 +15582,56 @@
         "name": "DLC：英雄对决",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：龙之神庙",
         "from": "¥9.00",
         "to": "¥7.00",
-        "range": "[¥7.00 ~ ¥9.00]"
+        "range": "[¥6.00 ~ ¥9.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：孤山世界",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       }
     ],
     "price": 12,
@@ -17536,49 +17694,49 @@
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：孤山世界",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "奇境森林",
         "from": "¥15.00",
         "to": "¥13.00",
-        "range": "[¥13.00 ~ ¥15.00]"
+        "range": "[¥12.00 ~ ¥15.00]"
       }
     ],
     "price": 12,
@@ -19605,49 +19763,49 @@
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：孤山世界",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "奇境森林",
         "from": "¥15.00",
         "to": "¥13.00",
-        "range": "[¥13.00 ~ ¥15.00]"
+        "range": "[¥12.00 ~ ¥15.00]"
       }
     ],
     "price": 12,
@@ -20577,49 +20735,49 @@
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "奇境森林",
         "from": "¥15.00",
         "to": "¥13.00",
-        "range": "[¥13.00 ~ ¥15.00]"
+        "range": "[¥12.00 ~ ¥15.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：孤山世界",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       }
     ],
     "price": 12,
@@ -22241,49 +22399,49 @@
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：孤山世界",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "奇境森林",
         "from": "¥15.00",
         "to": "¥13.00",
-        "range": "[¥13.00 ~ ¥15.00]"
+        "range": "[¥12.00 ~ ¥15.00]"
       }
     ],
     "price": 12,
@@ -24140,56 +24298,56 @@
         "name": "DLC：英雄对决",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：龙之神庙",
         "from": "¥9.00",
         "to": "¥7.00",
-        "range": "[¥7.00 ~ ¥9.00]"
+        "range": "[¥6.00 ~ ¥9.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "奇境森林",
         "from": "¥15.00",
         "to": "¥13.00",
-        "range": "[¥13.00 ~ ¥15.00]"
+        "range": "[¥12.00 ~ ¥15.00]"
       }
     ],
     "price": 12,
@@ -24297,56 +24455,56 @@
         "name": "DLC：英雄对决",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：龙之神庙",
         "from": "¥9.00",
         "to": "¥7.00",
-        "range": "[¥7.00 ~ ¥9.00]"
+        "range": "[¥6.00 ~ ¥9.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "奇境森林",
         "from": "¥15.00",
         "to": "¥13.00",
-        "range": "[¥13.00 ~ ¥15.00]"
+        "range": "[¥12.00 ~ ¥15.00]"
       }
     ],
     "price": 12,
@@ -25898,56 +26056,56 @@
         "name": "DLC：英雄对决",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：龙之神庙",
         "from": "¥9.00",
         "to": "¥7.00",
-        "range": "[¥7.00 ~ ¥9.00]"
+        "range": "[¥6.00 ~ ¥9.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "奇境森林",
         "from": "¥15.00",
         "to": "¥13.00",
-        "range": "[¥13.00 ~ ¥15.00]"
+        "range": "[¥12.00 ~ ¥15.00]"
       }
     ],
     "price": 12,
@@ -27223,56 +27381,56 @@
         "name": "DLC：英雄对决",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：龙之神庙",
         "from": "¥9.00",
         "to": "¥7.00",
-        "range": "[¥7.00 ~ ¥9.00]"
+        "range": "[¥6.00 ~ ¥9.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "奇境森林",
         "from": "¥15.00",
         "to": "¥13.00",
-        "range": "[¥13.00 ~ ¥15.00]"
+        "range": "[¥12.00 ~ ¥15.00]"
       }
     ],
     "price": 18,
@@ -28046,42 +28204,42 @@
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "奇境森林",
         "from": "¥15.00",
         "to": "¥13.00",
-        "range": "[¥13.00 ~ ¥15.00]"
+        "range": "[¥12.00 ~ ¥15.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
@@ -28709,56 +28867,56 @@
         "name": "DLC：英雄对决",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：龙之神庙",
         "from": "¥9.00",
         "to": "¥7.00",
-        "range": "[¥7.00 ~ ¥9.00]"
+        "range": "[¥6.00 ~ ¥9.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：孤山世界",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       }
     ],
     "price": 12,
@@ -30135,49 +30293,49 @@
         "name": "DLC：英雄对决",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：龙之神庙",
         "from": "¥9.00",
         "to": "¥7.00",
-        "range": "[¥7.00 ~ ¥9.00]"
+        "range": "[¥6.00 ~ ¥9.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       }
     ],
     "price": 9,
@@ -31026,49 +31184,49 @@
         "name": "DLC：英雄对决",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：怪物联盟",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：龙之神庙",
         "from": "¥9.00",
         "to": "¥7.00",
-        "range": "[¥7.00 ~ ¥9.00]"
+        "range": "[¥6.00 ~ ¥9.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：外星入侵",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：贪婪洞窟",
         "from": "¥6.00",
         "to": "¥4.00",
-        "range": "[¥4.00 ~ ¥6.00]"
+        "range": "[¥3.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：异界",
         "from": "¥8.00",
         "to": "¥6.00",
-        "range": "[¥6.00 ~ ¥8.00]"
+        "range": "[¥5.00 ~ ¥8.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "DLC：邪恶之心",
         "from": "¥12.00",
         "to": "¥9.00",
-        "range": "[¥9.00 ~ ¥12.00]"
+        "range": "[¥8.00 ~ ¥12.00]"
       }
     ],
     "price": 9,

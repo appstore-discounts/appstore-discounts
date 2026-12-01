@@ -5685,7 +5685,7 @@
       "Wicker Park HipstaPak": "USD 0.99",
       "Jimbocho HipstaPak": "USD 1.99",
       "Saint-Germain HipstaPak": "USD 1.99",
-      "RetroPak Five": "USD 0.99"
+      "RetroPak Five": "USD 3.99"
     },
     "minPriceInfo": {
       "price": 2.99,
@@ -5730,6 +5730,25 @@
       "RetroPak Five": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796135398116,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {
+            "Williamsburg Starter HipstaPak": "USD 0.99",
+            "Portland HipstaPak": "USD 0.99",
+            "Mission Hipstapak": "USD 0.99",
+            "Shibuya HipstaPak": "USD 0.99",
+            "Camden HipstaPak": "USD 0.99",
+            "RetroPak Five": "USD 3.99",
+            "RetroPak Seven": "USD 4.99",
+            "Soho HipstaPak": "USD 0.99",
+            "Foodie SnapPak": "USD 0.99",
+            "Bondi HipstaPak": "USD 0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795964879867,
@@ -9946,6 +9965,12 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1796135398116,
+          "price": 9.99,
+          "formattedPrice": "USD 9.99",
+          "inAppPurchases": {}
+        },
         {
           "timestamp": 1796075969051,
           "price": 14.99,
@@ -44255,6 +44280,14 @@
     "history": [
       [
         {
+          "timestamp": 1796135398116,
+          "price": 6.99,
+          "formattedPrice": "USD 6.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795625467723,
           "price": 3.99,
           "formattedPrice": "USD 3.99",
@@ -65573,6 +65606,14 @@
     "history": [
       [
         {
+          "timestamp": 1796135398116,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1792231960258,
           "price": 6.99,
           "formattedPrice": "USD 6.99",
@@ -65971,6 +66012,19 @@
       "Magic motion credits": "USD 9.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796135398116,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "Photomyne account": "USD 47.99",
+            "Photomyne 帳號": "USD 11.99",
+            "Photomyne membership": "USD 19.99",
+            "Restore photo credits": "USD 14.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795476365275,
@@ -74828,6 +74882,14 @@
       "formattedPrice": "USD 3.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796135398116,
+          "price": 6.99,
+          "formattedPrice": "USD 6.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795625467723,
@@ -131270,6 +131332,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1796135398116,
+          "price": 14.99,
+          "formattedPrice": "USD 14.99",
+          "inAppPurchases": {
+            "所有內容": "USD 0.00",
+            "《Opposing Fronts》火線對決": "USD 3.99",
+            "《Tales of Valor》": "USD 3.99",
+            "1 vs 1 獨立戰役地圖": "USD 0.00",
+            "戰役任務 2-5": "USD 0.00",
+            "3 vs 3 獨立戰役地圖": "USD 0.00",
+            "高畫質模型": "USD 0.00",
+            "4 vs 4 獨立戰役地圖": "USD 0.00",
+            "2 vs 2 獨立戰役地圖": "USD 0.00",
+            "Tales of Valor - Spanish": "USD 0.00"
+          }
+        },
         {
           "timestamp": 1796075969051,
           "price": 14.99,
@@ -220785,13 +220864,25 @@
     "name": "我不想当班主任-班主任工作台&教师工作台&班级管理",
     "maxPriceInfo": {
       "price": 4.99,
-      "formattedPrice": "USD 4.99"
+      "formattedPrice": "USD 4.99",
+      "VIP会员（年）": "USD 4.99"
     },
     "minPriceInfo": {
       "price": 0,
-      "formattedPrice": "免費"
+      "formattedPrice": "免費",
+      "VIP会员（年）": "USD 4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796135398116,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {
+            "VIP会员（年）": "USD 4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1791966321053,
@@ -225411,15 +225502,26 @@
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "免費",
-      "Skywall Full": "USD 5.99"
+      "Skywall Full": "USD 5.99",
+      "Skywall Pro": "USD 14.99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免費",
-      "Skywall Full": "USD 3.99"
+      "Skywall Full": "USD 3.99",
+      "Skywall Pro": "USD 14.99"
     },
     "history": [
       [
+        {
+          "timestamp": 1796135398116,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Skywall Pro": "USD 14.99",
+            "Skywall Full": "USD 5.99"
+          }
+        },
         {
           "timestamp": 1796075969051,
           "price": 0,
@@ -225791,8 +225893,8 @@
       "極速維修廠": "USD 5.49"
     },
     "minPriceInfo": {
-      "price": 2.99,
-      "formattedPrice": "USD 2.99",
+      "price": 0,
+      "formattedPrice": "免費",
       "升級為終極豪華禮包": "USD 9.49",
       "升級為終極禮包": "USD 8.49",
       "終極豪華禮包": "USD 29.49",
@@ -225805,6 +225907,25 @@
       "極速維修廠": "USD 5.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796135398116,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "升級為終極豪華禮包": "USD 9.49",
+            "升級為終極禮包": "USD 8.49",
+            "終極豪華禮包": "USD 29.49",
+            "加成禮包（感謝回饋）": "USD 10.49",
+            "加成禮包": "USD 15.49",
+            "起始資金加倍（感謝回饋）": "USD 2.00",
+            "內行眼光（感謝回饋）": "USD 3.49",
+            "內行眼光": "USD 5.49",
+            "極速維修廠（感謝回饋）": "USD 3.49",
+            "極速維修廠": "USD 5.49"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795625467723,
@@ -225993,6 +226114,48 @@
           "timestamp": 1795995821572,
           "price": 1.99,
           "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6838599710": {
+    "name": "Pulsie",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796135398116,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6834809690": {
+    "name": "DeepHarness",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796135398116,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
           "inAppPurchases": {}
         }
       ]
