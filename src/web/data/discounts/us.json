@@ -1,5 +1,65 @@
 [
   {
+    "trackId": 1012298403,
+    "region": "us",
+    "timestamp": 1796215950620,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $4.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1012298403",
+    "trackName": "Don't Starve: Pocket Edition",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 1147297267,
+    "region": "us",
+    "timestamp": 1796215950620,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "$2.99",
+        "range": "[$2.99 ~ $4.99]"
+      }
+    ],
+    "price": 2.99,
+    "formattedPrice": "$2.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1147297267",
+    "trackName": "Don't Starve: Shipwrecked",
+    "firstRecordedAt": 1745492532710
+  },
+  {
+    "trackId": 1439886655,
+    "region": "us",
+    "timestamp": 1796215950620,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$6.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $6.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1439886655",
+    "trackName": "Cultist Simulator",
+    "firstRecordedAt": 1747774936582
+  },
+  {
     "trackId": 944118456,
     "region": "us",
     "timestamp": 1796135398116,
@@ -1504,7 +1564,7 @@
         "name": "Price",
         "from": "$9.99",
         "to": "$4.99",
-        "range": "[$4.99 ~ $9.99]"
+        "range": "[$4.99 ~ $11.99]"
       }
     ],
     "price": 4.99,
@@ -62099,7 +62159,7 @@
     "formattedPrice": "Free",
     "currency": "USD",
     "trackViewUrl": "https://apps.apple.com/us/app/id1642682818",
-    "trackName": "熊猫吃短信2 - 垃圾短信拦截",
+    "trackName": "熊猫吃短信2 - 垃圾短信拦截与防轰炸助手",
     "firstRecordedAt": 1721960142187
   },
   {

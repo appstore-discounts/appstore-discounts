@@ -1,5 +1,128 @@
 [
   {
+    "trackId": 6444508254,
+    "region": "cn",
+    "timestamp": 1796215950620,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥88.00",
+        "to": "¥18.00",
+        "range": "[¥1.00 ~ ¥88.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "宝物编辑器",
+        "from": "¥6.00",
+        "to": "¥4.00",
+        "range": "[¥2.00 ~ ¥6.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "美术升级包",
+        "from": "¥28.00",
+        "to": "¥10.00",
+        "range": "[¥9.00 ~ ¥28.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "群英荟",
+        "from": "¥28.00",
+        "to": "¥10.00",
+        "range": "[¥9.00 ~ ¥28.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "苍天之志",
+        "from": "¥18.00",
+        "to": "¥13.00",
+        "range": "[¥12.00 ~ ¥18.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "英雄的黎明",
+        "from": "¥28.00",
+        "to": "¥10.00",
+        "range": "[¥9.00 ~ ¥28.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "出类拔萃",
+        "from": "¥28.00",
+        "to": "¥10.00",
+        "range": "[¥9.00 ~ ¥28.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "汉末地图重制版",
+        "from": "¥18.00",
+        "to": "¥13.00",
+        "range": "[¥12.00 ~ ¥20.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "山河归一",
+        "from": "¥28.00",
+        "to": "¥10.00",
+        "range": "[¥9.00 ~ ¥28.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "华夏九州-水浒英雄传",
+        "from": "¥25.00",
+        "to": "¥16.00",
+        "range": "[¥15.00 ~ ¥25.00]"
+      }
+    ],
+    "price": 18,
+    "formattedPrice": "¥18.00",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id6444508254",
+    "trackName": "汉末霸业",
+    "firstRecordedAt": 1779826154618
+  },
+  {
+    "trackId": 6802565793,
+    "region": "cn",
+    "timestamp": 1796215950620,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥38.00",
+        "to": "免费",
+        "range": "[免费 ~ ¥38.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免费",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id6802565793",
+    "trackName": "我不想当班主任-班主任工作台&教师工作台&班级管理",
+    "firstRecordedAt": 1787761021464
+  },
+  {
+    "trackId": 6833608280,
+    "region": "cn",
+    "timestamp": 1796215950620,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥28.00",
+        "to": "¥6.00",
+        "range": "[¥6.00 ~ ¥28.00]"
+      }
+    ],
+    "price": 6,
+    "formattedPrice": "¥6.00",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id6833608280",
+    "trackName": "FarView 远迹",
+    "firstRecordedAt": 1794977944693
+  },
+  {
     "trackId": 944118456,
     "region": "cn",
     "timestamp": 1796135398116,
@@ -1078,7 +1201,7 @@
         "name": "Price",
         "from": "¥68.00",
         "to": "¥38.00",
-        "range": "[¥38.00 ~ ¥68.00]"
+        "range": "[¥38.00 ~ ¥88.00]"
       }
     ],
     "price": 38,
@@ -41236,7 +41359,7 @@
     "formattedPrice": "免费",
     "currency": "CNY",
     "trackViewUrl": "https://apps.apple.com/cn/app/id1642682818",
-    "trackName": "熊猫吃短信2 - 垃圾短信拦截",
+    "trackName": "熊猫吃短信2 - 垃圾短信拦截与防轰炸助手",
     "firstRecordedAt": 1721960142187
   },
   {

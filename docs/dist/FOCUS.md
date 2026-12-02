@@ -1,12 +1,15 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2477` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2480` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2480|892298572|Automatic|❌|進攻的勇士|進攻的勇士|進攻的勇士|Buff Knight: Retro Runner RPG|Buff Knight: Retro Runner RPG|Buff Knight - RPG Runner|
+|2479|6837373205|Automatic|❌|Space Speller 3D|Space Speller 3D|❌|❌|❌|❌|
+|2478|6773577656|Automatic|❌|Plume!|Plume!|Plume!|Plume!|Plume!|Plume!|
 |2477|6838599710|Automatic|Pulsie|Pulsie|Pulsie|Pulsie|Pulsie|❌|❌|
 |2476|6834809690|Automatic|DeepHarness|DeepHarness|DeepHarness|DeepHarness|DeepHarness|DeepHarness|❌|
 |2475|6763747722|Automatic|❌|Knight & Dragon Side Story|Knight & Dragon Side Story|Knight & Dragon Side Story|Knight & Dragon Side Story|Knight & Dragon Side Story|Knight & Dragon Side Story|
@@ -2481,6 +2484,6 @@ So far, we've covered `7` `Countries or Regions` and  `2477` `Apps` <br />Push n
 |6|1442620678|Manual|❌|Surge 6|Surge 6|Surge 6|Surge 6|Surge 6|Surge 6|
 |5|1443988620|Manual|❌|Quantumult X|Quantumult X|Quantumult X|Quantumult X|Quantumult X|❌|
 |4|932747118|Manual|❌|Shadowrocket|Shadowrocket|Shadowrocket|Shadowrocket|Shadowrocket|Shadowrocket|
-|3|1642682818|Manual|熊猫吃短信2 - 垃圾短信拦截|熊猫吃短信2 - 垃圾短信拦截|熊猫吃短信2 - 垃圾短信拦截|熊猫吃短信2 - 垃圾短信拦截|熊猫吃短信2 - 垃圾短信拦截|熊猫吃短信2 - 垃圾短信拦截|熊猫吃短信2 - 垃圾短信拦截|
+|3|1642682818|Manual|熊猫吃短信2 - 垃圾短信拦截与防轰炸助手|熊猫吃短信2 - 垃圾短信拦截与防轰炸助手|熊猫吃短信2 - 垃圾短信拦截与防轰炸助手|熊猫吃短信2 - 垃圾短信拦截与防轰炸助手|熊猫吃短信2 - 垃圾短信拦截与防轰炸助手|熊猫吃短信2 - 垃圾短信拦截与防轰炸助手|熊猫吃短信2 - 垃圾短信拦截与防轰炸助手|
 |2|1319191852|Manual|熊猫吃短信 - 旧版|熊猫吃短信 - 旧版|熊猫吃短信 - 垃圾短信过滤|熊猫吃短信 - 旧版|熊猫吃短信 - 旧版|熊猫吃短信 - 垃圾短信过滤|❌|
 |1| ~~1067198688~~ |Manual| ~~彩云天气Pro~~ | ~~彩云天气Pro~~ | ~~彩云天气Pro~~ | ~~彩云天气Pro~~ | ~~彩云天气Pro~~ | ~~彩云天气Pro~~ | ~~彩云天气Pro~~ |
