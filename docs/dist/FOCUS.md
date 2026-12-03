@@ -1,12 +1,16 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2480` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2484` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2484|6822574853|Automatic|饭耳 - Watch全天录音智能体|饭耳 - Watch全天录音智能体|饭耳 - Watch全天录音智能体|饭耳 - Watch全天录音智能体|FanEar - All-Day Watch Agent|FanEar - All-Day Watch Agent|饭耳 - Watch全天录音智能体|
+|2483|6817019580|Automatic|❌|Door Kickers 2|Door Kickers 2|Door Kickers 2|Door Kickers 2|Door Kickers 2|Door Kickers 2|
+|2482|6832066524|Automatic|❌|삼국지 군웅혈전|삼국지 군웅혈전|삼국지 군웅혈전|Three Kingdoms: Warlords|Three Kingdoms: Warlords|삼국지 군웅혈전|
+|2481|6838187792|Automatic|❌|異世界防線|異世界防線|異世界防線|Portal Breach: Army Defense|Portal Breach: Army Defense|Portal Breach: Army Defense|
 |2480|892298572|Automatic|❌|進攻的勇士|進攻的勇士|進攻的勇士|Buff Knight: Retro Runner RPG|Buff Knight: Retro Runner RPG|Buff Knight - RPG Runner|
 |2479|6837373205|Automatic|❌|Space Speller 3D|Space Speller 3D|❌|❌|❌|❌|
 |2478|6773577656|Automatic|❌|Plume!|Plume!|Plume!|Plume!|Plume!|Plume!|
@@ -780,7 +784,7 @@ So far, we've covered `7` `Countries or Regions` and  `2480` `Apps` <br />Push n
 |1710|1450856766|Automatic|化油器 Jetting for TM KZ ICC Kart|化油器 Jetting for TM KZ ICC Kart|化油器 Jetting for TM KZ ICC Kart|化油器 Jetting for TM KZ ICC Kart|Jetting for TM KZ / ICC Kart|Jetting for TM KZ / ICC Kart|Carburação TM KZ / ICC Kart|
 |1709|1490100895|Automatic|❌|Happy Game :)|Happy Game :)|Happy Game :)|Happy Game :)|Happy Game :)|Happy Game :)|
 |1708|1667420124|Automatic|勃艮第的酒窝 Vins de Bourgogne|勃艮第的酒窝 Vins de Bourgogne|勃艮第的酒窝 Vins de Bourgogne|勃艮第的酒窝 Vins de Bourgogne|勃艮第的酒窝 Vins de Bourgogne|勃艮第的酒窝 Vins de Bourgogne|勃艮第的酒窝 Vins de Bourgogne|
-|1707|6757755170|Automatic|❌|水墨武俠：放置江湖|水墨武俠：放置江湖|水墨武俠：放置江湖|Inkblade Idlers: Wuxia RPG|Inkblade Idlers: Wuxia RPG|Inkblade Idlers: Wuxia RPG|
+|1707|6757755170|Automatic|❌|水墨武俠：放置江湖|水墨武俠：放置江湖|水墨武俠：放置江湖|Inkblade Idlers: Wuxia RPG|Inkblade Idlers: Wuxia RPG|水墨武俠：放置江湖|
 |1706|1098434617|Automatic|Morse Code Keys|Morse Code Keys|Morse Code Keys|Morse Code Keys|Morse Code Keys|Morse Code Keys|Morse Code Keys|
 |1705|6743831121|Automatic|图片分割器 - Image Splitter|图片分割器 - Image Splitter|图片分割器 - Image Splitter|图片分割器 - Image Splitter|图片分割器 - Image Splitter|图片分割器 - Image Splitter|图片分割器 - Image Splitter|
 |1704|622398496|Automatic|VBA Guide For Excel|VBA Guide For Excel|VBA Guide For Excel|VBA Guide For Excel|VBA Guide For Excel|VBA Guide For Excel|VBA Guide For Excel|
@@ -1715,7 +1719,7 @@ So far, we've covered `7` `Countries or Regions` and  `2480` `Apps` <br />Push n
 |775|1513814705|Automatic|计算器键盘 - 快人一步|計算機鍵盤 - 快人一步|計算機鍵盤 - 快人一步|計算機鍵盤 - 快人一步|Calculator Keyboard - Faster|Calculator Keyboard - Faster|CalculatorKB|
 |774|1543183092|Automatic|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|
 |773|6744311159|Automatic|魔王终局|❌|❌|❌|❌|❌|❌|
-|772|6740014272|Automatic|水果合成 - 手表游戏|Fruit Merge - Watch Game|Fruit Merge - Watch Game|Fruit Merge - Watch Game|Fruit Merge - Watch Game|Fruit Merge - Watch Game|Fruit Merge - Watch Game|
+|772|6740014272|Automatic|水果合成 - 手表游戏|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|
 |771|6742253703|Automatic|❌|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|
 |770|6463440317|Automatic|❌|❌|❌|Online Kaza Tutanağı|Online Kaza Tutanağı|Online Kaza Tutanağı|❌|
 |769|6502287918|Automatic|❌|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|❌|

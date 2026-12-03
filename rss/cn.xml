@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/appstore-discounts/appstore-discounts/rss/cn.xml</id>
     <title>App Store Discounts（CN）</title>
-    <updated>2026-12-02T14:37:28.787Z</updated>
+    <updated>2026-12-03T18:45:22.801Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Eyelly wu</name>
@@ -21,7 +21,7 @@ feedId:157007849019630592+userId:73658201673997312
         <title type="html"><![CDATA[🎉 欢迎订阅 App Store Discounts]]></title>
         <id>welcomecn</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-12-02T14:37:28.788Z</updated>
+        <updated>2026-12-03T18:45:22.802Z</updated>
         <summary type="html"><![CDATA[感谢您订阅我们的 RSS 源，我们是一个致力于为全球用户带来 App Store 最新折扣信息的社区驱动项目。我们的目标是让每一位用户都能第一时间掌握心爱应用的优惠动态，无论是应用本身的价格下调，还是内购项目的限时促销，我们都将为您一网打尽！]]></summary>
         <content type="html"><![CDATA[<p>感谢您订阅我们的 RSS 源，我们是一个致力于为全球用户带来 App Store 最新折扣信息的社区驱动项目。我们的目标是让每一位用户都能第一时间掌握心爱应用的优惠动态，无论是应用本身的价格下调，还是内购项目的限时促销，我们都将为您一网打尽！</p><h1>关于我们的 RSS 源</h1><ul>
   <li>专注于推送 App Store 应用的优惠信息</li><li>只要应用价格降低或内购项降价，我们就会及时推送</li><li>每个应用的优惠信息以单独的 feed 形式呈现</li><li>RSS 源完全开源，您可以随时查看、贡献和添加您关注的应用</li>
@@ -29,9 +29,9 @@ feedId:157007849019630592+userId:73658201673997312
     </entry>
     <entry>
         <title type="html"><![CDATA[统计数据报告]]></title>
-        <id>rankingcnWed, 02 Dec 2026 14:37:28 GMT</id>
+        <id>rankingcnThu, 03 Dec 2026 18:45:22 GMT</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-12-02T14:37:28.788Z</updated>
+        <updated>2026-12-03T18:45:22.802Z</updated>
         <summary type="html"><![CDATA[最新统计数据报告]]></summary>
         <content type="html"><![CDATA[<h2>追踪的国家或地区</h2><ol>
   <li>
@@ -51,13 +51,13 @@ feedId:157007849019630592+userId:73658201673997312
     <tr>
       <td>所有</td>
       <td>
-        <b>2480</b>
+        <b>2484</b>
       </td>
       <td>
         <b>209</b>
       </td>
       <td>
-        <b>2271</b>
+        <b>2275</b>
       </td>
       <td>
         <b>108</b>
@@ -68,13 +68,13 @@ feedId:157007849019630592+userId:73658201673997312
         <b>CN</b>
       </td>
       <td>
-        <b>1402</b>
+        <b>1403</b>
       </td>
       <td>
         <b>169</b>
       </td>
       <td>
-        <b>1233</b>
+        <b>1234</b>
       </td>
       <td>
         <b>63</b>
@@ -153,7 +153,7 @@ feedId:157007849019630592+userId:73658201673997312
         <b>3</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/cn/944118456?lang=zh-CN">EXIF Viewer：照片元数据</a>
+        <a href="https://appstore-discounts.eyelly.me/cn/931188326?lang=zh-CN">DayCost</a>
       </td>
       <td>
         <ul>
@@ -168,6 +168,40 @@ feedId:157007849019630592+userId:73658201673997312
     <tr>
       <td>
         <b>4</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/944118456?lang=zh-CN">EXIF Viewer：照片元数据</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>5</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1516531425?lang=zh-CN">JSPS APP</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>6</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/6550914957?lang=zh-CN">打造世界-经典沙盒建造</a>
@@ -206,7 +240,7 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>5</b>
+        <b>7</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/6833608280?lang=zh-CN">FarView 远迹</a>
@@ -223,10 +257,27 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>6</b>
+        <b>8</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/6802565793?lang=zh-CN">我不想当班主任-班主任工作台&教师工作台&班级管理</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>9</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6444109272?lang=zh-CN">Kübaj - Hacim Hesaplama</a>
       </td>
       <td>
         <ul>
@@ -817,6 +868,197 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
   </tbody>
 </table>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kübaj - Hacim Hesaplama]]></title>
+        <id>Kübaj - Hacim Hesaplama-cn-1796317308606</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/6444109272?lang=zh-CN"/>
+        <updated>2026-12-03T17:01:48.606Z</updated>
+        <summary type="html"><![CDATA[价格: ¥38.00 → ¥28.00]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/6444109272?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/3c/96/ed3c96d4-12b0-a84b-e528-3bc6b84ee052/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg" />
+</a><h2>
+  优惠信息（价格：<span>¥38.00</span> → <b>
+  <strong>¥28.00</strong>
+</b><span>[¥22.00 ~ ¥38.00]</span>）
+</h2><h2>全部价格信息</h2><p>
+  价格：<b>¥28.00</b>
+</p><h2>应用描述</h2><p>
+  Ormancılık profesyonelleri, keresteciler ve ahşap tüccarları için tasarlanmış en gelişmiş ve kullanımı kolay tomruk hacim hesaplama uygulaması. İnternet bağlantısına ihtiyaç duymadan, arazinin tam ortasında bile kesintisiz çalışın.
+
+Öne Çıkan Özellikler:
+- Hızlı Ölçüm: Çap, boy ve adet girerek anında hacim hesaplayın.
+- Gelişmiş Formüller: İhtiyacınıza göre Smalian, Huber veya Newton formüllerinden birini seçin.
+- Kovuk Hesaplama: İçi boş (kovuk) tomrukların net ahşap hacmini ve eşdeğer katı çapını saniyeler içinde bulun.
+- Akıllı Klasörleme: Verilerinizi bölme, depo veya müşteri bazında sınırsız alt klasör oluşturarak organize edin
+- Gruplandırma: Aynı ebatlardaki tomrukları otomatik gruplandırın ve hızlıca yönetin.
+- Profesyonel Raporlama: Müşterilerinize sunmak üzere, özel antetli ve tablolu vektörel PDF veya Excel (CSV) ebat listeleri oluşturun.
+- %100 Çevrimdışı: Tüm verileriniz cihazınızda güvenle saklanır, internet gerektirmez.
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/87/bf/1487bfc0-3bb7-efc1-ea9a-95d8bdebde6a/3c483478-4746-4093-9bd1-203cd4803564_Hotpot_0.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/2d/53/182d5314-1df8-f1a2-ff11-aa0c819f35bb/333dcdbc-233e-478a-95b6-8839d2372f18_Hotpot_1.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/17/60/61176001-4b68-609d-493f-617ac81768ba/01ec8edd-4d7f-4698-b6b5-70c443c2b5cd_Hotpot_2.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/96/67/a4/9667a4df-d898-e7c0-bfb6-0ea61d89e581/d3db213f-ae9d-480a-b3e2-ebf26d3b6ea1_Hotpot_3.png/392x696bb.png" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/d7/bc/3cd7bc29-9995-92e8-0c79-1e52dc308aa9/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2026-07-06_at_21.27.23.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/53/c2/8053c282-f9d6-b049-2a1a-e66cb80b422b/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2026-07-06_at_21.30.02.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/03/d8/3403d86b-a59d-5f47-5d26-c65f4c1c0dbe/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2026-07-06_at_21.30.22.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/37/76/13377648-3024-20d1-2fe1-bb5a1b02c34d/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2026-07-06_at_21.31.02.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/e3/df/abe3dfaa-8ca9-2a32-fe32-2debf8e678ff/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2026-07-06_at_21.32.04.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/fb/14/92fb14a3-56ec-37ec-31d2-428dc0753b27/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2026-07-06_at_21.32.01.png/360x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JSPS APP]]></title>
+        <id>JSPS APP-cn-1796317308606</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/1516531425?lang=zh-CN"/>
+        <updated>2026-12-03T17:01:48.606Z</updated>
+        <summary type="html"><![CDATA[价格: ¥128.00 → ¥98.00]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/1516531425?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/a6/6a/1ba66aaa-793c-9bae-7a13-4c7ad5f27b0e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg" />
+</a><h2>
+  优惠信息（价格：<span>¥128.00</span> → <b>
+  <strong>¥98.00</strong>
+</b><span>[¥68.00 ~ ¥128.00]</span>）
+</h2><h2>全部价格信息</h2><p>
+  价格：<b>¥98.00</b>
+</p><h2>应用描述</h2><p>
+  JANDARMA VE SAHİL GÜVENLİK PERSONEL SINAVI JSPS PRO
+
+ŞİMDİ KAZANMA ZAMANI!!!
+
+SINAV UYGULAMASINDAN DAHA FAZLASI...
+
+* JSPS Jandarma ve Sahil Güvenlik personelinin, astsubaylığa geçiş, ihtisas ve misyon koruma sınavlarına hazırlanması amacıyla geliştirilmiş, kapsamlı bir eğitim ve bilgi platformudur. 
+
+* Ayrıca eğitimde olan ASEM ve SUEM öğrencileri için ek ders içerikleri sunar.
+
+* JANDARMA MEVZUAT, aktif görevdeki personelin, görev sahasında aktif olarak ulaşabileceğiz mevzuat içeriklerini sağlar
+
+* MilGPS PRO, Taktik harita ile askeri koordinat girebilir, intikaller oluşturabilirsiniz. MGRS koordinat sistemi ile hedefler belirle intikal güzergahını çiz ve intikale başla. Offline harita sistemi ile internetsiz bir şekilde, daha önce hazırlamış olduğunuz intikalinizi gerçekleştirebilirsiniz. Ayrıca oluşturmuş olduğunuz hedefleri ve rotalarınızı GPX formatı ile tim içerisinde paylaşabilir ve ekip halinde hareket edebilirsiniz.
+
+GPS MAP Camera zaman damgalı fotoğraflar ve videolar çekme özelliği eklendi.
+
+UYGULAMA ÖZELLİKLERİ
+
+*Güncel Kanun ve Yönetmelikler
+Uygulama içerisinde yer alan tüm mevzuat sürekli güncellenmektedir. Her konudan binlerce soru bulunmakta olup, soru sayıları düzenli olarak artırılmaktadır.
+
+* Özet Anlatımlar
+Zamanın Yoksa dert etme özetler ile hazırlanmaya başla.
+
+*Video Dersler
+JSPS sınavına yönelik uzman eğitmenler tarafından hazırlanmış video derslere erişim imkânı sunulmaktadır.
+
+*Sesli Anlatım Özelliği
+Konuları dilediğiniz yerde dinleyerek zamanınızı verimli kullanabilir ve öğrenme sürecinizi hızlandırabilirsiniz.
+
+*Bilgi Kartları
+JSPS için Pratik Yapın, Konu tekrarlarını kolaylaştıran, öğrenmeyi kalıcı hale getiren bilgi kartları yer almaktadır.
+
+*Gerçek Sınav Formatında Denemeler
+Uygulamada sınav formatına uygun 100 soruluk denemeler bulunmaktadır. Bu denemeler sınava hazırlıkta önemli bir avantaj sağlar.
+
+*Sınav Takvimi ve Bildirimler
+Sınav tarihleri, yapılması gereken işlemler ve güncel duyurular anlık bildirimlerle kullanıcıya iletilir.
+
+*Yapay Zekâ Asistanı
+Sınav konularıyla ilgili merak ettiğiniz soruları yöneltebileceğiniz yapay zekâ asistanı sınav emriyle aktif hale gelir ve sınırlı süreyle kullanılabilir.
+
++ DÜELLO MODU: Dev soru arşivi ile ister Yapay zekayla kapış istersen devrenle soru düellosuna tutuş.
++ ÖZEL DENEME HAZIRLA MODÜLÜ: Rütbeni seç ve hangi konudan kaç soru çözmek istediğini belirle sana özel denemen karşına gelsin.
++ GÜNÜN SORULARI.
++ ÇALIŞMA PROGRAMI HAZIRLAMA.
++ SINAV PUANI HESAPLAMA MODÜLÜ.
++ POMODORO TİMER: Pomodoro tekniği ile zamanı verimli kullan.
++ YAPAY ZEKA ASİSTANI
++ YAPAZ ZEKA MÜLAKAT ASİSTANI (ÇIKMIŞ SORULAR)
+
++ JANDARMA MEVZUAT - JANDARMA VE SAHİL GÜVENLİK MESLEK BİLGİSİ
+
+Bu modül, görev sırasında ihtiyaç duyulan tüm bilgilere tek platform üzerinden ulaşma imkânı sağlar.
+
+* Asayiş olaylarında anlık bilgi edinme
+* Savunma, cezalar ve idari işlemler hakkında bilgi
+* Güncel kanun ve yönetmeliklere erişim
+* İdari para cezaları hakkında bilgi
+* 30’dan fazla tahkikat dosyası (örnek: kasten öldürme, mala zarar verme vb.)
+* Adli ve idari tahkikat hazırlama rehberi
+* Tutanak hazırlama örnekleri
+* Suç tasnifleri hakkında bilgi (kişilere karşı suçlar, mala karşı suçlar vb.)
+* Trafik idari para cezaları hakkında detaylı bilgi
+* Silah bilgisi ve kullanma yetkileri
+* Kolluk etik ilkeleri
+* Dilekçe ve üst yazı örnekleri
+
+UYGULAMANIN KAPSADIĞI SINAVLAR
+
+* Sözleşmeli Subaylıktan Muvazzaf Subaylığa Geçiş Sınavı
+* Sözleşmeli Astsubaylıktan Muvazzaf Astsubaylığa Geçiş Sınavı
+* Jandarma İhtisas Branş Sınavı
+* Jandarma Misyon Koruma Sınavı
+* Uzman Jandarmalıktan Astsubaylığa Geçiş Sınavı
+* Uzman Erbaşlıktan Astsubaylığa Geçiş Sınavı
+* Muvazzaf Subay ve Astsubay Sınavları
+* Sözleşmeli Subay ve Astsubay Sınavları
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/87/58/5a875857-d39c-a6a4-6ced-b97d5928dcc5/Apple_iPhone_16_Pro_Max_Screenshot_1.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/36/40/4e364076-a9d2-cf02-e86f-71d13e3a9687/Apple_iPhone_16_Pro_Max_Screenshot_2.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/e5/aa/cde5aa61-64fa-0c7d-bbd3-91c560dc0b86/Apple_iPhone_16_Pro_Max_Screenshot_3.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/10/4d/7f104d16-0009-b38b-3f30-312a120126ac/Apple_iPhone_16_Pro_Max_Screenshot_4.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/e5/ed/2be5ed49-85e9-6139-0c43-64e01d1ad5e2/Apple_iPhone_16_Pro_Max_Screenshot_5.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/7d/49/887d49b5-e4fc-b107-08fb-f13c8bcec594/Apple_iPhone_16_Pro_Max_Screenshot_6.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/38/9c/2e389c7a-bdcc-f42f-f3b6-c32c6d5ef664/Apple_iPhone_16_Pro_Max_Screenshot_7.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/ba/76/4dba7636-3421-c19f-8680-c54506d31987/Apple_iPhone_16_Pro_Max_Screenshot_8.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/72/f3/0b72f385-b4af-bb57-98bf-ec57981c074e/Apple_iPhone_16_Pro_Max_Screenshot_9.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/2e/bd/1d2ebde4-8f25-4daf-292d-51fe1207081c/Apple_iPhone_16_Pro_Max_Screenshot_10.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/c9/15/94c91593-45a7-0903-1cef-98abc6f632db/Apple_iPad_Pro_12.9_Inch_Screenshot_1.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/7d/54/0a7d546d-a040-69fc-d59a-8499db54a095/Apple_iPad_Pro_12.9_Inch_Screenshot_2.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/68/73/3e687381-0ddb-be9b-7b3c-6e9c8f8aaec1/Apple_iPad_Pro_12.9_Inch_Screenshot_3.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/c3/6c/95c36cd1-fef2-d0f7-4634-43c6e0f8724d/Apple_iPad_Pro_12.9_Inch_Screenshot_5.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/fe/6a/39fe6a92-11c5-0fe4-85d5-8d1a5c07f840/Apple_iPad_Pro_12.9_Inch_Screenshot_4.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/f3/9d/aaf39d9a-fa26-2785-edcc-4030b661fbdf/Apple_iPad_Pro_12.9_Inch_Screenshot_7.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/86/17/0786175a-c160-7137-7112-09ff2ad222ee/Apple_iPad_Pro_12.9_Inch_Screenshot_6.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/6d/7c/4d6d7c60-8b95-951f-65e6-2dbdebe6b90a/Apple_iPad_Pro_12.9_Inch_Screenshot_8.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/38/df/2038df1d-075a-5b1a-1180-530165d4660a/Apple_iPad_Pro_12.9_Inch_Screenshot_9.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/d1/6a/1cd16a72-2a49-e5fb-3a7d-737fceb783be/Apple_iPad_Pro_12.9_Inch_Screenshot_10.png/360x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DayCost]]></title>
+        <id>DayCost-cn-1796317308606</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/931188326?lang=zh-CN"/>
+        <updated>2026-12-03T17:01:48.606Z</updated>
+        <summary type="html"><![CDATA[价格: ¥22.00 → 免费]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/931188326?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/51/0f/ef510f23-f22c-d774-f3e4-8c660e0a342f/ProAppIcon-0-1x_U007epad-0-1-0-85-220-0.png/60x60bb.jpg" />
+</a><h2>
+  优惠信息（价格：<span>¥22.00</span> → <b>
+  <strong>免费</strong>
+</b><span>[免费 ~ ¥22.00]</span>）
+</h2><h2>全部价格信息</h2><p>
+  价格：<b>免费</b>
+</p><h2>应用描述</h2><p>
+  三秒记一笔！快速、安全、好用是我们的宗旨，更有 iOS 通知中心的Widget插件。
+
+看看其他人怎么说：
+◎ 分类多样细致明确，操作方便快速。
+◎ 操作又简单，又快。虽然没宣传说的三秒那么快，但五秒内没问题。报表也很详细，还有预算功能。我会一直用下去，谢谢作者。
+◎ 迄今为止用过的最完善的记账软件。
+◎ 操作方便，没有多余的功能。
+◎ 很好用的app，使用很方便。超喜欢屏幕下拉widget里面添加账目的方式。
+
+Apple Watch:
+您可以在 Apple Watch 中增加收支数据。在 Glance 中查看您今日和本月的开支情况。
+
+特色功能：
+◎ 三秒速记：向下拉、填金额、选分类 
+◎ iOS 通知中心插件：iPhone锁屏时也能轻松、快速地记帐
+◎ 密码安全保护：除了您，任何人均无法打开。即使双击Home键在App清单中也无法查看数据
+◎ 支持 160 多种货币，更能自动更新换算汇率
+◎ 计算器：内置计算器，任何时候都无需先心算再输入，她帮你轻松搞定
+◎ 全手势操作：快速记帐的基础
+◎ 人性化的新手引导：对于特别的操作，我们通过动画 + 文字的方式引导，更直观、更易懂
+◎ iCloud 备份和恢复
+◎ Dropbox 备份和恢复
+◎ 导出数据至CSV
+◎ 经常性事件，无论是开支和收入，具有丰富的频率选项。
+◎ 允许自定义主题颜色和墙纸
+◎ 允许从收支模板生成新的收支记录
+
+基本功能：
+◎ 收支记录可以加入照片
+◎ 收入、支出、转账，该有的都有
+◎ 多种图形报表，让您轻松查看年/月/周的收支情况
+◎ 预算管理：给自己控制消费一个理由
+◎ 多种颜色主题及墙纸，让您充分个性化
+◎ 自定义收支类别和消费账户，更符合您的需要
+◎ 同时支持 iPhone 和 iPad
+◎ 每日记账提醒
+
+增强功能：
+◎ 通过手势轻松复制历史记录，并自动将消费日期定位在当天，您只需要修改金额即可。当然，您也可以使用现有金额直接保存
+◎ 帐单编辑时也可以新增收支类别和消费账户，更可以点击国旗更改当前消费的币种
+
+如果您因为担心记账麻烦而放弃记账
+如果您因为时间匆忙而放弃记账
+如果您想知道自己的花销在何处
+如果您想通过记账来控制花销，达到省钱的目的
+如果。。。
+
+试试我们的“天天记账”吧，她会是您最佳的助理
+
+URL Schemes: DayCost://
+
+有任何建议或意见，请给我们来信：support@daycost.com
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/86/eb/a5/86eba570-e20a-c722-7abb-a0a1051ebc6d/mzl.zohrlfie.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/12/49/c8/1249c81a-2b59-c713-29d2-ee6157b2d9c4/mzl.iydrsahs.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/29/53/20/295320a8-7334-1ab8-34b4-eafa7c93f8d0/mzl.vpuzijpt.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/23/dc/7b/23dc7bfe-d6c8-7ead-493a-a35271d7f6bf/mzl.afrpgmac.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/a3/d6/96/a3d69618-4317-7eba-c6f1-2f4b7700cb3b/mzl.sjlhtobj.jpg/392x696bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ec/0e/79/ec0e7927-daa4-9562-fefb-2708b53d1ce4/mzl.wydrhfwd.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/7b/39/45/7b394532-fa86-fe64-944f-858db98fe493/mzl.uanpsojf.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/dd/a1/a8/dda1a844-417a-233c-f21a-6b80b9b55527/mzl.cvnykbxa.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/bb/2e/68/bb2e68a7-ef8e-4e89-b530-aed32697a3d1/mzl.tflygrmy.png/576x768bb.png" />]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[FarView 远迹]]></title>
@@ -1618,66 +1860,5 @@ Q群：320015298
 ◆图片分析：从图片中获取有价值的信息内容及相关线索。
 当然，后期还会解锁更多的高阶社工方法！
 </p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/f7/01/7d/f7017d5e-5c1d-8a26-4750-82dbfc3a68e3/88d097bb-f4b9-4f9a-9585-63e081ddc712_2208.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/9f/cf/7c/9fcf7cfd-336c-0453-438c-05d94b482dee/08a8ff9a-7748-4b08-8e1d-77c4d6069e53_QQ20220928-2.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/3a/b9/ae/3ab9aefc-a282-8dda-3998-c35003e516ee/cb187284-d7b6-4386-be6b-72f6a78dca32_QQ20220928-8.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/d3/c4/34/d3c434e1-199d-d1e7-d704-a5ed8558431b/303fef43-9460-4412-8eb5-062cf29597a0_QQ20220928-18.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/54/fb/ea/54fbeade-0263-8bec-3f4c-2b48c0d45711/08dfa69c-e62f-4068-9599-224f913e751d_QQ20220928-23.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/07/91/2d/07912db2-767a-c49c-ee51-9f627cf775a0/fdf66a85-298a-45ed-90e5-f7ab871812df_QQ20220928-11.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/de/71/ab/de71ab94-307f-46e5-a6c8-9ff34235a70b/3e2ef14d-34cc-466f-ab05-c3d0a989ff45_QQ20220928-21.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/cc/e5/fd/cce5fdee-6a15-9299-9a93-69bf4816ba0d/26aed1c4-29a0-4af6-a708-d084bb80068e_QQ20220928-4.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/21/a2/bc/21a2bc79-4ec4-37eb-6c9b-49ed3d28e81d/4e10657b-1722-4309-88db-aaf0bd67dcb4_QQ20220928-6.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/da/b7/d7/dab7d78f-9fd6-7a8e-fb0e-5dbe6c8dd319/2f0dc6ab-2c07-417e-b2b4-18fb32b3a52f_QQ20220928-5.jpg/406x228bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/15/71/e3/1571e34b-ba73-c644-8108-83258ce5a00d/9b9590bf-e94d-4874-be60-53519654692e_2732.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/c3/50/17/c3501731-6c3e-ba1b-f5c6-c6c4abdaa20c/4448d249-614b-401f-8d89-0aa70934a5f3_21.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/0e/31/c3/0e31c320-17e5-4cf1-c2db-f7696cededf0/b8e8e9c1-66bc-4206-9979-679e56c6807f_19.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/56/de/a5/56dea517-2ff1-20a9-cdd4-09a54d5b9a65/45d7114e-295e-4126-a275-d83594298929_9.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/c4/45/03/c44503f9-e56d-0d93-0039-d29d218db8aa/dd7f30d6-a6e2-44dc-a58a-67dec0999a1b_1.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/d5/ac/ac/d5acaca6-85c6-5629-fc63-9fd4e06f68b0/80fc02e3-c4a6-47c4-a55a-b3b43525a44a_15.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/27/7d/34/277d3464-f60b-aabf-0941-8d984280ff76/e2bd30ba-5a47-44b9-8f2b-e180b6cad4b4_18.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ae/25/64/ae256452-cf28-23d7-5bb3-7caf72b3e352/8ad7f996-47eb-414b-a1c0-117af60e8b3d_20.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/9b/0d/56/9b0d56aa-30fd-356a-4081-25541c581ce9/e0777bbf-9677-44e7-864e-f6db413f6fab_10.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/83/a5/1d/83a51d7e-b80c-18fb-6c00-78133414ea59/e96194c7-4e9b-447c-9ac5-97afcbde9055_11.jpg/552x414bb.jpg" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[手持弹幕-应援灯牌·LED显示屏·跑马灯滚动字幕]]></title>
-        <id>手持弹幕-应援灯牌·LED显示屏·跑马灯滚动字幕-cn-1795964879867</id>
-        <link href="https://appstore-discounts.eyelly.me/cn/1441522083?lang=zh-CN"/>
-        <updated>2026-11-29T15:07:59.867Z</updated>
-        <summary type="html"><![CDATA[Pro 永久会员: ¥28.00 → ¥12.00]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/1441522083?lang=zh-CN">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/2a/41/302a416f-6500-4439-1e9f-81471209a9b7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg" />
-</a><h2>优惠信息</h2><h3>App内购买</h3><ul>
-  <li>
-    <strong>Pro 永久会员：</strong><span>¥28.00</span> → <b>
-  <strong>¥12.00</strong>
-</b><span>[¥12.00 ~ ¥28.00]</span>
-  </li>
-</ul><h2>全部价格信息</h2><p>
-  价格：<b>免费</b>
-</p><h3>App内购买</h3><ul>
-  <li>
-    Pro 永久会员：<b>¥12.00</b>
-  </li><li>
-    Pro 14 天通行证：<b>¥3.00</b>
-  </li>
-</ul><h2>应用描述</h2><p>
-  把手机变成全屏 LED 灯牌：输入一句话，举起来，人群里一眼就能看到。
-
-演唱会应援、机场接机、店铺广告、告白举牌，打开就能用。无广告、无需注册，文字只留在你的手机里。
-
-【这些场合最好用】
-· 演唱会、音乐节、球赛：应援灯牌、打call、大字号滚动字幕
-· 机场、火车站接人：手举牌隔着人群也看得清
-· 店铺、摊位、活动现场：价目、促销、欢迎光临，随手改字
-· 告白、生日、求婚：比说出口更难忘
-· 会议、讲座、影院：安静地把话说完
-
-【两种显示方式】
-· 跑马灯：文字横向滚动，长句不缩字，速度可调
-· 变形字：缩放、蒸发、坠落、像素、火花、燃烧、铁砧 7 种转场，可自动轮播，也可指定一种
-
-【调到你满意】
-· 字号、文字色、背景色自由调整
-· 内置 15 款字体，中文、英文、繁体分别优化
-· 播放、暂停随时控制
-· iPhone、iPad 全尺寸自适应
-
-【LED Pro · 永久版一次买断】
-· 14 款进阶字体、10 种渐变背景
-· 自定义取色、灯管描边、文字辉光
-· 赛博光晕与霓虹灯管两种光效
-· 静止多行显示，文字自动换行铺满屏幕
-永久版一次买断，不自动续费；另有 14 天体验版（非续期，到期不自动扣费）。
-
-【小细节】
-· 摇一摇手机呼出设置
-· 点一下锁定，不怕误触
-· 显示时不会自动锁屏，整场都亮着
-· 显示不需要网络，文字只留在本机
-
-【意见反馈】
-有问题或想要新效果，欢迎从 App 内的「意见反馈」告诉我们。
-</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/aa/f1/36aaf160-1023-b1a9-5f79-f78e85492104/05-hero-6.1-1179x2556.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/63/1b/68631b20-c7c6-d4b8-abe7-8a759f720bc3/09-burn-zh-6.1-1179x2556.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/54/81/6b5481d4-c06e-bcc1-ef65-648198d1415b/05-pixel-zh-6.1-1179x2556.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/1a/c7/791ac7df-b89a-1c15-566b-78ce6d674e4c/03-emoji-zh-6.1-1179x2556.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/f6/f3/91f6f3d9-55c6-60e7-cb86-a58acd85400c/02-fonts-zh-6.1-1179x2556.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/56/19/4b56192b-ac81-d52c-0658-dc85c703b23d/04-outline-zh-6.1-1179x2556.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/00/3b/af003b89-5ce4-26a4-4829-e8a8eeaad6af/mzl.xafzxcpx.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/a2/64/fba26471-3760-c38e-093c-79701f9ed3c4/mzl.ibytayfd.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/e7/d4/bae7d48c-a858-9db1-92cc-66eca63e5295/mzl.olxjpfnm.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/6f/c2/246fc259-7d9c-5ae7-5851-07e27128cb32/mzl.ythccccz.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/72/8e/c6728e3d-993f-fbb1-b818-07ce156c0225/mzl.jzdkmyla.png/576x768bb.png" />]]></content>
     </entry>
 </feed>

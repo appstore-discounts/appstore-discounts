@@ -1,5 +1,65 @@
 [
   {
+    "trackId": 931188326,
+    "region": "cn",
+    "timestamp": 1796317308606,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥22.00",
+        "to": "免费",
+        "range": "[免费 ~ ¥22.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免费",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id931188326",
+    "trackName": "DayCost",
+    "firstRecordedAt": 1722784406759
+  },
+  {
+    "trackId": 1516531425,
+    "region": "cn",
+    "timestamp": 1796317308606,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥128.00",
+        "to": "¥98.00",
+        "range": "[¥68.00 ~ ¥128.00]"
+      }
+    ],
+    "price": 98,
+    "formattedPrice": "¥98.00",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id1516531425",
+    "trackName": "JSPS APP",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 6444109272,
+    "region": "cn",
+    "timestamp": 1796317308606,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥38.00",
+        "to": "¥28.00",
+        "range": "[¥22.00 ~ ¥38.00]"
+      }
+    ],
+    "price": 28,
+    "formattedPrice": "¥28.00",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id6444109272",
+    "trackName": "Kübaj - Hacim Hesaplama",
+    "firstRecordedAt": 1745334141417
+  },
+  {
     "trackId": 6444508254,
     "region": "cn",
     "timestamp": 1796215950620,
@@ -7956,7 +8016,7 @@
         "name": "DLC：魔法之镜",
         "from": "¥5.00",
         "to": "¥2.00",
-        "range": "[¥2.00 ~ ¥6.00]"
+        "range": "[¥1.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
@@ -8187,7 +8247,7 @@
         "name": "DLC：魔法之镜",
         "from": "¥5.00",
         "to": "¥2.00",
-        "range": "[¥2.00 ~ ¥6.00]"
+        "range": "[¥1.00 ~ ¥6.00]"
       },
       {
         "type": "inAppPurchase",
