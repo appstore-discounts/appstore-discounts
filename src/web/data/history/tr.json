@@ -116648,7 +116648,8 @@
       "He-Man Booster Pack": "₺199,99",
       "He-Man Prestige Pack": "₺999,99",
       "Portable Lake Pro": "₺199,99",
-      "Skywarden Unlock Pack": "₺399,99"
+      "Skywarden Unlock Pack": "₺399,99",
+      "Bloonscrapper Unlock Pack": "₺499,99"
     },
     "minPriceInfo": {
       "price": 179.99,
@@ -116693,9 +116694,29 @@
       "He-Man Booster Pack": "₺199,99",
       "He-Man Prestige Pack": "₺999,99",
       "Portable Lake Pro": "₺199,99",
-      "Skywarden Unlock Pack": "₺399,99"
+      "Skywarden Unlock Pack": "₺399,99",
+      "Bloonscrapper Unlock Pack": "₺499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796415697681,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {
+            "Pile O Monkey Money Sale": "₺199,99",
+            "(5,000) Monkey XP": "₺19,99",
+            "Monkey Money": "₺119,99",
+            "Full Tower Unlock": "₺299,99",
+            "Pile O Monkey Money": "₺299,99",
+            "Vault O Monkey Money Sale": "₺299,99",
+            "Double Cash Mode": "₺399,99",
+            "Paragon Unlock": "₺299,99",
+            "Bloonscrapper Unlock Pack": "₺499,99",
+            "Extra Monkey Money": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -171378,6 +171399,29 @@
       [
         {
           "timestamp": 1769229611218,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1452061743": {
+    "trackId": 1452061743,
+    "trackName": "OpenDocument Reader Pro",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
+    },
+    "minPriceInfo": {
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796415697681,
           "price": 399.99,
           "formattedPrice": "₺399,99",
           "inAppPurchases": {}
@@ -251064,8 +251108,8 @@
     "trackName": "Watch Web Browser",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99",
+      "price": 59.99,
+      "formattedPrice": "₺59,99",
       "Pro Unlock": "₺119,99"
     },
     "minPriceInfo": {
@@ -251074,6 +251118,16 @@
       "Pro Unlock": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796415697681,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Pro Unlock": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -265923,7 +265977,7 @@
       "Krone BiG Pack 1290 HDP VC": "₺59,99",
       "KINZE 3665 Blue Drive": "₺59,99",
       "Case IH Speed-Tiller": "₺59,99",
-      "Versatile 4WD 620": "₺99,99",
+      "Versatile 4WD 620": "₺119,99",
       "JD 9000 Series + 390 Plus": "₺99,99",
       "Vervaet Hydro Trike 5x5": "₺99,99",
       "Kubota RTV-XG850 SIDEKICK": "₺99,99",
@@ -265963,6 +266017,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1796415697681,
+          "price": 229,
+          "formattedPrice": "₺229,00",
+          "inAppPurchases": {
+            "1'000'000 Coins": "₺199,99",
+            "200'000 Coins": "₺59,99",
+            "500'000 Coins": "₺119,99",
+            "Amazone CITAN 15001-C": "₺59,99",
+            "New Holland T8.435 Genesis": "₺119,99",
+            "Krone BiG Pack 1290 HDP VC": "₺59,99",
+            "Case IH Speed-Tiller": "₺59,99",
+            "ClaasLexion8900+ConvioFlex1380": "₺199,99",
+            "KINZE 3665 Blue Drive": "₺59,99",
+            "Versatile 4WD 620": "₺119,99"
+          }
+        },
         {
           "timestamp": 1796376619844,
           "price": 229,
@@ -312007,15 +312078,54 @@
       "price": 199.99,
       "formattedPrice": "₺199,99",
       "1000 Redemption Tickets": "₺599,99",
-      "80 Redemption Tickets": "₺59,99"
+      "80 Redemption Tickets": "₺59,99",
+      "Ad Skip Pass": "₺1.199,99",
+      "Martial Art Choice Pack": "₺249,99",
+      "Weapon Chocie Pack": "₺249,99",
+      "Silver Supply Pack": "₺59,99",
+      "Starter Pack": "₺119,99",
+      "6480 Gold": "₺5.999,99",
+      "3280 Gold": "₺2.999,99",
+      "1280 Gold": "₺1.299,99",
+      "980 Gold": "₺999,99",
+      "300 Gold": "₺299,99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
       "1000 Redemption Tickets": "₺499,99",
-      "80 Redemption Tickets": "₺49,99"
+      "80 Redemption Tickets": "₺49,99",
+      "Ad Skip Pass": "₺1.199,99",
+      "Martial Art Choice Pack": "₺249,99",
+      "Weapon Chocie Pack": "₺249,99",
+      "Silver Supply Pack": "₺59,99",
+      "Starter Pack": "₺119,99",
+      "6480 Gold": "₺5.999,99",
+      "3280 Gold": "₺2.999,99",
+      "1280 Gold": "₺1.299,99",
+      "980 Gold": "₺999,99",
+      "300 Gold": "₺299,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796415697681,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Ad Skip Pass": "₺1.199,99",
+            "Martial Art Choice Pack": "₺249,99",
+            "Weapon Chocie Pack": "₺249,99",
+            "Silver Supply Pack": "₺59,99",
+            "Starter Pack": "₺119,99",
+            "6480 Gold": "₺5.999,99",
+            "3280 Gold": "₺2.999,99",
+            "1280 Gold": "₺1.299,99",
+            "980 Gold": "₺999,99",
+            "300 Gold": "₺299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -313940,14 +314050,22 @@
     "trackName": "MedNotes -For Medical Students",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 229.99,
-      "formattedPrice": "₺229,99"
+      "price": 599.99,
+      "formattedPrice": "₺599,99"
     },
     "minPriceInfo": {
       "price": 229.99,
       "formattedPrice": "₺229,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796415697681,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1771923526689,
@@ -328753,6 +328871,14 @@
     "history": [
       [
         {
+          "timestamp": 1796415697681,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1793465552889,
           "price": 4.99,
           "formattedPrice": "₺4,99",
@@ -332508,6 +332634,12 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1796415697681,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {}
+        },
         {
           "timestamp": 1796376619844,
           "price": 3.99,

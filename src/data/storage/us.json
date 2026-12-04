@@ -66946,6 +66946,25 @@
     "history": [
       [
         {
+          "timestamp": 1796415697681,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {
+            "Toyota 2007 Enhanced Diagnostics": "$14.99",
+            "Toyota 2021 Enhanced": "$14.99",
+            "Toyota 2008 Enhanced Diagnostics": "$14.99",
+            "Toyota 2006 Enhanced Diagnostics": "$14.99",
+            "Ford 2006 Enhanced Diagnostics": "$14.99",
+            "Toyota 2019 Enhanced": "$14.99",
+            "Ford 2013 Enhanced Diagnostics": "$14.99",
+            "Toyota 2013 Enhanced Diagnostics": "$14.99",
+            "Toyota 2016 Enhanced Diagnostics": "$14.99",
+            "Ford 2005 Enhanced Diagnostics": "$14.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 9.99,
           "formattedPrice": "$9.99",
@@ -193213,6 +193232,27 @@
       ]
     ]
   },
+  "1452061743": {
+    "name": "OpenDocument Reader Pro",
+    "maxPriceInfo": {
+      "price": 6.99,
+      "formattedPrice": "$6.99"
+    },
+    "minPriceInfo": {
+      "price": 6.99,
+      "formattedPrice": "$6.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796415697681,
+          "price": 6.99,
+          "formattedPrice": "$6.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "1452113719": {
     "name": "Civilopedia",
     "maxPriceInfo": {
@@ -302581,6 +302621,23 @@
     "history": [
       [
         {
+          "timestamp": 1796415697681,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "Round the World Ticket": "$49.99",
+            "1910 Ticket Pack": "$3.99",
+            "Welcome Offer": "$29.99",
+            "Europe Expansion": "$14.99",
+            "Ticket to Ride ChristmasBundle": "$9.99",
+            "Europe Map": "$12.99",
+            "Ticket to Ride Sale Offer": "$29.99",
+            "Nordic Expansion": "$12.99",
+            "Legendary Asia Expansion": "$12.99",
+            "The Spooktacular Halloween Bundle": "$7.99"
+          }
+        },
+        {
           "timestamp": 1796376619844,
           "price": 4.99,
           "formattedPrice": "$4.99",
@@ -354662,15 +354719,50 @@
       "price": 3.99,
       "formattedPrice": "$3.99",
       "1000 Redemption Tickets": "$9.99",
-      "80 Redemption Tickets": "$0.99"
+      "80 Redemption Tickets": "$0.99",
+      "Ad Skip Pass": "$18.99",
+      "Martial Art Choice Pack": "$3.99",
+      "Weapon Chocie Pack": "$3.99",
+      "Silver Supply Pack": "$0.99",
+      "Starter Pack": "$1.99",
+      "6480 Gold": "$99.99",
+      "3280 Gold": "$49.99",
+      "1280 Gold": "$19.99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
       "1000 Redemption Tickets": "$9.99",
-      "80 Redemption Tickets": "$0.99"
+      "80 Redemption Tickets": "$0.99",
+      "Ad Skip Pass": "$18.99",
+      "Martial Art Choice Pack": "$3.99",
+      "Weapon Chocie Pack": "$3.99",
+      "Silver Supply Pack": "$0.99",
+      "Starter Pack": "$1.99",
+      "6480 Gold": "$99.99",
+      "3280 Gold": "$49.99",
+      "1280 Gold": "$19.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796415697681,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "80 Redemption Tickets": "$0.99",
+            "1000 Redemption Tickets": "$9.99",
+            "Ad Skip Pass": "$18.99",
+            "Martial Art Choice Pack": "$3.99",
+            "Weapon Chocie Pack": "$3.99",
+            "Silver Supply Pack": "$0.99",
+            "Starter Pack": "$1.99",
+            "6480 Gold": "$99.99",
+            "3280 Gold": "$49.99",
+            "1280 Gold": "$19.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796075969051,
@@ -356750,14 +356842,22 @@
   "6449783315": {
     "name": "MedNotes -For Medical Students",
     "maxPriceInfo": {
-      "price": 4.99,
-      "formattedPrice": "$4.99"
+      "price": 9.99,
+      "formattedPrice": "$9.99"
     },
     "minPriceInfo": {
       "price": 4.99,
       "formattedPrice": "$4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796415697681,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1771923526689,
@@ -372355,6 +372455,25 @@
       "MIX OFFER 11": "$9.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796415697681,
+          "price": 6.99,
+          "formattedPrice": "$6.99",
+          "inAppPurchases": {
+            "Hero Ashbite": "$6.99",
+            "Hero Drakkan": "$6.99",
+            "ALL TOWERS BUNDLE": "$19.99",
+            "Tower Owl": "$4.99",
+            "ALL HEROES BUNDLE": "$24.99",
+            "Tower Sniper": "$5.99",
+            "ALL SPELLS BUNDLE": "$12.99",
+            "Tower Wildcat": "$4.99",
+            "Hero Dalia": "$4.99",
+            "Gems Handful": "$2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,

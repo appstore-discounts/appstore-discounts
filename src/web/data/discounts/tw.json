@@ -1,5 +1,85 @@
 [
   {
+    "trackId": 441179131,
+    "region": "tw",
+    "timestamp": 1796415697681,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "高級會員 (月費方案)",
+        "from": "$130.00",
+        "to": "$90.00",
+        "range": "[$90.00 ~ $130.00]"
+      }
+    ],
+    "price": 320,
+    "formattedPrice": "$320.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id441179131",
+    "trackName": "愛筆思畫",
+    "firstRecordedAt": 1782051043626
+  },
+  {
+    "trackId": 1411823462,
+    "region": "tw",
+    "timestamp": 1796415697681,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$160.00",
+        "to": "$25.00",
+        "range": "[$20.00 ~ $160.00]"
+      }
+    ],
+    "price": 25,
+    "formattedPrice": "$25.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1411823462",
+    "trackName": "7Days : Backer",
+    "firstRecordedAt": 1756379410498
+  },
+  {
+    "trackId": 6738282698,
+    "region": "tw",
+    "timestamp": 1796415697681,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$30.00",
+        "to": "免費",
+        "range": "[免費 ~ $30.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6738282698",
+    "trackName": "RCS - Real Combat Simulator",
+    "firstRecordedAt": 1760256857343
+  },
+  {
+    "trackId": 6476342802,
+    "region": "tw",
+    "timestamp": 1796415697681,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$79.00",
+        "to": "$25.00",
+        "range": "[$20.00 ~ $79.00]"
+      }
+    ],
+    "price": 25,
+    "formattedPrice": "$25.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6476342802",
+    "trackName": "Skel和Defense：地下城Roguelike防禦",
+    "firstRecordedAt": 1778817905438
+  },
+  {
     "trackId": 954982733,
     "region": "tw",
     "timestamp": 1796376619844,

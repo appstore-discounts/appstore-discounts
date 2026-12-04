@@ -1,5 +1,85 @@
 [
   {
+    "trackId": 1411823462,
+    "region": "hk",
+    "timestamp": 1796415697681,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 38.00",
+        "to": "HK$ 6.00",
+        "range": "[HK$ 2.00 ~ HK$ 38.00]"
+      }
+    ],
+    "price": 6,
+    "formattedPrice": "HK$ 6.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id1411823462",
+    "trackName": "7Days : Backer",
+    "firstRecordedAt": 1756379410498
+  },
+  {
+    "trackId": 1621267448,
+    "region": "hk",
+    "timestamp": 1796415697681,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "weekly pro",
+        "from": "HK$ 88.00",
+        "to": "HK$ 18.00",
+        "range": "[HK$ 18.00 ~ HK$ 88.00]"
+      }
+    ],
+    "price": 8,
+    "formattedPrice": "HK$ 8.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id1621267448",
+    "trackName": "FormCheck AI: 表格检查",
+    "firstRecordedAt": 1772046909953
+  },
+  {
+    "trackId": 6738282698,
+    "region": "hk",
+    "timestamp": 1796415697681,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 8.00",
+        "to": "免費",
+        "range": "[免費 ~ HK$ 8.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id6738282698",
+    "trackName": "RCS - Real Combat Simulator",
+    "firstRecordedAt": 1760256857343
+  },
+  {
+    "trackId": 6476342802,
+    "region": "hk",
+    "timestamp": 1796415697681,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 19.00",
+        "to": "HK$ 6.00",
+        "range": "[HK$ 2.00 ~ HK$ 19.00]"
+      }
+    ],
+    "price": 6,
+    "formattedPrice": "HK$ 6.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id6476342802",
+    "trackName": "Skel和Defense：地下城Roguelike防禦",
+    "firstRecordedAt": 1778817905438
+  },
+  {
     "trackId": 1111420122,
     "region": "hk",
     "timestamp": 1796376619844,

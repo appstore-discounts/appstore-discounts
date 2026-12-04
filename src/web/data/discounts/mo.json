@@ -1,5 +1,65 @@
 [
   {
+    "trackId": 1411823462,
+    "region": "mo",
+    "timestamp": 1796415697681,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 4.99",
+        "to": "USD 0.69",
+        "range": "[USD 0.49 ~ USD 4.99]"
+      }
+    ],
+    "price": 0.69,
+    "formattedPrice": "USD 0.69",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id1411823462",
+    "trackName": "7Days : Backer",
+    "firstRecordedAt": 1756379410498
+  },
+  {
+    "trackId": 6738282698,
+    "region": "mo",
+    "timestamp": 1796415697681,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 0.99",
+        "to": "免費",
+        "range": "[免費 ~ USD 0.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6738282698",
+    "trackName": "RCS - Real Combat Simulator",
+    "firstRecordedAt": 1760256857343
+  },
+  {
+    "trackId": 6476342802,
+    "region": "mo",
+    "timestamp": 1796415697681,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 1.99",
+        "to": "USD 0.79",
+        "range": "[USD 0.49 ~ USD 1.99]"
+      }
+    ],
+    "price": 0.79,
+    "formattedPrice": "USD 0.79",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6476342802",
+    "trackName": "Skel和Defense：地下城Roguelike防禦",
+    "firstRecordedAt": 1778817905438
+  },
+  {
     "trackId": 954982733,
     "region": "mo",
     "timestamp": 1796376619844,
