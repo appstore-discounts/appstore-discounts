@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 1111420122,
+    "region": "hk",
+    "timestamp": 1796376619844,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "All Access Yearly",
+        "from": "HK$ 228.00",
+        "to": "HK$ 118.00",
+        "range": "[HK$ 118.00 ~ HK$ 228.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id1111420122",
+    "trackName": "Hear My Baby Heartbeat App",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 1662217862,
+    "region": "hk",
+    "timestamp": 1796376619844,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Filtr",
+        "from": "HK$ 188.00",
+        "to": "HK$ 38.00",
+        "range": "[HK$ 38.00 ~ HK$ 188.00]"
+      }
+    ],
+    "price": 38,
+    "formattedPrice": "HK$ 38.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id1662217862",
+    "trackName": "Wipr 2",
+    "firstRecordedAt": 1745328692670
+  },
+  {
     "trackId": 396085661,
     "region": "hk",
     "timestamp": 1796317308606,
