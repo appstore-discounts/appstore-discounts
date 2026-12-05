@@ -7406,14 +7406,22 @@
     "trackName": "Glow Hockey 2",
     "region": "hk",
     "maxPriceInfo": {
-      "price": 8,
-      "formattedPrice": "HK$ 8.00"
+      "price": 18,
+      "formattedPrice": "HK$ 18.00"
     },
     "minPriceInfo": {
       "price": 8,
       "formattedPrice": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796438769522,
+          "price": 18,
+          "formattedPrice": "HK$ 18.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1789443355695,
@@ -231377,6 +231385,18 @@
     "history": [
       [
         {
+          "timestamp": 1796438769522,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "weekly pro": "HK$ 88.00",
+            "Discounted Monthly Sub": "HK$ 38.00",
+            "Yearly Subscription": "HK$ 148.00",
+            "Discounted Yearly Subscription": "HK$ 788.00",
+            "Monthly Subscription": "HK$ 148.00"
+          }
+        },
+        {
           "timestamp": 1796415697681,
           "price": 8,
           "formattedPrice": "HK$ 8.00",
@@ -327530,6 +327550,60 @@
           "price": 22,
           "formattedPrice": "HK$ 22.00",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6821326318": {
+    "trackId": 6821326318,
+    "trackName": "JockeyBox：騎師賽馬遊戲",
+    "region": "hk",
+    "maxPriceInfo": {
+      "price": 48,
+      "formattedPrice": "HK$ 48.00",
+      "風車鞭": "HK$ 18.00",
+      "咚咚騎法": "HK$ 18.00",
+      "獨行俠": "HK$ 18.00",
+      "藍色閃擊": "HK$ 18.00",
+      "拉絲": "HK$ 18.00",
+      "藍綠閃擊": "HK$ 18.00",
+      "橙色閃擊": "HK$ 18.00",
+      "白色閃擊": "HK$ 18.00",
+      "午夜": "HK$ 18.00",
+      "更換跟班": "HK$ 22.00"
+    },
+    "minPriceInfo": {
+      "price": 48,
+      "formattedPrice": "HK$ 48.00",
+      "風車鞭": "HK$ 18.00",
+      "咚咚騎法": "HK$ 18.00",
+      "獨行俠": "HK$ 18.00",
+      "藍色閃擊": "HK$ 18.00",
+      "拉絲": "HK$ 18.00",
+      "藍綠閃擊": "HK$ 18.00",
+      "橙色閃擊": "HK$ 18.00",
+      "白色閃擊": "HK$ 18.00",
+      "午夜": "HK$ 18.00",
+      "更換跟班": "HK$ 22.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796438769522,
+          "price": 48,
+          "formattedPrice": "HK$ 48.00",
+          "inAppPurchases": {
+            "風車鞭": "HK$ 18.00",
+            "咚咚騎法": "HK$ 18.00",
+            "獨行俠": "HK$ 18.00",
+            "藍色閃擊": "HK$ 18.00",
+            "拉絲": "HK$ 18.00",
+            "藍綠閃擊": "HK$ 18.00",
+            "橙色閃擊": "HK$ 18.00",
+            "白色閃擊": "HK$ 18.00",
+            "午夜": "HK$ 18.00",
+            "更換跟班": "HK$ 22.00"
+          }
         }
       ]
     ]

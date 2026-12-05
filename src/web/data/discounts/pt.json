@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 1411823462,
+    "region": "pt",
+    "timestamp": 1796438769522,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "2,99 €",
+        "to": "0,49 €",
+        "range": "[0,49 € ~ 5,99 €]"
+      }
+    ],
+    "price": 0.49,
+    "formattedPrice": "0,49 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1411823462",
+    "trackName": "7Days : Backer",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 6476342802,
+    "region": "pt",
+    "timestamp": 1796438769522,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "1,99 €",
+        "to": "0,49 €",
+        "range": "[0,49 € ~ 1,99 €]"
+      }
+    ],
+    "price": 0.49,
+    "formattedPrice": "0,49 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6476342802",
+    "trackName": "Skel and Defense",
+    "firstRecordedAt": 1778817905438
+  },
+  {
     "trackId": 931188326,
     "region": "pt",
     "timestamp": 1796376619844,

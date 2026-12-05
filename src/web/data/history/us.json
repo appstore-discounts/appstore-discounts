@@ -11615,14 +11615,22 @@
     "trackName": "Glow Hockey 2",
     "region": "us",
     "maxPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "$0.99"
+      "price": 1.99,
+      "formattedPrice": "$1.99"
     },
     "minPriceInfo": {
       "price": 0.99,
       "formattedPrice": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796438769522,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1789443355695,
@@ -26825,6 +26833,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1796438769522,
+          "price": 14.99,
+          "formattedPrice": "$14.99",
+          "inAppPurchases": {
+            "Tuned 808 Bass": "$0.99",
+            "Varazdin Orchestral Mobile": "$3.99",
+            "Synth Lead": "$1.99",
+            "Amped Guitar & Bass": "$2.99",
+            "Voices": "$0.99",
+            "Sliced Beats": "$0.99",
+            "Acoustic Guitars": "$0.99",
+            "Synth Plucks": "$1.99",
+            "Groove Machine Synth": "$0.00",
+            "FL Cloud Mobile": "$29.99"
+          }
+        },
         {
           "timestamp": 1796376619844,
           "price": 14.99,
@@ -381991,6 +382016,60 @@
           "price": 2.99,
           "formattedPrice": "$2.99",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6821326318": {
+    "trackId": 6821326318,
+    "trackName": "JockeyBox: Horse Racing Game",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "$5.99",
+      "Windmill Whip": "$1.99",
+      "Ton-ton": "$1.99",
+      "Maverick": "$1.99",
+      "Blue Blitz": "$1.99",
+      "Brushed": "$1.99",
+      "Teal Blitz": "$1.99",
+      "Orange Blitz": "$1.99",
+      "White Blitz": "$1.99",
+      "Midnight": "$1.99",
+      "Change Valet": "$2.99"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "$5.99",
+      "Windmill Whip": "$1.99",
+      "Ton-ton": "$1.99",
+      "Maverick": "$1.99",
+      "Blue Blitz": "$1.99",
+      "Brushed": "$1.99",
+      "Teal Blitz": "$1.99",
+      "Orange Blitz": "$1.99",
+      "White Blitz": "$1.99",
+      "Midnight": "$1.99",
+      "Change Valet": "$2.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796438769522,
+          "price": 5.99,
+          "formattedPrice": "$5.99",
+          "inAppPurchases": {
+            "Windmill Whip": "$1.99",
+            "Ton-ton": "$1.99",
+            "Maverick": "$1.99",
+            "Blue Blitz": "$1.99",
+            "Brushed": "$1.99",
+            "Teal Blitz": "$1.99",
+            "Orange Blitz": "$1.99",
+            "White Blitz": "$1.99",
+            "Midnight": "$1.99",
+            "Change Valet": "$2.99"
+          }
         }
       ]
     ]

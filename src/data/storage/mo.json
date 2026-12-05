@@ -5089,14 +5089,22 @@
   "328992396": {
     "name": "Glow Hockey 2",
     "maxPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "USD 0.99"
+      "price": 1.99,
+      "formattedPrice": "USD 1.99"
     },
     "minPriceInfo": {
       "price": 0.99,
       "formattedPrice": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796438769522,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1789443355695,
@@ -227325,6 +227333,58 @@
           "price": 2.99,
           "formattedPrice": "USD 2.99",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6821326318": {
+    "name": "JockeyBox：騎師賽馬遊戲",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "USD 5.99",
+      "風車鞭": "USD 1.99",
+      "咚咚騎法": "USD 1.99",
+      "獨行俠": "USD 1.99",
+      "藍色閃擊": "USD 1.99",
+      "拉絲": "USD 1.99",
+      "藍綠閃擊": "USD 1.99",
+      "橙色閃擊": "USD 1.99",
+      "白色閃擊": "USD 1.99",
+      "午夜": "USD 1.99",
+      "更換跟班": "USD 2.99"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "USD 5.99",
+      "風車鞭": "USD 1.99",
+      "咚咚騎法": "USD 1.99",
+      "獨行俠": "USD 1.99",
+      "藍色閃擊": "USD 1.99",
+      "拉絲": "USD 1.99",
+      "藍綠閃擊": "USD 1.99",
+      "橙色閃擊": "USD 1.99",
+      "白色閃擊": "USD 1.99",
+      "午夜": "USD 1.99",
+      "更換跟班": "USD 2.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796438769522,
+          "price": 5.99,
+          "formattedPrice": "USD 5.99",
+          "inAppPurchases": {
+            "風車鞭": "USD 1.99",
+            "咚咚騎法": "USD 1.99",
+            "獨行俠": "USD 1.99",
+            "藍色閃擊": "USD 1.99",
+            "拉絲": "USD 1.99",
+            "藍綠閃擊": "USD 1.99",
+            "橙色閃擊": "USD 1.99",
+            "白色閃擊": "USD 1.99",
+            "午夜": "USD 1.99",
+            "更換跟班": "USD 2.99"
+          }
         }
       ]
     ]

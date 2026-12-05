@@ -1,5 +1,73 @@
 [
   {
+    "trackId": 1411823462,
+    "region": "tr",
+    "timestamp": 1796438769522,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺139,00",
+        "to": "₺20,99",
+        "range": "[₺19,99 ~ ₺249,99]"
+      }
+    ],
+    "price": 20.99,
+    "formattedPrice": "₺20,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1411823462",
+    "trackName": "7Days : Backer",
+    "firstRecordedAt": 1756379410498
+  },
+  {
+    "trackId": 6476342802,
+    "region": "tr",
+    "timestamp": 1796438769522,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺69,99",
+        "to": "₺22,99",
+        "range": "[₺22,99 ~ ₺99,99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Blessing of Experience",
+        "from": "₺99,99",
+        "to": "₺69,99",
+        "range": "[₺69,99 ~ ₺99,99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Skin Ticket x1",
+        "from": "₺19,99",
+        "to": "₺14,99",
+        "range": "[₺14,99 ~ ₺29,99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Skin Ticket x3",
+        "from": "₺49,99",
+        "to": "₺39,99",
+        "range": "[₺39,99 ~ ₺49,99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Skin Ticket x8",
+        "from": "₺149,99",
+        "to": "₺99,00",
+        "range": "[₺99,00 ~ ₺149,99]"
+      }
+    ],
+    "price": 22.99,
+    "formattedPrice": "₺22,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6476342802",
+    "trackName": "Skel and Defense",
+    "firstRecordedAt": 1778817905438
+  },
+  {
     "trackId": 325307477,
     "region": "tr",
     "timestamp": 1796376619844,
@@ -3473,7 +3541,7 @@
         "name": "Price",
         "from": "₺699,99",
         "to": "₺499,99",
-        "range": "[₺249,99 ~ ₺699,99]"
+        "range": "[₺249,99 ~ ₺799,99]"
       }
     ],
     "price": 499.99,
@@ -5207,7 +5275,7 @@
         "name": "Price",
         "from": "₺99,99",
         "to": "₺69,99",
-        "range": "[₺29,99 ~ ₺99,99]"
+        "range": "[₺22,99 ~ ₺99,99]"
       },
       {
         "type": "inAppPurchase",
@@ -7080,7 +7148,7 @@
         "name": "Price",
         "from": "₺99,99",
         "to": "₺29,99",
-        "range": "[₺29,99 ~ ₺99,99]"
+        "range": "[₺22,99 ~ ₺99,99]"
       }
     ],
     "price": 29.99,
@@ -12175,7 +12243,7 @@
         "name": "Price",
         "from": "₺99,99",
         "to": "₺39,99",
-        "range": "[₺29,99 ~ ₺99,99]"
+        "range": "[₺22,99 ~ ₺99,99]"
       }
     ],
     "price": 39.99,
@@ -15501,7 +15569,7 @@
         "name": "Price",
         "from": "₺99,99",
         "to": "₺29,99",
-        "range": "[₺29,99 ~ ₺99,99]"
+        "range": "[₺22,99 ~ ₺99,99]"
       }
     ],
     "price": 29.99,
@@ -19234,7 +19302,7 @@
         "name": "Price",
         "from": "₺99,99",
         "to": "₺29,99",
-        "range": "[₺29,99 ~ ₺99,99]"
+        "range": "[₺22,99 ~ ₺99,99]"
       }
     ],
     "price": 29.99,
@@ -22764,7 +22832,7 @@
         "name": "Price",
         "from": "₺99,99",
         "to": "₺49,99",
-        "range": "[₺29,99 ~ ₺99,99]"
+        "range": "[₺22,99 ~ ₺99,99]"
       }
     ],
     "price": 49.99,
@@ -38085,7 +38153,7 @@
         "name": "Price",
         "from": "₺699,99",
         "to": "₺249,99",
-        "range": "[₺249,99 ~ ₺699,99]"
+        "range": "[₺249,99 ~ ₺799,99]"
       }
     ],
     "price": 249.99,
