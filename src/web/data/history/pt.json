@@ -35817,8 +35817,8 @@
     "trackName": "HRV4Training",
     "region": "pt",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "9,99 €",
+      "price": 11.99,
+      "formattedPrice": "11,99 €",
       "HRV4Training Pro": "59,99 €"
     },
     "minPriceInfo": {
@@ -35827,6 +35827,16 @@
       "HRV4Training Pro": "59,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 11.99,
+          "formattedPrice": "11,99 €",
+          "inAppPurchases": {
+            "HRV4Training Pro": "59,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794578326520,
@@ -80344,7 +80354,7 @@
   },
   "1441522083": {
     "trackId": 1441522083,
-    "trackName": "LED Banner: Marquee & Scroller",
+    "trackName": "Letreiro Digital LED - Telão",
     "region": "pt",
     "maxPriceInfo": {
       "price": 3.99,
@@ -166857,6 +166867,29 @@
             "Midnight": "1,99 €",
             "Change Valet": "2,99 €"
           }
+        }
+      ]
+    ]
+  },
+  "6835441691": {
+    "trackId": 6835441691,
+    "trackName": "미니삼국지: 천하통일",
+    "region": "pt",
+    "maxPriceInfo": {
+      "price": 6.99,
+      "formattedPrice": "6,99 €"
+    },
+    "minPriceInfo": {
+      "price": 6.99,
+      "formattedPrice": "6,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 6.99,
+          "formattedPrice": "6,99 €",
+          "inAppPurchases": {}
         }
       ]
     ]

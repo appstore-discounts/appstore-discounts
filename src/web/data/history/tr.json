@@ -71639,8 +71639,8 @@
     "trackName": "HRV4Training",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 599.99,
-      "formattedPrice": "₺599,99",
+      "price": 799.99,
+      "formattedPrice": "₺799,99",
       "HRV4Training Pro": "₺2.499,99"
     },
     "minPriceInfo": {
@@ -71649,6 +71649,16 @@
       "HRV4Training Pro": "₺2.499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 799.99,
+          "formattedPrice": "₺799,99",
+          "inAppPurchases": {
+            "HRV4Training Pro": "₺2.499,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -84678,8 +84688,8 @@
     "trackName": "Lumy",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 309.99,
-      "formattedPrice": "₺309,99",
+      "price": 359.99,
+      "formattedPrice": "₺359,99",
       "All the Light": "₺449,99",
       "More Light": "₺179,99",
       "A Little Light": "₺39,99",
@@ -84698,6 +84708,18 @@
       "A Little Light (Small Tip)": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 359.99,
+          "formattedPrice": "₺359,99",
+          "inAppPurchases": {
+            "All the Light (Huge Tip)": "₺599,99",
+            "More Light (Medium Tip)": "₺249,99",
+            "A Little Light (Small Tip)": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -92114,16 +92136,30 @@
       "formattedPrice": "₺119,99",
       "Photomyne account": "₺2.999,99",
       "Photomyne membership": "₺899,99",
-      "Video account": "₺299,99"
+      "Video account": "₺299,99",
+      "Restore photo credits": "₺249,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99",
       "Photomyne account": "₺2.499,99",
       "Photomyne membership": "₺899,99",
-      "Video account": "₺249,99"
+      "Video account": "₺249,99",
+      "Restore photo credits": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Photomyne account": "₺2.999,99",
+            "Restore photo credits": "₺249,99",
+            "Photomyne membership": "₺899,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -116757,6 +116793,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1796500511222,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {
+            "Pile O Monkey Money Sale": "₺199,99",
+            "(5,000) Monkey XP": "₺19,99",
+            "Monkey Money": "₺119,99",
+            "Full Tower Unlock": "₺299,99",
+            "Pile O Monkey Money": "₺299,99",
+            "Vault O Monkey Money Sale": "₺299,99",
+            "Double Cash Mode": "₺399,99",
+            "Paragon Unlock": "₺299,99",
+            "Bloonscrapper Unlock Pack": "₺499,99",
+            "Tower and Paragon Unlock": "₺599,99"
+          }
+        },
         {
           "timestamp": 1796438769522,
           "price": 399.99,
@@ -180715,7 +180768,7 @@
       "Victorian Ultimate Theme Sale": "₺499,99",
       "Paris Ultimate Theme Sale": "₺499,99",
       "Transylvania Ultimate Theme Sale": "₺499,99",
-      "The Ultimate Edition Sale": "₺1.299,99",
+      "The Ultimate Edition Sale": "₺1.499,99",
       "New York Ultimate Theme Sale": "₺499,99",
       "Flower Basket": "₺199,99",
       "Ladybug Token": "₺199,99",
@@ -181075,6 +181128,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1796500511222,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Explorer Pack": "₺699,99",
+            "Orient Express": "₺249,99",
+            "New York 2121 Board": "₺399,99",
+            "The Ultimate Edition Welcome Offer": "₺1.499,99",
+            "Golden Dice": "₺299,99",
+            "The Ultimate Edition Sale": "₺1.499,99",
+            "The Complete Collection": "₺1.999,99",
+            "Speed Die": "₺999,99",
+            "Victorian London Board": "₺399,99",
+            "Welcome Offer": "₺1.299,99"
+          }
+        },
         {
           "timestamp": 1796438769522,
           "price": 299.99,
@@ -231349,6 +231419,25 @@
       "Banger Racing Car Pack": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 49.99,
+          "formattedPrice": "₺49,99",
+          "inAppPurchases": {
+            "Steel & Wheels Pack": "₺29,99",
+            "Getaway Car Pack": "₺49,99",
+            "Off-Road Car Pack": "₺49,99",
+            "Content Bundle 1": "₺169,99",
+            "Reckless Car Pack": "₺49,99",
+            "Content Bundle 2": "₺139,99",
+            "Modified Monsters Car Pack": "₺49,99",
+            "Rusty Rats Car Pack": "₺49,99",
+            "Racing Heroes Car Pack": "₺49,99",
+            "Goofy Roofs Pack": "₺19,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795657011458,
@@ -313370,14 +313459,22 @@
     "trackName": "Echo - SSH + Mosh Client",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1770763839937,

@@ -67014,6 +67014,25 @@
     "history": [
       [
         {
+          "timestamp": 1796500511222,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {
+            "Toyota 2007 Enhanced Diagnostics": "$14.99",
+            "Toyota 2008 Enhanced Diagnostics": "$14.99",
+            "Toyota 2021 Enhanced": "$14.99",
+            "Toyota 2006 Enhanced Diagnostics": "$14.99",
+            "Toyota 2019 Enhanced": "$14.99",
+            "Toyota 2013 Enhanced Diagnostics": "$14.99",
+            "Ford 2006 Enhanced Diagnostics": "$14.99",
+            "Toyota 2010 Enhanced Diagnostics": "$14.99",
+            "Ford 2013 Enhanced Diagnostics": "$14.99",
+            "Ford 2005 Enhanced Diagnostics": "$14.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796415697681,
           "price": 9.99,
           "formattedPrice": "$9.99",
@@ -69706,8 +69725,8 @@
   "686923970": {
     "name": "HRV4Training",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "$9.99",
+      "price": 11.99,
+      "formattedPrice": "$11.99",
       "HRV4Training Pro": "$59.99"
     },
     "minPriceInfo": {
@@ -69716,6 +69735,16 @@
       "HRV4Training Pro": "$59.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 11.99,
+          "formattedPrice": "$11.99",
+          "inAppPurchases": {
+            "HRV4Training Pro": "$59.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794578326520,
@@ -86831,6 +86860,18 @@
       "All the Light (Huge Tip)": "$9.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 6.99,
+          "formattedPrice": "$6.99",
+          "inAppPurchases": {
+            "A Little Light (Small Tip)": "$0.99",
+            "All the Light (Huge Tip)": "$9.99",
+            "More Light (Medium Tip)": "$3.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1782070838890,
@@ -226024,6 +226065,25 @@
       "Innocent Memory(Ginger)": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 7.99,
+          "formattedPrice": "$7.99",
+          "inAppPurchases": {
+            "Country Passion": "$0.99",
+            "Leisure Breeze": "$0.99",
+            "Blue Elegance": "$0.99",
+            "Sandrock Deputy": "$0.99",
+            "Stripy Neatness": "$0.99",
+            "Futurewave": "$0.99",
+            "Carefree Gesture": "$0.99",
+            "Charming Spirit": "$0.99",
+            "Wandering Heart": "$0.99",
+            "Extra Drippy": "$0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794221790401,
@@ -377604,6 +377664,27 @@
             "Midnight": "$1.99",
             "Change Valet": "$2.99"
           }
+        }
+      ]
+    ]
+  },
+  "6835441691": {
+    "name": "Mini Three Kingdoms: Conquest",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "$5.99"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "$5.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 5.99,
+          "formattedPrice": "$5.99",
+          "inAppPurchases": {}
         }
       ]
     ]

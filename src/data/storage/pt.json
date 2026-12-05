@@ -35047,8 +35047,8 @@
   "686923970": {
     "name": "HRV4Training",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "9,99 €",
+      "price": 11.99,
+      "formattedPrice": "11,99 €",
       "HRV4Training Pro": "59,99 €"
     },
     "minPriceInfo": {
@@ -35057,6 +35057,16 @@
       "HRV4Training Pro": "59,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 11.99,
+          "formattedPrice": "11,99 €",
+          "inAppPurchases": {
+            "HRV4Training Pro": "59,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794578326520,
@@ -78431,7 +78441,7 @@
     ]
   },
   "1441522083": {
-    "name": "LED Banner: Marquee & Scroller",
+    "name": "Letreiro Digital LED - Telão",
     "maxPriceInfo": {
       "price": 3.99,
       "formattedPrice": "3,99 €",
@@ -162517,6 +162527,27 @@
             "Midnight": "1,99 €",
             "Change Valet": "2,99 €"
           }
+        }
+      ]
+    ]
+  },
+  "6835441691": {
+    "name": "미니삼국지: 천하통일",
+    "maxPriceInfo": {
+      "price": 6.99,
+      "formattedPrice": "6,99 €"
+    },
+    "minPriceInfo": {
+      "price": 6.99,
+      "formattedPrice": "6,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 6.99,
+          "formattedPrice": "6,99 €",
+          "inAppPurchases": {}
         }
       ]
     ]

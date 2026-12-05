@@ -51447,8 +51447,8 @@
     "trackName": "HRV4Training",
     "region": "mo",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "USD 9.99",
+      "price": 11.99,
+      "formattedPrice": "USD 11.99",
       "HRV4Training Pro": "USD 49.99"
     },
     "minPriceInfo": {
@@ -51457,6 +51457,16 @@
       "HRV4Training Pro": "USD 49.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 11.99,
+          "formattedPrice": "USD 11.99",
+          "inAppPurchases": {
+            "HRV4Training Pro": "USD 49.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794604319311,
@@ -67469,6 +67479,25 @@
       "Unlock Rolly Coin": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "Ultra Punch 30": "USD 4.99",
+            "Ultra Punch 5": "USD 0.99",
+            "Magnetic Stars 60": "USD 4.99",
+            "Ultra Punch Unlimited": "USD 19.99",
+            "Ultra Punch 10": "USD 1.99",
+            "Magnetic Stars Unlimited": "USD 14.99",
+            "Magnetic Stars 20": "USD 1.99",
+            "Magnetic Stars 10": "USD 0.99",
+            "Unlock Rollman Coin": "USD 1.99",
+            "Unlock Rollf Coin": "USD 1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796470288106,
@@ -109142,6 +109171,25 @@
     "history": [
       [
         {
+          "timestamp": 1796500511222,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "Green Cam Film Pack": "USD 0.99",
+            "Red Cam Film Pack": "USD 0.99",
+            "Blue Cam Film Pack": "USD 0.99",
+            "Purple Cam Film Pack": "USD 0.99",
+            "Black Cam Film Pack": "USD 0.99",
+            "Upgrade Deluxe Edition": "USD 5.99",
+            "Color Frame Pack": "USD 0.99",
+            "Stroke Frame Pack": "USD 0.99",
+            "Retro Frame Pack": "USD 0.99",
+            "Stamp Frame Pack": "USD 0.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795726836879,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -131147,14 +131195,22 @@
     "trackName": "Phone Buddy Phone Lost Alert",
     "region": "mo",
     "maxPriceInfo": {
-      "price": 4.99,
-      "formattedPrice": "USD 4.99"
+      "price": 6.99,
+      "formattedPrice": "USD 6.99"
     },
     "minPriceInfo": {
       "price": 4.99,
       "formattedPrice": "USD 4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 6.99,
+          "formattedPrice": "USD 6.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1759101057690,
@@ -232140,6 +232196,29 @@
             "午夜": "USD 1.99",
             "更換跟班": "USD 2.99"
           }
+        }
+      ]
+    ]
+  },
+  "6835441691": {
+    "trackId": 6835441691,
+    "trackName": "迷你三國志：統一天下",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "USD 5.99"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "USD 5.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796500511222,
+          "price": 5.99,
+          "formattedPrice": "USD 5.99",
+          "inAppPurchases": {}
         }
       ]
     ]
