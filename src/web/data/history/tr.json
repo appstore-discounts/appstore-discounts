@@ -209701,6 +209701,29 @@
       ]
     ]
   },
+  "1536423489": {
+    "trackId": 1536423489,
+    "trackName": "Plain Text Editor By MCK",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
+    },
+    "minPriceInfo": {
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "1536627815": {
     "trackId": 1536627815,
     "trackName": "One Night at Flumpty's",
@@ -266083,6 +266106,19 @@
     "history": [
       [
         {
+          "timestamp": 1796556393404,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "Standard Pack": "₺29,99",
+            "Elite Pack": "₺199,99",
+            "Advanced Pack": "₺59,99",
+            "Premium Pack": "₺119,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796376619844,
           "price": 9.99,
           "formattedPrice": "₺9,99",
@@ -320635,14 +320671,22 @@
     "trackName": "汉字拆字大师",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 4.99,
-      "formattedPrice": "₺4,99"
+      "price": 9.99,
+      "formattedPrice": "₺9,99"
     },
     "minPriceInfo": {
       "price": 4.99,
       "formattedPrice": "₺4,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1780199459870,
@@ -326654,7 +326698,7 @@
     "maxPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99",
-      "Keeps Pro": "₺144,99",
+      "Keeps Pro": "₺1.299,99",
       "Keeps Pro Yearly": "₺499,99",
       "Keeps Pro Monthly": "₺99,99"
     },
@@ -326666,6 +326710,18 @@
       "Keeps Pro Monthly": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Keeps Pro Yearly": "₺499,99",
+            "Keeps Pro Monthly": "₺99,99",
+            "Keeps Pro": "₺1.299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795476365275,

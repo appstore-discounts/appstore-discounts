@@ -1,12 +1,14 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2490` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2492` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2492|1536423489|Automatic|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|
+|2491|6815756255|Automatic|❌|在地城入口來場戰術對決吧。|❌|在地城入口來場戰術對決吧。|CAMPFIRE TACTICS|❌|❌|
 |2490|6835441691|Automatic|❌|迷你三國志：統一天下|迷你三國志：統一天下|迷你三國志：統一天下|Mini Three Kingdoms: Conquest|❌|미니삼국지: 천하통일|
 |2489|1091187419|Automatic|葡萄牙语发音 - 学习葡萄牙语言字母发音标准基础入门教程|葡萄牙語發音 - 學習葡萄牙語言字母發音標準基礎入門教程|葡萄牙語發音 - 學習葡萄牙語言字母發音標準基礎入門教程|葡萄牙語發音 - 學習葡萄牙語言字母發音標準基礎入門教程|Portuguese Sounds and Alphabet|Portuguese Sounds and Alphabet|Pronúncia em Português|
 |2488|6821326318|Automatic|❌|JockeyBox：騎師賽馬遊戲|JockeyBox：騎師賽馬遊戲|JockeyBox：騎師賽馬遊戲|JockeyBox: Horse Racing Game|JockeyBox: Horse Racing Game|JockeyBox: Horse Racing Game|

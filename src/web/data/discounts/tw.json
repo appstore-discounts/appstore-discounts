@@ -1,5 +1,46 @@
 [
   {
+    "trackId": 6469419567,
+    "region": "tw",
+    "timestamp": 1796556393404,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Elite Pack",
+        "from": "$150.00",
+        "to": "$90.00",
+        "range": "[$90.00 ~ $290.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Premium Pack",
+        "from": "$120.00",
+        "to": "$60.00",
+        "range": "[$60.00 ~ $150.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Advanced Pack",
+        "from": "$60.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $90.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Standard Pack",
+        "from": "$30.00",
+        "to": "$20.00",
+        "range": "[$20.00 ~ $60.00]"
+      }
+    ],
+    "price": 30,
+    "formattedPrice": "$30.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6469419567",
+    "trackName": "Overwinter Survival",
+    "firstRecordedAt": 1745328692670
+  },
+  {
     "trackId": 441179131,
     "region": "tw",
     "timestamp": 1796415697681,
@@ -1951,7 +1992,7 @@
         "name": "Keeps Pro",
         "from": "$190.00",
         "to": "$95.00",
-        "range": "[$39.00 ~ $190.00]"
+        "range": "[$39.00 ~ $690.00]"
       }
     ],
     "price": 0,
@@ -6159,7 +6200,7 @@
         "name": "Keeps Pro",
         "from": "$190.00",
         "to": "$39.00",
-        "range": "[$39.00 ~ $190.00]"
+        "range": "[$39.00 ~ $690.00]"
       }
     ],
     "price": 0,
@@ -7428,14 +7469,14 @@
         "name": "Elite Pack",
         "from": "$190.00",
         "to": "$150.00",
-        "range": "[$120.00 ~ $290.00]"
+        "range": "[$90.00 ~ $290.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "Advanced Pack",
         "from": "$90.00",
         "to": "$60.00",
-        "range": "[$60.00 ~ $90.00]"
+        "range": "[$30.00 ~ $90.00]"
       },
       {
         "type": "inAppPurchase",
@@ -8900,14 +8941,14 @@
         "name": "Elite Pack",
         "from": "$190.00",
         "to": "$120.00",
-        "range": "[$120.00 ~ $290.00]"
+        "range": "[$90.00 ~ $290.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "Premium Pack",
         "from": "$120.00",
         "to": "$90.00",
-        "range": "[$90.00 ~ $150.00]"
+        "range": "[$60.00 ~ $150.00]"
       }
     ],
     "price": 30,
@@ -9203,14 +9244,14 @@
         "name": "Elite Pack",
         "from": "$290.00",
         "to": "$190.00",
-        "range": "[$120.00 ~ $290.00]"
+        "range": "[$90.00 ~ $290.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "Premium Pack",
         "from": "$150.00",
         "to": "$120.00",
-        "range": "[$90.00 ~ $150.00]"
+        "range": "[$60.00 ~ $150.00]"
       }
     ],
     "price": 30,

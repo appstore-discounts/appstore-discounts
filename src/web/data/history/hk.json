@@ -203616,6 +203616,29 @@
       ]
     ]
   },
+  "1536423489": {
+    "trackId": 1536423489,
+    "trackName": "Plain Text Editor By MCK",
+    "region": "hk",
+    "maxPriceInfo": {
+      "price": 8,
+      "formattedPrice": "HK$ 8.00"
+    },
+    "minPriceInfo": {
+      "price": 8,
+      "formattedPrice": "HK$ 8.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "1536627815": {
     "trackId": 1536627815,
     "trackName": "One Night at Flumpty's",
@@ -271590,12 +271613,25 @@
     "minPriceInfo": {
       "price": 8,
       "formattedPrice": "HK$ 8.00",
-      "Elite Pack": "HK$ 32.00",
-      "Premium Pack": "HK$ 22.00",
-      "Advanced Pack": "HK$ 18.00",
+      "Elite Pack": "HK$ 22.00",
+      "Premium Pack": "HK$ 18.00",
+      "Advanced Pack": "HK$ 8.00",
       "Standard Pack": "HK$ 2.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "Elite Pack": "HK$ 22.00",
+            "Premium Pack": "HK$ 18.00",
+            "Advanced Pack": "HK$ 8.00",
+            "Standard Pack": "HK$ 2.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795908252995,
@@ -321682,7 +321718,7 @@
     "maxPriceInfo": {
       "price": 18,
       "formattedPrice": "HK$ 18.00",
-      "Keeps Pro": "HK$ 44.00",
+      "Keeps Pro": "HK$ 148.00",
       "Keeps Pro Yearly": "HK$ 88.00",
       "Keeps Pro Monthly": "HK$ 18.00"
     },
@@ -321694,6 +321730,18 @@
       "Keeps Pro Monthly": "HK$ 18.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Keeps Pro Yearly": "HK$ 88.00",
+            "Keeps Pro Monthly": "HK$ 18.00",
+            "Keeps Pro": "HK$ 148.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795476365275,
@@ -327870,8 +327918,8 @@
     "trackName": "迷你三國志：統一天下",
     "region": "hk",
     "maxPriceInfo": {
-      "price": 48,
-      "formattedPrice": "HK$ 48.00"
+      "price": 59,
+      "formattedPrice": "HK$ 59.00"
     },
     "minPriceInfo": {
       "price": 48,
@@ -327880,9 +327928,38 @@
     "history": [
       [
         {
+          "timestamp": 1796556393404,
+          "price": 59,
+          "formattedPrice": "HK$ 59.00",
+          "inAppPurchases": {}
+        },
+        {
           "timestamp": 1796500511222,
           "price": 48,
           "formattedPrice": "HK$ 48.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6815756255": {
+    "trackId": 6815756255,
+    "trackName": "在地城入口來場戰術對決吧。",
+    "region": "hk",
+    "maxPriceInfo": {
+      "price": 8,
+      "formattedPrice": "HK$ 8.00"
+    },
+    "minPriceInfo": {
+      "price": 8,
+      "formattedPrice": "HK$ 8.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
           "inAppPurchases": {}
         }
       ]

@@ -1,12 +1,14 @@
 
 # 关注焦点
-当前已收录 `7` 个 `国家或地区` 和 `2490` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
+当前已收录 `7` 个 `国家或地区` 和 `2492` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
 > 特别说明：下表中 `❌` 表示在当前 `国家或地区` 的 `App Store` 不存在该应用<br/>
 >         如果列表中的某些应用频繁的在打折，吸引你安装使用，你也成功被吸引安装使用了，但最终使用体验却很差卸载了应用。对于类似情况欢迎反馈到 `Issue` ，同一个应用反馈的次数超过 `10` 次，该应用的折扣信息推送极有可能会被禁止<br/>
 >         目前被 ~~删除线~~ 标记的应用表示已被禁止推送通知<br/>
 
 |序号|App ID|添加方式|中国大陆（cn）|中国香港（hk）|中国澳门（mo）|中国台湾（tw）|美国（us）|土耳其（tr）|葡萄牙（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2492|1536423489|自动|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|
+|2491|6815756255|自动|❌|在地城入口來場戰術對決吧。|❌|在地城入口來場戰術對決吧。|CAMPFIRE TACTICS|❌|❌|
 |2490|6835441691|自动|❌|迷你三國志：統一天下|迷你三國志：統一天下|迷你三國志：統一天下|Mini Three Kingdoms: Conquest|❌|미니삼국지: 천하통일|
 |2489|1091187419|自动|葡萄牙语发音 - 学习葡萄牙语言字母发音标准基础入门教程|葡萄牙語發音 - 學習葡萄牙語言字母發音標準基礎入門教程|葡萄牙語發音 - 學習葡萄牙語言字母發音標準基礎入門教程|葡萄牙語發音 - 學習葡萄牙語言字母發音標準基礎入門教程|Portuguese Sounds and Alphabet|Portuguese Sounds and Alphabet|Pronúncia em Português|
 |2488|6821326318|自动|❌|JockeyBox：騎師賽馬遊戲|JockeyBox：騎師賽馬遊戲|JockeyBox：騎師賽馬遊戲|JockeyBox: Horse Racing Game|JockeyBox: Horse Racing Game|JockeyBox: Horse Racing Game|

@@ -140049,6 +140049,27 @@
       ]
     ]
   },
+  "1536423489": {
+    "name": "Plain Text Editor By MCK",
+    "maxPriceInfo": {
+      "price": 8,
+      "formattedPrice": "¥8.00"
+    },
+    "minPriceInfo": {
+      "price": 8,
+      "formattedPrice": "¥8.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 8,
+          "formattedPrice": "¥8.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "1536711520": {
     "name": "小熊数日子",
     "maxPriceInfo": {
@@ -244346,7 +244367,7 @@
     "maxPriceInfo": {
       "price": 15,
       "formattedPrice": "¥15.00",
-      "Keeps Pro": "¥68.00",
+      "Keeps Pro": "¥148.00",
       "Keeps Pro Yearly": "¥68.00",
       "Keeps Pro Monthly": "¥15.00"
     },
@@ -244358,6 +244379,18 @@
       "Keeps Pro Monthly": "¥15.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Keeps Pro": "¥148.00",
+            "Keeps Pro Yearly": "¥68.00",
+            "Keeps Pro Monthly": "¥15.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795476365275,

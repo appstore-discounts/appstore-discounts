@@ -204661,6 +204661,29 @@
       ]
     ]
   },
+  "1536423489": {
+    "trackId": 1536423489,
+    "trackName": "Plain Text Editor By MCK",
+    "region": "tw",
+    "maxPriceInfo": {
+      "price": 30,
+      "formattedPrice": "$30.00"
+    },
+    "minPriceInfo": {
+      "price": 30,
+      "formattedPrice": "$30.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "1536627815": {
     "trackId": 1536627815,
     "trackName": "One Night at Flumpty's",
@@ -275771,12 +275794,25 @@
     "minPriceInfo": {
       "price": 30,
       "formattedPrice": "$30.00",
-      "Elite Pack": "$120.00",
-      "Premium Pack": "$90.00",
-      "Advanced Pack": "$60.00",
+      "Elite Pack": "$90.00",
+      "Premium Pack": "$60.00",
+      "Advanced Pack": "$30.00",
       "Standard Pack": "$20.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {
+            "Elite Pack": "$90.00",
+            "Premium Pack": "$60.00",
+            "Advanced Pack": "$30.00",
+            "Standard Pack": "$20.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795908252995,
@@ -335023,7 +335059,7 @@
     "maxPriceInfo": {
       "price": 60,
       "formattedPrice": "$60.00",
-      "Keeps Pro": "$190.00",
+      "Keeps Pro": "$690.00",
       "Keeps Pro Yearly": "$320.00",
       "Keeps Pro Monthly": "$60.00"
     },
@@ -335035,6 +335071,18 @@
       "Keeps Pro Monthly": "$60.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Keeps Pro Yearly": "$320.00",
+            "Keeps Pro Monthly": "$60.00",
+            "Keeps Pro": "$690.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795476365275,
@@ -341282,8 +341330,8 @@
     "trackName": "迷你三國志：統一天下",
     "region": "tw",
     "maxPriceInfo": {
-      "price": 190,
-      "formattedPrice": "$190.00"
+      "price": 290,
+      "formattedPrice": "$290.00"
     },
     "minPriceInfo": {
       "price": 190,
@@ -341292,9 +341340,38 @@
     "history": [
       [
         {
+          "timestamp": 1796556393404,
+          "price": 290,
+          "formattedPrice": "$290.00",
+          "inAppPurchases": {}
+        },
+        {
           "timestamp": 1796500511222,
           "price": 190,
           "formattedPrice": "$190.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6815756255": {
+    "trackId": 6815756255,
+    "trackName": "在地城入口來場戰術對決吧。",
+    "region": "tw",
+    "maxPriceInfo": {
+      "price": 30,
+      "formattedPrice": "$30.00"
+    },
+    "minPriceInfo": {
+      "price": 30,
+      "formattedPrice": "$30.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 30,
+          "formattedPrice": "$30.00",
           "inAppPurchases": {}
         }
       ]

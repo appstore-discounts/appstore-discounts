@@ -143925,6 +143925,25 @@
     "history": [
       [
         {
+          "timestamp": 1796556393404,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {
+            "Prime gemma 100": "USD 0.99",
+            "Starter Package": "USD 2.99",
+            "Prime Gemma 500": "USD 2.99",
+            "Prime Gemma 5000": "USD 21.99",
+            "Prime Gemma 1200": "USD 5.99",
+            "Master Package": "USD 10.99",
+            "Prime Gemma 2500": "USD 10.99",
+            "Prime Gemma 10000": "USD 36.99",
+            "Tamer Kit": "USD 0.99",
+            "Hunter Package": "USD 5.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 4.99,
           "formattedPrice": "USD 4.99",
@@ -151012,6 +151031,29 @@
             "Pack II": "USD 0.59",
             "Pack I": "USD 0.29"
           }
+        }
+      ]
+    ]
+  },
+  "1536423489": {
+    "trackId": 1536423489,
+    "trackName": "Plain Text Editor By MCK",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
         }
       ]
     ]
@@ -193295,12 +193337,25 @@
     "minPriceInfo": {
       "price": 0.99,
       "formattedPrice": "USD 0.99",
-      "Elite Pack": "USD 3.99",
-      "Premium Pack": "USD 2.99",
-      "Advanced Pack": "USD 1.99",
+      "Elite Pack": "USD 2.99",
+      "Premium Pack": "USD 1.99",
+      "Advanced Pack": "USD 0.99",
       "Standard Pack": "USD 0.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "Elite Pack": "USD 2.99",
+            "Premium Pack": "USD 1.99",
+            "Advanced Pack": "USD 0.99",
+            "Standard Pack": "USD 0.49"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795908252995,
@@ -227359,7 +227414,7 @@
     "maxPriceInfo": {
       "price": 1.99,
       "formattedPrice": "USD 1.99",
-      "Keeps Pro": "USD 4.99",
+      "Keeps Pro": "USD 19.99",
       "Keeps Pro Yearly": "USD 9.99",
       "Keeps Pro Monthly": "USD 1.99"
     },
@@ -227371,6 +227426,18 @@
       "Keeps Pro Monthly": "USD 1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Keeps Pro Yearly": "USD 9.99",
+            "Keeps Pro Monthly": "USD 1.99",
+            "Keeps Pro": "USD 19.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795476365275,

@@ -195423,14 +195423,22 @@
     "trackName": "Phone Buddy Phone Lost Alert",
     "region": "us",
     "maxPriceInfo": {
-      "price": 4.99,
-      "formattedPrice": "$4.99"
+      "price": 6.99,
+      "formattedPrice": "$6.99"
     },
     "minPriceInfo": {
       "price": 4.99,
       "formattedPrice": "$4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 6.99,
+          "formattedPrice": "$6.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1759101057690,
@@ -223118,6 +223126,29 @@
             "Pack II": "$0.59",
             "Pack III": "$0.99"
           }
+        }
+      ]
+    ]
+  },
+  "1536423489": {
+    "trackId": 1536423489,
+    "trackName": "Plain Text Editor By MCK",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "$0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "$0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {}
         }
       ]
     ]
@@ -313801,12 +313832,25 @@
     "minPriceInfo": {
       "price": 0.99,
       "formattedPrice": "$0.99",
-      "Elite Pack": "$3.99",
+      "Elite Pack": "$2.99",
       "Standard Pack": "$0.49",
-      "Premium Pack": "$2.99",
-      "Advanced Pack": "$1.99"
+      "Premium Pack": "$1.99",
+      "Advanced Pack": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Elite Pack": "$2.99",
+            "Standard Pack": "$0.49",
+            "Advanced Pack": "$0.99",
+            "Premium Pack": "$1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795908252995,
@@ -376616,6 +376660,18 @@
     "history": [
       [
         {
+          "timestamp": 1796556393404,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Keeps Pro Yearly": "$9.99",
+            "Keeps Pro Monthly": "$1.99",
+            "Keeps Pro": "$19.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795494082908,
           "price": 0,
           "formattedPrice": "Free",
@@ -380633,6 +380689,14 @@
     "history": [
       [
         {
+          "timestamp": 1796556393404,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795835123378,
           "price": 1.99,
           "formattedPrice": "$1.99",
@@ -382326,8 +382390,8 @@
     "trackName": "Mini Three Kingdoms: Conquest",
     "region": "us",
     "maxPriceInfo": {
-      "price": 5.99,
-      "formattedPrice": "$5.99"
+      "price": 9.49,
+      "formattedPrice": "$9.49"
     },
     "minPriceInfo": {
       "price": 5.99,
@@ -382336,9 +382400,40 @@
     "history": [
       [
         {
+          "timestamp": 1796556393404,
+          "price": 9.49,
+          "formattedPrice": "$9.49",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796500511222,
           "price": 5.99,
           "formattedPrice": "$5.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6815756255": {
+    "trackId": 6815756255,
+    "trackName": "CAMPFIRE TACTICS",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "$0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "$0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796556393404,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
           "inAppPurchases": {}
         }
       ]

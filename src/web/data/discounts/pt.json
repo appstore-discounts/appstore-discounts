@@ -1,5 +1,46 @@
 [
   {
+    "trackId": 6469419567,
+    "region": "pt",
+    "timestamp": 1796556393404,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Premium Pack",
+        "from": "3,99 €",
+        "to": "1,99 €",
+        "range": "[1,99 € ~ 5,99 €]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Standard Pack",
+        "from": "0,99 €",
+        "to": "0,49 €",
+        "range": "[0,49 € ~ 1,99 €]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Elite Pack",
+        "from": "5,99 €",
+        "to": "2,99 €",
+        "range": "[2,99 € ~ 8,99 €]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Advanced Pack",
+        "from": "1,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 2,99 €]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "1,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6469419567",
+    "trackName": "Overwinter Survival",
+    "firstRecordedAt": 1761797674362
+  },
+  {
     "trackId": 1411823462,
     "region": "pt",
     "timestamp": 1796438769522,
@@ -1991,7 +2032,7 @@
         "name": "Keeps Pro",
         "from": "6,49 €",
         "to": "3,29 €",
-        "range": "[1,29 € ~ 6,49 €]"
+        "range": "[1,29 € ~ 22,99 €]"
       }
     ],
     "price": 0,
@@ -6315,7 +6356,7 @@
         "name": "Keeps Pro",
         "from": "6,49 €",
         "to": "1,29 €",
-        "range": "[1,29 € ~ 6,49 €]"
+        "range": "[1,29 € ~ 22,99 €]"
       }
     ],
     "price": 0,
@@ -7631,14 +7672,14 @@
         "name": "Elite Pack",
         "from": "6,99 €",
         "to": "5,99 €",
-        "range": "[3,99 € ~ 8,99 €]"
+        "range": "[2,99 € ~ 8,99 €]"
       },
       {
         "type": "inAppPurchase",
         "name": "Advanced Pack",
         "from": "2,99 €",
         "to": "1,99 €",
-        "range": "[1,99 € ~ 2,99 €]"
+        "range": "[0,99 € ~ 2,99 €]"
       }
     ],
     "price": 0.99,
@@ -9051,14 +9092,14 @@
         "name": "Premium Pack",
         "from": "3,99 €",
         "to": "2,99 €",
-        "range": "[2,99 € ~ 5,99 €]"
+        "range": "[1,99 € ~ 5,99 €]"
       },
       {
         "type": "inAppPurchase",
         "name": "Elite Pack",
         "from": "6,99 €",
         "to": "3,99 €",
-        "range": "[3,99 € ~ 8,99 €]"
+        "range": "[2,99 € ~ 8,99 €]"
       }
     ],
     "price": 0.99,
@@ -9366,14 +9407,14 @@
         "name": "Premium Pack",
         "from": "5,99 €",
         "to": "3,99 €",
-        "range": "[2,99 € ~ 5,99 €]"
+        "range": "[1,99 € ~ 5,99 €]"
       },
       {
         "type": "inAppPurchase",
         "name": "Elite Pack",
         "from": "8,99 €",
         "to": "6,99 €",
-        "range": "[3,99 € ~ 8,99 €]"
+        "range": "[2,99 € ~ 8,99 €]"
       }
     ],
     "price": 0.99,
