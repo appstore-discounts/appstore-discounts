@@ -219,7 +219,7 @@
 |2281|304464483|自动|Baltic Deco Planner|Baltic Deco Planner|Baltic Deco Planner|Baltic Deco Planner|Baltic Deco Planner|Baltic Deco Planner|Baltic Deco Planner|
 |2280|557405467|自动|Network Analyzer Pro: IP Tools|Network Analyzer Pro: IP Tools|Network Analyzer Pro: IP Tools|Network Analyzer Pro: IP Tools|Network Analyzer Pro: IP Tools|Network Analyzer Pro: IP Tools|Network Analyzer Pro: IP Tools|
 |2279|6807873317|自动|❌|❌|❌|❌|❌|Belediye Başkanı|❌|
-|2278|328992396|自动|❌|Glow Hockey 2|Glow Hockey 2|Glow Hockey 2|Glow Hockey 2|Glow Hockey 2|Glow Hockey 2|
+|2278|328992396|自动|❌|Glow Hockey 2 Premium|Glow Hockey 2 Premium|Glow Hockey 2 Premium|Glow Hockey 2 Premium|Glow Hockey 2 Premium|Glow Hockey 2 Premium|
 |2277|6808669044|自动|❌|❌|❌|❌|❌|Oto Ekspertiz Simülatör|❌|
 |2276|732245213|自动|Voice Analyst: 音高与音量|Voice Analyst: 音調和音量|Voice Analyst: 音調和音量|Voice Analyst: 音調和音量|Voice Analyst: Pitch & Volume|Voice Analyst: Pitch & Volume|Voice Analyst: Tom e Volume|
 |2275|6720703028|自动|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|
@@ -815,7 +815,7 @@
 |1685|1465288147|自动|❌|ATOM RPG|ATOM RPG|ATOM RPG|ATOM RPG|ATOM RPG|ATOM RPG|
 |1684|6754591842|自动|无径之林|❌|❌|❌|❌|❌|❌|
 |1683|329937776|自动|Tour Tempo|Tour Tempo|Tour Tempo|Tour Tempo|Tour Tempo|Tour Tempo|Tour Tempo|
-|1682|1446399911|自动|指尖轮盘 - 有趣的手指转盘决定器|指尖輪盤 - 有趣的手指轉盤決定器|指尖輪盤 - 有趣的手指轉盤決定器|指尖輪盤 - 有趣的手指轉盤決定器|Tap Roulette - Decision Maker|Tap Roulette - Random Picker|Tap Roulette - Random Picker|
+|1682|1446399911|自动|指尖轮盘 - 有趣的手指转盘决定器|指尖輪盤 - 有趣的手指轉盤決定器|指尖輪盤 - 有趣的手指轉盤決定器|指尖輪盤 - 有趣的手指轉盤決定器|Tap Roulette - Decision Maker|Tap Roulette - Random Picker|Tap Roulette: Jogos de Festa|
 |1681|6747817415|自动|CantoKeys|CantoKeys|CantoKeys|CantoKeys|CantoKeys|CantoKeys|CantoKeys|
 |1680|932687167|自动|iSpreadsheet™ : 电子计算表|iSpreadsheet™|iSpreadsheet™|iSpreadsheet™|iSpreadsheet™|iSpreadsheet™|iSpreadsheet™|
 |1679|605274104|自动|❌|Matthew Henry Study Bible|Matthew Henry Study Bible|Matthew Henry Study Bible|Matthew Henry Study Bible|Matthew Henry Study Bible|Matthew Henry Study Bible|

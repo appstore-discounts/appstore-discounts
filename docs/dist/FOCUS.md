@@ -219,7 +219,7 @@ So far, we've covered `7` `Countries or Regions` and  `2490` `Apps` <br />Push n
 |2281|304464483|Automatic|Baltic Deco Planner|Baltic Deco Planner|Baltic Deco Planner|Baltic Deco Planner|Baltic Deco Planner|Baltic Deco Planner|Baltic Deco Planner|
 |2280|557405467|Automatic|Network Analyzer Pro: IP Tools|Network Analyzer Pro: IP Tools|Network Analyzer Pro: IP Tools|Network Analyzer Pro: IP Tools|Network Analyzer Pro: IP Tools|Network Analyzer Pro: IP Tools|Network Analyzer Pro: IP Tools|
 |2279|6807873317|Automatic|❌|❌|❌|❌|❌|Belediye Başkanı|❌|
-|2278|328992396|Automatic|❌|Glow Hockey 2|Glow Hockey 2|Glow Hockey 2|Glow Hockey 2|Glow Hockey 2|Glow Hockey 2|
+|2278|328992396|Automatic|❌|Glow Hockey 2 Premium|Glow Hockey 2 Premium|Glow Hockey 2 Premium|Glow Hockey 2 Premium|Glow Hockey 2 Premium|Glow Hockey 2 Premium|
 |2277|6808669044|Automatic|❌|❌|❌|❌|❌|Oto Ekspertiz Simülatör|❌|
 |2276|732245213|Automatic|Voice Analyst: 音高与音量|Voice Analyst: 音調和音量|Voice Analyst: 音調和音量|Voice Analyst: 音調和音量|Voice Analyst: Pitch & Volume|Voice Analyst: Pitch & Volume|Voice Analyst: Tom e Volume|
 |2275|6720703028|Automatic|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|
@@ -815,7 +815,7 @@ So far, we've covered `7` `Countries or Regions` and  `2490` `Apps` <br />Push n
 |1685|1465288147|Automatic|❌|ATOM RPG|ATOM RPG|ATOM RPG|ATOM RPG|ATOM RPG|ATOM RPG|
 |1684|6754591842|Automatic|无径之林|❌|❌|❌|❌|❌|❌|
 |1683|329937776|Automatic|Tour Tempo|Tour Tempo|Tour Tempo|Tour Tempo|Tour Tempo|Tour Tempo|Tour Tempo|
-|1682|1446399911|Automatic|指尖轮盘 - 有趣的手指转盘决定器|指尖輪盤 - 有趣的手指轉盤決定器|指尖輪盤 - 有趣的手指轉盤決定器|指尖輪盤 - 有趣的手指轉盤決定器|Tap Roulette - Decision Maker|Tap Roulette - Random Picker|Tap Roulette - Random Picker|
+|1682|1446399911|Automatic|指尖轮盘 - 有趣的手指转盘决定器|指尖輪盤 - 有趣的手指轉盤決定器|指尖輪盤 - 有趣的手指轉盤決定器|指尖輪盤 - 有趣的手指轉盤決定器|Tap Roulette - Decision Maker|Tap Roulette - Random Picker|Tap Roulette: Jogos de Festa|
 |1681|6747817415|Automatic|CantoKeys|CantoKeys|CantoKeys|CantoKeys|CantoKeys|CantoKeys|CantoKeys|
 |1680|932687167|Automatic|iSpreadsheet™ : 电子计算表|iSpreadsheet™|iSpreadsheet™|iSpreadsheet™|iSpreadsheet™|iSpreadsheet™|iSpreadsheet™|
 |1679|605274104|Automatic|❌|Matthew Henry Study Bible|Matthew Henry Study Bible|Matthew Henry Study Bible|Matthew Henry Study Bible|Matthew Henry Study Bible|Matthew Henry Study Bible|

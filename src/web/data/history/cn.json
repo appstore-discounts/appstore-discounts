@@ -36735,8 +36735,8 @@
     "trackName": "HRV4Training",
     "region": "cn",
     "maxPriceInfo": {
-      "price": 68,
-      "formattedPrice": "¥68.00",
+      "price": 88,
+      "formattedPrice": "¥88.00",
       "HRV4Training Pro": "¥328.00"
     },
     "minPriceInfo": {
@@ -36745,6 +36745,16 @@
       "HRV4Training Pro": "¥328.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796522692447,
+          "price": 88,
+          "formattedPrice": "¥88.00",
+          "inAppPurchases": {
+            "HRV4Training Pro": "¥328.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794604319311,
@@ -239209,6 +239219,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1796522692447,
+          "price": 22,
+          "formattedPrice": "¥22.00",
+          "inAppPurchases": {
+            "RED-WHITE RYUKIN": "¥15.00",
+            "RED RYUKIN": "¥15.00",
+            "ORANGE & WHITE KITTY FISH": "¥15.00",
+            "CALICO RED/WHITE/BLACK": "¥15.00",
+            "ORANGE/WHITE": "¥15.00",
+            "BLACK KITTY FISH": "¥15.00",
+            "PANDA TELESCOPE": "¥15.00",
+            "ROBO FISH 02": "¥15.00",
+            "CALICO KITTY FISH": "¥15.00",
+            "YELLOW GOLD RYUKIN": "¥15.00"
+          }
+        },
         {
           "timestamp": 1796500511222,
           "price": 22,

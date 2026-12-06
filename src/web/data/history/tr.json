@@ -8116,7 +8116,7 @@
   },
   "328992396": {
     "trackId": 328992396,
-    "trackName": "Glow Hockey 2",
+    "trackName": "Glow Hockey 2 Premium",
     "region": "tr",
     "maxPriceInfo": {
       "price": 119.99,
@@ -171392,14 +171392,22 @@
     "trackName": "Phone Buddy Phone Lost Alert",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 299.99,
-      "formattedPrice": "₺299,99"
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
     },
     "minPriceInfo": {
       "price": 229.99,
       "formattedPrice": "₺229,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796522692447,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -300180,6 +300188,19 @@
     "history": [
       [
         {
+          "timestamp": 1796522692447,
+          "price": 19.99,
+          "formattedPrice": "₺19,99",
+          "inAppPurchases": {
+            "Orta Altın Sandığı": "₺79,99",
+            "Küçük Altın Çantası": "₺29,99",
+            "Mega Altın Hazinesi": "₺349,99",
+            "Büyük Altın Sandığı": "₺199,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795964879867,
           "price": 9.99,
           "formattedPrice": "₺9,99",
@@ -330379,14 +330400,22 @@
     "trackName": "運氣修仙",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796522692447,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1792505275724,
