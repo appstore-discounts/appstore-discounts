@@ -1,12 +1,13 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2492` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2493` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2493|552821843|Automatic|Wine Maps|Wine Maps|Wine Maps|Wine Maps|Wine Maps|Wine Maps|Wine Maps|
 |2492|1536423489|Automatic|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|
 |2491|6815756255|Automatic|❌|在地城入口來場戰術對決吧。|❌|在地城入口來場戰術對決吧。|CAMPFIRE TACTICS|❌|❌|
 |2490|6835441691|Automatic|❌|迷你三國志：統一天下|迷你三國志：統一天下|迷你三國志：統一天下|Mini Three Kingdoms: Conquest|❌|미니삼국지: 천하통일|
@@ -1090,7 +1091,7 @@ So far, we've covered `7` `Countries or Regions` and  `2492` `Apps` <br />Push n
 |1412|1437669537|Automatic|❌|Bendy and the Ink Machine|Bendy and the Ink Machine|Bendy and the Ink Machine|Bendy and the Ink Machine|Bendy and the Ink Machine|Bendy and the Ink Machine|
 |1411|6633427774|Automatic|为了吾王-多人联机策略跑团|❌|❌|❌|❌|❌|❌|
 |1410|6472942395|Automatic|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|
-|1409|1451559391|Automatic|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|
+|1409|1451559391|Automatic|Phone Buddy Phone Lost Alert|Phone Buddy：遺失提示|Phone Buddy：遺失提示|Phone Buddy：遺失提示|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy: aviso de perda|
 |1408|1390595686|Automatic|❌|蒼穹之歌|蒼穹之歌|蒼穹之歌|Firmament Ode|Firmament Ode|Firmament Ode|
 |1407|1070462618|Automatic|❌|Hero Emblems II|Hero Emblems II|Hero Emblems II|Hero Emblems II|Hero Emblems II|Hero Emblems II|
 |1406|1104742864|Automatic|中医诊所系统|中醫診所系統|中醫診所系統|中醫診所系統|TCM Clinic System|TCM Clinic System|中醫診所系統|
@@ -1972,7 +1973,7 @@ So far, we've covered `7` `Countries or Regions` and  `2492` `Apps` <br />Push n
 |530|469343554|Automatic|❌|洛克人X|洛克人X|洛克人X|❌|❌|❌|
 |529|479516143|Automatic|❌|Minecraft|Minecraft|Minecraft|Minecraft: Play with Friends!|Minecraft: Dream it, Build it!|Minecraft|
 |528|479662730|Automatic|❌|Grand Theft Auto III|Grand Theft Auto III|Grand Theft Auto III|Grand Theft Auto III|Grand Theft Auto 3|Grand Theft Auto III|
-|527|482303584|Automatic|❌|❌|❌|❌|PDG PROmote 2026+|PDG PROmote 2026+|❌|
+|527|482303584|Automatic|❌|❌|❌|❌|PDG PROmote 2027+|PDG PROmote 2027+|❌|
 |526|485246824|Automatic|❌|Cytus|Cytus|Cytus|Cytus|Cytus|Cytus|
 |525|491231653|Automatic|❌|大富翁 4 Fun|大富翁 4 Fun|大富翁 4 Fun|大富翁 4 Fun|大富翁 4 Fun|大富翁 4 Fun|
 |524|497716362|Automatic|TonalEnergy 调音器—节拍器|TonalEnergy 調音器—節拍器|TonalEnergy 調音器—節拍器|TonalEnergy 調音器—節拍器|TonalEnergy Tuner & Metronome|TonalEnergy Tuner & Metronome|TonalEnergy Afinador+Metrônomo|

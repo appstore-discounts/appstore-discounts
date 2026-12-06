@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 1465288147,
+    "region": "hk",
+    "timestamp": 1796586852015,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 88.00",
+        "to": "HK$ 22.00",
+        "range": "[HK$ 22.00 ~ HK$ 88.00]"
+      }
+    ],
+    "price": 22,
+    "formattedPrice": "HK$ 22.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id1465288147",
+    "trackName": "ATOM RPG",
+    "firstRecordedAt": 1768725301023
+  },
+  {
+    "trackId": 6569254072,
+    "region": "hk",
+    "timestamp": 1796586852015,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 18.00",
+        "to": "免費",
+        "range": "[免費 ~ HK$ 18.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id6569254072",
+    "trackName": "Watch閃卡",
+    "firstRecordedAt": 1753381153709
+  },
+  {
     "trackId": 6469419567,
     "region": "hk",
     "timestamp": 1796556393404,

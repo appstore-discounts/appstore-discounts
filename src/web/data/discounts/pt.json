@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 432850619,
+    "region": "pt",
+    "timestamp": 1796586852015,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "FL Cloud Mobile",
+        "from": "34,99 €",
+        "to": "5,99 €",
+        "range": "[5,99 € ~ 34,99 €]"
+      }
+    ],
+    "price": 17.99,
+    "formattedPrice": "17,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id432850619",
+    "trackName": "FL Studio Mobile",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 6569254072,
+    "region": "pt",
+    "timestamp": 1796586852015,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "1,99 €",
+        "to": "Gratuito",
+        "range": "[Gratuito ~ 1,99 €]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Gratuito",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6569254072",
+    "trackName": "QuickNotes: Cards no Watch",
+    "firstRecordedAt": 1761797674362
+  },
+  {
     "trackId": 6469419567,
     "region": "pt",
     "timestamp": 1796556393404,

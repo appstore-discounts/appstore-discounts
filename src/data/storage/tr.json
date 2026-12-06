@@ -41714,7 +41714,7 @@
     ]
   },
   "482303584": {
-    "name": "PDG PROmote 2026+",
+    "name": "PDG PROmote 2027+",
     "maxPriceInfo": {
       "price": 1999.99,
       "formattedPrice": "₺1.999,99"
@@ -57380,6 +57380,31 @@
           "formattedPrice": "₺349,99",
           "inAppPurchases": {
             "離線資料授權": "₺0,00"
+          }
+        }
+      ]
+    ]
+  },
+  "552821843": {
+    "name": "Wine Maps",
+    "maxPriceInfo": {
+      "price": 59.99,
+      "formattedPrice": "₺59,99",
+      "Commercial Copyright Licence": "₺299,99"
+    },
+    "minPriceInfo": {
+      "price": 59.99,
+      "formattedPrice": "₺59,99",
+      "Commercial Copyright Licence": "₺299,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Commercial Copyright Licence": "₺299,99"
           }
         }
       ]
@@ -228678,6 +228703,25 @@
     "history": [
       [
         {
+          "timestamp": 1796586852015,
+          "price": 49.99,
+          "formattedPrice": "₺49,99",
+          "inAppPurchases": {
+            "Steel & Wheels Pack": "₺29,99",
+            "Getaway Car Pack": "₺49,99",
+            "Content Bundle 1": "₺169,99",
+            "Off-Road Car Pack": "₺49,99",
+            "Reckless Car Pack": "₺49,99",
+            "Banger Racing Car Pack": "₺49,99",
+            "Content Bundle 2": "₺139,99",
+            "Modified Monsters Car Pack": "₺49,99",
+            "Rusty Rats Car Pack": "₺49,99",
+            "Racing Heroes Car Pack": "₺49,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796500511222,
           "price": 49.99,
           "formattedPrice": "₺49,99",
@@ -240700,7 +240744,7 @@
       "New Leaders": "₺299,99",
       "Ultimate Pack (discount)": "₺799,99",
       "Survival Guide": "₺199,99",
-      "Ultimate Pack (big discount)": "₺249,99",
+      "Ultimate Pack (big discount)": "₺299,99",
       "Season 1 Pack (full)": "₺999,99",
       "Shadows of the Past": "₺399,99",
       "Ultimate Pack (full)": "₺2.999,99",
@@ -240733,6 +240777,25 @@
       "Season 2 Pass": "₺499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Ultimate Pack": "₺999,99",
+            "Season 1 Pack": "₺599,99",
+            "Ultimate Pack (big discount)": "₺299,99",
+            "Critical Mass": "₺399,99",
+            "Beyond the Bunkers": "₺399,99",
+            "Cheats & Punishment": "₺299,99",
+            "Season 1 Pack (discount)": "₺399,99",
+            "Ultimate Pack (discount)": "₺799,99",
+            "New Leaders": "₺299,99",
+            "Survival Guide": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -296559,13 +296622,25 @@
     "name": "QuickNotes: Watch Flashcards",
     "maxPriceInfo": {
       "price": 119.99,
-      "formattedPrice": "₺119,99"
+      "formattedPrice": "₺119,99",
+      "QuickNotes Pro": "₺399,99"
     },
     "minPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 0,
+      "formattedPrice": "Free",
+      "QuickNotes Pro": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "QuickNotes Pro": "₺399,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -312984,14 +313059,22 @@
   "6756928654": {
     "name": "无恙时光记 - 农历万年历",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1776114166718,

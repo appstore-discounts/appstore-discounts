@@ -5901,6 +5901,25 @@
     "history": [
       [
         {
+          "timestamp": 1796586852015,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {
+            "Williamsburg Starter HipstaPak": "USD 0.99",
+            "Portland HipstaPak": "USD 0.99",
+            "Mission Hipstapak": "USD 0.99",
+            "Shibuya HipstaPak": "USD 0.99",
+            "Camden HipstaPak": "USD 0.99",
+            "Soho HipstaPak": "USD 0.99",
+            "Foodie SnapPak": "USD 0.99",
+            "Bondi HipstaPak": "USD 0.99",
+            "Multi-Exposure Kit": "USD 0.99",
+            "America HipstaPak": "USD 0.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796470288106,
           "price": 4.99,
           "formattedPrice": "USD 4.99",
@@ -41950,6 +41969,33 @@
       ]
     ]
   },
+  "552821843": {
+    "trackId": 552821843,
+    "trackName": "Wine Maps",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99",
+      "Commercial Copyright Licence": "USD 4.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99",
+      "Commercial Copyright Licence": "USD 4.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "Commercial Copyright Licence": "USD 4.99"
+          }
+        }
+      ]
+    ]
+  },
   "553145544": {
     "trackId": 553145544,
     "trackName": "FlashFace Full",
@@ -63349,6 +63395,14 @@
       "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -131209,7 +131263,7 @@
   },
   "1451559391": {
     "trackId": 1451559391,
-    "trackName": "Phone Buddy Phone Lost Alert",
+    "trackName": "Phone Buddy：遺失提示",
     "region": "mo",
     "maxPriceInfo": {
       "price": 6.99,
@@ -136432,6 +136486,16 @@
       "ATOM RPG - Supporter Pack": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {
+            "ATOM RPG - Supporter Pack": "USD 2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796075969051,
@@ -143923,6 +143987,25 @@
       "Starter Package": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {
+            "Prime Gemma 2500": "USD 10.99",
+            "Tamer Kit": "USD 0.99",
+            "Evoker Kit": "USD 0.99",
+            "Master Package": "USD 10.99",
+            "Prime Gemma 1200": "USD 5.99",
+            "Spray kit": "USD 2.99",
+            "Ascensio Kit": "USD 2.99",
+            "Zenith Islands DLC Sale": "USD 1.99",
+            "Prime Dimension DLC Sale": "USD 1.99",
+            "Crystal Offer Sale": "USD 5.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796556393404,
@@ -205175,13 +205258,25 @@
     "region": "mo",
     "maxPriceInfo": {
       "price": 1.99,
-      "formattedPrice": "USD 1.99"
+      "formattedPrice": "USD 1.99",
+      "QuickNotes Pro 永久版": "USD 5.99"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "USD 1.99"
+      "price": 0,
+      "formattedPrice": "免費",
+      "QuickNotes Pro 永久版": "USD 5.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "QuickNotes Pro 永久版": "USD 5.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1753381153709,
@@ -226907,6 +227002,14 @@
     "history": [
       [
         {
+          "timestamp": 1796586852015,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796075969051,
           "price": 2.99,
           "formattedPrice": "USD 2.99",
@@ -228334,6 +228437,14 @@
       "formattedPrice": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795374324087,

@@ -1,12 +1,13 @@
 
 # 关注焦点
-当前已收录 `7` 个 `国家或地区` 和 `2492` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
+当前已收录 `7` 个 `国家或地区` 和 `2493` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
 > 特别说明：下表中 `❌` 表示在当前 `国家或地区` 的 `App Store` 不存在该应用<br/>
 >         如果列表中的某些应用频繁的在打折，吸引你安装使用，你也成功被吸引安装使用了，但最终使用体验却很差卸载了应用。对于类似情况欢迎反馈到 `Issue` ，同一个应用反馈的次数超过 `10` 次，该应用的折扣信息推送极有可能会被禁止<br/>
 >         目前被 ~~删除线~~ 标记的应用表示已被禁止推送通知<br/>
 
 |序号|App ID|添加方式|中国大陆（cn）|中国香港（hk）|中国澳门（mo）|中国台湾（tw）|美国（us）|土耳其（tr）|葡萄牙（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2493|552821843|自动|Wine Maps|Wine Maps|Wine Maps|Wine Maps|Wine Maps|Wine Maps|Wine Maps|
 |2492|1536423489|自动|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|
 |2491|6815756255|自动|❌|在地城入口來場戰術對決吧。|❌|在地城入口來場戰術對決吧。|CAMPFIRE TACTICS|❌|❌|
 |2490|6835441691|自动|❌|迷你三國志：統一天下|迷你三國志：統一天下|迷你三國志：統一天下|Mini Three Kingdoms: Conquest|❌|미니삼국지: 천하통일|
@@ -1090,7 +1091,7 @@
 |1412|1437669537|自动|❌|Bendy and the Ink Machine|Bendy and the Ink Machine|Bendy and the Ink Machine|Bendy and the Ink Machine|Bendy and the Ink Machine|Bendy and the Ink Machine|
 |1411|6633427774|自动|为了吾王-多人联机策略跑团|❌|❌|❌|❌|❌|❌|
 |1410|6472942395|自动|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|
-|1409|1451559391|自动|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|
+|1409|1451559391|自动|Phone Buddy Phone Lost Alert|Phone Buddy：遺失提示|Phone Buddy：遺失提示|Phone Buddy：遺失提示|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy: aviso de perda|
 |1408|1390595686|自动|❌|蒼穹之歌|蒼穹之歌|蒼穹之歌|Firmament Ode|Firmament Ode|Firmament Ode|
 |1407|1070462618|自动|❌|Hero Emblems II|Hero Emblems II|Hero Emblems II|Hero Emblems II|Hero Emblems II|Hero Emblems II|
 |1406|1104742864|自动|中医诊所系统|中醫診所系統|中醫診所系統|中醫診所系統|TCM Clinic System|TCM Clinic System|中醫診所系統|
@@ -1972,7 +1973,7 @@
 |530|469343554|自动|❌|洛克人X|洛克人X|洛克人X|❌|❌|❌|
 |529|479516143|自动|❌|Minecraft|Minecraft|Minecraft|Minecraft: Play with Friends!|Minecraft: Dream it, Build it!|Minecraft|
 |528|479662730|自动|❌|Grand Theft Auto III|Grand Theft Auto III|Grand Theft Auto III|Grand Theft Auto III|Grand Theft Auto 3|Grand Theft Auto III|
-|527|482303584|自动|❌|❌|❌|❌|PDG PROmote 2026+|PDG PROmote 2026+|❌|
+|527|482303584|自动|❌|❌|❌|❌|PDG PROmote 2027+|PDG PROmote 2027+|❌|
 |526|485246824|自动|❌|Cytus|Cytus|Cytus|Cytus|Cytus|Cytus|
 |525|491231653|自动|❌|大富翁 4 Fun|大富翁 4 Fun|大富翁 4 Fun|大富翁 4 Fun|大富翁 4 Fun|大富翁 4 Fun|
 |524|497716362|自动|TonalEnergy 调音器—节拍器|TonalEnergy 調音器—節拍器|TonalEnergy 調音器—節拍器|TonalEnergy 調音器—節拍器|TonalEnergy Tuner & Metronome|TonalEnergy Tuner & Metronome|TonalEnergy Afinador+Metrônomo|

@@ -12113,6 +12113,25 @@
     "history": [
       [
         {
+          "timestamp": 1796586852015,
+          "price": 17.99,
+          "formattedPrice": "17,99 €",
+          "inAppPurchases": {
+            "FL Cloud Mobile": "5,99 €",
+            "Tuned 808 Bass": "0,99 €",
+            "Voices": "0,99 €",
+            "Varazdin Orchestral Mobile": "3,99 €",
+            "Amped Guitar & Bass": "2,99 €",
+            "Acoustic Guitars": "0,99 €",
+            "Sliced Beats": "0,99 €",
+            "Synth Lead": "1,99 €",
+            "PsyTrance": "2,99 €",
+            "Drumaxx": "1,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796376619844,
           "price": 17.99,
           "formattedPrice": "17,99 €",
@@ -29701,6 +29720,33 @@
           "formattedPrice": "8,99 €",
           "inAppPurchases": {
             "離線資料授權": "0,00 €"
+          }
+        }
+      ]
+    ]
+  },
+  "552821843": {
+    "trackId": 552821843,
+    "trackName": "Wine Maps",
+    "region": "pt",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €",
+      "Commercial Copyright Licence": "5,99 €"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €",
+      "Commercial Copyright Licence": "5,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "Commercial Copyright Licence": "5,99 €"
           }
         }
       ]
@@ -82130,7 +82176,7 @@
   },
   "1451559391": {
     "trackId": 1451559391,
-    "trackName": "Phone Buddy Phone Lost Alert",
+    "trackName": "Phone Buddy: aviso de perda",
     "region": "pt",
     "maxPriceInfo": {
       "price": 7.99,
@@ -92899,6 +92945,25 @@
       "Intro Offer (low)": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 4.99,
+          "formattedPrice": "4,99 €",
+          "inAppPurchases": {
+            "Master Package": "10,99 €",
+            "Prime Dimension DLC": "3,99 €",
+            "Starter Package": "2,99 €",
+            "Elite Offer": "4,99 €",
+            "Tamer Kit": "0,99 €",
+            "Crystal Offer": "10,99 €",
+            "Zenith Islands DLC": "2,99 €",
+            "Prime Gemma 2500": "9,99 €",
+            "Prime Gemma 500": "2,99 €",
+            "Hunter Package": "4,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -122680,13 +122745,25 @@
     "region": "pt",
     "maxPriceInfo": {
       "price": 1.99,
-      "formattedPrice": "1,99 €"
+      "formattedPrice": "1,99 €",
+      "QuickNotes Pro": "6,99 €"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "1,99 €"
+      "price": 0,
+      "formattedPrice": "Gratuito",
+      "QuickNotes Pro": "6,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "QuickNotes Pro": "6,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1761797674362,
@@ -128820,6 +128897,25 @@
       "Dr.1": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796586852015,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "4,99 €",
+            "Boeing 777-300ER": "1,99 €",
+            "Airbus A380": "1,99 €",
+            "Boeing 737-900": "1,99 €",
+            "Boeing 787-10": "1,99 €",
+            "Airbus A350-1000": "3,99 €",
+            "Global scenery - 12 months": "19,99 €",
+            "Boeing 737 MAX 9": "1,99 €",
+            "Boeing 737-800": "2,99 €",
+            "The Aircraft Bundle": "24,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796438769522,
