@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 6760948683,
+    "region": "tw",
+    "timestamp": 1796647436903,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$120.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $150.00]"
+      }
+    ],
+    "price": 30,
+    "formattedPrice": "$30.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6760948683",
+    "trackName": "Digline：療癒挖礦",
+    "firstRecordedAt": 1781276299651
+  },
+  {
+    "trackId": 6812927976,
+    "region": "tw",
+    "timestamp": 1796647436903,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$120.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $120.00]"
+      }
+    ],
+    "price": 30,
+    "formattedPrice": "$30.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6812927976",
+    "trackName": "Enchanted Survival: 刷寶RPG",
+    "firstRecordedAt": 1791507612931
+  },
+  {
     "trackId": 1465288147,
     "region": "tw",
     "timestamp": 1796586852015,
@@ -5372,7 +5412,7 @@
     "formattedPrice": "免費",
     "currency": "TWD",
     "trackViewUrl": "https://apps.apple.com/tw/app/id6496282733",
-    "trackName": "ArcEmu",
+    "trackName": "ArcEmu - Retro Game Emulator",
     "firstRecordedAt": 1777728419058
   },
   {

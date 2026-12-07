@@ -41839,6 +41839,20 @@
     "history": [
       [
         {
+          "timestamp": 1796647436903,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "11,250 Geniz": "₺59,99",
+            "115,000 Geniz (58,750 FREE)": "₺299,99",
+            "30,000 Geniz (7,500 FREE)": "₺119,99",
+            "50,000 Geniz (16,250 FREE)": "₺199,99",
+            "Pack 15 credits": "₺59,99",
+            "Pack 10 credits": "₺59,99",
+            "Pack 5 credits": "₺119,99"
+          }
+        },
+        {
           "timestamp": 1796609814373,
           "price": 249.99,
           "formattedPrice": "₺249,99",
@@ -202241,14 +202255,22 @@
   "1509344823": {
     "name": "Ezberle - Kalıcı Kelime Öğren",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
       "price": 39.99,
       "formattedPrice": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1761991930479,
@@ -296833,6 +296855,19 @@
     "history": [
       [
         {
+          "timestamp": 1796647436903,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "Küçük Altın Çantası": "₺29,99",
+            "Orta Altın Sandığı": "₺79,99",
+            "Mega Altın Hazinesi": "₺349,99",
+            "Büyük Altın Sandığı": "₺199,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796522692447,
           "price": 19.99,
           "formattedPrice": "₺19,99",
@@ -314468,7 +314503,7 @@
     ]
   },
   "6496282733": {
-    "name": "ArcEmu",
+    "name": "ArcEmu - Retro Game Emulator",
     "maxPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99",
@@ -317235,6 +317270,14 @@
       "20 fuel to storage": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -322962,7 +323005,7 @@
       "ALL SPELLS BUNDLE": "₺799,99",
       "SHOWCASE OFFER 09": "₺199,99",
       "ALL TOWERS BUNDLE_B": "₺799,99",
-      "ALL TOWERS BUNDLE": "₺999,99",
+      "ALL TOWERS BUNDLE": "₺1.299,99",
       "ALL HEROES BUNDLE": "₺1.499,99",
       "Hero Drakkan": "₺399,99",
       "Gems Chest": "₺999,99",
@@ -323050,6 +323093,25 @@
       "MIX OFFER 11": "₺499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {
+            "Hero Ashbite": "₺399,99",
+            "Tower Owl": "₺299,99",
+            "ALL HEROES BUNDLE": "₺1.499,99",
+            "ALL TOWERS BUNDLE": "₺1.299,99",
+            "Tower Forger": "₺299,99",
+            "Hero Drakkan": "₺399,99",
+            "ALL SPELLS BUNDLE": "₺799,99",
+            "Hero Ignus": "₺199,99",
+            "Tower Sniper": "₺399,99",
+            "Tower Alchemist": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796438769522,
@@ -325618,6 +325680,14 @@
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -329397,6 +329467,48 @@
             "Midnight": "₺119,99",
             "Change Valet": "₺199,99"
           }
+        }
+      ]
+    ]
+  },
+  "6804233207": {
+    "name": "学纪",
+    "maxPriceInfo": {
+      "price": 49.99,
+      "formattedPrice": "₺49,99"
+    },
+    "minPriceInfo": {
+      "price": 49.99,
+      "formattedPrice": "₺49,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 49.99,
+          "formattedPrice": "₺49,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6833548041": {
+    "name": "Zombies Aren't Real",
+    "maxPriceInfo": {
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
+    },
+    "minPriceInfo": {
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
         }
       ]
     ]

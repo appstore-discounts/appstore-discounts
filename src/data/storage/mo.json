@@ -28114,6 +28114,23 @@
     "history": [
       [
         {
+          "timestamp": 1796647436903,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "Chapter D": "USD 4.99",
+            "Chapter 6": "USD 4.99",
+            "Chapter 5": "USD 4.99",
+            "Chapter 0": "USD 4.99",
+            "Chapter 10": "USD 4.99",
+            "Chapter 8": "USD 4.99",
+            "Chapter L": "USD 9.99",
+            "Chapter K": "USD 4.99",
+            "Chapter S": "USD 4.99",
+            "Chapter R": "USD 4.99"
+          }
+        },
+        {
           "timestamp": 1796609814373,
           "price": 1.99,
           "formattedPrice": "USD 1.99",
@@ -50919,6 +50936,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1796647436903,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "Rayark Selection Vol.2": "USD 3.99",
+            "V.K Collection": "USD 3.99",
+            "Rayark Selection Vol.1": "USD 3.99",
+            "被遺忘的沙漏": "USD 9.99",
+            "Cytus Selection Vol.1": "USD 3.99",
+            "MILI Collection": "USD 3.99",
+            "Knight Iris": "USD 3.99",
+            "Cytus Selection Vol.2": "USD 3.99",
+            "Rayark Selection Vol.3": "USD 3.99",
+            "M2U X NICODE Collection": "USD 3.99"
+          }
+        },
         {
           "timestamp": 1796609814373,
           "price": 1.99,
@@ -216045,7 +216079,7 @@
     ]
   },
   "6496282733": {
-    "name": "ArcEmu",
+    "name": "ArcEmu - Retro Game Emulator",
     "maxPriceInfo": {
       "price": 1.99,
       "formattedPrice": "USD 1.99",
@@ -216061,7 +216095,10 @@
       "Unlock All (Upgrade 3)": "USD 1.99",
       "Unlock All": "USD 4.99",
       "Unlock All (Upgrade 1)": "USD 3.99",
-      "Unlock All (Upgrade 2)": "USD 2.99"
+      "Unlock All (Upgrade 2)": "USD 2.99",
+      "Unlock All (Upgrade 5)": "USD 0.99",
+      "Nintendo 3DS": "USD 1.99",
+      "Nintendo DS": "USD 1.99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -216078,9 +216115,31 @@
       "Unlock All (Upgrade 3)": "USD 1.99",
       "Unlock All": "USD 4.99",
       "Unlock All (Upgrade 1)": "USD 3.99",
-      "Unlock All (Upgrade 2)": "USD 2.99"
+      "Unlock All (Upgrade 2)": "USD 2.99",
+      "Unlock All (Upgrade 5)": "USD 0.99",
+      "Nintendo 3DS": "USD 1.99",
+      "Nintendo DS": "USD 1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Unlock All (Upgrade 5)": "USD 0.99",
+            "Nintendo 3DS": "USD 1.99",
+            "Nintendo DS": "USD 1.99",
+            "SG-1000": "USD 0.99",
+            "Master System": "USD 0.99",
+            "Game Gear": "USD 0.99",
+            "Mega Drive / Genesis": "USD 0.99",
+            "Atari 2600": "USD 0.99",
+            "Pokémon Mini": "USD 0.99",
+            "SNES": "USD 0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793297052912,
@@ -218597,6 +218656,14 @@
       "20 fuel to storage": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795476365275,
@@ -224536,6 +224603,14 @@
     "history": [
       [
         {
+          "timestamp": 1796647436903,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795476365275,
           "price": 3.99,
           "formattedPrice": "USD 3.99",
@@ -227781,6 +227856,91 @@
           "timestamp": 1796500511222,
           "price": 5.99,
           "formattedPrice": "USD 5.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6804233207": {
+    "name": "学纪",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6830704697": {
+    "name": "TERRIGEAR",
+    "maxPriceInfo": {
+      "price": 0.29,
+      "formattedPrice": "USD 0.29",
+      "威脅度 1 禮包": "USD 2.99",
+      "補給加倍新手禮包": "USD 2.99",
+      "自動推進新手禮包": "USD 2.99",
+      "金狗牌 2600": "USD 9.99",
+      "金狗牌 550": "USD 1.99",
+      "金狗牌 1200": "USD 4.99",
+      "金狗牌 100": "USD 0.49"
+    },
+    "minPriceInfo": {
+      "price": 0.29,
+      "formattedPrice": "USD 0.29",
+      "威脅度 1 禮包": "USD 2.99",
+      "補給加倍新手禮包": "USD 2.99",
+      "自動推進新手禮包": "USD 2.99",
+      "金狗牌 2600": "USD 9.99",
+      "金狗牌 550": "USD 1.99",
+      "金狗牌 1200": "USD 4.99",
+      "金狗牌 100": "USD 0.49"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 0.29,
+          "formattedPrice": "USD 0.29",
+          "inAppPurchases": {
+            "威脅度 1 禮包": "USD 2.99",
+            "補給加倍新手禮包": "USD 2.99",
+            "自動推進新手禮包": "USD 2.99",
+            "金狗牌 2600": "USD 9.99",
+            "金狗牌 550": "USD 1.99",
+            "金狗牌 1200": "USD 4.99",
+            "金狗牌 100": "USD 0.49"
+          }
+        }
+      ]
+    ]
+  },
+  "6833548041": {
+    "name": "Zombies Aren't Real",
+    "maxPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
+    },
+    "minPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
           "inAppPurchases": {}
         }
       ]

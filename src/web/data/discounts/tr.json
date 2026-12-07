@@ -1,23 +1,63 @@
 [
   {
-    "trackId": 484090401,
+    "trackId": 6748852099,
     "region": "tr",
-    "timestamp": 1796609814373,
+    "timestamp": 1796647436903,
     "discounts": [
       {
-        "type": "inAppPurchase",
-        "name": "Pack 5 credits",
-        "from": "₺119,99",
-        "to": "₺59,99",
-        "range": "[₺59,99 ~ ₺119,99]"
+        "type": "price",
+        "name": "Price",
+        "from": "₺19,99",
+        "to": "₺9,99",
+        "range": "[Free ~ ₺79,99]"
       }
     ],
-    "price": 249.99,
-    "formattedPrice": "₺249,99",
+    "price": 9.99,
+    "formattedPrice": "₺9,99",
     "currency": "TRY",
-    "trackViewUrl": "https://apps.apple.com/tr/app/id484090401",
-    "trackName": "Akinator VIP",
-    "firstRecordedAt": 1787838577561
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6748852099",
+    "trackName": "Chain of Evidence",
+    "firstRecordedAt": 1753593576986
+  },
+  {
+    "trackId": 6760948683,
+    "region": "tr",
+    "timestamp": 1796647436903,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺249,99",
+        "to": "₺59,99",
+        "range": "[₺29,99 ~ ₺249,99]"
+      }
+    ],
+    "price": 59.99,
+    "formattedPrice": "₺59,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6760948683",
+    "trackName": "Digline: Cosy Mining",
+    "firstRecordedAt": 1781276299651
+  },
+  {
+    "trackId": 6812927976,
+    "region": "tr",
+    "timestamp": 1796647436903,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺249,99",
+        "to": "₺59,99",
+        "range": "[₺49,99 ~ ₺249,99]"
+      }
+    ],
+    "price": 59.99,
+    "formattedPrice": "₺59,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6812927976",
+    "trackName": "Enchanted Survival: Magic RPG",
+    "firstRecordedAt": 1791507612931
   },
   {
     "trackId": 1465288147,
@@ -6849,7 +6889,7 @@
     "formattedPrice": "Free",
     "currency": "TRY",
     "trackViewUrl": "https://apps.apple.com/tr/app/id6496282733",
-    "trackName": "ArcEmu",
+    "trackName": "ArcEmu - Retro Game Emulator",
     "firstRecordedAt": 1777728419058
   },
   {

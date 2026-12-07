@@ -19893,6 +19893,22 @@
     "history": [
       [
         {
+          "timestamp": 1796647436903,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {
+            "11.250 Geniz": "0,99 €",
+            "115 000 Geniz (58 750 GRÁTIS)": "5,99 €",
+            "Pacote de 5 créditos": "0,99 €",
+            "80 000 Geniz (35 000 GRÁTIS)": "3,99 €",
+            "50 000 Geniz (16 250 GRÁTIS)": "2,99 €",
+            "30.000 Geniz (7.500 GRÁTIS)": "1,99 €",
+            "Pacote de 65 créditos": "2,99 €",
+            "Pacote de 40 créditos": "3,99 €",
+            "Pacote de 15 créditos": "1,99 €"
+          }
+        },
+        {
           "timestamp": 1796609814373,
           "price": 3.99,
           "formattedPrice": "3,99 €",
@@ -151060,7 +151076,7 @@
     ]
   },
   "6496282733": {
-    "name": "ArcEmu",
+    "name": "ArcEmu - Emulador de consolas",
     "maxPriceInfo": {
       "price": 1.99,
       "formattedPrice": "1,99 €",
@@ -153914,6 +153930,14 @@
       "20 fuel to storage": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795476365275,
@@ -159833,6 +159857,14 @@
     "history": [
       [
         {
+          "timestamp": 1796647436903,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795476365275,
           "price": 3.99,
           "formattedPrice": "3,99 €",
@@ -162787,6 +162819,48 @@
           "timestamp": 1796500511222,
           "price": 6.99,
           "formattedPrice": "6,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6804233207": {
+    "name": "学纪",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6833548041": {
+    "name": "Zombies Aren't Real",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "5,99 €"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "5,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796647436903,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
           "inAppPurchases": {}
         }
       ]

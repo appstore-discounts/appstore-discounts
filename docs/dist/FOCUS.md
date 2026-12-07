@@ -1,12 +1,15 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2493` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2496` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2496|6804233207|Automatic|学纪|学纪|学纪|学纪|学纪|学纪|学纪|
+|2495|6830704697|Automatic|❌|TERRIGEAR|TERRIGEAR|TERRIGEAR|TERRIGEAR: Mech Squad RTS|❌|❌|
+|2494|6833548041|Automatic|❌|Zombies Aren't Real|Zombies Aren't Real|Zombies Aren't Real|Zombies Aren't Real|Zombies Aren't Real|Zombies Aren't Real|
 |2493|552821843|Automatic|Wine Maps|Wine Maps|Wine Maps|Wine Maps|Wine Maps|Wine Maps|Wine Maps|
 |2492|1536423489|Automatic|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|Plain Text Editor By MCK|
 |2491|6815756255|Automatic|❌|在地城入口來場戰術對決吧。|❌|在地城入口來場戰術對決吧。|CAMPFIRE TACTICS|❌|❌|
@@ -533,7 +536,7 @@ So far, we've covered `7` `Countries or Regions` and  `2493` `Apps` <br />Push n
 |1970|6447488668|Automatic|Basic Cantonese Phrases|Basic Cantonese Phrases|Basic Cantonese Phrases|Basic Cantonese Phrases|Basic Cantonese Phrases|Basic Cantonese Phrases|Basic Cantonese Phrases|
 |1969|6760114671|Automatic|❌|Internet Speed Limiter|Internet Speed Limiter|Internet Speed Limiter|Internet Speed Limiter|Internet Speed Limiter|Internet Speed Limiter|
 |1968|441142802|Automatic|Bass Modes Symmetry School|Bass Modes Symmetry School|Bass Modes Symmetry School|Bass Modes Symmetry School|Bass Modes Symmetry School|Bass Modes Symmetry School|Bass Modes Symmetry School|
-|1967|6496282733|Automatic|❌|ArcEmu|ArcEmu|ArcEmu|ArcEmu|ArcEmu|ArcEmu|
+|1967|6496282733|Automatic|❌|ArcEmu - Retro Game Emulator|ArcEmu - Retro Game Emulator|ArcEmu - Retro Game Emulator|ArcEmu - Retro Game Emulator|ArcEmu - Retro Game Emulator|ArcEmu - Emulador de consolas|
 |1966|6747752407|Automatic|❌|Gambonanza|Gambonanza|Gambonanza|Gambonanza|Gambonanza|Gambonanza|
 |1965|6765511365|Automatic|许愿24小时：倒计时你的愿望|24 Hour Wish: Reach Wish Timer|24 Hour Wish: Reach Wish Timer|24 Hour Wish: Reach Wish Timer|24 Hour Wish: Reach Wish Timer|24 Hour Wish: Reach Wish Timer|24 Hour Wish: Reach Wish Timer|
 |1964|6760909640|Automatic|MultiDraw - Predict Anything|MultiDraw - Predict Anything|MultiDraw - Predict Anything|MultiDraw - Predict Anything|MultiDraw - Predict Anything|MultiDraw - Predict Anything|MultiDraw - Predict Anything|

@@ -1,23 +1,43 @@
 [
   {
-    "trackId": 484090401,
+    "trackId": 6760948683,
     "region": "pt",
-    "timestamp": 1796609814373,
+    "timestamp": 1796647436903,
     "discounts": [
       {
-        "type": "inAppPurchase",
-        "name": "Pacote de 40 créditos",
+        "type": "price",
+        "name": "Price",
         "from": "3,99 €",
-        "to": "1,99 €",
-        "range": "[1,99 € ~ 3,99 €]"
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 5,99 €]"
       }
     ],
-    "price": 3.99,
-    "formattedPrice": "3,99 €",
+    "price": 0.99,
+    "formattedPrice": "0,99 €",
     "currency": "EUR",
-    "trackViewUrl": "https://apps.apple.com/pt/app/id484090401",
-    "trackName": "Akinator VIP",
-    "firstRecordedAt": 1787838577561
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6760948683",
+    "trackName": "Digline: Mineração Relaxante",
+    "firstRecordedAt": 1781276299651
+  },
+  {
+    "trackId": 6812927976,
+    "region": "pt",
+    "timestamp": 1796647436903,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "3,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 3,99 €]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "0,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6812927976",
+    "trackName": "Enchanted Survival: RPG Loot",
+    "firstRecordedAt": 1791507612931
   },
   {
     "trackId": 1465288147,
@@ -5568,7 +5588,7 @@
     "formattedPrice": "Gratuito",
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id6496282733",
-    "trackName": "ArcEmu",
+    "trackName": "ArcEmu - Emulador de consolas",
     "firstRecordedAt": 1777728419058
   },
   {
