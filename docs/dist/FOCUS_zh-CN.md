@@ -793,7 +793,7 @@
 |1710|1450856766|自动|化油器 Jetting for TM KZ ICC Kart|化油器 Jetting for TM KZ ICC Kart|化油器 Jetting for TM KZ ICC Kart|化油器 Jetting for TM KZ ICC Kart|Jetting for TM KZ / ICC Kart|Jetting for TM KZ / ICC Kart|Carburação TM KZ / ICC Kart|
 |1709|1490100895|自动|❌|Happy Game :)|Happy Game :)|Happy Game :)|Happy Game :)|Happy Game :)|Happy Game :)|
 |1708|1667420124|自动|勃艮第的酒窝 Vins de Bourgogne|勃艮第的酒窝 Vins de Bourgogne|勃艮第的酒窝 Vins de Bourgogne|勃艮第的酒窝 Vins de Bourgogne|勃艮第的酒窝 Vins de Bourgogne|勃艮第的酒窝 Vins de Bourgogne|勃艮第的酒窝 Vins de Bourgogne|
-|1707|6757755170|自动|❌|水墨武俠：放置江湖|水墨武俠：放置江湖|水墨武俠：放置江湖|Inkblade Idlers: Wuxia RPG|Inkblade Idlers: Wuxia RPG|水墨武俠：放置江湖|
+|1707|6757755170|自动|❌|行俠小江湖|行俠小江湖|行俠小江湖|Little Wuxia|Little Wuxia|Pequeno Mestre Wuxia|
 |1706|1098434617|自动|Morse Code Keys|Morse Code Keys|Morse Code Keys|Morse Code Keys|Morse Code Keys|Morse Code Keys|Morse Code Keys|
 |1705|6743831121|自动|图片分割器 - Image Splitter|图片分割器 - Image Splitter|图片分割器 - Image Splitter|图片分割器 - Image Splitter|图片分割器 - Image Splitter|图片分割器 - Image Splitter|图片分割器 - Image Splitter|
 |1704|622398496|自动|VBA Guide For Excel|VBA Guide For Excel|VBA Guide For Excel|VBA Guide For Excel|VBA Guide For Excel|VBA Guide For Excel|VBA Guide For Excel|
@@ -1091,7 +1091,7 @@
 |1412|1437669537|自动|❌|Bendy and the Ink Machine|Bendy and the Ink Machine|Bendy and the Ink Machine|Bendy and the Ink Machine|Bendy and the Ink Machine|Bendy and the Ink Machine|
 |1411|6633427774|自动|为了吾王-多人联机策略跑团|❌|❌|❌|❌|❌|❌|
 |1410|6472942395|自动|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|
-|1409|1451559391|自动|Phone Buddy Phone Lost Alert|Phone Buddy：遺失提示|Phone Buddy：遺失提示|Phone Buddy：遺失提示|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy: aviso de perda|
+|1409|1451559391|自动|Phone Buddy：丢失提醒|Phone Buddy：遺失提示|Phone Buddy：遺失提示|Phone Buddy：遺失提示|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy: aviso de perda|
 |1408|1390595686|自动|❌|蒼穹之歌|蒼穹之歌|蒼穹之歌|Firmament Ode|Firmament Ode|Firmament Ode|
 |1407|1070462618|自动|❌|Hero Emblems II|Hero Emblems II|Hero Emblems II|Hero Emblems II|Hero Emblems II|Hero Emblems II|
 |1406|1104742864|自动|中医诊所系统|中醫診所系統|中醫診所系統|中醫診所系統|TCM Clinic System|TCM Clinic System|中醫診所系統|

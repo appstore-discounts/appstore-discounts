@@ -28600,6 +28600,25 @@
     "history": [
       [
         {
+          "timestamp": 1796609814373,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "Chapter N": "USD 3.99",
+            "Chapter D": "USD 4.99",
+            "Chapter L": "USD 9.99",
+            "Chapter T": "USD 4.99",
+            "Chapter R": "USD 4.99",
+            "Chapter 0": "USD 4.99",
+            "Chapter K": "USD 4.99",
+            "Chapter 10": "USD 4.99",
+            "Chapter 9": "USD 4.99",
+            "Chapter S": "USD 4.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1790334927745,
           "price": 1.99,
           "formattedPrice": "USD 1.99",
@@ -51747,6 +51766,25 @@
       "Eshen Chen Colleciton Vol.1": "USD 3.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "Rayark 12th Collection": "USD 3.99",
+            "Ayatsugu_Otowa Collection": "USD 3.99",
+            "Sherwin Collection": "USD 3.99",
+            "Capchii Collection": "USD 3.99",
+            "VII Bundle 06": "USD 12.99",
+            "VII Bundle 05": "USD 10.99",
+            "VII Bundle 03": "USD 6.99",
+            "VII Bundle 02": "USD 4.99",
+            "VII Bundle 04": "USD 8.99",
+            "VII Bundle 01": "USD 2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1792363669978,
@@ -131408,14 +131446,22 @@
     "trackName": "OpenDocument Reader Pro",
     "region": "mo",
     "maxPriceInfo": {
-      "price": 6.99,
-      "formattedPrice": "USD 6.99"
+      "price": 12.99,
+      "formattedPrice": "USD 12.99"
     },
     "minPriceInfo": {
       "price": 6.99,
       "formattedPrice": "USD 6.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 12.99,
+          "formattedPrice": "USD 12.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796415697681,
@@ -214841,7 +214887,7 @@
   },
   "6757755170": {
     "trackId": 6757755170,
-    "trackName": "水墨武俠：放置江湖",
+    "trackName": "行俠小江湖",
     "region": "mo",
     "maxPriceInfo": {
       "price": 3.99,

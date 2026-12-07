@@ -195588,14 +195588,22 @@
     "trackName": "OpenDocument Reader Pro",
     "region": "us",
     "maxPriceInfo": {
-      "price": 6.99,
-      "formattedPrice": "$6.99"
+      "price": 12.99,
+      "formattedPrice": "$12.99"
     },
     "minPriceInfo": {
       "price": 6.99,
       "formattedPrice": "$6.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 12.99,
+          "formattedPrice": "$12.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796415697681,
@@ -358928,7 +358936,7 @@
   },
   "6757755170": {
     "trackId": 6757755170,
-    "trackName": "Inkblade Idlers: Wuxia RPG",
+    "trackName": "Little Wuxia",
     "region": "us",
     "maxPriceInfo": {
       "price": 3.99,
@@ -361466,6 +361474,25 @@
       "HOLOGRAPHIC GHOST": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 3.49,
+          "formattedPrice": "$3.49",
+          "inAppPurchases": {
+            "LIONHEAD ORANGE/WHITE/BLACK": "$1.99",
+            "RED-WHITE RYUKIN": "$1.99",
+            "RED RYUKIN": "$1.99",
+            "BLACK KITTY FISH": "$1.99",
+            "CALICO RED/WHITE/BLACK": "$1.99",
+            "PANDA TELESCOPE": "$1.99",
+            "ORANGE/WHITE": "$1.99",
+            "ROBO FISH 01": "$1.99",
+            "HOLOGRAPHIC GHOST": "$1.99",
+            "SKELETON FISH": "$1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796215950620,
@@ -367933,7 +367960,10 @@
       "Unlock All (Upgrade 3)": "$1.99",
       "Unlock All": "$4.99",
       "Unlock All (Upgrade 1)": "$3.99",
-      "Unlock All (Upgrade 2)": "$2.99"
+      "Unlock All (Upgrade 2)": "$2.99",
+      "Unlock All (Upgrade 5)": "$0.99",
+      "Nintendo 3DS": "$1.99",
+      "Nintendo DS": "$1.99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -367950,9 +367980,31 @@
       "Unlock All (Upgrade 3)": "$1.99",
       "Unlock All": "$4.99",
       "Unlock All (Upgrade 1)": "$3.99",
-      "Unlock All (Upgrade 2)": "$2.99"
+      "Unlock All (Upgrade 2)": "$2.99",
+      "Unlock All (Upgrade 5)": "$0.99",
+      "Nintendo 3DS": "$1.99",
+      "Nintendo DS": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Game Boy Advance": "$0.99",
+            "Unlock All": "$4.99",
+            "SNES": "$0.99",
+            "Pokémon Mini": "$0.99",
+            "Mega Drive / Genesis": "$0.99",
+            "Unlock All (Upgrade 5)": "$0.99",
+            "Nintendo 3DS": "$1.99",
+            "Nintendo DS": "$1.99",
+            "SG-1000": "$0.99",
+            "Master System": "$0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794011885954,

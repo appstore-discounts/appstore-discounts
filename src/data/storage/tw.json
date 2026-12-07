@@ -70804,7 +70804,9 @@
       "Fantastic Four Pack": "$60.00",
       "X-Men Pack": "$60.00",
       "Invincibility Pack": "$90.00",
-      "x10 Studs Pack": "$120.00"
+      "x10 Studs Pack": "$120.00",
+      "Party Time Pack": "$30.00",
+      "x2 Studs Pack": "$60.00"
     },
     "minPriceInfo": {
       "price": 150,
@@ -70818,9 +70820,30 @@
       "Fantastic Four Pack": "$60.00",
       "X-Men Pack": "$60.00",
       "Invincibility Pack": "$90.00",
-      "x10 Studs Pack": "$120.00"
+      "x10 Studs Pack": "$120.00",
+      "Party Time Pack": "$30.00",
+      "x2 Studs Pack": "$60.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {
+            "Ultimate Super Hero Pack": "$320.00",
+            "Free Fun Pack": "$0.00",
+            "Party Time Pack": "$30.00",
+            "x2 Studs Pack": "$60.00",
+            "x10 Studs Pack": "$120.00",
+            "Invincibility Pack": "$90.00",
+            "Bad Boys Pack": "$60.00",
+            "X-Men Villains Pack": "$60.00",
+            "X-Men Pack": "$60.00",
+            "Spider-Man Pack": "$60.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794604319311,
@@ -165234,6 +165257,25 @@
     "history": [
       [
         {
+          "timestamp": 1796609814373,
+          "price": 10,
+          "formattedPrice": "$10.00",
+          "inAppPurchases": {
+            "68金玉": "$330.00",
+            "30金玉": "$170.00",
+            "6金玉": "$33.00",
+            "198金玉": "$990.00",
+            "尊享月俸": "$170.00",
+            "648金玉": "$3,290.00",
+            "一鍵買斷禮包": "$150.00",
+            "禮包5": "$170.00",
+            "328金玉": "$1,690.00",
+            "禮包2": "$33.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796522692447,
           "price": 10,
           "formattedPrice": "$10.00",
@@ -176414,14 +176456,22 @@
   "1452061743": {
     "name": "OpenDocument Reader Pro",
     "maxPriceInfo": {
-      "price": 220,
-      "formattedPrice": "$220.00"
+      "price": 390,
+      "formattedPrice": "$390.00"
     },
     "minPriceInfo": {
       "price": 220,
       "formattedPrice": "$220.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 390,
+          "formattedPrice": "$390.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796415697681,
@@ -272766,6 +272816,25 @@
     "history": [
       [
         {
+          "timestamp": 1796609814373,
+          "price": 220,
+          "formattedPrice": "$220.00",
+          "inAppPurchases": {
+            "1'000'000 Coins": "$90.00",
+            "ClaasLexion8900+ConvioFlex1380": "$90.00",
+            "KINZE 3665 Blue Drive": "$30.00",
+            "200'000 Coins": "$30.00",
+            "Amazone CITAN 15001-C": "$30.00",
+            "Mack Trucks Black Anthem 6x4": "$60.00",
+            "500'000 Coins": "$60.00",
+            "Farmet Fantom 1250 Pro": "$30.00",
+            "Case IH Speed-Tiller": "$30.00",
+            "Claas Xerion 5000": "$60.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796500511222,
           "price": 220,
           "formattedPrice": "$220.00",
@@ -281335,6 +281404,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1796609814373,
+          "price": 120,
+          "formattedPrice": "$120.00",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "$150.00",
+            "Global scenery - 12 months": "$690.00",
+            "Boeing 787-10": "$60.00",
+            "The Aircraft Bundle": "$790.00",
+            "Boeing 777-300ER": "$60.00",
+            "UH-60": "$30.00",
+            "Boeing 747-400": "$60.00",
+            "Airbus A380": "$60.00",
+            "Airbus A350-1000": "$120.00",
+            "Boeing 737 MAX 9": "$60.00"
+          }
+        },
         {
           "timestamp": 1796586852015,
           "price": 120,
@@ -316990,7 +317076,7 @@
     ]
   },
   "6757755170": {
-    "name": "水墨武俠：放置江湖",
+    "name": "行俠小江湖",
     "maxPriceInfo": {
       "price": 120,
       "formattedPrice": "$120.00",
@@ -319293,7 +319379,8 @@
       "GHOST LUMINOUS": "$60.00",
       "RED CAP ORANDA": "$60.00",
       "PANDA TELESCOPE": "$60.00",
-      "GRAY WHITE KITTY FISH": "$60.00"
+      "GRAY WHITE KITTY FISH": "$60.00",
+      "HOLOGRAPHIC GHOST": "$60.00"
     },
     "minPriceInfo": {
       "price": 60,
@@ -319321,9 +319408,29 @@
       "GHOST LUMINOUS": "$60.00",
       "RED CAP ORANDA": "$60.00",
       "PANDA TELESCOPE": "$60.00",
-      "GRAY WHITE KITTY FISH": "$60.00"
+      "GRAY WHITE KITTY FISH": "$60.00",
+      "HOLOGRAPHIC GHOST": "$60.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 120,
+          "formattedPrice": "$120.00",
+          "inAppPurchases": {
+            "HOLOGRAPHIC GHOST": "$60.00",
+            "WIREFRAME RAINBOW": "$30.00",
+            "WIREFRAME RED": "$30.00",
+            "WIREFRAME BLACK": "$30.00",
+            "WIREFRAME WHITE": "$30.00",
+            "LOW POLY BLUE": "$60.00",
+            "LOW POLY PINK": "$60.00",
+            "LOW POLY CALICO": "$60.00",
+            "LOW POLY RED": "$60.00",
+            "LOW POLY BLACK": "$60.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793217915729,

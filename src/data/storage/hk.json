@@ -174662,14 +174662,22 @@
   "1452061743": {
     "name": "OpenDocument Reader Pro",
     "maxPriceInfo": {
-      "price": 58,
-      "formattedPrice": "HK$ 58.00"
+      "price": 98,
+      "formattedPrice": "HK$ 98.00"
     },
     "minPriceInfo": {
       "price": 58,
       "formattedPrice": "HK$ 58.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 98,
+          "formattedPrice": "HK$ 98.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796415697681,
@@ -253527,6 +253535,19 @@
     "history": [
       [
         {
+          "timestamp": 1796609814373,
+          "price": 2,
+          "formattedPrice": "HK$ 2.00",
+          "inAppPurchases": {
+            "3.99美元商品": "HK$ 32.00",
+            "39.99美元商品": "HK$ 288.00",
+            "9.99美元商品": "HK$ 88.00",
+            "12.99美元商品": "HK$ 98.00",
+            "0.99美元商品": "HK$ 8.00",
+            "49.99美元商品": "HK$ 388.00"
+          }
+        },
+        {
           "timestamp": 1796586852015,
           "price": 2,
           "formattedPrice": "HK$ 2.00",
@@ -304067,7 +304088,7 @@
     ]
   },
   "6757755170": {
-    "name": "水墨武俠：放置江湖",
+    "name": "行俠小江湖",
     "maxPriceInfo": {
       "price": 32,
       "formattedPrice": "HK$ 32.00",
@@ -318223,6 +318244,25 @@
       "一箱寶石": "HK$ 148.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 58,
+          "formattedPrice": "HK$ 58.00",
+          "inAppPurchases": {
+            "全塔禮包": "HK$ 148.00",
+            "英雄 阿什彼特": "HK$ 58.00",
+            "英雄 德拉坎": "HK$ 58.00",
+            "全英雄禮包": "HK$ 188.00",
+            "塔樓貓頭鷹騎士": "HK$ 38.00",
+            "全法術禮包": "HK$ 98.00",
+            "法術 艾洛拉": "HK$ 22.00",
+            "塔 奧術鍛造匠": "HK$ 38.00",
+            "一箱寶石": "HK$ 148.00",
+            "塔 鍊金術師小屋": "HK$ 22.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796522692447,

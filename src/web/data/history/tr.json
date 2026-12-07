@@ -42301,9 +42301,11 @@
       "115,000 Geniz (58,750 FREE)": "₺299,99",
       "30,000 Geniz (7,500 FREE)": "₺119,99",
       "50,000 Geniz (16,250 FREE)": "₺199,99",
-      "Pack 15 credits": "₺59,99",
+      "Pack 15 credits": "₺119,99",
       "Pack 10 credits": "₺59,99",
-      "Pack 5 credits": "₺119,99"
+      "Pack 5 credits": "₺119,99",
+      "Pack 25 credits": "₺399,99",
+      "Pack 50 credits": "₺599,99"
     },
     "minPriceInfo": {
       "price": 199.99,
@@ -42314,9 +42316,24 @@
       "50,000 Geniz (16,250 FREE)": "₺149,99",
       "Pack 15 credits": "₺49,99",
       "Pack 10 credits": "₺49,99",
-      "Pack 5 credits": "₺99,99"
+      "Pack 5 credits": "₺59,99",
+      "Pack 25 credits": "₺399,99",
+      "Pack 50 credits": "₺599,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "Pack 5 credits": "₺59,99",
+            "Pack 15 credits": "₺119,99",
+            "Pack 25 credits": "₺399,99",
+            "Pack 50 credits": "₺599,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -87935,6 +87952,14 @@
       "formattedPrice": "Free"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796376619844,
@@ -171592,14 +171617,22 @@
     "trackName": "OpenDocument Reader Pro",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 399.99,
-      "formattedPrice": "₺399,99"
+      "price": 799.99,
+      "formattedPrice": "₺799,99"
     },
     "minPriceInfo": {
       "price": 399.99,
       "formattedPrice": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 799.99,
+          "formattedPrice": "₺799,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796415697681,
@@ -176869,6 +176902,16 @@
       "ATOM RPG - Supporter Pack": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 149.99,
+          "formattedPrice": "₺149,99",
+          "inAppPurchases": {
+            "ATOM RPG - Supporter Pack": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -253509,8 +253552,8 @@
     "trackName": "全网短剧大全-热门短剧抢先看",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 4.99,
-      "formattedPrice": "₺4,99",
+      "price": 9.99,
+      "formattedPrice": "₺9,99",
       "年度会员": "₺299,99",
       "季度会员": "₺199,99",
       "周度会员": "₺99,99",
@@ -253525,6 +253568,19 @@
       "月度会员": "₺179,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "年度会员": "₺299,99",
+            "季度会员": "₺199,99",
+            "周度会员": "₺99,99",
+            "月度会员": "₺179,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1730693617795,
@@ -308190,7 +308246,7 @@
       "büyük paket": "₺59,99",
       "orta paket": "₺49,99",
       "mini paket": "₺29,99",
-      "20 gold": "₺39,99",
+      "20 gold": "₺49,99",
       "10 gold": "₺29,99",
       "5 gold": "₺19,99",
       "100 ticket": "₺199,99",
@@ -308203,7 +308259,7 @@
       "20 ticket": "₺39,99",
       "ekonomik paket": "₺29,99",
       "100000 money": "₺39,99",
-      "25 gold": "₺49,99",
+      "25 gold": "₺59,99",
       "porches": "₺59,99",
       "30 ticket": "₺49,99",
       "75000 money": "₺29,99",
@@ -308244,6 +308300,25 @@
       "50 ticket": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "5 ticket": "₺19,99",
+            "passatb8": "₺59,99",
+            "5 gold": "₺19,99",
+            "30000 money": "₺19,99",
+            "sonsuz paket": "₺249,99",
+            "20 gold": "₺49,99",
+            "15 gold": "₺39,99",
+            "15 ticket": "₺39,99",
+            "25 gold": "₺59,99",
+            "10 ticket": "₺29,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -312469,7 +312544,7 @@
   },
   "6757755170": {
     "trackId": 6757755170,
-    "trackName": "Inkblade Idlers: Wuxia RPG",
+    "trackName": "Little Wuxia",
     "region": "tr",
     "maxPriceInfo": {
       "price": 199.99,
@@ -318440,7 +318515,10 @@
       "SNES": "₺59,99",
       "Game Boy Advance": "₺59,99",
       "Unlock All (Upgrade 4)": "₺59,99",
-      "Unlock All (Upgrade 3)": "₺119,99"
+      "Unlock All (Upgrade 3)": "₺119,99",
+      "Unlock All (Upgrade 5)": "₺59,99",
+      "Nintendo 3DS": "₺119,99",
+      "Nintendo DS": "₺119,99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -318454,9 +318532,31 @@
       "SNES": "₺49,99",
       "Game Boy Advance": "₺49,99",
       "Unlock All (Upgrade 4)": "₺49,99",
-      "Unlock All (Upgrade 3)": "₺99,99"
+      "Unlock All (Upgrade 3)": "₺99,99",
+      "Unlock All (Upgrade 5)": "₺59,99",
+      "Nintendo 3DS": "₺119,99",
+      "Nintendo DS": "₺119,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Unlock All (Upgrade 5)": "₺59,99",
+            "Nintendo 3DS": "₺119,99",
+            "Nintendo DS": "₺119,99",
+            "SG-1000": "₺59,99",
+            "Master System": "₺59,99",
+            "Game Gear": "₺59,99",
+            "Mega Drive / Genesis": "₺59,99",
+            "Atari 2600": "₺59,99",
+            "Pokémon Mini": "₺59,99",
+            "SNES": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -326002,14 +326102,22 @@
     "trackName": "Order Automatica",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 299.99,
-      "formattedPrice": "₺299,99"
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
     },
     "minPriceInfo": {
       "price": 209.99,
       "formattedPrice": "₺209,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796075969051,
@@ -329211,14 +329319,22 @@
     "trackName": "When'd I",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99"
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796609814373,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1793654775026,
