@@ -11780,15 +11780,33 @@
       "price": 1.99,
       "formattedPrice": "USD 1.99",
       "Weather Theme Pack": "USD 2.99",
-      "New Year Theme Pack": "USD 1.99"
+      "New Year Theme Pack": "USD 1.99",
+      "小八日曆永久會員": "USD 59.99",
+      "小八日曆會員（年訂閱）": "USD 2.99",
+      "小八日曆會員（月訂閱）": "USD 0.49"
     },
     "minPriceInfo": {
       "price": 1.99,
       "formattedPrice": "USD 1.99",
       "Weather Theme Pack": "USD 2.99",
-      "New Year Theme Pack": "USD 1.99"
+      "New Year Theme Pack": "USD 1.99",
+      "小八日曆永久會員": "USD 59.99",
+      "小八日曆會員（年訂閱）": "USD 2.99",
+      "小八日曆會員（月訂閱）": "USD 0.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "小八日曆永久會員": "USD 59.99",
+            "小八日曆會員（年訂閱）": "USD 2.99",
+            "小八日曆會員（月訂閱）": "USD 0.49"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796376619844,
@@ -153668,14 +153686,22 @@
   "1559871386": {
     "name": "ehliyet sınav sorular 2026 #1",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "USD 9.99"
+      "price": 14.99,
+      "formattedPrice": "USD 14.99"
     },
     "minPriceInfo": {
       "price": 5.99,
       "formattedPrice": "USD 5.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 14.99,
+          "formattedPrice": "USD 14.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1775875928719,
@@ -190220,6 +190246,19 @@
     "history": [
       [
         {
+          "timestamp": 1796702378510,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "Elite Pack": "USD 2.99",
+            "Premium Pack": "USD 1.99",
+            "Advanced Pack": "USD 0.99",
+            "Standard Pack": "USD 0.49"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796556393404,
           "price": 1.99,
           "formattedPrice": "USD 1.99",
@@ -223220,9 +223259,9 @@
     "maxPriceInfo": {
       "price": 1.99,
       "formattedPrice": "USD 1.99",
-      "Keeps Pro": "USD 19.99",
-      "Keeps Pro Yearly": "USD 9.99",
-      "Keeps Pro Monthly": "USD 1.99"
+      "Keeps Pro": "USD 39.99",
+      "Keeps Pro Yearly": "USD 19.99",
+      "Keeps Pro Monthly": "USD 2.99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -223232,6 +223271,18 @@
       "Keeps Pro Monthly": "USD 1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Keeps Pro Yearly": "USD 19.99",
+            "Keeps Pro Monthly": "USD 2.99",
+            "Keeps Pro": "USD 39.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796556393404,
@@ -227728,14 +227779,22 @@
   "6832066524": {
     "name": "삼국지 군웅혈전",
     "maxPriceInfo": {
-      "price": 0.29,
-      "formattedPrice": "USD 0.29"
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
     },
     "minPriceInfo": {
       "price": 0.29,
       "formattedPrice": "USD 0.29"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,

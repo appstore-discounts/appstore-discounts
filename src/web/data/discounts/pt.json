@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 6469419567,
+    "region": "pt",
+    "timestamp": 1796702378510,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "1,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 1,99 €]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "0,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6469419567",
+    "trackName": "Overwinter Survival",
+    "firstRecordedAt": 1761797674362
+  },
+  {
     "trackId": 6760948683,
     "region": "pt",
     "timestamp": 1796647436903,
@@ -2132,7 +2152,7 @@
         "name": "Keeps Pro",
         "from": "6,49 €",
         "to": "3,29 €",
-        "range": "[1,29 € ~ 22,99 €]"
+        "range": "[1,29 € ~ 44,99 €]"
       }
     ],
     "price": 0,
@@ -6456,7 +6476,7 @@
         "name": "Keeps Pro",
         "from": "6,49 €",
         "to": "1,29 €",
-        "range": "[1,29 € ~ 22,99 €]"
+        "range": "[1,29 € ~ 44,99 €]"
       }
     ],
     "price": 0,

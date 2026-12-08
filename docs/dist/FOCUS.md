@@ -1,12 +1,13 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2496` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2497` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2497|6810914372|Automatic|❌|來地下城入口露營吧。|❌|來地下城入口露營吧。|Dungeon Camp: Campfire RPG|❌|❌|
 |2496|6804233207|Automatic|学纪|学纪|学纪|学纪|学纪|学纪|学纪|
 |2495|6830704697|Automatic|❌|TERRIGEAR|TERRIGEAR|TERRIGEAR|TERRIGEAR: Mech Squad RTS|❌|❌|
 |2494|6833548041|Automatic|❌|Zombies Aren't Real|Zombies Aren't Real|Zombies Aren't Real|Zombies Aren't Real|Zombies Aren't Real|Zombies Aren't Real|
@@ -1127,7 +1128,7 @@ So far, we've covered `7` `Countries or Regions` and  `2496` `Apps` <br />Push n
 |1379|6673892874|Automatic|❌|常春藤-New TOEIC ® 挑戰片語|常春藤-New TOEIC ® 挑戰片語|常春藤-New TOEIC ® 挑戰片語|常春藤-New TOEIC ® 挑戰片語|常春藤-New TOEIC ® 挑戰片語|常春藤-New TOEIC ® 挑戰片語|
 |1378|1234266367|Automatic|鼓调音器 - iDrumTune Pro|iDrumTune Precision Drum Tuner|iDrumTune Precision Drum Tuner|iDrumTune Precision Drum Tuner|iDrumTune Precision Drum Tuner|iDrumTune Precision Drum Tuner|iDrumTune Precision Drum Tuner|
 |1377|1504024081|Automatic|Fast Forward Videos -Boomerang|Fast Forward Videos -Boomerang|Fast Forward Videos -Boomerang|Fast Forward Videos -Boomerang|Fast Forward Videos -Boomerang|Fast Forward Videos -Boomerang|Fast Forward Videos -Boomerang|
-|1376|1581546143|Automatic|蓬莱镇|蓬莱镇|蓬莱镇|蓬莱镇|The Immortal Mayor|The Immortal Mayor|蓬莱镇|
+|1376|1581546143|Automatic|蓬莱镇|蓬莱镇|蓬莱镇|蓬莱镇|The Immortal Mayor|The Immortal Mayor|The Immortal Mayor|
 |1375|1546106967|Automatic|❌|Sokoban (Boxman) Classic|Sokoban (Boxman) Classic|Sokoban (Boxman) Classic|Sokoban (Boxman) Classic|Sokoban (Boxman) Classic|Sokoban (Boxman) Classic|
 |1374|1475239344|Automatic|❌|Forgotten Hill Disillusion|Forgotten Hill Disillusion|Forgotten Hill Disillusion|Forgotten Hill Disillusion|Forgotten Hill Disillusion|Forgotten Hill Disillusion|
 |1373|574423763|Automatic|雅调-最专业十二平均律调音器，吉他、尤克里里、小提琴校音器|雅調 - 最專業十二平均律調音器，吉他，尤克里裡，小提琴校音|雅調 - 最專業十二平均律調音器，吉他，尤克里裡，小提琴校音|雅調 - 最專業十二平均律調音器，吉他，尤克里裡，小提琴校音|Elegantune Pro Chromatic Tuner|Elegantune Pro Chromatic Tuner|Elegantune Pro Chromatic Tuner|

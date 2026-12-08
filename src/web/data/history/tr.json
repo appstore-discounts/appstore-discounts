@@ -15077,15 +15077,33 @@
       "price": 119.99,
       "formattedPrice": "₺119,99",
       "Weather Theme Pack": "₺199,99",
-      "New Year Theme Pack": "₺119,99"
+      "New Year Theme Pack": "₺119,99",
+      "HCalendar Lifetime Membership": "₺3.999,99",
+      "HCalendar Yearly Membership": "₺149,99",
+      "HCalendar Monthly Membership": "₺29,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99",
       "Weather Theme Pack": "₺149,99",
-      "New Year Theme Pack": "₺99,99"
+      "New Year Theme Pack": "₺99,99",
+      "HCalendar Lifetime Membership": "₺3.999,99",
+      "HCalendar Yearly Membership": "₺149,99",
+      "HCalendar Monthly Membership": "₺29,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "HCalendar Lifetime Membership": "₺3.999,99",
+            "HCalendar Yearly Membership": "₺149,99",
+            "HCalendar Monthly Membership": "₺29,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796376619844,
@@ -24754,7 +24772,7 @@
       "Chip-Tune Mobile": "₺149,99",
       "Essential Winds": "₺99,99",
       "DubTechno": "₺99,99",
-      "Technocraft": "₺99,99",
+      "Technocraft": "₺119,99",
       "Synthetix Beats": "₺99,99",
       "Oldschool Breakbeats": "₺99,99",
       "Sliced Synth Sequences": "₺149,99",
@@ -24789,6 +24807,25 @@
       "FL Cloud Mobile": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {
+            "Sliced Beats": "₺59,99",
+            "Tuned 808 Bass": "₺59,99",
+            "FL Cloud Mobile": "₺129,99",
+            "Varazdin Orchestral Mobile": "₺249,99",
+            "Voices": "₺59,99",
+            "Synth Plucks": "₺119,99",
+            "Amped Guitar & Bass": "₺199,99",
+            "Acoustic Guitars": "₺59,99",
+            "Synth Lead": "₺119,99",
+            "Technocraft": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796376619844,
@@ -30310,8 +30347,8 @@
     "trackName": "Reckless Getaway",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99",
+      "price": 59.99,
+      "formattedPrice": "₺59,99",
       "Jungle Madness!": "₺59,99",
       "The Master Key!": "₺59,99"
     },
@@ -30322,6 +30359,17 @@
       "The Master Key!": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Jungle Madness!": "₺59,99",
+            "The Master Key!": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -100887,8 +100935,8 @@
     "trackName": "Real Drift Car Racing",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99",
+      "price": 59.99,
+      "formattedPrice": "₺59,99",
       "500000 RD Coins": "₺59,99",
       "2000000 RD Coins": "₺119,99",
       "5000000 RD Coins": "₺299,99",
@@ -100907,6 +100955,21 @@
       "30000000 RD Coins": "₺799,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "500000 RD Coins": "₺59,99",
+            "2000000 RD Coins": "₺119,99",
+            "5000000 RD Coins": "₺299,99",
+            "Double Your Cash": "₺59,99",
+            "15000000 RD Coins": "₺499,99",
+            "30000000 RD Coins": "₺999,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -111152,14 +111215,22 @@
     "trackName": "SRR Counter for Dogs & Cats",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 39.99,
       "formattedPrice": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -204282,8 +204353,8 @@
     "trackName": "TeleGuard",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99",
+      "price": 249.99,
+      "formattedPrice": "₺249,99",
       "5$": "₺299,99",
       "TeleGuard ID": "₺199,99",
       "Advanced calls": "₺199,99",
@@ -204310,6 +204381,25 @@
       "Small coffee": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "5$": "₺299,99",
+            "TeleGuard ID": "₺199,99",
+            "Advanced calls": "₺199,99",
+            "Advanced calls promo": "₺149,99",
+            "Channel": "₺399,99",
+            "100$": "₺5.999,99",
+            "20$": "₺1.299,99",
+            "Big coffee": "₺299,99",
+            "Medium coffee": "₺199,99",
+            "Small coffee": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -216961,14 +217051,22 @@
     "trackName": "ehliyet sınav sorular 2026 #1",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 599.99,
-      "formattedPrice": "₺599,99"
+      "price": 999.99,
+      "formattedPrice": "₺999,99"
     },
     "minPriceInfo": {
       "price": 249.99,
       "formattedPrice": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 999.99,
+          "formattedPrice": "₺999,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -238422,14 +238520,22 @@
     "trackName": "修仙家族模拟器",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 129.99,
       "formattedPrice": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -272279,6 +272385,25 @@
     "history": [
       [
         {
+          "timestamp": 1796702378510,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "₺249,99",
+            "Boeing 737 MAX 9": "₺119,99",
+            "Boeing 777-300ER": "₺119,99",
+            "Airbus A380": "₺119,99",
+            "The Aircraft Bundle": "₺1.499,99",
+            "Boeing 747-400": "₺119,99",
+            "Boeing 737-900": "₺119,99",
+            "Airbus A350-1000": "₺249,99",
+            "UH-60": "₺59,99",
+            "Concorde": "₺119,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796438769522,
           "price": 249.99,
           "formattedPrice": "₺249,99",
@@ -290359,14 +290484,22 @@
     "trackName": "LMP - Music Hub",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 39.99,
       "formattedPrice": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -308337,6 +308470,25 @@
     "history": [
       [
         {
+          "timestamp": 1796702378510,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "5 ticket": "₺19,99",
+            "passatb8": "₺59,99",
+            "5 gold": "₺19,99",
+            "sonsuz paket": "₺249,99",
+            "30000 money": "₺19,99",
+            "15 gold": "₺39,99",
+            "15 ticket": "₺39,99",
+            "20 gold": "₺49,99",
+            "porches": "₺59,99",
+            "10 ticket": "₺29,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796609814373,
           "price": 0,
           "formattedPrice": "Free",
@@ -324216,8 +324368,8 @@
     "trackName": "Alpin Quest PRO – Outdoor GPS",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 599.99,
-      "formattedPrice": "₺599,99",
+      "price": 699.99,
+      "formattedPrice": "₺699,99",
       "Saha Ekip Modu": "₺249,99"
     },
     "minPriceInfo": {
@@ -324226,6 +324378,16 @@
       "Saha Ekip Modu": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 699.99,
+          "formattedPrice": "₺699,99",
+          "inAppPurchases": {
+            "Saha Ekip Modu": "₺99,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1791070314470,
@@ -325911,6 +326073,14 @@
     "history": [
       [
         {
+          "timestamp": 1796702378510,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795086617057,
           "price": 4.99,
           "formattedPrice": "₺4,99",
@@ -326934,9 +327104,9 @@
     "maxPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99",
-      "Keeps Pro": "₺1.299,99",
-      "Keeps Pro Yearly": "₺499,99",
-      "Keeps Pro Monthly": "₺99,99"
+      "Keeps Pro": "₺2.499,99",
+      "Keeps Pro Yearly": "₺1.299,99",
+      "Keeps Pro Monthly": "₺199,99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -326946,6 +327116,18 @@
       "Keeps Pro Monthly": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Keeps Pro Yearly": "₺1.299,99",
+            "Keeps Pro Monthly": "₺199,99",
+            "Keeps Pro": "₺2.499,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796556393404,
@@ -329740,14 +329922,22 @@
     "trackName": "Gothic Classic",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 169.99,
-      "formattedPrice": "₺169,99"
+      "price": 449.99,
+      "formattedPrice": "₺449,99"
     },
     "minPriceInfo": {
       "price": 169.99,
       "formattedPrice": "₺169,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 449.99,
+          "formattedPrice": "₺449,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1790760074035,
@@ -333993,14 +334183,22 @@
     "trackName": "Three Kingdoms: Warlords",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 19.99,
-      "formattedPrice": "₺19,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 19.99,
       "formattedPrice": "₺19,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,

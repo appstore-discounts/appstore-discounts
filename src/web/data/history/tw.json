@@ -15620,15 +15620,33 @@
       "price": 60,
       "formattedPrice": "$60.00",
       "Weather Theme Pack": "$90.00",
-      "New Year Theme Pack": "$60.00"
+      "New Year Theme Pack": "$60.00",
+      "小八日曆永久會員": "$1,990.00",
+      "小八日曆會員（年訂閱）": "$90.00",
+      "小八日曆會員（月訂閱）": "$20.00"
     },
     "minPriceInfo": {
       "price": 60,
       "formattedPrice": "$60.00",
       "Weather Theme Pack": "$90.00",
-      "New Year Theme Pack": "$60.00"
+      "New Year Theme Pack": "$60.00",
+      "小八日曆永久會員": "$1,990.00",
+      "小八日曆會員（年訂閱）": "$90.00",
+      "小八日曆會員（月訂閱）": "$20.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 60,
+          "formattedPrice": "$60.00",
+          "inAppPurchases": {
+            "小八日曆永久會員": "$1,990.00",
+            "小八日曆會員（年訂閱）": "$90.00",
+            "小八日曆會員（月訂閱）": "$20.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796376619844,
@@ -84201,6 +84219,25 @@
       "預定券 6~10": "$290.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {
+            "永遠的小夥伴": "$220.00",
+            "ThemeA2B1C1": "$220.00",
+            "奇怪的试题集": "$30.00",
+            "永远的小伙伴（新人优惠）": "$220.00",
+            "音樂合集SP01": "$0.00",
+            "音樂合集 01": "$60.00",
+            "小酒仙节拍器": "$30.00",
+            "星尘节拍器": "$60.00",
+            "音樂合集 03": "$90.00",
+            "和风主题": "$120.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796438769522,
@@ -210995,14 +211032,22 @@
     "trackName": "ehliyet sınav sorular 2026 #1",
     "region": "tw",
     "maxPriceInfo": {
-      "price": 320,
-      "formattedPrice": "$320.00"
+      "price": 490,
+      "formattedPrice": "$490.00"
     },
     "minPriceInfo": {
       "price": 190,
       "formattedPrice": "$190.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 490,
+          "formattedPrice": "$490.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1775861191779,
@@ -276152,6 +276197,25 @@
     "history": [
       [
         {
+          "timestamp": 1796702378510,
+          "price": 220,
+          "formattedPrice": "$220.00",
+          "inAppPurchases": {
+            "1'000'000 Coins": "$90.00",
+            "ClaasLexion8900+ConvioFlex1380": "$90.00",
+            "200'000 Coins": "$30.00",
+            "Amazone CITAN 15001-C": "$30.00",
+            "Krone BiG M 450": "$60.00",
+            "KINZE 3665 Blue Drive": "$30.00",
+            "Mack Trucks Black Anthem 6x4": "$60.00",
+            "500'000 Coins": "$60.00",
+            "Case IH Speed-Tiller": "$30.00",
+            "Claas Xerion 5000": "$60.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796647436903,
           "price": 220,
           "formattedPrice": "$220.00",
@@ -335391,9 +335455,9 @@
     "maxPriceInfo": {
       "price": 60,
       "formattedPrice": "$60.00",
-      "Keeps Pro": "$690.00",
-      "Keeps Pro Yearly": "$320.00",
-      "Keeps Pro Monthly": "$60.00"
+      "Keeps Pro": "$1,290.00",
+      "Keeps Pro Yearly": "$690.00",
+      "Keeps Pro Monthly": "$90.00"
     },
     "minPriceInfo": {
       "price": 0,
@@ -335403,6 +335467,18 @@
       "Keeps Pro Monthly": "$60.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Keeps Pro Yearly": "$690.00",
+            "Keeps Pro Monthly": "$90.00",
+            "Keeps Pro": "$1,290.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796556393404,
@@ -335544,6 +335620,25 @@
       "組合・月蝕": "$150.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {
+            "付費角色・艾德瑞克": "$30.00",
+            "付費角色・墨蘭": "$30.00",
+            "付費角色・伊蕾娜": "$30.00",
+            "付費角色・菲涅": "$30.00",
+            "組合・光之騎士團": "$320.00",
+            "付費角色・薩爾古爾": "$30.00",
+            "組合・月蝕": "$150.00",
+            "付費角色・蘿潔爾": "$30.00",
+            "付費角色・艾洛溫": "$30.00",
+            "主題包・哈爾布倫": "$30.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796376619844,
@@ -341091,11 +341186,21 @@
       "解鎖完整版": "$150.00"
     },
     "minPriceInfo": {
-      "price": 90,
-      "formattedPrice": "$90.00",
+      "price": 0,
+      "formattedPrice": "免費",
       "解鎖完整版": "$150.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "解鎖完整版": "$150.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795726836879,
@@ -341591,14 +341696,22 @@
     "trackName": "삼국지 군웅혈전",
     "region": "tw",
     "maxPriceInfo": {
-      "price": 10,
-      "formattedPrice": "$10.00"
+      "price": 30,
+      "formattedPrice": "$30.00"
     },
     "minPriceInfo": {
       "price": 10,
       "formattedPrice": "$10.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -341847,6 +341960,29 @@
           "timestamp": 1796647436903,
           "price": 150,
           "formattedPrice": "$150.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6810914372": {
+    "trackId": 6810914372,
+    "trackName": "來地下城入口露營吧。",
+    "region": "tw",
+    "maxPriceInfo": {
+      "price": 30,
+      "formattedPrice": "$30.00"
+    },
+    "minPriceInfo": {
+      "price": 30,
+      "formattedPrice": "$30.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796702378510,
+          "price": 30,
+          "formattedPrice": "$30.00",
           "inAppPurchases": {}
         }
       ]
