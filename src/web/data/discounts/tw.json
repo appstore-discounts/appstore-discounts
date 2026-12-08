@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 1604675493,
+    "region": "tw",
+    "timestamp": 1796751802676,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$320.00",
+        "to": "$120.00",
+        "range": "[$120.00 ~ $320.00]"
+      }
+    ],
+    "price": 120,
+    "formattedPrice": "$120.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1604675493",
+    "trackName": "Descenders",
+    "firstRecordedAt": 1777371742983
+  },
+  {
+    "trackId": 6746944662,
+    "region": "tw",
+    "timestamp": 1796751802676,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$60.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $60.00]"
+      }
+    ],
+    "price": 30,
+    "formattedPrice": "$30.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6746944662",
+    "trackName": "Voidloop",
+    "firstRecordedAt": 1783202313715
+  },
+  {
     "trackId": 6830056796,
     "region": "tw",
     "timestamp": 1796702378510,
@@ -15118,7 +15158,7 @@
         "name": "Price",
         "from": "$290.00",
         "to": "$150.00",
-        "range": "[$150.00 ~ $320.00]"
+        "range": "[$120.00 ~ $320.00]"
       }
     ],
     "price": 150,
@@ -18151,7 +18191,7 @@
         "name": "Price",
         "from": "$320.00",
         "to": "$290.00",
-        "range": "[$150.00 ~ $320.00]"
+        "range": "[$120.00 ~ $320.00]"
       }
     ],
     "price": 290,

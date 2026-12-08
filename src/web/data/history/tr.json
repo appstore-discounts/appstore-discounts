@@ -29897,14 +29897,22 @@
     "trackName": "Breviarium Meum",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 39.99,
       "formattedPrice": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -65754,14 +65762,22 @@
     "trackName": "SP Camera",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 499.99,
-      "formattedPrice": "₺499,99"
+      "price": 599.99,
+      "formattedPrice": "₺599,99"
     },
     "minPriceInfo": {
       "price": 499.99,
       "formattedPrice": "₺499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1792837292615,
@@ -78452,14 +78468,22 @@
     "trackName": "World Cruise Story",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 299.99,
-      "formattedPrice": "₺299,99"
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1783824196340,
@@ -129934,14 +129958,22 @@
     "trackName": "Monument Valley 2",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99"
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
     },
     "minPriceInfo": {
       "price": 179.99,
       "formattedPrice": "₺179,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -135353,14 +135385,22 @@
     "trackName": "Baby Sensory Signbook",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99"
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
     },
     "minPriceInfo": {
       "price": 179.99,
       "formattedPrice": "₺179,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -205695,14 +205735,22 @@
     "trackName": "轻历 - 清新日历",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "₺9,99"
+      "price": 19.99,
+      "formattedPrice": "₺19,99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 19.99,
+          "formattedPrice": "₺19,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1785449095856,
@@ -322738,10 +322786,18 @@
       "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -326615,7 +326671,7 @@
       "price": 399.99,
       "formattedPrice": "₺399,99",
       "Weekly Access": "₺99,99",
-      "Lifetime Access": "₺399,99"
+      "Lifetime Access": "₺499,99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -326624,6 +326680,17 @@
       "Lifetime Access": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Weekly Access": "₺99,99",
+            "Lifetime Access": "₺499,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795286667018,
@@ -333141,7 +333208,7 @@
   },
   "6816097524": {
     "trackId": 6816097524,
-    "trackName": "Comic Weather: Funny Forecast",
+    "trackName": "Comic Weather: Cute Widgets",
     "region": "tr",
     "maxPriceInfo": {
       "price": 0,
@@ -334350,6 +334417,75 @@
           "timestamp": 1796647436903,
           "price": 299.99,
           "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6761716531": {
+    "trackId": 6761716531,
+    "trackName": "Peak Panorama",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
+    },
+    "minPriceInfo": {
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6840534447": {
+    "trackId": 6840534447,
+    "trackName": "棒球人生：傳奇之路",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
+    },
+    "minPriceInfo": {
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6840534798": {
+    "trackId": 6840534798,
+    "trackName": "我要渡劫 一劍登仙",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
+    },
+    "minPriceInfo": {
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
           "inAppPurchases": {}
         }
       ]

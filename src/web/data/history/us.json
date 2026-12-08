@@ -67851,6 +67851,25 @@
     "history": [
       [
         {
+          "timestamp": 1796751802676,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {
+            "Toyota 2007 Enhanced Diagnostics": "$14.99",
+            "Toyota 2008 Enhanced Diagnostics": "$14.99",
+            "Toyota 2021 Enhanced": "$14.99",
+            "Toyota 2006 Enhanced Diagnostics": "$14.99",
+            "Ford 2006 Enhanced Diagnostics": "$14.99",
+            "Toyota 2019 Enhanced": "$14.99",
+            "Toyota 2010 Enhanced Diagnostics": "$14.99",
+            "Toyota 2017 Enhanced Diagnostics": "$14.99",
+            "Ford 2005 Enhanced Diagnostics": "$14.99",
+            "Toyota 2013 Enhanced Diagnostics": "$14.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796702378510,
           "price": 9.99,
           "formattedPrice": "$9.99",
@@ -69403,6 +69422,25 @@
       "BLADE OF JUSTICE": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 11.99,
+          "formattedPrice": "$11.99",
+          "inAppPurchases": {
+            "STANDARD ROCK KIT": "$0.00",
+            "BEAST OF SHADOWS": "$0.00",
+            "BEEPING BOBBIE": "$0.00",
+            "DEEP BLUE": "$0.00",
+            "A MAJOR'S LOW BLOW": "$0.00",
+            "CAMPBELL'S CANS": "$0.99",
+            "GROOVY GUT SHAKER": "$1.99",
+            "LOW RIDER": "$0.99",
+            "ISAAC'S NEW TONES": "$0.99",
+            "FUSION FLIPPO": "$0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793788232799,
@@ -306342,6 +306380,25 @@
     "history": [
       [
         {
+          "timestamp": 1796751802676,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "Round the World Ticket": "$49.99",
+            "1910 Ticket Pack": "$3.99",
+            "Welcome Offer": "$29.99",
+            "Europe Expansion": "$14.99",
+            "Ticket to Ride ChristmasBundle": "$9.99",
+            "Ticket to Ride Sale Offer": "$29.99",
+            "Europe Map": "$12.99",
+            "Nordic Expansion": "$12.99",
+            "The Spooktacular Halloween Bundle": "$7.99",
+            "Legendary Asia Expansion": "$12.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796702378510,
           "price": 4.99,
           "formattedPrice": "$4.99",
@@ -373389,10 +373446,18 @@
       "formattedPrice": "$1.99"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "$1.99"
+      "price": 0.99,
+      "formattedPrice": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1783202313715,
@@ -376857,7 +376922,7 @@
       "price": 6.99,
       "formattedPrice": "$6.99",
       "Weekly Access": "$1.99",
-      "Lifetime Access": "$6.99"
+      "Lifetime Access": "$7.99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -376866,6 +376931,17 @@
       "Lifetime Access": "$6.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Lifetime Access": "$7.99",
+            "Weekly Access": "$1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795286667018,
@@ -377688,6 +377764,25 @@
       "MIX OFFER 11": "$9.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 6.99,
+          "formattedPrice": "$6.99",
+          "inAppPurchases": {
+            "Hero Ashbite": "$6.99",
+            "Hero Drakkan": "$6.99",
+            "ALL TOWERS BUNDLE": "$19.99",
+            "Tower Owl": "$4.99",
+            "ALL HEROES BUNDLE": "$24.99",
+            "Tower Sniper": "$5.99",
+            "ALL SPELLS BUNDLE": "$12.99",
+            "Gems Pouch": "$4.99",
+            "Gems Handful": "$2.99",
+            "Tower Alchemist": "$2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796702378510,
@@ -381901,7 +381996,7 @@
   },
   "6816097524": {
     "trackId": 6816097524,
-    "trackName": "Comic Weather: Funny Forecast",
+    "trackName": "Comic Weather: Cute Widgets",
     "region": "us",
     "maxPriceInfo": {
       "price": 0,
@@ -383118,6 +383213,75 @@
       [
         {
           "timestamp": 1796702378510,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6761716531": {
+    "trackId": 6761716531,
+    "trackName": "Peak Panorama",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "$1.99"
+    },
+    "minPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "$1.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6840534447": {
+    "trackId": 6840534447,
+    "trackName": "棒球人生：傳奇之路",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "$0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "$0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6840534798": {
+    "trackId": 6840534798,
+    "trackName": "我要渡劫 一劍登仙",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "$0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "$0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796751802676,
           "price": 0.99,
           "formattedPrice": "$0.99",
           "inAppPurchases": {}

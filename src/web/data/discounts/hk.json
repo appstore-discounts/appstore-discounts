@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 1604675493,
+    "region": "hk",
+    "timestamp": 1796751802676,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 88.00",
+        "to": "HK$ 32.00",
+        "range": "[HK$ 32.00 ~ HK$ 88.00]"
+      }
+    ],
+    "price": 32,
+    "formattedPrice": "HK$ 32.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id1604675493",
+    "trackName": "Descenders",
+    "firstRecordedAt": 1777371742983
+  },
+  {
+    "trackId": 6746944662,
+    "region": "hk",
+    "timestamp": 1796751802676,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 18.00",
+        "to": "HK$ 8.00",
+        "range": "[HK$ 8.00 ~ HK$ 18.00]"
+      }
+    ],
+    "price": 8,
+    "formattedPrice": "HK$ 8.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id6746944662",
+    "trackName": "Voidloop",
+    "firstRecordedAt": 1783202313715
+  },
+  {
     "trackId": 6830056796,
     "region": "hk",
     "timestamp": 1796702378510,
@@ -14801,7 +14841,7 @@
         "name": "Price",
         "from": "HK$ 68.00",
         "to": "HK$ 38.00",
-        "range": "[HK$ 38.00 ~ HK$ 88.00]"
+        "range": "[HK$ 32.00 ~ HK$ 88.00]"
       }
     ],
     "price": 38,
@@ -17761,7 +17801,7 @@
         "name": "Price",
         "from": "HK$ 88.00",
         "to": "HK$ 68.00",
-        "range": "[HK$ 38.00 ~ HK$ 88.00]"
+        "range": "[HK$ 32.00 ~ HK$ 88.00]"
       }
     ],
     "price": 68,

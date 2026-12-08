@@ -1,12 +1,15 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2497` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2500` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2500|6761716531|Automatic|Peak Panorama：一眼认出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama|Peak Panorama|Peak Panorama: Reconheça cumes|
+|2499|6840534447|Automatic|❌|棒球人生：傳奇之路|棒球人生：傳奇之路|棒球人生：傳奇之路|棒球人生：傳奇之路|棒球人生：傳奇之路|棒球人生：傳奇之路|
+|2498|6840534798|Automatic|❌|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|
 |2497|6810914372|Automatic|❌|來地下城入口露營吧。|❌|來地下城入口露營吧。|Dungeon Camp: Campfire RPG|❌|❌|
 |2496|6804233207|Automatic|学纪|学纪|学纪|学纪|学纪|学纪|学纪|
 |2495|6830704697|Automatic|❌|TERRIGEAR|TERRIGEAR|TERRIGEAR|TERRIGEAR: Mech Squad RTS|❌|❌|
@@ -65,7 +68,7 @@ So far, we've covered `7` `Countries or Regions` and  `2497` `Apps` <br />Push n
 |2442|6833854183|Automatic|❌|誰偷吃了蛋撻？|誰偷吃了蛋撻？|誰偷吃了蛋撻？|Who Ate the Egg Tart?|Who Ate the Egg Tart?|誰偷吃了蛋撻？|
 |2441|6826478625|Automatic|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|
 |2440|6834208556|Manual|Sorapuff: 飞行恐惧安心助手|Sorapuff: 飛行恐懼安心助手|Sorapuff: 飛行恐懼安心助手|Sorapuff: 飛行恐懼安心助手|Sorapuff: Fear of Flying Help|Sorapuff: Fear of Flying Help|Sorapuff: Medo de Voar|
-|2439|6816097524|Manual|Comic Weather: 搞笑天气预报|Comic Weather: 搞笑天氣預報|Comic Weather: 搞笑天氣預報|Comic Weather: 搞笑天氣預報|Comic Weather: Funny Forecast|Comic Weather: Funny Forecast|Comic Weather: Clima engraçado|
+|2439|6816097524|Manual|Comic Weather: 搞笑天气预报|Comic Weather: 搞笑天氣預報|Comic Weather: 搞笑天氣預報|Comic Weather: 搞笑天氣預報|Comic Weather: Cute Widgets|Comic Weather: Cute Widgets|Comic Weather: Clima engraçado|
 |2438|6792524904|Manual|ScreenCommand：大屏浏览器|ScreenCommand：大螢幕上網|ScreenCommand：大螢幕上網|ScreenCommand：大螢幕上網|ScreenCommand: TV Web Browser|ScreenCommand: TV Web Browser|ScreenCommand: Navegador na TV|
 |2437|6822285409|Manual|❌|Skywall：多螢幕直播電視|Skywall：多螢幕直播電視|Skywall：多螢幕直播電視|Skywall: Multiview Live TV|Skywall: Multiview Live TV|Skywall: Multiview em direto|
 |2436|6834179800|Manual|Spaceclear：手机存储空间清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear: Phone Cleaner|Spaceclear: Phone Cleaner|Spaceclear: Limpeza de Memória|

@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 1604675493,
+    "region": "mo",
+    "timestamp": 1796751802676,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 9.99",
+        "to": "USD 3.99",
+        "range": "[USD 3.99 ~ USD 9.99]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "USD 3.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id1604675493",
+    "trackName": "Descenders",
+    "firstRecordedAt": 1777371742983
+  },
+  {
+    "trackId": 6746944662,
+    "region": "mo",
+    "timestamp": 1796751802676,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 1.99",
+        "to": "USD 0.99",
+        "range": "[USD 0.99 ~ USD 1.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "USD 0.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6746944662",
+    "trackName": "Voidloop",
+    "firstRecordedAt": 1783202313715
+  },
+  {
     "trackId": 6469419567,
     "region": "mo",
     "timestamp": 1796702378510,
@@ -14791,7 +14831,7 @@
         "name": "Price",
         "from": "USD 8.99",
         "to": "USD 4.99",
-        "range": "[USD 4.99 ~ USD 9.99]"
+        "range": "[USD 3.99 ~ USD 9.99]"
       }
     ],
     "price": 4.99,
@@ -17700,7 +17740,7 @@
         "name": "Price",
         "from": "USD 9.99",
         "to": "USD 8.99",
-        "range": "[USD 4.99 ~ USD 9.99]"
+        "range": "[USD 3.99 ~ USD 9.99]"
       }
     ],
     "price": 8.99,

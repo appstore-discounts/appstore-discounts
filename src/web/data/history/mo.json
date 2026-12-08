@@ -41435,6 +41435,22 @@
     "history": [
       [
         {
+          "timestamp": 1796751802676,
+          "price": 2.49,
+          "formattedPrice": "USD 2.49",
+          "inAppPurchases": {
+            "無限的快進 !": "USD 2.99",
+            "小型聲望包": "USD 1.59",
+            "無限的雙倍 XP 值！": "USD 2.99",
+            "很棒的聲望包": "USD 17.99",
+            "瘋狂的尊貴套餐": "USD 79.99",
+            "終極尊貴包": "USD 32.99",
+            "中聲望包": "USD 7.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795625467723,
           "price": 0.79,
           "formattedPrice": "USD 0.79",
@@ -60460,8 +60476,8 @@
     "trackName": "進攻的勇士",
     "region": "mo",
     "maxPriceInfo": {
-      "price": 0.39,
-      "formattedPrice": "USD 0.39",
+      "price": 1.99,
+      "formattedPrice": "USD 1.99",
       "Meal Donation": "USD 9.99",
       "Coffee Donation": "USD 4.99",
       "Candy Donation": "USD 0.99"
@@ -60474,6 +60490,18 @@
       "Candy Donation": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "Meal Donation": "USD 9.99",
+            "Coffee Donation": "USD 4.99",
+            "Candy Donation": "USD 0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796215950620,
@@ -141147,6 +141175,14 @@
     "history": [
       [
         {
+          "timestamp": 1796751802676,
+          "price": 7.49,
+          "formattedPrice": "USD 7.49",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795625467723,
           "price": 0.79,
           "formattedPrice": "USD 0.79",
@@ -163294,6 +163330,25 @@
     "history": [
       [
         {
+          "timestamp": 1796751802676,
+          "price": 8.99,
+          "formattedPrice": "USD 8.99",
+          "inAppPurchases": {
+            "Content Bundle 1": "USD 8.99",
+            "Content Bundle 2": "USD 7.49",
+            "Reckless Car Pack": "USD 2.49",
+            "Off-Road Car Pack": "USD 2.49",
+            "Racing Heroes Car Pack": "USD 2.49",
+            "Steel & Wheels Pack": "USD 1.59",
+            "Goofy Roofs Pack": "USD 0.79",
+            "Getaway Car Pack": "USD 2.49",
+            "American All-Stars Car Pack": "USD 2.49",
+            "Rusty Rats Car Pack": "USD 2.49"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795625467723,
           "price": 2.49,
           "formattedPrice": "USD 2.49",
@@ -168645,10 +168700,18 @@
       "formattedPrice": "USD 9.99"
     },
     "minPriceInfo": {
-      "price": 4.99,
-      "formattedPrice": "USD 4.99"
+      "price": 3.99,
+      "formattedPrice": "USD 3.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1785334112079,
@@ -176698,6 +176761,14 @@
       "formattedPrice": "USD 1.39"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 8.99,
+          "formattedPrice": "USD 8.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795625467723,
@@ -213859,6 +213930,14 @@
     "history": [
       [
         {
+          "timestamp": 1796751802676,
+          "price": 8.99,
+          "formattedPrice": "USD 8.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795625467723,
           "price": 2.49,
           "formattedPrice": "USD 2.49",
@@ -223869,10 +223948,18 @@
       "formattedPrice": "USD 1.99"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "USD 1.99"
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1783202313715,
@@ -227378,7 +227465,7 @@
       "price": 6.99,
       "formattedPrice": "USD 6.99",
       "每週方案": "USD 1.99",
-      "永久方案": "USD 6.99"
+      "永久方案": "USD 7.99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -227387,6 +227474,17 @@
       "永久方案": "USD 6.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "每週方案": "USD 1.99",
+            "永久方案": "USD 7.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795286667018,
@@ -232684,6 +232782,75 @@
           "timestamp": 1796647436903,
           "price": 4.99,
           "formattedPrice": "USD 4.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6761716531": {
+    "trackId": 6761716531,
+    "trackName": "Peak Panorama：一眼認出每座山",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "USD 1.99"
+    },
+    "minPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "USD 1.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6840534447": {
+    "trackId": 6840534447,
+    "trackName": "棒球人生：傳奇之路",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6840534798": {
+    "trackId": 6840534798,
+    "trackName": "我要渡劫 一劍登仙",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796751802676,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
           "inAppPurchases": {}
         }
       ]
