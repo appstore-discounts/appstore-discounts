@@ -48177,6 +48177,25 @@
     "history": [
       [
         {
+          "timestamp": 1796846435300,
+          "price": 18,
+          "formattedPrice": "HK$ 18.00",
+          "inAppPurchases": {
+            "Skatepark: Mondo Ramp": "HK$ 8.00",
+            "Skatepark: The Factory": "HK$ 8.00",
+            "Skatepark: The Berrics": "HK$ 18.00",
+            "Skatepark 6 Pack": "HK$ 38.00",
+            "Skatepark: Inbound": "HK$ 8.00",
+            "Skatepark: The Valley": "HK$ 8.00",
+            "Skatepark: Havasu": "HK$ 18.00",
+            "Skatepark of Tampa": "HK$ 8.00",
+            "SLS 2016 Course Pack": "HK$ 18.00",
+            "Slow Motion Mode": "HK$ 8.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796702378510,
           "price": 18,
           "formattedPrice": "HK$ 18.00",
@@ -61615,13 +61634,28 @@
     "region": "hk",
     "maxPriceInfo": {
       "price": 148,
-      "formattedPrice": "HK$ 148.00"
+      "formattedPrice": "HK$ 148.00",
+      "7-day Trial": "HK$ 0.00",
+      "Hairtechapp Pro Lifetime": "HK$ 148.00"
     },
     "minPriceInfo": {
-      "price": 118,
-      "formattedPrice": "HK$ 118.00"
+      "price": 0,
+      "formattedPrice": "免費",
+      "7-day Trial": "HK$ 0.00",
+      "Hairtechapp Pro Lifetime": "HK$ 148.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "7-day Trial": "HK$ 0.00",
+            "Hairtechapp Pro Lifetime": "HK$ 148.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1760969506320,
@@ -84798,10 +84832,22 @@
       "price": 18,
       "formattedPrice": "HK$ 18.00",
       "Photomyne account": "HK$ 388.00",
-      "Photomyne 帳號": "HK$ 158.00",
+      "Photomyne 帳號": "HK$ 93.00",
       "Photomyne membership": "HK$ 148.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 18,
+          "formattedPrice": "HK$ 18.00",
+          "inAppPurchases": {
+            "Photomyne account": "HK$ 388.00",
+            "Photomyne 帳號": "HK$ 93.00",
+            "Photomyne membership": "HK$ 148.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794977944693,
@@ -92828,6 +92874,20 @@
       "125,000資金": "HK$ 148.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "25,000資金": "HK$ 38.00",
+            "60,000資金": "HK$ 78.00",
+            "700,000資金": "HK$ 688.00",
+            "325,000資金": "HK$ 398.00",
+            "125,000資金": "HK$ 158.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794329315472,
@@ -122601,6 +122661,25 @@
     "history": [
       [
         {
+          "timestamp": 1796846435300,
+          "price": 79,
+          "formattedPrice": "HK$ 79.00",
+          "inAppPurchases": {
+            "全部 DLC": "HK$ 0.00",
+            "高清材質": "HK$ 0.00",
+            "All DLC": "HK$ 0.00",
+            "HD Textures": "HK$ 0.00",
+            "道路與賽道套件": "HK$ 0.00",
+            "房車傳奇套件": "HK$ 0.00",
+            "英式精粹套件": "HK$ 0.00",
+            "衝刺套件": "HK$ 0.00",
+            "直線競速賽套件": "HK$ 0.00",
+            "黑色版本套件": "HK$ 0.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796786228216,
           "price": 79,
           "formattedPrice": "HK$ 79.00",
@@ -123910,6 +123989,16 @@
       "CarSafe 行車安全套件": "HK$ 18.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "CarSafe 行車安全套件": "HK$ 22.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796786228216,
@@ -228757,6 +228846,20 @@
     "history": [
       [
         {
+          "timestamp": 1796846435300,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "510 星鑽": "HK$ 38.00",
+            "1030 星鑽": "HK$ 76.00",
+            "100 星鑽": "HK$ 8.00",
+            "2080 星鑽": "HK$ 150.00",
+            "300 星鑽": "HK$ 24.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1793113722877,
           "price": 12,
           "formattedPrice": "HK$ 12.00",
@@ -229825,7 +229928,11 @@
       "Unit Group Gars": "HK$ 38.00",
       "Special Daily Pack6": "HK$ 22.00",
       "Special Daily Pack13": "HK$ 22.00",
-      "Special Daily Pack 1": "HK$ 38.00"
+      "Special Daily Pack 1": "HK$ 38.00",
+      "Hero Bounty Hunter On Sale": "HK$ 22.00",
+      "Hero Gauntlet On Sale": "HK$ 22.00",
+      "Hero Bomett": "HK$ 22.00",
+      "Hero Bomett On Sale": "HK$ 8.00"
     },
     "minPriceInfo": {
       "price": 8,
@@ -229858,9 +229965,32 @@
       "Unit Group Gars": "HK$ 38.00",
       "Special Daily Pack6": "HK$ 22.00",
       "Special Daily Pack13": "HK$ 22.00",
-      "Special Daily Pack 1": "HK$ 38.00"
+      "Special Daily Pack 1": "HK$ 38.00",
+      "Hero Bounty Hunter On Sale": "HK$ 22.00",
+      "Hero Gauntlet On Sale": "HK$ 22.00",
+      "Hero Bomett": "HK$ 22.00",
+      "Hero Bomett On Sale": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
+          "inAppPurchases": {
+            "Hero Red Dragon": "HK$ 48.00",
+            "Hero Red Dragon On Sale": "HK$ 32.00",
+            "HeroBounty Hunter": "HK$ 38.00",
+            "Hero Bounty Hunter On Sale": "HK$ 22.00",
+            "Hero Gauntlet On Sale": "HK$ 22.00",
+            "Hero Gauntlet": "HK$ 38.00",
+            "Hero Bomett": "HK$ 22.00",
+            "Hero Bomett On Sale": "HK$ 8.00",
+            "Hero Dragon Kosmos On Sale": "HK$ 38.00",
+            "Hero Dragon Kosmos": "HK$ 58.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795804914527,
@@ -235149,6 +235279,14 @@
       "formattedPrice": "HK$ 2.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 15,
+          "formattedPrice": "HK$ 15.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1794329315472,
@@ -276774,6 +276912,14 @@
     "history": [
       [
         {
+          "timestamp": 1796846435300,
+          "price": 88,
+          "formattedPrice": "HK$ 88.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1788536982894,
           "price": 118,
           "formattedPrice": "HK$ 118.00",
@@ -301798,6 +301944,19 @@
     "history": [
       [
         {
+          "timestamp": 1796846435300,
+          "price": 50,
+          "formattedPrice": "HK$ 50.00",
+          "inAppPurchases": {
+            "200,000 x Coins": "HK$ 99.00",
+            "80,000 x Coins": "HK$ 46.00",
+            "40,000 x Coins": "HK$ 26.00",
+            "10,000 x Coins": "HK$ 7.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795625467723,
           "price": 19,
           "formattedPrice": "HK$ 19.00",
@@ -308539,13 +308698,37 @@
     "region": "hk",
     "maxPriceInfo": {
       "price": 8,
-      "formattedPrice": "HK$ 8.00"
+      "formattedPrice": "HK$ 8.00",
+      "Gold Chest": "HK$ 98.00",
+      "Gold Satchel": "HK$ 58.00",
+      "Gold Suitcase": "HK$ 88.00",
+      "Gold Pouch": "HK$ 32.00",
+      "Handful of Gold": "HK$ 8.00"
     },
     "minPriceInfo": {
       "price": 2,
-      "formattedPrice": "HK$ 2.00"
+      "formattedPrice": "HK$ 2.00",
+      "Gold Chest": "HK$ 98.00",
+      "Gold Satchel": "HK$ 58.00",
+      "Gold Suitcase": "HK$ 88.00",
+      "Gold Pouch": "HK$ 32.00",
+      "Handful of Gold": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 2,
+          "formattedPrice": "HK$ 2.00",
+          "inAppPurchases": {
+            "Gold Chest": "HK$ 98.00",
+            "Gold Satchel": "HK$ 58.00",
+            "Gold Suitcase": "HK$ 88.00",
+            "Gold Pouch": "HK$ 32.00",
+            "Handful of Gold": "HK$ 8.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1786626497675,
@@ -310377,7 +310560,8 @@
       "PANDA TELESCOPE": "HK$ 18.00",
       "CALICO RED/WHITE/BLACK": "HK$ 18.00",
       "HOLOGRAPHIC GHOST": "HK$ 18.00",
-      "YELLOW GOLD RYUKIN": "HK$ 18.00"
+      "YELLOW GOLD RYUKIN": "HK$ 18.00",
+      "BLACK RYUKIN": "HK$ 18.00"
     },
     "minPriceInfo": {
       "price": 12,
@@ -310399,9 +310583,29 @@
       "PANDA TELESCOPE": "HK$ 18.00",
       "CALICO RED/WHITE/BLACK": "HK$ 18.00",
       "HOLOGRAPHIC GHOST": "HK$ 18.00",
-      "YELLOW GOLD RYUKIN": "HK$ 18.00"
+      "YELLOW GOLD RYUKIN": "HK$ 18.00",
+      "BLACK RYUKIN": "HK$ 18.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 28,
+          "formattedPrice": "HK$ 28.00",
+          "inAppPurchases": {
+            "BLACK RYUKIN": "HK$ 18.00",
+            "YELLOW GOLD RYUKIN": "HK$ 18.00",
+            "RED-WHITE RYUKIN": "HK$ 18.00",
+            "ORANGE/WHITE": "HK$ 18.00",
+            "RED RYUKIN": "HK$ 18.00",
+            "PANDA TELESCOPE": "HK$ 18.00",
+            "CALICO RED/WHITE/BLACK": "HK$ 18.00",
+            "ROBO FISH 02": "HK$ 18.00",
+            "HOLOGRAPHIC GHOST": "HK$ 18.00",
+            "WIREFRAME RAINBOW": "HK$ 8.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795579033340,
@@ -313415,6 +313619,25 @@
       "魔界通行證2": "HK$ 22.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 48,
+          "formattedPrice": "HK$ 48.00",
+          "inAppPurchases": {
+            "魔界擴充通行證": "HK$ 48.00",
+            "深淵開拓者": "HK$ 88.00",
+            "新的統治者": "HK$ 48.00",
+            "超越精華": "HK$ 228.00",
+            "隱月造型套裝": "HK$ 88.00",
+            "尼奧貝希摩斯": "HK$ 18.00",
+            "魔界通行證2": "HK$ 22.00",
+            "魔界通行證1": "HK$ 22.00",
+            "永恆方舟": "HK$ 228.00",
+            "時間旅行者": "HK$ 48.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796702378510,
@@ -317910,10 +318133,18 @@
       "formattedPrice": "HK$ 22.00"
     },
     "minPriceInfo": {
-      "price": 14,
-      "formattedPrice": "HK$ 14.00"
+      "price": 13,
+      "formattedPrice": "HK$ 13.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 13,
+          "formattedPrice": "HK$ 13.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1793738815054,
@@ -322425,6 +322656,25 @@
     "history": [
       [
         {
+          "timestamp": 1796846435300,
+          "price": 18,
+          "formattedPrice": "HK$ 18.00",
+          "inAppPurchases": {
+            "組合・月蝕": "HK$ 38.00",
+            "付費角色・艾德瑞克": "HK$ 8.00",
+            "付費角色・墨蘭": "HK$ 8.00",
+            "組合・灰鱗追獵隊": "HK$ 58.00",
+            "組合・光之騎士團": "HK$ 88.00",
+            "付費角色・伊蕾娜": "HK$ 8.00",
+            "付費角色・菲涅": "HK$ 8.00",
+            "付費角色・艾洛溫": "HK$ 8.00",
+            "付費角色・蘿潔爾": "HK$ 8.00",
+            "主題包・哈爾布倫": "HK$ 8.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796751802676,
           "price": 8,
           "formattedPrice": "HK$ 8.00",
@@ -324606,6 +324856,14 @@
       "formattedPrice": "HK$ 22.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 28,
+          "formattedPrice": "HK$ 28.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796586852015,

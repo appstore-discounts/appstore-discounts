@@ -48805,13 +48805,28 @@
     "name": "Hairtechapp - Cutting Diagrams",
     "maxPriceInfo": {
       "price": 17.99,
-      "formattedPrice": "USD 17.99"
+      "formattedPrice": "USD 17.99",
+      "7-day Trial": "USD 0.00",
+      "Hairtechapp Pro Lifetime": "USD 17.99"
     },
     "minPriceInfo": {
-      "price": 14.99,
-      "formattedPrice": "USD 14.99"
+      "price": 0,
+      "formattedPrice": "免費",
+      "7-day Trial": "USD 0.00",
+      "Hairtechapp Pro Lifetime": "USD 17.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "7-day Trial": "USD 0.00",
+            "Hairtechapp Pro Lifetime": "USD 17.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1760969506320,
@@ -73565,6 +73580,20 @@
     "history": [
       [
         {
+          "timestamp": 1796846435300,
+          "price": 0.79,
+          "formattedPrice": "USD 0.79",
+          "inAppPurchases": {
+            "700,000資金": "USD 89.99",
+            "325,000資金": "USD 44.99",
+            "125,000資金": "USD 17.99",
+            "60,000資金": "USD 8.99",
+            "25,000資金": "USD 3.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1794329315472,
           "price": 2.99,
           "formattedPrice": "USD 2.99",
@@ -95250,6 +95279,16 @@
       "CarSafe 行車安全套件": "USD 1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "CarSafe 行車安全套件": "USD 2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796786228216,
@@ -167568,6 +167607,20 @@
     "history": [
       [
         {
+          "timestamp": 1796846435300,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "1030 星鑽": "USD 9.99",
+            "2080 星鑽": "USD 19.99",
+            "510 星鑽": "USD 4.99",
+            "300 星鑽": "USD 2.95",
+            "100 星鑽": "USD 0.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1793113722877,
           "price": 1.49,
           "formattedPrice": "USD 1.49",
@@ -170765,6 +170818,14 @@
       "formattedPrice": "USD 0.29"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 1.59,
+          "formattedPrice": "USD 1.59",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1794329315472,
@@ -192408,6 +192469,14 @@
     "history": [
       [
         {
+          "timestamp": 1796846435300,
+          "price": 9.99,
+          "formattedPrice": "USD 9.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1788536982894,
           "price": 14.99,
           "formattedPrice": "USD 14.99",
@@ -205187,6 +205256,19 @@
     "history": [
       [
         {
+          "timestamp": 1796846435300,
+          "price": 5.99,
+          "formattedPrice": "USD 5.99",
+          "inAppPurchases": {
+            "200,000 x Coins": "USD 12.99",
+            "80,000 x Coins": "USD 5.99",
+            "40,000 x Coins": "USD 2.99",
+            "10,000 x Coins": "USD 0.79"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795625467723,
           "price": 1.99,
           "formattedPrice": "USD 1.99",
@@ -211510,13 +211592,37 @@
     "name": "Border Checkpoint Officer",
     "maxPriceInfo": {
       "price": 0.99,
-      "formattedPrice": "USD 0.99"
+      "formattedPrice": "USD 0.99",
+      "Gold Chest": "USD 12.99",
+      "Gold Satchel": "USD 7.99",
+      "Gold Suitcase": "USD 9.99",
+      "Gold Pouch": "USD 3.99",
+      "Handful of Gold": "USD 0.99"
     },
     "minPriceInfo": {
       "price": 0.29,
-      "formattedPrice": "USD 0.29"
+      "formattedPrice": "USD 0.29",
+      "Gold Chest": "USD 12.99",
+      "Gold Satchel": "USD 7.99",
+      "Gold Suitcase": "USD 9.99",
+      "Gold Pouch": "USD 3.99",
+      "Handful of Gold": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 0.29,
+          "formattedPrice": "USD 0.29",
+          "inAppPurchases": {
+            "Gold Chest": "USD 12.99",
+            "Gold Satchel": "USD 7.99",
+            "Gold Suitcase": "USD 9.99",
+            "Gold Pouch": "USD 3.99",
+            "Handful of Gold": "USD 0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1786626497675,
@@ -219313,6 +219419,14 @@
     "history": [
       [
         {
+          "timestamp": 1796846435300,
+          "price": 1.29,
+          "formattedPrice": "USD 1.29",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1793738815054,
           "price": 1.99,
           "formattedPrice": "USD 1.99",
@@ -223576,6 +223690,25 @@
     "history": [
       [
         {
+          "timestamp": 1796846435300,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "主題包・聖誕節": "USD 0.99",
+            "服裝組合 · 月蝕聖誕": "USD 0.99",
+            "服裝組合 · 灰鱗聖誕": "USD 0.99",
+            "服裝組合 · 騎士團聖誕": "USD 1.99",
+            "服裝組合 · 傳奇禮物": "USD 4.99",
+            "服裝組合 · 聖誕老人之夜": "USD 2.99",
+            "服裝組合 · 雪橇與工坊": "USD 3.99",
+            "服裝組合 · 頌歌與星辰": "USD 2.99",
+            "寧靜夜死神": "USD 0.49",
+            "紅緞帶舞姬": "USD 0.49"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796786228216,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -224338,6 +224471,14 @@
       "formattedPrice": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 3.49,
+          "formattedPrice": "USD 3.49",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796586852015,

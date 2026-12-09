@@ -69119,13 +69119,28 @@
     "region": "tr",
     "maxPriceInfo": {
       "price": 999.99,
-      "formattedPrice": "₺999,99"
+      "formattedPrice": "₺999,99",
+      "7-day Trial": "₺0,00",
+      "Hairtechapp Pro Lifetime": "₺999,99"
     },
     "minPriceInfo": {
-      "price": 699.99,
-      "formattedPrice": "₺699,99"
+      "price": 0,
+      "formattedPrice": "Free",
+      "7-day Trial": "₺0,00",
+      "Hairtechapp Pro Lifetime": "₺999,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "7-day Trial": "₺0,00",
+            "Hairtechapp Pro Lifetime": "₺999,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -95625,14 +95640,22 @@
     "trackName": "Lumino City",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 249.99,
       "formattedPrice": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1773917518691,
@@ -97197,14 +97220,22 @@
     "trackName": "Rush Rally 2",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795804914527,
@@ -205090,14 +205121,22 @@
     "trackName": "Crying Suns",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 499.99,
-      "formattedPrice": "₺499,99"
+      "price": 599.99,
+      "formattedPrice": "₺599,99"
     },
     "minPriceInfo": {
       "price": 249.99,
       "formattedPrice": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1791507612931,
@@ -217376,14 +217415,22 @@
     "trackName": "Access Code Zero",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 39.99,
       "formattedPrice": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1790726691370,
@@ -272513,7 +272560,7 @@
       "The Aircraft Bundle": "₺1.499,99",
       "UH-60": "₺59,99",
       "Boeing 787-10": "₺99,99",
-      "EC135": "₺49,99",
+      "EC135": "₺59,99",
       "Boeing 737": "₺49,99",
       "Concorde": "₺119,99",
       "Robin DR400": "₺49,99",
@@ -272571,6 +272618,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1796846435300,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "₺249,99",
+            "Boeing 777-300ER": "₺119,99",
+            "Boeing 737 MAX 9": "₺119,99",
+            "Airbus A380": "₺119,99",
+            "Boeing 737-900": "₺119,99",
+            "Airbus A350-1000": "₺249,99",
+            "The Aircraft Bundle": "₺1.499,99",
+            "Global scenery - 12 months": "₺999,99",
+            "Boeing 747-400": "₺119,99",
+            "EC135": "₺59,99"
+          }
+        },
         {
           "timestamp": 1796786228216,
           "price": 249.99,
@@ -297211,7 +297275,7 @@
   },
   "6745474000": {
     "trackId": 6745474000,
-    "trackName": "BiuGun: Gun Simulator",
+    "trackName": "BiuGunPRO",
     "region": "tr",
     "maxPriceInfo": {
       "price": 39.99,
@@ -300716,6 +300780,19 @@
       "Mega Altın Hazinesi": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 4.99,
+          "formattedPrice": "₺4,99",
+          "inAppPurchases": {
+            "Küçük Altın Çantası": "₺29,99",
+            "Orta Altın Sandığı": "₺79,99",
+            "Mega Altın Hazinesi": "₺349,99",
+            "Büyük Altın Sandığı": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796647436903,
@@ -308632,7 +308709,7 @@
       "15 gold": "₺39,99",
       "20 ticket": "₺39,99",
       "ekonomik paket": "₺29,99",
-      "100000 money": "₺39,99",
+      "100000 money": "₺49,99",
       "25 gold": "₺59,99",
       "porches": "₺59,99",
       "30 ticket": "₺49,99",
@@ -308674,6 +308751,25 @@
       "50 ticket": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "passatb8": "₺59,99",
+            "5 ticket": "₺19,99",
+            "5 gold": "₺19,99",
+            "sonsuz paket": "₺249,99",
+            "20 gold": "₺49,99",
+            "30000 money": "₺19,99",
+            "15 gold": "₺39,99",
+            "15 ticket": "₺39,99",
+            "porches": "₺59,99",
+            "100000 money": "₺49,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796702378510,
@@ -313300,13 +313396,37 @@
     "region": "tr",
     "maxPriceInfo": {
       "price": 9.99,
-      "formattedPrice": "₺9,99"
+      "formattedPrice": "₺9,99",
+      "Gold Chest": "₺74,99",
+      "Gold Satchel": "₺39,99",
+      "Gold Suitcase": "₺49,99",
+      "Gold Pouch": "₺19,99",
+      "Handful of Gold": "₺4,99"
     },
     "minPriceInfo": {
       "price": 4.99,
-      "formattedPrice": "₺4,99"
+      "formattedPrice": "₺4,99",
+      "Gold Chest": "₺74,99",
+      "Gold Satchel": "₺39,99",
+      "Gold Suitcase": "₺49,99",
+      "Gold Pouch": "₺19,99",
+      "Handful of Gold": "₺4,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "Gold Chest": "₺74,99",
+            "Gold Satchel": "₺39,99",
+            "Gold Suitcase": "₺49,99",
+            "Gold Pouch": "₺19,99",
+            "Handful of Gold": "₺4,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1775213553172,
@@ -330103,12 +330223,25 @@
     "minPriceInfo": {
       "price": 2.99,
       "formattedPrice": "₺2,99",
-      "100 Elmas": "₺29,99",
-      "50 Elmas": "₺19,99",
-      "10 Elmas": "₺14,99",
-      "5 Elmas": "₺9,99"
+      "100 Elmas": "₺14,99",
+      "50 Elmas": "₺9,99",
+      "10 Elmas": "₺4,99",
+      "5 Elmas": "₺2,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "100 Elmas": "₺14,99",
+            "50 Elmas": "₺9,99",
+            "10 Elmas": "₺4,99",
+            "5 Elmas": "₺2,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796215950620,

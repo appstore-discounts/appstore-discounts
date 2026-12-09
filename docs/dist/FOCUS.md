@@ -1348,7 +1348,7 @@ So far, we've covered `7` `Countries or Regions` and  `2500` `Apps` <br />Push n
 |1162|547000247|Automatic|LExp: Landscape Photography|LExp: Landscape Photography|LExp: Landscape Photography|LExp: Landscape Photography|LExp: Landscape Photography|LExp: Landscape Photography|LExp: Landscape Photography|
 |1161|1332586660|Automatic|搜索 互联网 文本 URL 浏览器|搜索 互聯網 文本 URL 瀏覽器|搜索 互聯網 文本 URL 瀏覽器|搜索 互聯網 文本 URL 瀏覽器|Search Web Text on URL Browser|Search Web Text on URL Browser|Search Web Text on URL Browser|
 |1160|6449233549|Automatic|❌|Ark Nova|Ark Nova|Ark Nova|Ark Nova|Ark Nova|Ark Nova|
-|1159|6745474000|Automatic|空气枪BiuGun|空气枪BiuGun|空气枪BiuGun|空气枪BiuGun|BiuGun: Gun Simulator|BiuGun: Gun Simulator|空气枪BiuGun|
+|1159|6745474000|Automatic|空气枪BiuGun|空气枪BiuGun|空气枪BiuGun|空气枪BiuGun|BiuGunPRO|BiuGunPRO|空气枪BiuGun|
 |1158| ~~567533074~~ |Automatic| ~~❌~~ | ~~Sonic Jump™~~ | ~~Sonic Jump™~~ | ~~Sonic Jump™~~ | ~~Sonic Jump™~~ | ~~Sonic Jump™~~ | ~~❌~~ |
 |1157|1661136258|Automatic|❌|Minifigures Scan & Track|Minifigures Scan & Track|Minifigures Scan & Track|Minifigures Scan & Track|Minifigures Scan & Track|Minifigures Scan & Track|
 |1156|344919689|Automatic|❌|HOOP i for Basketball Scores|HOOP i for Basketball Scores|HOOP i for Basketball Scores|HOOP i for Basketball Scores|HOOP i for Basketball Scores|HOOP i for Basketball Scores|

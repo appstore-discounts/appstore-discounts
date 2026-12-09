@@ -67113,13 +67113,28 @@
     "region": "us",
     "maxPriceInfo": {
       "price": 17.99,
-      "formattedPrice": "$17.99"
+      "formattedPrice": "$17.99",
+      "7-day Trial": "$0.00",
+      "Hairtechapp Pro Lifetime": "$17.99"
     },
     "minPriceInfo": {
-      "price": 14.99,
-      "formattedPrice": "$14.99"
+      "price": 0,
+      "formattedPrice": "Free",
+      "7-day Trial": "$0.00",
+      "Hairtechapp Pro Lifetime": "$17.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "7-day Trial": "$0.00",
+            "Hairtechapp Pro Lifetime": "$17.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1760966646434,
@@ -67865,6 +67880,25 @@
       "Toyota 2018 Enhanced": "$14.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {
+            "Toyota 2007 Enhanced Diagnostics": "$14.99",
+            "Toyota 2021 Enhanced": "$14.99",
+            "Toyota 2008 Enhanced Diagnostics": "$14.99",
+            "Toyota 2006 Enhanced Diagnostics": "$14.99",
+            "Toyota 2019 Enhanced": "$14.99",
+            "Ford 2006 Enhanced Diagnostics": "$14.99",
+            "Toyota 2016 Enhanced Diagnostics": "$14.99",
+            "Toyota 2010 Enhanced Diagnostics": "$14.99",
+            "Toyota 2005 Enhanced Diagnostics": "$14.99",
+            "Toyota 2017 Enhanced Diagnostics": "$14.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796786228216,
@@ -306497,6 +306531,25 @@
     "history": [
       [
         {
+          "timestamp": 1796846435300,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "Round the World Ticket": "$49.99",
+            "1910 Ticket Pack": "$3.99",
+            "Welcome Offer": "$29.99",
+            "Europe Expansion": "$14.99",
+            "Ticket to Ride ChristmasBundle": "$9.99",
+            "Europe Map": "$12.99",
+            "Ticket to Ride Sale Offer": "$29.99",
+            "Nordic Expansion": "$12.99",
+            "The Spooktacular Halloween Bundle": "$7.99",
+            "Legendary Asia Expansion": "$12.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796786228216,
           "price": 4.99,
           "formattedPrice": "$4.99",
@@ -341798,7 +341851,7 @@
   },
   "6745474000": {
     "trackId": 6745474000,
-    "trackName": "BiuGun: Gun Simulator",
+    "trackName": "BiuGunPRO",
     "region": "us",
     "maxPriceInfo": {
       "price": 0.99,
@@ -359679,13 +359732,37 @@
     "region": "us",
     "maxPriceInfo": {
       "price": 0.99,
-      "formattedPrice": "$0.99"
+      "formattedPrice": "$0.99",
+      "Gold Chest": "$12.99",
+      "Gold Satchel": "$7.99",
+      "Gold Suitcase": "$9.99",
+      "Gold Pouch": "$3.99",
+      "Handful of Gold": "$0.99"
     },
     "minPriceInfo": {
       "price": 0.99,
-      "formattedPrice": "$0.99"
+      "formattedPrice": "$0.99",
+      "Gold Chest": "$12.99",
+      "Gold Satchel": "$7.99",
+      "Gold Suitcase": "$9.99",
+      "Gold Pouch": "$3.99",
+      "Handful of Gold": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "Gold Chest": "$12.99",
+            "Gold Satchel": "$7.99",
+            "Gold Suitcase": "$9.99",
+            "Gold Pouch": "$3.99",
+            "Handful of Gold": "$0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1769835909588,

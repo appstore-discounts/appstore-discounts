@@ -33545,13 +33545,28 @@
     "name": "Hairtechapp - Cutting Diagrams",
     "maxPriceInfo": {
       "price": 19.99,
-      "formattedPrice": "19,99 €"
+      "formattedPrice": "19,99 €",
+      "7-day Trial": "0,00 €",
+      "Hairtechapp Pro Lifetime": "19,99 €"
     },
     "minPriceInfo": {
-      "price": 19.99,
-      "formattedPrice": "19,99 €"
+      "price": 0,
+      "formattedPrice": "Gratuito",
+      "7-day Trial": "0,00 €",
+      "Hairtechapp Pro Lifetime": "19,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "7-day Trial": "0,00 €",
+            "Hairtechapp Pro Lifetime": "19,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1761797674362,
@@ -55496,6 +55511,25 @@
       "Insta Monkey Bucket 1": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 7.99,
+          "formattedPrice": "7,99 €",
+          "inAppPurchases": {
+            "Oferta de Pilha de Dinheiro": "3,49 €",
+            "Liberar Torre Totalmente": "5,99 €",
+            "Dinheiro de Macaco": "2,49 €",
+            "XP de Torre": "1,19 €",
+            "Pilha de Dinheiro de Macaco": "5,99 €",
+            "Dinheiro de Macaco Extra": "1,99 €",
+            "Oferta de Cofre de Dinheiro": "14,99 €",
+            "Liberar Excelência": "5,99 €",
+            "Cofre de Dinheiro de Macaco": "23,99 €",
+            "Ponto de Conhecimento": "1,19 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796415697681,
@@ -146586,13 +146620,37 @@
     "name": "Border Checkpoint Officer",
     "maxPriceInfo": {
       "price": 0.99,
-      "formattedPrice": "0,99 €"
+      "formattedPrice": "0,99 €",
+      "Gold Chest": "14,99 €",
+      "Gold Satchel": "8,99 €",
+      "Gold Suitcase": "9,99 €",
+      "Gold Pouch": "3,99 €",
+      "Handful of Gold": "0,99 €"
     },
     "minPriceInfo": {
       "price": 0.29,
-      "formattedPrice": "0,29 €"
+      "formattedPrice": "0,29 €",
+      "Gold Chest": "14,99 €",
+      "Gold Satchel": "8,99 €",
+      "Gold Suitcase": "9,99 €",
+      "Gold Pouch": "3,99 €",
+      "Handful of Gold": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 0.29,
+          "formattedPrice": "0,29 €",
+          "inAppPurchases": {
+            "Gold Chest": "14,99 €",
+            "Gold Satchel": "8,99 €",
+            "Gold Suitcase": "9,99 €",
+            "Gold Pouch": "3,99 €",
+            "Handful of Gold": "0,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1786615484339,
@@ -163080,14 +163138,22 @@
   "6835441691": {
     "name": "미니삼국지: 천하통일",
     "maxPriceInfo": {
-      "price": 8.49,
-      "formattedPrice": "8,49 €"
+      "price": 9.49,
+      "formattedPrice": "9,49 €"
     },
     "minPriceInfo": {
       "price": 6.99,
       "formattedPrice": "6,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796846435300,
+          "price": 9.49,
+          "formattedPrice": "9,49 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796556393404,
