@@ -64,7 +64,7 @@ So far, we've covered `7` `Countries or Regions` and  `2500` `Apps` <br />Push n
 |2446|1008692660|Automatic|❌|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|
 |2445|6832769102|Automatic|❌|Survival Days：殭屍末日求生|Survival Days：殭屍末日求生|Survival Days：殭屍末日求生|Survival Days|Survival Days|Survival Days|
 |2444|951627022|Automatic|復得 － 照片扫描仪加强版|照片掃描儀加強版|照片掃描儀加強版|照片掃描儀加強版|Photo Scan Plus|Photo Scanner Plus|Photo Scanner Plus|
-|2443|6833608280|Automatic|FarView 远迹|❌|❌|❌|❌|❌|❌|
+|2443|6833608280|Automatic|FarView 远迹:看更大的世界，去更远的地方|❌|❌|❌|❌|❌|❌|
 |2442|6833854183|Automatic|❌|誰偷吃了蛋撻？|誰偷吃了蛋撻？|誰偷吃了蛋撻？|Who Ate the Egg Tart?|Who Ate the Egg Tart?|誰偷吃了蛋撻？|
 |2441|6826478625|Automatic|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|
 |2440|6834208556|Manual|Sorapuff: 飞行恐惧安心助手|Sorapuff: 飛行恐懼安心助手|Sorapuff: 飛行恐懼安心助手|Sorapuff: 飛行恐懼安心助手|Sorapuff: Fear of Flying Help|Sorapuff: Fear of Flying Help|Sorapuff: Medo de Voar|

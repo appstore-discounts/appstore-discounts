@@ -124369,11 +124369,21 @@
       "CarSafe 行車安全套件": "$90.00"
     },
     "minPriceInfo": {
-      "price": 30,
-      "formattedPrice": "$30.00",
+      "price": 0,
+      "formattedPrice": "免費",
       "CarSafe 行車安全套件": "$60.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "CarSafe 行車安全套件": "$90.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1780916065163,
@@ -176205,7 +176215,8 @@
       "Demon Pass": "$320.00",
       "Legendary Wings Pack 2": "$150.00",
       "Crystal Piggy Bank 5": "$150.00",
-      "Magic Subscribe Package": "$90.00"
+      "Magic Subscribe Package": "$90.00",
+      "Cosmetic Ember": "$150.00"
     },
     "minPriceInfo": {
       "price": 30,
@@ -176253,10 +176264,28 @@
       "Demon Pass": "$320.00",
       "Legendary Wings Pack 2": "$150.00",
       "Crystal Piggy Bank 5": "$150.00",
-      "Magic Subscribe Package": "$90.00"
+      "Magic Subscribe Package": "$90.00",
+      "Cosmetic Ember": "$150.00"
     },
     "history": [
       [
+        {
+          "timestamp": 1796786228216,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {
+            "Piggy Bank": "$90.00",
+            "Crystal Piggy Bank 5": "$150.00",
+            "Flash Sale Star Rune 1": "$90.00",
+            "First Purchase: Legendary Pack": "$320.00",
+            "Flash Sale Ore Rune 1": "$90.00",
+            "Flash Sale Ore Rune 2": "$60.00",
+            "Flash Sale Crystal 2": "$90.00",
+            "Cosmetic Ember": "$150.00",
+            "Flash Sale Star Rune 2": "$60.00",
+            "Double Exp Package 1": "$30.00"
+          }
+        },
         {
           "timestamp": 1796751802676,
           "price": 30,
@@ -332901,6 +332930,14 @@
     "history": [
       [
         {
+          "timestamp": 1796786228216,
+          "price": 220,
+          "formattedPrice": "$220.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1786904841254,
           "price": 120,
           "formattedPrice": "$120.00",
@@ -335739,6 +335776,25 @@
     "history": [
       [
         {
+          "timestamp": 1796786228216,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {
+            "付費角色・艾德瑞克": "$30.00",
+            "付費角色・墨蘭": "$30.00",
+            "付費角色・伊蕾娜": "$30.00",
+            "付費角色・薩爾古爾": "$30.00",
+            "組合・光之騎士團": "$320.00",
+            "付費角色・菲涅": "$30.00",
+            "組合・月蝕": "$150.00",
+            "付費角色・蘿潔爾": "$30.00",
+            "組合・灰鱗追獵隊": "$220.00",
+            "付費角色・艾洛溫": "$30.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796702378510,
           "price": 30,
           "formattedPrice": "$30.00",
@@ -337956,6 +338012,14 @@
       "formattedPrice": "$90.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 100,
+          "formattedPrice": "$100.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796586852015,

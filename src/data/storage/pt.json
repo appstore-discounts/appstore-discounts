@@ -28847,6 +28847,21 @@
     "history": [
       [
         {
+          "timestamp": 1796786228216,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
+          "inAppPurchases": {
+            "Pacote de Prestígio pequeno": "1,99 €",
+            "Pacote de Prestígio médio": "8,99 €",
+            "Aceleração Ilimitada!": "3,99 €",
+            "O dobro de XP, sem limites!": "3,99 €",
+            "Pacote final Prestige": "39,99 €",
+            "Pacote de Prestígio ótimo": "19,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795657011458,
           "price": 0.99,
           "formattedPrice": "0,99 €",
@@ -40507,8 +40522,8 @@
   "892298572": {
     "name": "Buff Knight - RPG Runner",
     "maxPriceInfo": {
-      "price": 0.29,
-      "formattedPrice": "0,29 €",
+      "price": 0.99,
+      "formattedPrice": "0,99 €",
       "Meal Donation": "9,99 €",
       "Coffee Donation": "5,99 €",
       "Candy Donation": "0,99 €"
@@ -40521,6 +40536,18 @@
       "Candy Donation": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "Meal Donation": "9,99 €",
+            "Coffee Donation": "5,99 €",
+            "Candy Donation": "0,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796215950620,
@@ -55098,7 +55125,9 @@
       "福运十次": "3,99 €",
       "至尊门票": "17,99 €",
       "应援十次": "3,99 €",
-      "幸运转盘": "17,99 €"
+      "幸运转盘": "17,99 €",
+      "寻宝十次": "3,99 €",
+      "邀请函": "17,99 €"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -55120,9 +55149,30 @@
       "福运十次": "3,99 €",
       "至尊门票": "17,99 €",
       "应援十次": "3,99 €",
-      "幸运转盘": "17,99 €"
+      "幸运转盘": "17,99 €",
+      "寻宝十次": "3,99 €",
+      "邀请函": "17,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "寻宝十次": "3,99 €",
+            "邀请函": "17,99 €",
+            "幸运转盘": "17,99 €",
+            "至尊门票": "17,99 €",
+            "应援十次": "3,99 €",
+            "福运铃铛": "17,99 €",
+            "福运十次": "3,99 €",
+            "战姬参战": "99,99 €",
+            "火鸡宴会": "17,99 €",
+            "提升十级": "3,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1782763047411,
@@ -62969,11 +63019,21 @@
       "CarSafe Conjunto de segurança": "2,99 €"
     },
     "minPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "0,99 €",
+      "price": 0,
+      "formattedPrice": "Gratuito",
       "CarSafe Conjunto de segurança": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "CarSafe Conjunto de segurança": "2,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1780916065163,
@@ -84042,6 +84102,25 @@
     "history": [
       [
         {
+          "timestamp": 1796786228216,
+          "price": 4.99,
+          "formattedPrice": "4,99 €",
+          "inAppPurchases": {
+            "Explorer Pack": "11,99 €",
+            "Euro Trip": "3,99 €",
+            "The Complete Collection": "39,99 €",
+            "Enchanted Forest Board": "6,99 €",
+            "New York 2121 Board": "6,99 €",
+            "New York 2121": "14,99 €",
+            "Welcome Offer": "19,99 €",
+            "Promotion": "19,99 €",
+            "The Dragon": "3,49 €",
+            "The Ultimate Edition Welcome Offer": "24,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795964879867,
           "price": 4.99,
           "formattedPrice": "4,99 €",
@@ -89010,6 +89089,14 @@
     "history": [
       [
         {
+          "timestamp": 1796786228216,
+          "price": 7.99,
+          "formattedPrice": "7,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795657011458,
           "price": 0.99,
           "formattedPrice": "0,99 €",
@@ -90832,6 +90919,25 @@
       "Intro Offer (low)": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 4.99,
+          "formattedPrice": "4,99 €",
+          "inAppPurchases": {
+            "Zenith Islands DLC": "2,99 €",
+            "Master Package": "10,99 €",
+            "Starter Package": "2,99 €",
+            "Tamer Kit": "0,99 €",
+            "Prime Dimension DLC": "3,99 €",
+            "Prime Gemma 500": "2,99 €",
+            "Hunter Package": "4,99 €",
+            "Prime Gemma 1200": "4,99 €",
+            "Elite Offer": "4,99 €",
+            "Prime gemma 100": "0,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796586852015,
@@ -105469,6 +105575,25 @@
     "history": [
       [
         {
+          "timestamp": 1796786228216,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {
+            "Content Bundle 1": "9,99 €",
+            "Getaway Car Pack": "2,99 €",
+            "Modified Monsters Car Pack": "2,99 €",
+            "Racing Heroes Car Pack": "2,99 €",
+            "Content Bundle 2": "7,99 €",
+            "Steel & Wheels Pack": "1,99 €",
+            "Reckless Car Pack": "2,99 €",
+            "Rusty Rats Car Pack": "2,99 €",
+            "Off-Road Car Pack": "2,99 €",
+            "Goofy Roofs Pack": "0,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795657011458,
           "price": 2.99,
           "formattedPrice": "2,99 €",
@@ -108655,10 +108780,18 @@
       "formattedPrice": "9,99 €"
     },
     "minPriceInfo": {
-      "price": 5.99,
-      "formattedPrice": "5,99 €"
+      "price": 3.99,
+      "formattedPrice": "3,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1785362447338,
@@ -113707,6 +113840,14 @@
       "formattedPrice": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795657011458,
@@ -145032,6 +145173,14 @@
     "history": [
       [
         {
+          "timestamp": 1796786228216,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795657011458,
           "price": 2.99,
           "formattedPrice": "2,99 €",
@@ -155628,6 +155777,14 @@
     "history": [
       [
         {
+          "timestamp": 1796786228216,
+          "price": 7.99,
+          "formattedPrice": "7,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1786904841254,
           "price": 3.99,
           "formattedPrice": "3,99 €",
@@ -158484,7 +158641,17 @@
       "Herói · Yarna": "0,99 €",
       "Herói · Unheo": "0,99 €",
       "Pacote · Caçada Cinzescama": "7,99 €",
-      "Pacote · Eclipse": "5,99 €"
+      "Pacote · Eclipse": "5,99 €",
+      "Pacote de tema · Natal": "0,99 €",
+      "Pacote · Natal do Eclipse": "0,99 €",
+      "Pacote · Natal de Escamacinza": "0,99 €",
+      "Pacote · Natal dos cavaleiros": "1,99 €",
+      "Pacote · Presentes lendários": "5,99 €",
+      "Pacote · Noite do Papai Noel": "2,99 €",
+      "Pacote · Trenó e oficina": "3,99 €",
+      "Pacote · Cantigas e estrelas": "2,99 €",
+      "Ceifador da noite feliz": "0,49 €",
+      "Dançarina do laço vermelho": "0,49 €"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -158518,9 +158685,38 @@
       "Herói · Yarna": "0,99 €",
       "Herói · Unheo": "0,99 €",
       "Pacote · Caçada Cinzescama": "7,99 €",
-      "Pacote · Eclipse": "5,99 €"
+      "Pacote · Eclipse": "5,99 €",
+      "Pacote de tema · Natal": "0,99 €",
+      "Pacote · Natal do Eclipse": "0,99 €",
+      "Pacote · Natal de Escamacinza": "0,99 €",
+      "Pacote · Natal dos cavaleiros": "1,99 €",
+      "Pacote · Presentes lendários": "5,99 €",
+      "Pacote · Noite do Papai Noel": "2,99 €",
+      "Pacote · Trenó e oficina": "3,99 €",
+      "Pacote · Cantigas e estrelas": "2,99 €",
+      "Ceifador da noite feliz": "0,49 €",
+      "Dançarina do laço vermelho": "0,49 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "Pacote de tema · Natal": "0,99 €",
+            "Pacote · Natal do Eclipse": "0,99 €",
+            "Pacote · Natal de Escamacinza": "0,99 €",
+            "Pacote · Natal dos cavaleiros": "1,99 €",
+            "Pacote · Presentes lendários": "5,99 €",
+            "Pacote · Noite do Papai Noel": "2,99 €",
+            "Pacote · Trenó e oficina": "3,99 €",
+            "Pacote · Cantigas e estrelas": "2,99 €",
+            "Ceifador da noite feliz": "0,49 €",
+            "Dançarina do laço vermelho": "0,49 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -159442,6 +159638,14 @@
       "formattedPrice": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796609814373,

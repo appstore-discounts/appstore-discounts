@@ -1,5 +1,65 @@
 [
   {
+    "trackId": 1194938970,
+    "region": "pt",
+    "timestamp": 1796786228216,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "0,99 €",
+        "to": "Gratuito",
+        "range": "[Gratuito ~ 0,99 €]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Gratuito",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1194938970",
+    "trackName": "Miracle行车记录仪-开车必备智能安全助手",
+    "firstRecordedAt": 1779875386311
+  },
+  {
+    "trackId": 1604675493,
+    "region": "pt",
+    "timestamp": 1796786228216,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "9,99 €",
+        "to": "3,99 €",
+        "range": "[3,99 € ~ 9,99 €]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "3,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1604675493",
+    "trackName": "Descenders",
+    "firstRecordedAt": 1777371742983
+  },
+  {
+    "trackId": 6801866888,
+    "region": "pt",
+    "timestamp": 1796786228216,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "6,99 €",
+        "to": "3,99 €",
+        "range": "[2,99 € ~ 6,99 €]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "3,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6801866888",
+    "trackName": "Quando foi? - O último dia",
+    "firstRecordedAt": 1790284283691
+  },
+  {
     "trackId": 6746944662,
     "region": "pt",
     "timestamp": 1796751802676,
@@ -15020,7 +15080,7 @@
         "name": "Price",
         "from": "9,99 €",
         "to": "5,99 €",
-        "range": "[5,99 € ~ 9,99 €]"
+        "range": "[3,99 € ~ 9,99 €]"
       }
     ],
     "price": 5.99,

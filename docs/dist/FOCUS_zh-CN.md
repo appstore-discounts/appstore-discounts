@@ -64,7 +64,7 @@
 |2446|1008692660|自动|❌|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|
 |2445|6832769102|自动|❌|Survival Days：殭屍末日求生|Survival Days：殭屍末日求生|Survival Days：殭屍末日求生|Survival Days|Survival Days|Survival Days|
 |2444|951627022|自动|復得 － 照片扫描仪加强版|照片掃描儀加強版|照片掃描儀加強版|照片掃描儀加強版|Photo Scan Plus|Photo Scanner Plus|Photo Scanner Plus|
-|2443|6833608280|自动|FarView 远迹|❌|❌|❌|❌|❌|❌|
+|2443|6833608280|自动|FarView 远迹:看更大的世界，去更远的地方|❌|❌|❌|❌|❌|❌|
 |2442|6833854183|自动|❌|誰偷吃了蛋撻？|誰偷吃了蛋撻？|誰偷吃了蛋撻？|Who Ate the Egg Tart?|Who Ate the Egg Tart?|誰偷吃了蛋撻？|
 |2441|6826478625|自动|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|Pocket Mac Lab|
 |2440|6834208556|手动|Sorapuff: 飞行恐惧安心助手|Sorapuff: 飛行恐懼安心助手|Sorapuff: 飛行恐懼安心助手|Sorapuff: 飛行恐懼安心助手|Sorapuff: Fear of Flying Help|Sorapuff: Fear of Flying Help|Sorapuff: Medo de Voar|

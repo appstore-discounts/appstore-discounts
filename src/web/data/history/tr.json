@@ -57506,6 +57506,22 @@
     "history": [
       [
         {
+          "timestamp": 1796786228216,
+          "price": 49.99,
+          "formattedPrice": "₺49,99",
+          "inAppPurchases": {
+            "Fast forward": "₺69,99",
+            "Small Prestige Pack": "₺29,99",
+            "Medium Prestige Pack": "₺149,99",
+            "XP Buff x2": "₺69,99",
+            "Awesome Prestige Pack": "₺349,99",
+            "Insane Prestige Package": "₺4.999,99",
+            "Ultimate Prestige Package": "₺619,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 19.99,
           "formattedPrice": "₺19,99",
@@ -83380,8 +83396,8 @@
     "trackName": "Buff Knight: Retro Runner RPG",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 11.99,
-      "formattedPrice": "₺11,99",
+      "price": 46.99,
+      "formattedPrice": "₺46,99",
       "Meal Donation": "₺599,99",
       "Coffee Donation": "₺299,99",
       "Candy Donation": "₺59,99"
@@ -83394,6 +83410,18 @@
       "Candy Donation": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 46.99,
+          "formattedPrice": "₺46,99",
+          "inAppPurchases": {
+            "Meal Donation": "₺599,99",
+            "Coffee Donation": "₺299,99",
+            "Candy Donation": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -95850,14 +95878,22 @@
     "trackName": "Analog Tokyo",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 39.99,
       "formattedPrice": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -116273,7 +116309,9 @@
       "福运十次": "₺249,99",
       "至尊门票": "₺999,99",
       "应援十次": "₺249,99",
-      "幸运转盘": "₺999,99"
+      "幸运转盘": "₺999,99",
+      "寻宝十次": "₺249,99",
+      "邀请函": "₺999,99"
     },
     "minPriceInfo": {
       "price": 4.99,
@@ -116306,9 +116344,30 @@
       "福运十次": "₺199,99",
       "至尊门票": "₺799,99",
       "应援十次": "₺199,99",
-      "幸运转盘": "₺799,99"
+      "幸运转盘": "₺799,99",
+      "寻宝十次": "₺249,99",
+      "邀请函": "₺999,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "寻宝十次": "₺249,99",
+            "邀请函": "₺999,99",
+            "幸运转盘": "₺999,99",
+            "至尊门票": "₺999,99",
+            "应援十次": "₺249,99",
+            "福运铃铛": "₺999,99",
+            "福运十次": "₺249,99",
+            "战姬参战": "₺5.999,99",
+            "火鸡宴会": "₺999,99",
+            "提升十级": "₺249,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -116953,6 +117012,25 @@
       "Bloonscrapper Unlock Pack": "₺499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {
+            "Pile O Monkey Money Sale": "₺199,99",
+            "Monkey Money": "₺119,99",
+            "(5,000) Monkey XP": "₺19,99",
+            "Full Tower Unlock": "₺299,99",
+            "Pile O Monkey Money": "₺299,99",
+            "Vault O Monkey Money Sale": "₺299,99",
+            "Double Cash Mode": "₺399,99",
+            "Extra Monkey Money": "₺119,99",
+            "Paragon Unlock": "₺299,99",
+            "Tower and Paragon Unlock": "₺599,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796500511222,
@@ -130224,11 +130302,21 @@
       "CarSafe Driving Safety Suite": "₺199,99"
     },
     "minPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99",
+      "price": 0,
+      "formattedPrice": "Free",
       "CarSafe Driving Safety Suite": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "CarSafe Driving Safety Suite": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -199015,6 +199103,14 @@
     "history": [
       [
         {
+          "timestamp": 1796786228216,
+          "price": 139.99,
+          "formattedPrice": "₺139,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795657011458,
           "price": 19.99,
           "formattedPrice": "₺19,99",
@@ -231690,6 +231786,25 @@
     "history": [
       [
         {
+          "timestamp": 1796786228216,
+          "price": 169.99,
+          "formattedPrice": "₺169,99",
+          "inAppPurchases": {
+            "Getaway Car Pack": "₺49,99",
+            "Content Bundle 1": "₺169,99",
+            "Steel & Wheels Pack": "₺29,99",
+            "Content Bundle 2": "₺139,99",
+            "Off-Road Car Pack": "₺49,99",
+            "Modified Monsters Car Pack": "₺49,99",
+            "Reckless Car Pack": "₺49,99",
+            "Banger Racing Car Pack": "₺49,99",
+            "Racing Heroes Car Pack": "₺49,99",
+            "Rusty Rats Car Pack": "₺49,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796586852015,
           "price": 49.99,
           "formattedPrice": "₺49,99",
@@ -237683,6 +237798,14 @@
     "history": [
       [
         {
+          "timestamp": 1796786228216,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 599.99,
           "formattedPrice": "₺599,99",
@@ -239929,14 +240052,22 @@
     "trackName": "PhotoSync-Backup your photos",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 39.99,
-      "formattedPrice": "₺39,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1735862892558,
@@ -247401,6 +247532,14 @@
       "formattedPrice": "₺11,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 169.99,
+          "formattedPrice": "₺169,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795657011458,
@@ -272431,6 +272570,25 @@
       "Airbus A321 XLR": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "₺249,99",
+            "Boeing 737 MAX 9": "₺119,99",
+            "Boeing 777-300ER": "₺119,99",
+            "Airbus A380": "₺119,99",
+            "Boeing 737-900": "₺119,99",
+            "The Aircraft Bundle": "₺1.499,99",
+            "Global scenery - 12 months": "₺999,99",
+            "Boeing 747-400": "₺119,99",
+            "Airbus A350-1000": "₺249,99",
+            "UH-60": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796702378510,
@@ -311441,6 +311599,14 @@
     "history": [
       [
         {
+          "timestamp": 1796786228216,
+          "price": 169.99,
+          "formattedPrice": "₺169,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795657011458,
           "price": 49.99,
           "formattedPrice": "₺49,99",
@@ -323741,14 +323907,22 @@
     "trackName": "Alpin Quest: Offline Maps PRO",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 399.99,
-      "formattedPrice": "₺399,99"
+      "price": 449.99,
+      "formattedPrice": "₺449,99"
     },
     "minPriceInfo": {
       "price": 19.99,
       "formattedPrice": "₺19,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 449.99,
+          "formattedPrice": "₺449,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -327315,7 +327489,17 @@
       "Hero · Yarna": "₺59,99",
       "Hero · Unheo": "₺59,99",
       "Bundle · Ashscale Hunt": "₺399,99",
-      "Bundle · Eclipse": "₺299,99"
+      "Bundle · Eclipse": "₺299,99",
+      "Theme Pack · Christmas": "₺59,99",
+      "Pack · Eclipse Christmas": "₺59,99",
+      "Pack · Ashscale Christmas": "₺59,99",
+      "Pack · Knights’ Christmas": "₺119,99",
+      "Pack · Gifts of Legends": "₺299,99",
+      "Pack · Santa’s Night": "₺199,99",
+      "Pack · Sleigh and Workshop": "₺249,99",
+      "Pack · Carols and Stars": "₺199,99",
+      "Silent Night Reaper": "₺29,99",
+      "Red Ribbon Dancer": "₺29,99"
     },
     "minPriceInfo": {
       "price": 49.99,
@@ -327349,9 +327533,38 @@
       "Hero · Yarna": "₺49,99",
       "Hero · Unheo": "₺49,99",
       "Bundle · Ashscale Hunt": "₺399,99",
-      "Bundle · Eclipse": "₺299,99"
+      "Bundle · Eclipse": "₺299,99",
+      "Theme Pack · Christmas": "₺59,99",
+      "Pack · Eclipse Christmas": "₺59,99",
+      "Pack · Ashscale Christmas": "₺59,99",
+      "Pack · Knights’ Christmas": "₺119,99",
+      "Pack · Gifts of Legends": "₺299,99",
+      "Pack · Santa’s Night": "₺199,99",
+      "Pack · Sleigh and Workshop": "₺249,99",
+      "Pack · Carols and Stars": "₺199,99",
+      "Silent Night Reaper": "₺29,99",
+      "Red Ribbon Dancer": "₺29,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 49.99,
+          "formattedPrice": "₺49,99",
+          "inAppPurchases": {
+            "Theme Pack · Christmas": "₺59,99",
+            "Pack · Eclipse Christmas": "₺59,99",
+            "Pack · Ashscale Christmas": "₺59,99",
+            "Pack · Knights’ Christmas": "₺119,99",
+            "Pack · Gifts of Legends": "₺299,99",
+            "Pack · Santa’s Night": "₺199,99",
+            "Pack · Sleigh and Workshop": "₺249,99",
+            "Pack · Carols and Stars": "₺199,99",
+            "Silent Night Reaper": "₺29,99",
+            "Red Ribbon Dancer": "₺29,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -327664,7 +327877,7 @@
       "Spell Shop": "₺149,99",
       "TOWERS OFFER 09": "₺399,99",
       "Tower Owl": "₺299,99",
-      "Hero Osnir": "₺249,99",
+      "Hero Osnir": "₺299,99",
       "Hero Dalia": "₺249,99",
       "Spell Sheepmorph": "₺249,99",
       "Hero Illiana": "₺249,99",
@@ -327722,6 +327935,25 @@
       "MIX OFFER 11": "₺499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {
+            "Hero Ashbite": "₺399,99",
+            "Tower Owl": "₺299,99",
+            "Tower Wildcat": "₺299,99",
+            "Hero Osnir": "₺299,99",
+            "ALL HEROES BUNDLE": "₺1.499,99",
+            "ALL TOWERS BUNDLE": "₺1.299,99",
+            "Tower Forger": "₺299,99",
+            "Hero Drakkan": "₺399,99",
+            "ALL SPELLS BUNDLE": "₺799,99",
+            "Hero Ignus": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796647436903,
@@ -329638,6 +329870,14 @@
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796786228216,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796609814373,
