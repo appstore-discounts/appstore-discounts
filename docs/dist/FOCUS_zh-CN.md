@@ -73,7 +73,7 @@
 |2437|6822285409|手动|❌|Skywall：多螢幕直播電視|Skywall：多螢幕直播電視|Skywall：多螢幕直播電視|Skywall: Multiview Live TV|Skywall: Multiview Live TV|Skywall: Multiview em direto|
 |2436|6834179800|手动|Spaceclear：手机存储空间清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear: Phone Cleaner|Spaceclear: Phone Cleaner|Spaceclear: Limpeza de Memória|
 |2435|550067264|自动|❌|客滿餐廳物語|客滿餐廳物語|客滿餐廳物語|Cafeteria Nipponica|Cafeteria Nipponica|Cafeteria Nipponica|
-|2434|6832405958|自动|指尖乐器－腕上演奏|指尖樂器－腕上演奏|指尖樂器－腕上演奏|指尖樂器－腕上演奏|Fingertip Instruments|Fingertip Instruments|❌|
+|2434|6832405958|自动|指尖乐器－腕上演奏|Fingertip Instruments|Fingertip Instruments|Fingertip Instruments|Fingertip Instruments|Fingertip Instruments|❌|
 |2433|1490656387|自动|Incognito — 私密浏览器|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|
 |2432|6756707224|自动|❌|都市傳說解體中心|都市傳說解體中心|都市傳說解體中心|Urban Myth Dissolution Center|Urban Myth Dissolution Center|Urban Myth Dissolution Center|
 |2431|392746207|自动|Sporløs: Private Browser|Sporløs: Private Browser|Sporløs: Private Browser|Sporløs: Private Browser|Sporløs: Private Browser|Sporløs: Private Browser|Sporløs: Navegador privado|
@@ -552,7 +552,7 @@
 |1958|6760693468|自动|对不起，我是警察|对不起，我是警察|对不起，我是警察|对不起，我是警察|对不起，我是警察|对不起，我是警察|对不起，我是警察|
 |1957|1604675493|自动|❌|Descenders|Descenders|Descenders|Descenders|Descenders|Descenders|
 |1956|6762970009|自动|❌|❌|❌|❌|❌|Otoparkçı|❌|
-|1955|480517945|自动|X-Anatomy Pro: CT anatomy|X-Anatomy Pro: CT anatomy|X-Anatomy Pro: CT anatomy|X-Anatomy Pro: CT anatomy|X-Anatomy Pro: CT anatomy|X-Anatomy Pro: CT anatomy|❌|
+|1955|480517945|自动|X-Anatomy Classic: CT Anatomy|X-Anatomy Classic: CT Anatomy|X-Anatomy Classic: CT Anatomy|X-Anatomy Classic: CT Anatomy|X-Anatomy Classic: CT Anatomy|X-Anatomy Classic: CT Anatomy|❌|
 |1954|299216019|自动|Translator with Voice|Translator with Voice|Translator with Voice|Translator with Voice|Translator with Voice|Translator with Voice|Translator with Voice|
 |1953|1387167006|自动|❌|Алфавит: азбука для детей 2+|Алфавит: азбука для детей 2+|Алфавит: азбука для детей 2+|Алфавит: азбука для детей 2+|Алфавит: азбука для детей 2+|Алфавит: азбука для детей 2+|
 |1952|432791399|自动|Cloud Baby Monitor|❌|Cloud Baby Monitor|Cloud Baby Monitor|Cloud Baby Monitor|Cloud Baby Monitor|Cloud Baby Monitor|

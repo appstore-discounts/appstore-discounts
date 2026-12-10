@@ -30138,14 +30138,29 @@
     "minPriceInfo": {
       "price": 33,
       "formattedPrice": "$33.00",
-      "Complete Set": "$130.00",
-      "Full Armor": "$70.00",
-      "All Health Boosts": "$33.00",
-      "All Subtanks": "$33.00",
-      "All Weapons": "$70.00",
-      "Arranged BGMs": "$100.00"
+      "Complete Set": "$110.00",
+      "Full Armor": "$55.00",
+      "All Health Boosts": "$30.00",
+      "All Subtanks": "$30.00",
+      "All Weapons": "$55.00",
+      "Arranged BGMs": "$85.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796893956134,
+          "price": 33,
+          "formattedPrice": "$33.00",
+          "inAppPurchases": {
+            "Complete Set": "$110.00",
+            "Full Armor": "$55.00",
+            "All Health Boosts": "$30.00",
+            "All Subtanks": "$30.00",
+            "All Weapons": "$55.00",
+            "Arranged BGMs": "$85.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795509367484,
@@ -34663,7 +34678,7 @@
     ]
   },
   "480517945": {
-    "name": "X-Anatomy Pro: CT anatomy",
+    "name": "X-Anatomy Classic: CT Anatomy",
     "maxPriceInfo": {
       "price": 320,
       "formattedPrice": "$320.00"
@@ -76099,6 +76114,22 @@
     "history": [
       [
         {
+          "timestamp": 1796893956134,
+          "price": 10,
+          "formattedPrice": "$10.00",
+          "inAppPurchases": {
+            "Main Story Set": "$270.00",
+            "Special Episode": "$40.00",
+            "Costume Set": "$10.00",
+            "Episode 2": "$170.00",
+            "Episode 3": "$170.00",
+            "Episode 5": "$170.00",
+            "Episode 4": "$170.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795509367484,
           "price": 33,
           "formattedPrice": "$33.00",
@@ -116251,6 +116282,20 @@
     "history": [
       [
         {
+          "timestamp": 1796893956134,
+          "price": 10,
+          "formattedPrice": "$10.00",
+          "inAppPurchases": {
+            "All Episodes Set": "$270.00",
+            "Turnabout Trump, Part 2": "$70.00",
+            "Turnabout Succession": "$170.00",
+            "Turnabout Serenade": "$170.00",
+            "Turnabout Corner": "$170.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795509367484,
           "price": 33,
           "formattedPrice": "$33.00",
@@ -128716,6 +128761,14 @@
       "formattedPrice": "$30.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796893956134,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1794290710109,
@@ -144183,10 +144236,18 @@
       "formattedPrice": "$690.00"
     },
     "minPriceInfo": {
-      "price": 690,
-      "formattedPrice": "$690.00"
+      "price": 560,
+      "formattedPrice": "$560.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796893956134,
+          "price": 560,
+          "formattedPrice": "$560.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1774263596218,
@@ -159837,10 +159898,21 @@
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免費",
-      "Pro 終身版": "$60.00",
+      "Pro 終身版": "$30.00",
       "Pro 14 天通行證": "$30.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796893956134,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Pro 14 天通行證": "$30.00",
+            "Pro 終身版": "$30.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795964879867,
@@ -227175,6 +227247,14 @@
     "history": [
       [
         {
+          "timestamp": 1796893956134,
+          "price": 280,
+          "formattedPrice": "$280.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795509367484,
           "price": 790,
           "formattedPrice": "$790.00",
@@ -230704,6 +230784,25 @@
       "Season 2 Pass": "$320.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796893956134,
+          "price": 60,
+          "formattedPrice": "$60.00",
+          "inAppPurchases": {
+            "終極套件": "$490.00",
+            "第1季套件": "$320.00",
+            "作弊與懲罰": "$150.00",
+            "超越掩體": "$220.00",
+            "終極套件 (折扣)": "$390.00",
+            "終極套件 (大折扣)": "$150.00",
+            "新領導者": "$150.00",
+            "祕密地堡": "$220.00",
+            "生存指南": "$90.00",
+            "第1季套件 (折扣)": "$220.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796415697681,
@@ -237565,13 +237664,28 @@
     "name": "動森圈圈",
     "maxPriceInfo": {
       "price": 150,
-      "formattedPrice": "$150.00"
+      "formattedPrice": "$150.00",
+      "42 Sync Credits": "$120.00",
+      "8 Sync Credits": "$30.00"
     },
     "minPriceInfo": {
       "price": 150,
-      "formattedPrice": "$150.00"
+      "formattedPrice": "$150.00",
+      "42 Sync Credits": "$120.00",
+      "8 Sync Credits": "$30.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796893956134,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {
+            "42 Sync Credits": "$120.00",
+            "8 Sync Credits": "$30.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793217915729,
@@ -293939,6 +294053,14 @@
     "history": [
       [
         {
+          "timestamp": 1796893956134,
+          "price": 90,
+          "formattedPrice": "$90.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795509367484,
           "price": 860,
           "formattedPrice": "$860.00",
@@ -296723,6 +296845,25 @@
       "3.99美元商品": "$120.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796893956134,
+          "price": 10,
+          "formattedPrice": "$10.00",
+          "inAppPurchases": {
+            "3.99美元商品2": "$120.00",
+            "0.99美元商品": "$30.00",
+            "12.99美元商品2": "$390.00",
+            "12.99美元商品": "$390.00",
+            "19.99美元商品": "$690.00",
+            "49.99美元商品": "$1,490.00",
+            "3.99美元商品": "$120.00",
+            "14.99美元商品": "$490.00",
+            "99.99美元商品": "$2,990.00",
+            "8.99美元商品": "$290.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796376619844,
@@ -324561,6 +324702,14 @@
     "history": [
       [
         {
+          "timestamp": 1796893956134,
+          "price": 490,
+          "formattedPrice": "$490.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1789556078824,
           "price": 690,
           "formattedPrice": "$690.00",
@@ -336400,7 +336549,7 @@
     ]
   },
   "6832405958": {
-    "name": "指尖樂器－腕上演奏",
+    "name": "Fingertip Instruments",
     "maxPriceInfo": {
       "price": 30,
       "formattedPrice": "$30.00"
@@ -337633,14 +337782,22 @@
   "6840534447": {
     "name": "棒球人生：傳奇之路",
     "maxPriceInfo": {
-      "price": 30,
-      "formattedPrice": "$30.00"
+      "price": 60,
+      "formattedPrice": "$60.00"
     },
     "minPriceInfo": {
       "price": 30,
       "formattedPrice": "$30.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796893956134,
+          "price": 60,
+          "formattedPrice": "$60.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796751802676,
@@ -337654,14 +337811,22 @@
   "6840534798": {
     "name": "我要渡劫 一劍登仙",
     "maxPriceInfo": {
-      "price": 30,
-      "formattedPrice": "$30.00"
+      "price": 60,
+      "formattedPrice": "$60.00"
     },
     "minPriceInfo": {
       "price": 30,
       "formattedPrice": "$30.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796893956134,
+          "price": 60,
+          "formattedPrice": "$60.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796751802676,

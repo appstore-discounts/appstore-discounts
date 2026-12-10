@@ -1,5 +1,253 @@
 [
   {
+    "trackId": 882362024,
+    "region": "us",
+    "timestamp": 1796893956134,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$0.99",
+        "to": "$0.49",
+        "range": "[$0.49 ~ $0.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Main Story Set",
+        "from": "$14.99",
+        "to": "$9.49",
+        "range": "[$9.49 ~ $14.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Special Episode",
+        "from": "$2.99",
+        "to": "$1.49",
+        "range": "[$1.49 ~ $2.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Costume Set",
+        "from": "$0.99",
+        "to": "$0.49",
+        "range": "[$0.49 ~ $0.99]"
+      }
+    ],
+    "price": 0.49,
+    "formattedPrice": "$0.49",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id882362024",
+    "trackName": "Ace Attorney: Dual Destinies",
+    "firstRecordedAt": 1788602462583
+  },
+  {
+    "trackId": 1001096601,
+    "region": "us",
+    "timestamp": 1796893956134,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$3.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $3.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1001096601",
+    "trackName": "1941 Frozen Front Premium",
+    "firstRecordedAt": 1745593334191
+  },
+  {
+    "trackId": 1136993233,
+    "region": "us",
+    "timestamp": 1796893956134,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$0.99",
+        "to": "$0.49",
+        "range": "[$0.49 ~ $0.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "All Episodes Set",
+        "from": "$14.99",
+        "to": "$9.49",
+        "range": "[$9.49 ~ $14.99]"
+      }
+    ],
+    "price": 0.49,
+    "formattedPrice": "$0.49",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1136993233",
+    "trackName": "Apollo Justice Ace Attorney",
+    "firstRecordedAt": 1761304267230
+  },
+  {
+    "trackId": 1239299402,
+    "region": "us",
+    "timestamp": 1796893956134,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $4.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1239299402",
+    "trackName": "Street Fighter IV CE",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 1614771445,
+    "region": "us",
+    "timestamp": 1796893956134,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$1.49",
+        "to": "Free",
+        "range": "[Free ~ $2.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1614771445",
+    "trackName": "Rotaeno",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 1621065119,
+    "region": "us",
+    "timestamp": 1796893956134,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$24.99",
+        "to": "$9.89",
+        "range": "[$9.89 ~ $24.99]"
+      }
+    ],
+    "price": 9.89,
+    "formattedPrice": "$9.89",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1621065119",
+    "trackName": "Ace Attorney Trilogy",
+    "firstRecordedAt": 1745362938822
+  },
+  {
+    "trackId": 1625083646,
+    "region": "us",
+    "timestamp": 1796893956134,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$10.99",
+        "to": "$1.99",
+        "range": "[$0.29 ~ $10.99]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "$1.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1625083646",
+    "trackName": "Endling",
+    "firstRecordedAt": 1784661653349
+  },
+  {
+    "trackId": 6670190133,
+    "region": "us",
+    "timestamp": 1796893956134,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$14.99",
+        "to": "$9.99",
+        "range": "[$9.99 ~ $14.99]"
+      }
+    ],
+    "price": 9.99,
+    "formattedPrice": "$9.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6670190133",
+    "trackName": "Doraemon Dorayaki Shop Story",
+    "firstRecordedAt": 1745375383677
+  },
+  {
+    "trackId": 6446021269,
+    "region": "us",
+    "timestamp": 1796893956134,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$29.99",
+        "to": "$2.99",
+        "range": "[$0.99 ~ $29.99]"
+      }
+    ],
+    "price": 2.99,
+    "formattedPrice": "$2.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6446021269",
+    "trackName": "MEGA MAN X DiVE Offline",
+    "firstRecordedAt": 1745481777335
+  },
+  {
+    "trackId": 6760114671,
+    "region": "us",
+    "timestamp": 1796893956134,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$19.99",
+        "to": "$14.99",
+        "range": "[$0.99 ~ $19.99]"
+      }
+    ],
+    "price": 14.99,
+    "formattedPrice": "$14.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6760114671",
+    "trackName": "Internet Speed Limiter",
+    "firstRecordedAt": 1777990414423
+  },
+  {
+    "trackId": 6757846100,
+    "region": "us",
+    "timestamp": 1796893956134,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "$1.79",
+        "range": "[$1.79 ~ $2.99]"
+      }
+    ],
+    "price": 1.79,
+    "formattedPrice": "$1.79",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6757846100",
+    "trackName": "This Aint Even Poker, Ya Joker",
+    "firstRecordedAt": 1781993190082
+  },
+  {
     "trackId": 625740630,
     "region": "us",
     "timestamp": 1796846435300,
@@ -6327,7 +6575,7 @@
         "name": "Price",
         "from": "$2.99",
         "to": "$1.99",
-        "range": "[$1.99 ~ $2.99]"
+        "range": "[$1.79 ~ $2.99]"
       }
     ],
     "price": 1.99,
@@ -10298,7 +10546,7 @@
         "name": "Price",
         "from": "$2.99",
         "to": "$1.99",
-        "range": "[$1.99 ~ $2.99]"
+        "range": "[$1.79 ~ $2.99]"
       }
     ],
     "price": 1.99,
@@ -15353,7 +15601,7 @@
         "name": "Price",
         "from": "$2.49",
         "to": "$1.99",
-        "range": "[$1.99 ~ $2.99]"
+        "range": "[$1.79 ~ $2.99]"
       }
     ],
     "price": 1.99,
@@ -18208,7 +18456,7 @@
         "name": "Price",
         "from": "$2.99",
         "to": "$2.49",
-        "range": "[$1.99 ~ $2.99]"
+        "range": "[$1.79 ~ $2.99]"
       }
     ],
     "price": 2.49,

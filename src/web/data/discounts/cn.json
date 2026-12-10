@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 1441522083,
+    "region": "cn",
+    "timestamp": 1796893956134,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Pro 永久会员",
+        "from": "¥12.00",
+        "to": "¥6.00",
+        "range": "[¥6.00 ~ ¥28.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免费",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id1441522083",
+    "trackName": "LED弹幕-手持弹幕显示屏，跑马灯滚动字幕",
+    "firstRecordedAt": 1783944326400
+  },
+  {
     "trackId": 625740630,
     "region": "cn",
     "timestamp": 1796846435300,
@@ -510,7 +530,7 @@
         "name": "Pro 永久会员",
         "from": "¥28.00",
         "to": "¥12.00",
-        "range": "[¥12.00 ~ ¥28.00]"
+        "range": "[¥6.00 ~ ¥28.00]"
       }
     ],
     "price": 0,
