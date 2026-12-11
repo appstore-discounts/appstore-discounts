@@ -1,5 +1,112 @@
 [
   {
+    "trackId": 682046579,
+    "region": "mo",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 3.99",
+        "to": "USD 0.99",
+        "range": "[USD 0.99 ~ USD 3.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "USD 0.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id682046579",
+    "trackName": "Tinybop 人體探秘",
+    "firstRecordedAt": 1745658131479
+  },
+  {
+    "trackId": 1062022008,
+    "region": "mo",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 19.99",
+        "to": "USD 14.99",
+        "range": "[USD 14.99 ~ USD 29.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "FCPXML Export",
+        "from": "USD 13.99",
+        "to": "USD 9.99",
+        "range": "[USD 9.99 ~ USD 19.99]"
+      }
+    ],
+    "price": 14.99,
+    "formattedPrice": "USD 14.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id1062022008",
+    "trackName": "LumaFusion",
+    "firstRecordedAt": 1745419646428
+  },
+  {
+    "trackId": 6478287619,
+    "region": "mo",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Mystic Mayhem Emoji Pack",
+        "from": "USD 1.99",
+        "to": "USD 0.99",
+        "range": "[USD 0.99 ~ USD 1.99]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "USD 3.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6478287619",
+    "trackName": "Exploding Kittens® 2",
+    "firstRecordedAt": 1751922702030
+  },
+  {
+    "trackId": 6814254443,
+    "region": "mo",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 4.99",
+        "to": "USD 0.99",
+        "range": "[USD 0.99 ~ USD 4.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "USD 0.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6814254443",
+    "trackName": "Pixel Miner：悠閒挖礦遊戲",
+    "firstRecordedAt": 1794221790401
+  },
+  {
+    "trackId": 6822574853,
+    "region": "mo",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Take My Money · Monthly",
+        "from": "USD 149.99",
+        "to": "USD 0.99",
+        "range": "[USD 0.99 ~ USD 149.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "USD 0.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6822574853",
+    "trackName": "小耳 - Watch全天录音智能体（原饭耳App）",
+    "firstRecordedAt": 1796317308606
+  },
+  {
     "trackId": 469343554,
     "region": "mo",
     "timestamp": 1796893956134,
@@ -204,7 +311,7 @@
     "formattedPrice": "USD 0.99",
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6822574853",
-    "trackName": "饭耳 - Watch全天录音智能体",
+    "trackName": "小耳 - Watch全天录音智能体（原饭耳App）",
     "firstRecordedAt": 1796317308606
   },
   {
@@ -25808,7 +25915,7 @@
         "name": "FCPXML Export",
         "from": "USD 19.99",
         "to": "USD 13.99",
-        "range": "[USD 12.99 ~ USD 19.99]"
+        "range": "[USD 9.99 ~ USD 19.99]"
       },
       {
         "type": "inAppPurchase",
@@ -27122,7 +27229,7 @@
         "name": "FCPXML Export",
         "from": "USD 19.99",
         "to": "USD 12.99",
-        "range": "[USD 12.99 ~ USD 19.99]"
+        "range": "[USD 9.99 ~ USD 19.99]"
       },
       {
         "type": "inAppPurchase",
@@ -32689,7 +32796,7 @@
         "name": "FCPXML Export",
         "from": "USD 19.99",
         "to": "USD 13.99",
-        "range": "[USD 12.99 ~ USD 19.99]"
+        "range": "[USD 9.99 ~ USD 19.99]"
       },
       {
         "type": "inAppPurchase",

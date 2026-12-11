@@ -1,5 +1,66 @@
 [
   {
+    "trackId": 1062022008,
+    "region": "us",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$29.99",
+        "to": "$19.99",
+        "range": "[$19.99 ~ $29.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Multicam Studio",
+        "from": "$19.99",
+        "to": "$14.99",
+        "range": "[$12.99 ~ $19.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Speed Ramping & Keyframing",
+        "from": "$19.99",
+        "to": "$14.99",
+        "range": "[$12.99 ~ $19.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "FCPXML Export",
+        "from": "$19.99",
+        "to": "$9.99",
+        "range": "[$9.99 ~ $19.99]"
+      }
+    ],
+    "price": 19.99,
+    "formattedPrice": "$19.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1062022008",
+    "trackName": "LumaFusion",
+    "firstRecordedAt": 1745419646428
+  },
+  {
+    "trackId": 6814254443,
+    "region": "us",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $4.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6814254443",
+    "trackName": "Pixel Miner: Cozy Digging Game",
+    "firstRecordedAt": 1794221790401
+  },
+  {
     "trackId": 882362024,
     "region": "us",
     "timestamp": 1796893956134,
@@ -27584,7 +27645,7 @@
         "name": "FCPXML Export",
         "from": "$19.99",
         "to": "$12.99",
-        "range": "[$12.99 ~ $19.99]"
+        "range": "[$9.99 ~ $19.99]"
       }
     ],
     "price": 19.99,
@@ -33201,7 +33262,7 @@
         "name": "FCPXML Export",
         "from": "$19.99",
         "to": "$13.99",
-        "range": "[$12.99 ~ $19.99]"
+        "range": "[$9.99 ~ $19.99]"
       },
       {
         "type": "inAppPurchase",

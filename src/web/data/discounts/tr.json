@@ -1,5 +1,85 @@
 [
   {
+    "trackId": 682046579,
+    "region": "tr",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺249,99",
+        "to": "₺149,99",
+        "range": "[₺149,99 ~ ₺249,99]"
+      }
+    ],
+    "price": 149.99,
+    "formattedPrice": "₺149,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id682046579",
+    "trackName": "The Human Body by Tinybop",
+    "firstRecordedAt": 1745658131479
+  },
+  {
+    "trackId": 1062022008,
+    "region": "tr",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺1.299,99",
+        "to": "₺769,99",
+        "range": "[₺759,99 ~ ₺1.299,99]"
+      }
+    ],
+    "price": 769.99,
+    "formattedPrice": "₺769,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1062022008",
+    "trackName": "LumaFusion",
+    "firstRecordedAt": 1745419646428
+  },
+  {
+    "trackId": 6816896250,
+    "region": "tr",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺249,99",
+        "to": "₺199,99",
+        "range": "[₺49,99 ~ ₺249,99]"
+      }
+    ],
+    "price": 199.99,
+    "formattedPrice": "₺199,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6816896250",
+    "trackName": "Tiny Computers",
+    "firstRecordedAt": 1792812452311
+  },
+  {
+    "trackId": 6814254443,
+    "region": "tr",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺299,99",
+        "to": "₺59,99",
+        "range": "[₺49,99 ~ ₺299,99]"
+      }
+    ],
+    "price": 59.99,
+    "formattedPrice": "₺59,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6814254443",
+    "trackName": "Pixel Miner: Cozy Digging Game",
+    "firstRecordedAt": 1794221790401
+  },
+  {
     "trackId": 882362024,
     "region": "tr",
     "timestamp": 1796893956134,
@@ -1882,7 +1962,7 @@
         "name": "Golden Key Card",
         "from": "₺799,99",
         "to": "₺399,99",
-        "range": "[₺399,99 ~ ₺799,99]"
+        "range": "[₺399,99 ~ ₺999,99]"
       },
       {
         "type": "inAppPurchase",
@@ -2623,7 +2703,7 @@
         "name": "Price",
         "from": "₺249,99",
         "to": "₺149,99",
-        "range": "[₺149,99 ~ ₺249,99]"
+        "range": "[₺149,99 ~ ₺299,99]"
       }
     ],
     "price": 149.99,
@@ -2830,7 +2910,7 @@
         "name": "Price",
         "from": "₺499,99",
         "to": "₺299,99",
-        "range": "[₺249,99 ~ ₺499,99]"
+        "range": "[₺249,99 ~ ₺599,99]"
       }
     ],
     "price": 299.99,
@@ -4151,7 +4231,7 @@
         "name": "Monthly Card",
         "from": "₺249,99",
         "to": "₺129,99",
-        "range": "[₺129,99 ~ ₺249,99]"
+        "range": "[₺129,99 ~ ₺299,99]"
       }
     ],
     "price": 19.99,
@@ -5485,7 +5565,7 @@
         "name": "Price",
         "from": "₺499,99",
         "to": "₺249,99",
-        "range": "[₺149,99 ~ ₺499,99]"
+        "range": "[₺149,99 ~ ₺599,99]"
       }
     ],
     "price": 249.99,
@@ -6140,7 +6220,7 @@
         "name": "Price",
         "from": "₺499,99",
         "to": "₺299,99",
-        "range": "[₺249,99 ~ ₺499,99]"
+        "range": "[₺249,99 ~ ₺599,99]"
       }
     ],
     "price": 299.99,
@@ -8239,7 +8319,7 @@
         "name": "Price",
         "from": "₺499,99",
         "to": "₺299,99",
-        "range": "[₺249,99 ~ ₺499,99]"
+        "range": "[₺249,99 ~ ₺599,99]"
       }
     ],
     "price": 299.99,
@@ -9844,7 +9924,7 @@
         "name": "Price",
         "from": "₺499,99",
         "to": "₺199,99",
-        "range": "[₺149,99 ~ ₺499,99]"
+        "range": "[₺149,99 ~ ₺599,99]"
       }
     ],
     "price": 199.99,
@@ -10091,7 +10171,7 @@
         "name": "Price",
         "from": "₺499,99",
         "to": "₺249,99",
-        "range": "[₺249,99 ~ ₺499,99]"
+        "range": "[₺249,99 ~ ₺599,99]"
       }
     ],
     "price": 249.99,
@@ -18005,7 +18085,7 @@
         "name": "Price",
         "from": "₺49,99",
         "to": "Free",
-        "range": "[Free ~ ₺49,99]"
+        "range": "[Free ~ ₺59,99]"
       }
     ],
     "price": 0,
@@ -18452,7 +18532,7 @@
         "name": "Price",
         "from": "₺49,99",
         "to": "Free",
-        "range": "[Free ~ ₺49,99]"
+        "range": "[Free ~ ₺59,99]"
       }
     ],
     "price": 0,
@@ -18972,7 +19052,7 @@
         "name": "Price",
         "from": "₺499,99",
         "to": "₺149,99",
-        "range": "[₺149,99 ~ ₺499,99]"
+        "range": "[₺149,99 ~ ₺599,99]"
       },
       {
         "type": "inAppPurchase",
@@ -20686,7 +20766,7 @@
         "name": "Price",
         "from": "₺299,99",
         "to": "₺49,99",
-        "range": "[₺49,99 ~ ₺299,99]"
+        "range": "[₺49,99 ~ ₺399,99]"
       }
     ],
     "price": 49.99,
@@ -21655,7 +21735,7 @@
         "name": "Price",
         "from": "₺299,99",
         "to": "₺149,99",
-        "range": "[₺129,99 ~ ₺299,99]"
+        "range": "[₺129,99 ~ ₺399,99]"
       }
     ],
     "price": 149.99,
@@ -23167,7 +23247,7 @@
         "name": "Price",
         "from": "₺499,99",
         "to": "₺249,99",
-        "range": "[₺149,99 ~ ₺499,99]"
+        "range": "[₺149,99 ~ ₺599,99]"
       }
     ],
     "price": 249.99,
@@ -28215,7 +28295,7 @@
         "name": "Price",
         "from": "₺499,99",
         "to": "₺199,99",
-        "range": "[₺149,99 ~ ₺499,99]"
+        "range": "[₺149,99 ~ ₺599,99]"
       },
       {
         "type": "inAppPurchase",
@@ -31757,7 +31837,7 @@
         "name": "Price",
         "from": "₺499,99",
         "to": "₺249,99",
-        "range": "[₺149,99 ~ ₺499,99]"
+        "range": "[₺149,99 ~ ₺599,99]"
       },
       {
         "type": "inAppPurchase",
@@ -34420,7 +34500,7 @@
         "name": "Monthly Card",
         "from": "₺249,99",
         "to": "₺129,99",
-        "range": "[₺129,99 ~ ₺249,99]"
+        "range": "[₺129,99 ~ ₺299,99]"
       }
     ],
     "price": 19.99,
@@ -35327,7 +35407,7 @@
         "name": "Price",
         "from": "₺499,99",
         "to": "₺199,99",
-        "range": "[₺149,99 ~ ₺499,99]"
+        "range": "[₺149,99 ~ ₺599,99]"
       },
       {
         "type": "inAppPurchase",
@@ -37608,7 +37688,7 @@
         "name": "Price",
         "from": "₺299,99",
         "to": "₺99,99",
-        "range": "[₺49,99 ~ ₺299,99]"
+        "range": "[₺49,99 ~ ₺399,99]"
       }
     ],
     "price": 99.99,
@@ -39307,7 +39387,7 @@
         "name": "Monthly Card",
         "from": "₺249,99",
         "to": "₺129,99",
-        "range": "[₺129,99 ~ ₺249,99]"
+        "range": "[₺129,99 ~ ₺299,99]"
       }
     ],
     "price": 19.99,
@@ -40757,7 +40837,7 @@
         "name": "Price",
         "from": "₺449,99",
         "to": "₺179,99",
-        "range": "[₺149,99 ~ ₺499,99]"
+        "range": "[₺149,99 ~ ₺599,99]"
       },
       {
         "type": "inAppPurchase",
@@ -43983,7 +44063,7 @@
         "name": "Price",
         "from": "₺449,99",
         "to": "₺179,99",
-        "range": "[₺149,99 ~ ₺499,99]"
+        "range": "[₺149,99 ~ ₺599,99]"
       },
       {
         "type": "inAppPurchase",
@@ -47550,7 +47630,7 @@
         "name": "Price",
         "from": "₺449,99",
         "to": "₺229,99",
-        "range": "[₺149,99 ~ ₺499,99]"
+        "range": "[₺149,99 ~ ₺599,99]"
       },
       {
         "type": "inAppPurchase",
@@ -49088,7 +49168,7 @@
         "name": "Price",
         "from": "₺249,99",
         "to": "₺99,99",
-        "range": "[₺49,99 ~ ₺299,99]"
+        "range": "[₺49,99 ~ ₺399,99]"
       }
     ],
     "price": 99.99,
@@ -49168,7 +49248,7 @@
         "name": "Price",
         "from": "₺249,99",
         "to": "₺129,99",
-        "range": "[₺129,99 ~ ₺299,99]"
+        "range": "[₺129,99 ~ ₺399,99]"
       }
     ],
     "price": 129.99,
@@ -50261,7 +50341,7 @@
         "name": "Price",
         "from": "₺449,99",
         "to": "₺179,99",
-        "range": "[₺149,99 ~ ₺499,99]"
+        "range": "[₺149,99 ~ ₺599,99]"
       },
       {
         "type": "inAppPurchase",
@@ -54078,7 +54158,7 @@
         "name": "Price",
         "from": "₺449,99",
         "to": "₺229,99",
-        "range": "[₺149,99 ~ ₺499,99]"
+        "range": "[₺149,99 ~ ₺599,99]"
       },
       {
         "type": "inAppPurchase",

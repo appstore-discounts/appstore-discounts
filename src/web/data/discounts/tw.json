@@ -1,5 +1,52 @@
 [
   {
+    "trackId": 1062022008,
+    "region": "tw",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$990.00",
+        "to": "$495.00",
+        "range": "[$490.00 ~ $990.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "FCPXML Export",
+        "from": "$415.00",
+        "to": "$320.00",
+        "range": "[$320.00 ~ $590.00]"
+      }
+    ],
+    "price": 495,
+    "formattedPrice": "$495.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1062022008",
+    "trackName": "LumaFusion",
+    "firstRecordedAt": 1745419646428
+  },
+  {
+    "trackId": 6814254443,
+    "region": "tw",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$150.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $150.00]"
+      }
+    ],
+    "price": 30,
+    "formattedPrice": "$30.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6814254443",
+    "trackName": "Pixel Miner：悠閒挖礦遊戲",
+    "firstRecordedAt": 1794221790401
+  },
+  {
     "trackId": 469343554,
     "region": "tw",
     "timestamp": 1796893956134,
@@ -26484,7 +26531,7 @@
         "name": "FCPXML Export",
         "from": "$590.00",
         "to": "$415.00",
-        "range": "[$390.00 ~ $590.00]"
+        "range": "[$320.00 ~ $590.00]"
       },
       {
         "type": "inAppPurchase",
@@ -27717,7 +27764,7 @@
         "name": "FCPXML Export",
         "from": "$590.00",
         "to": "$390.00",
-        "range": "[$390.00 ~ $590.00]"
+        "range": "[$320.00 ~ $590.00]"
       },
       {
         "type": "inAppPurchase",
@@ -33409,7 +33456,7 @@
         "name": "FCPXML Export",
         "from": "$590.00",
         "to": "$415.00",
-        "range": "[$390.00 ~ $590.00]"
+        "range": "[$320.00 ~ $590.00]"
       },
       {
         "type": "inAppPurchase",

@@ -23,7 +23,7 @@
 |2487|1452061743|自动|OpenDocument Reader Pro|OpenDocument Reader Pro|OpenDocument Reader Pro|OpenDocument Reader Pro|OpenDocument Reader Pro|OpenDocument Reader Pro|OpenDocument Reader Pro|
 |2486|686378579|自动|联系人同步专业版 (Contacts Sync Pro)|聯絡人同步專業版 (Contacts Sync Pro)|聯絡人同步專業版 (Contacts Sync Pro)|聯絡人同步專業版 (Contacts Sync Pro)|Contacts Sync Pro|Contacts Sync Pro|Sincronização de Contatos Pro|
 |2485|6790417429|自动|❌|Cut the Rope Remastered|Cut the Rope Remastered|Cut the Rope Remastered|Cut the Rope Remastered|Cut the Rope Remastered|Cut the Rope Remastered|
-|2484|6822574853|自动|饭耳 - Watch全天录音智能体|饭耳 - Watch全天录音智能体|饭耳 - Watch全天录音智能体|饭耳 - Watch全天录音智能体|FanEar - All-Day Watch Agent|FanEar - All-Day Watch Agent|饭耳 - Watch全天录音智能体|
+|2484|6822574853|自动|小耳 - Watch全天录音智能体（原饭耳App）|小耳 - Watch全天录音智能体（原饭耳App）|小耳 - Watch全天录音智能体（原饭耳App）|小耳 - Watch全天录音智能体（原饭耳App）|Earlet - All-Day Watch Agent|Earlet - All-Day Watch Agent|小耳 - Watch全天录音智能体（原饭耳App）|
 |2483|6817019580|自动|❌|Door Kickers 2|Door Kickers 2|Door Kickers 2|Door Kickers 2|Door Kickers 2|Door Kickers 2|
 |2482|6832066524|自动|❌|삼국지 군웅혈전|삼국지 군웅혈전|삼국지 군웅혈전|Three Kingdoms: Warlords|Three Kingdoms: Warlords|삼국지 군웅혈전|
 |2481|6838187792|自动|❌|異世界防線|異世界防線|異世界防線|Portal Breach: Army Defense|Portal Breach: Army Defense|Portal Breach: Army Defense|
@@ -666,7 +666,7 @@
 |1844|297328082|自动|iComic -comic reader-|iComic -comic reader-|iComic -comic reader-|iComic -comic reader-|iComic -comic reader-|iComic -comic reader-|iComic -comic reader-|
 |1843|434343055|自动|Special Symbols: Keyboards|Special Symbols: Keyboards|Special Symbols: Keyboards|Special Symbols: Keyboards|Special Symbols: Keyboards|Special Symbols: Keyboards|Special Symbols: Keyboards|
 |1842|383359044|自动|iCircuit|iCircuit|iCircuit|iCircuit|iCircuit|iCircuit|iCircuit|
-|1841|1630887189|自动|❌|20 Minutes Till Dawn|20 Minutes Till Dawn|20 Minutes Till Dawn|20 Minutes Till Dawn:Premium|20 Minutes Till Dawn:Premium|20 Minutes Till Dawn|
+|1841|1630887189|自动|❌|20 Minutes Till Dawn|20 Minutes Till Dawn|20 Minutes Till Dawn|20 Minutes Till Dawn:Premium|20 Minutes Till Dawn:Premium|20 Minutes Till Dawn:Premium|
 |1840|6759131919|自动|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|
 |1839|6505016522|自动|蜜蜂加速器-极速VPN|蜜蜂加速器-极速VPN|蜜蜂加速器-极速VPN|蜜蜂加速器-极速VPN|MiniBee VPN|MiniBee VPN|MiniBee VPN|
 |1838|351109647|自动|圣经工具(现代中文译本)|聖經工具(現代中文譯本)|聖經工具(現代中文譯本)|聖經工具(現代中文譯本)|聖經工具(現代中文譯本)|聖經工具(現代中文譯本)|聖經工具(現代中文譯本)|

@@ -1,5 +1,92 @@
 [
   {
+    "trackId": 1062022008,
+    "region": "pt",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "19,99 €",
+        "to": "13,99 €",
+        "range": "[13,99 € ~ 29,99 €]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "FCPXML Export",
+        "from": "13,99 €",
+        "to": "9,99 €",
+        "range": "[9,99 € ~ 19,99 €]"
+      }
+    ],
+    "price": 13.99,
+    "formattedPrice": "13,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1062022008",
+    "trackName": "LumaFusion",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 6478287619,
+    "region": "pt",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Mystic Mayhem Emoji Pack",
+        "from": "1,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 1,99 €]"
+      }
+    ],
+    "price": 4.99,
+    "formattedPrice": "4,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6478287619",
+    "trackName": "Exploding Kittens® 2",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 6816896250,
+    "region": "pt",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "3,99 €",
+        "to": "2,99 €",
+        "range": "[0,99 € ~ 5,99 €]"
+      }
+    ],
+    "price": 2.99,
+    "formattedPrice": "2,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6816896250",
+    "trackName": "Tiny Computers",
+    "firstRecordedAt": 1792812452311
+  },
+  {
+    "trackId": 6814254443,
+    "region": "pt",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "5,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 5,99 €]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "0,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6814254443",
+    "trackName": "Pixel Miner: Jogo de Cavar",
+    "firstRecordedAt": 1794221790401
+  },
+  {
     "trackId": 882362024,
     "region": "pt",
     "timestamp": 1796893956134,
@@ -6123,7 +6210,7 @@
     "formattedPrice": "3,99 €",
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id1630887189",
-    "trackName": "20 Minutes Till Dawn",
+    "trackName": "20 Minutes Till Dawn:Premium",
     "firstRecordedAt": 1773607101601
   },
   {
@@ -12057,7 +12144,7 @@
     "formattedPrice": "2,99 €",
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id1630887189",
-    "trackName": "20 Minutes Till Dawn",
+    "trackName": "20 Minutes Till Dawn:Premium",
     "firstRecordedAt": 1773607101601
   },
   {
@@ -15214,7 +15301,7 @@
     "formattedPrice": "2,99 €",
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id1630887189",
-    "trackName": "20 Minutes Till Dawn",
+    "trackName": "20 Minutes Till Dawn:Premium",
     "firstRecordedAt": 1773607101601
   },
   {
@@ -20257,7 +20344,7 @@
     "formattedPrice": "2,99 €",
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id1630887189",
-    "trackName": "20 Minutes Till Dawn",
+    "trackName": "20 Minutes Till Dawn:Premium",
     "firstRecordedAt": 1773607101601
   },
   {
@@ -25006,7 +25093,7 @@
     "formattedPrice": "1,99 €",
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id1630887189",
-    "trackName": "20 Minutes Till Dawn",
+    "trackName": "20 Minutes Till Dawn:Premium",
     "firstRecordedAt": 1773607101601
   },
   {
@@ -25874,7 +25961,7 @@
         "name": "FCPXML Export",
         "from": "19,99 €",
         "to": "13,99 €",
-        "range": "[13,99 € ~ 19,99 €]"
+        "range": "[9,99 € ~ 19,99 €]"
       },
       {
         "type": "inAppPurchase",
@@ -27115,7 +27202,7 @@
         "name": "FCPXML Export",
         "from": "19,99 €",
         "to": "14,99 €",
-        "range": "[13,99 € ~ 19,99 €]"
+        "range": "[9,99 € ~ 19,99 €]"
       },
       {
         "type": "inAppPurchase",
@@ -32309,7 +32396,7 @@
         "name": "FCPXML Export",
         "from": "19,99 €",
         "to": "13,99 €",
-        "range": "[13,99 € ~ 19,99 €]"
+        "range": "[9,99 € ~ 19,99 €]"
       },
       {
         "type": "inAppPurchase",

@@ -1,5 +1,72 @@
 [
   {
+    "trackId": 682046579,
+    "region": "hk",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 32.00",
+        "to": "HK$ 28.00",
+        "range": "[HK$ 28.00 ~ HK$ 32.00]"
+      }
+    ],
+    "price": 28,
+    "formattedPrice": "HK$ 28.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id682046579",
+    "trackName": "Tinybop 人體探秘",
+    "firstRecordedAt": 1745658131479
+  },
+  {
+    "trackId": 1062022008,
+    "region": "hk",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 228.00",
+        "to": "HK$ 118.00",
+        "range": "[HK$ 118.00 ~ HK$ 228.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "FCPXML Export",
+        "from": "HK$ 113.00",
+        "to": "HK$ 88.00",
+        "range": "[HK$ 88.00 ~ HK$ 148.00]"
+      }
+    ],
+    "price": 118,
+    "formattedPrice": "HK$ 118.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id1062022008",
+    "trackName": "LumaFusion",
+    "firstRecordedAt": 1745419646428
+  },
+  {
+    "trackId": 6814254443,
+    "region": "hk",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 38.00",
+        "to": "HK$ 8.00",
+        "range": "[HK$ 8.00 ~ HK$ 38.00]"
+      }
+    ],
+    "price": 8,
+    "formattedPrice": "HK$ 8.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id6814254443",
+    "trackName": "Pixel Miner：悠閒挖礦遊戲",
+    "firstRecordedAt": 1794221790401
+  },
+  {
     "trackId": 469343554,
     "region": "hk",
     "timestamp": 1796893956134,
@@ -25984,7 +26051,7 @@
         "name": "FCPXML Export",
         "from": "HK$ 148.00",
         "to": "HK$ 113.00",
-        "range": "[HK$ 98.00 ~ HK$ 148.00]"
+        "range": "[HK$ 88.00 ~ HK$ 148.00]"
       },
       {
         "type": "inAppPurchase",
@@ -27252,7 +27319,7 @@
         "name": "FCPXML Export",
         "from": "HK$ 148.00",
         "to": "HK$ 98.00",
-        "range": "[HK$ 98.00 ~ HK$ 148.00]"
+        "range": "[HK$ 88.00 ~ HK$ 148.00]"
       },
       {
         "type": "inAppPurchase",
@@ -32810,7 +32877,7 @@
         "name": "FCPXML Export",
         "from": "HK$ 148.00",
         "to": "HK$ 103.00",
-        "range": "[HK$ 98.00 ~ HK$ 148.00]"
+        "range": "[HK$ 88.00 ~ HK$ 148.00]"
       },
       {
         "type": "inAppPurchase",

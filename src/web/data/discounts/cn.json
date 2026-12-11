@@ -1,5 +1,32 @@
 [
   {
+    "trackId": 1062022008,
+    "region": "cn",
+    "timestamp": 1796966530740,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥198.00",
+        "to": "¥100.00",
+        "range": "[¥98.00 ~ ¥198.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "FCPXML Export",
+        "from": "¥89.80",
+        "to": "¥68.00",
+        "range": "[¥68.00 ~ ¥148.00]"
+      }
+    ],
+    "price": 100,
+    "formattedPrice": "¥100.00",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id1062022008",
+    "trackName": "LumaFusion",
+    "firstRecordedAt": 1745419646428
+  },
+  {
     "trackId": 1441522083,
     "region": "cn",
     "timestamp": 1796893956134,
@@ -14307,7 +14334,7 @@
         "name": "FCPXML Export",
         "from": "¥148.00",
         "to": "¥89.80",
-        "range": "[¥88.00 ~ ¥148.00]"
+        "range": "[¥68.00 ~ ¥148.00]"
       },
       {
         "type": "inAppPurchase",
@@ -15226,7 +15253,7 @@
         "name": "FCPXML Export",
         "from": "¥148.00",
         "to": "¥88.00",
-        "range": "[¥88.00 ~ ¥148.00]"
+        "range": "[¥68.00 ~ ¥148.00]"
       },
       {
         "type": "inAppPurchase",
@@ -18368,7 +18395,7 @@
         "name": "FCPXML Export",
         "from": "¥148.00",
         "to": "¥104.00",
-        "range": "[¥88.00 ~ ¥148.00]"
+        "range": "[¥68.00 ~ ¥148.00]"
       },
       {
         "type": "inAppPurchase",

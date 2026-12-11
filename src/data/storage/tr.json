@@ -19096,14 +19096,22 @@
   "408854559": {
     "name": "Hot Springs Story",
     "maxPriceInfo": {
-      "price": 299.99,
-      "formattedPrice": "₺299,99"
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1783824196340,
@@ -70720,12 +70728,22 @@
       "The Immune System": "₺49,99"
     },
     "minPriceInfo": {
-      "price": 179.99,
-      "formattedPrice": "₺179,99",
+      "price": 149.99,
+      "formattedPrice": "₺149,99",
       "The Urogenital System": "₺39,99",
       "The Immune System": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 149.99,
+          "formattedPrice": "₺149,99",
+          "inAppPurchases": {
+            "The Urogenital System": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -100495,14 +100513,22 @@
   "1005098334": {
     "name": "Human Resource Machine",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795995821572,
@@ -100901,14 +100927,22 @@
   "1017225151": {
     "name": "Analog Jeju",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 39.99,
       "formattedPrice": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -105818,6 +105852,21 @@
       "CoreMelt PaintX Plug-In": "₺699,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 769.99,
+          "formattedPrice": "₺769,99",
+          "inAppPurchases": {
+            "Creator Pass Monthly": "₺349,99",
+            "Creator Pass Yearly": "₺2.199,99",
+            "Multicam Studio": "₺999,99",
+            "Speed Ramping & Keyframing": "₺999,99",
+            "FCPXML Export": "₺599,99",
+            "CoreMelt PaintX Plug-In": "₺999,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796215950620,
@@ -131407,14 +131456,22 @@
   "1203896014": {
     "name": "Freeways",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 129.99,
       "formattedPrice": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -141456,14 +141513,22 @@
   "1264568098": {
     "name": "Spelling Shed",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1792005058089,
@@ -149932,8 +149997,8 @@
   "1330314351": {
     "name": "Videdit - Handy Video Editor",
     "maxPriceInfo": {
-      "price": 4.99,
-      "formattedPrice": "₺4,99",
+      "price": 9.99,
+      "formattedPrice": "₺9,99",
       "Crop": "₺0,00",
       "Magnifier": "₺0,00",
       "Distortion": "₺0,00",
@@ -149982,6 +150047,25 @@
       "Border": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "Crop": "₺0,00",
+            "Magnifier": "₺0,00",
+            "Distortion": "₺0,00",
+            "Paint": "₺0,00",
+            "Rotate": "₺0,00",
+            "Rate": "₺0,00",
+            "Splice": "₺0,00",
+            "Chromakey": "₺0,00",
+            "Info": "₺0,00",
+            "Sticker": "₺0,00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1792753502905,
@@ -159669,14 +159753,22 @@
   "1415709055": {
     "name": "ABRSM Music Theory Trainer",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 229.99,
       "formattedPrice": "₺229,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -162836,8 +162928,8 @@
   "1439262206": {
     "name": "Root Board Game",
     "maxPriceInfo": {
-      "price": 499.99,
-      "formattedPrice": "₺499,99",
+      "price": 599.99,
+      "formattedPrice": "₺599,99",
       "The Riverfolk Expansion": "₺599,99",
       "Root: The Underworld Expansion": "₺599,99",
       "The Clockwork Expansion": "₺399,99",
@@ -162856,6 +162948,21 @@
       "Hirelings & Landmarks": "₺449,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {
+            "The Riverfolk Expansion": "₺599,99",
+            "Root: The Marauder Expansion": "₺599,99",
+            "Root: The Underworld Expansion": "₺599,99",
+            "The Clockwork Expansion": "₺399,99",
+            "Exiles & Partisans & Vagabonds": "₺499,99",
+            "Hirelings & Landmarks": "₺599,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -169899,8 +170006,8 @@
   "1452113719": {
     "name": "Civilopedia",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99",
+      "price": 59.99,
+      "formattedPrice": "₺59,99",
       "Premium": "₺99,99"
     },
     "minPriceInfo": {
@@ -169909,6 +170016,16 @@
       "Premium": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Premium": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -179073,7 +179190,8 @@
       "Throne Kintsugi Token": "₺199,99",
       "Goblet Kintsugi Token": "₺199,99",
       "The Hologram Pack": "₺599,99",
-      "Origami Token Sale": "₺149,99"
+      "Origami Token Sale": "₺149,99",
+      "The Kintsugi Pack": "₺2.499,99"
     },
     "minPriceInfo": {
       "price": 229.99,
@@ -179333,9 +179451,29 @@
       "Throne Kintsugi Token": "₺199,99",
       "Goblet Kintsugi Token": "₺199,99",
       "The Hologram Pack": "₺599,99",
-      "Origami Token Sale": "₺149,99"
+      "Origami Token Sale": "₺149,99",
+      "The Kintsugi Pack": "₺2.499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Explorer Pack": "₺699,99",
+            "Orient Express": "₺249,99",
+            "New York 2121 Board": "₺399,99",
+            "The Ultimate Edition Welcome Offer": "₺1.499,99",
+            "The Complete Collection": "₺1.999,99",
+            "Golden Dice": "₺299,99",
+            "The Ultimate Edition Sale": "₺1.499,99",
+            "Victorian London Board": "₺399,99",
+            "The Kintsugi Pack": "₺2.499,99",
+            "Welcome Offer": "₺1.299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796893956134,
@@ -196664,14 +196802,22 @@
   "1479608271": {
     "name": "Arcadia - Watch Games",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1745328692670,
@@ -199724,14 +199870,22 @@
   "1497887150": {
     "name": "Door Kickers: Action Squad",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 129.99,
       "formattedPrice": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -225826,14 +225980,22 @@
   "1579211407": {
     "name": "河马英文阅读器 (Hippo Reader)",
     "maxPriceInfo": {
-      "price": 39.99,
-      "formattedPrice": "₺39,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 39.99,
       "formattedPrice": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1752182138739,
@@ -237145,14 +237307,22 @@
   "1617006551": {
     "name": "Tropical Resort Story",
     "maxPriceInfo": {
-      "price": 299.99,
-      "formattedPrice": "₺299,99"
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
     },
     "minPriceInfo": {
       "price": 129.99,
       "formattedPrice": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1783824196340,
@@ -254956,14 +255126,22 @@
   "6468033830": {
     "name": "Refind Self",
     "maxPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99"
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
     },
     "minPriceInfo": {
       "price": 179.99,
       "formattedPrice": "₺179,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -255673,7 +255851,7 @@
       "formattedPrice": "₺19,99",
       "60 Gold": "₺59,99",
       "Double Combat Rewards": "₺119,99",
-      "Monthly Card": "₺249,99",
+      "Monthly Card": "₺299,99",
       "120 Gold": "₺119,99",
       "Backpack Expansion": "₺119,99",
       "3280 Gold": "₺2.999,99",
@@ -255685,7 +255863,7 @@
       "Professional Training": "₺799,99",
       "680 Gold": "₺499,99",
       "Special Training": "₺499,99",
-      "Golden Key Card": "₺799,99"
+      "Golden Key Card": "₺999,99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -255707,6 +255885,25 @@
       "Golden Key Card": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 19.99,
+          "formattedPrice": "₺19,99",
+          "inAppPurchases": {
+            "60 Gold": "₺59,99",
+            "Double Combat Rewards": "₺119,99",
+            "Monthly Card": "₺299,99",
+            "Golden Key Card": "₺999,99",
+            "120 Gold": "₺119,99",
+            "Backpack Expansion": "₺119,99",
+            "3280 Gold": "₺2.999,99",
+            "1280 Gold": "₺1.299,99",
+            "300 Gold": "₺299,99",
+            "980 Gold": "₺999,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -257752,7 +257949,8 @@
       "Mysterious Underwater Land": "₺29,99",
       "Wacky Halloween Set": "₺59,99",
       "Waterside": "₺59,99",
-      "Night Chill": "₺59,99"
+      "Night Chill": "₺59,99",
+      "Pixel Hero's Journey": "₺59,99"
     },
     "minPriceInfo": {
       "price": 39.99,
@@ -257784,9 +257982,29 @@
       "Mysterious Underwater Land": "₺19,99",
       "Wacky Halloween Set": "₺39,99",
       "Waterside": "₺49,99",
-      "Night Chill": "₺49,99"
+      "Night Chill": "₺49,99",
+      "Pixel Hero's Journey": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Pixel Hero's Journey": "₺59,99",
+            "Waterside": "₺59,99",
+            "Night Chill": "₺59,99",
+            "Wacky Halloween Set": "₺59,99",
+            "Secret Church": "₺59,99",
+            "Wizard's Room": "₺29,99",
+            "Starry Night": "₺59,99",
+            "Mysterious Underwater Land": "₺29,99",
+            "ネオンシティ": "₺59,99",
+            "夏色クリームソーダ": "₺29,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -295475,12 +295693,31 @@
       "Snow Globe Outfit": "₺99,99",
       "Mystic Mayhem Location": "₺39,99",
       "MysticMayhem Cauldron Creature": "₺99,99",
-      "Mystic Mayhem Emoji Pack": "₺99,99",
+      "Mystic Mayhem Emoji Pack": "₺59,99",
       "Mystic Mayhem Card Back": "₺39,99",
       "Sun and Spice Bundle": "₺299,99",
       "Kitchen Chaos Pack": "₺179,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "Explosive Expansions Pass": "₺599,99",
+            "Mystic Mayhem Pack": "₺249,99",
+            "Santa Claws Pack": "₺249,99",
+            "Kitchen Chaos Pack": "₺249,99",
+            "Santa Claws Card Back": "₺59,99",
+            "Under the Tree location": "₺119,99",
+            "Santa Claws Emoji Pack": "₺59,99",
+            "All Wrapped Up outfit": "₺119,99",
+            "Snow Globe Outfit": "₺119,99",
+            "Mystic Mayhem Emoji Pack": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -305308,6 +305545,25 @@
     "history": [
       [
         {
+          "timestamp": 1796966530740,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "passatb8": "₺59,99",
+            "5 ticket": "₺19,99",
+            "5 gold": "₺19,99",
+            "30000 money": "₺19,99",
+            "sonsuz paket": "₺249,99",
+            "porches": "₺59,99",
+            "20 gold": "₺49,99",
+            "15 gold": "₺39,99",
+            "15 ticket": "₺39,99",
+            "50000 money": "₺29,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796893956134,
           "price": 0,
           "formattedPrice": "Free",
@@ -312386,16 +312642,31 @@
       "formattedPrice": "₺59,99",
       "Night Chill": "₺59,99",
       "Waterside": "₺59,99",
-      "Solar System": "₺59,99"
+      "Solar System": "₺59,99",
+      "Pixel Hero's Journey": "₺59,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99",
       "Night Chill": "₺49,99",
       "Waterside": "₺49,99",
-      "Solar System": "₺49,99"
+      "Solar System": "₺49,99",
+      "Pixel Hero's Journey": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Pixel Hero's Journey": "₺59,99",
+            "Night Chill": "₺59,99",
+            "Waterside": "₺59,99",
+            "Solar System": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -312504,14 +312775,22 @@
   "6742448375": {
     "name": "Portuguese Pro - Dictionary C1",
     "maxPriceInfo": {
-      "price": 799.99,
-      "formattedPrice": "₺799,99"
+      "price": 999.99,
+      "formattedPrice": "₺999,99"
     },
     "minPriceInfo": {
       "price": 799.99,
       "formattedPrice": "₺799,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 999.99,
+          "formattedPrice": "₺999,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1773897908459,
@@ -315301,7 +315580,8 @@
       "Unlock All (Upgrade 3)": "₺119,99",
       "Unlock All (Upgrade 5)": "₺59,99",
       "Nintendo 3DS": "₺119,99",
-      "Nintendo DS": "₺119,99"
+      "Nintendo DS": "₺119,99",
+      "Unlock All": "₺399,99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -315318,9 +315598,29 @@
       "Unlock All (Upgrade 3)": "₺99,99",
       "Unlock All (Upgrade 5)": "₺59,99",
       "Nintendo 3DS": "₺119,99",
-      "Nintendo DS": "₺119,99"
+      "Nintendo DS": "₺119,99",
+      "Unlock All": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Unlock All": "₺399,99",
+            "Unlock All (Upgrade 5)": "₺59,99",
+            "Nintendo 3DS": "₺119,99",
+            "Nintendo DS": "₺119,99",
+            "SG-1000": "₺59,99",
+            "Master System": "₺59,99",
+            "Game Gear": "₺59,99",
+            "Mega Drive / Genesis": "₺59,99",
+            "Atari 2600": "₺59,99",
+            "Pokémon Mini": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796609814373,
@@ -318052,6 +318352,14 @@
       "20 fuel to storage": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796647436903,
@@ -322080,8 +322388,8 @@
   "6786115854": {
     "name": "No More Slimes!!: Idle Action",
     "maxPriceInfo": {
-      "price": 499.99,
-      "formattedPrice": "₺499,99",
+      "price": 599.99,
+      "formattedPrice": "₺599,99",
       "Koro Unlocked!": "₺119,99",
       "Akane Unlocked!": "₺119,99",
       "Unlocked! “Akane” & “Koro”": "₺199,99"
@@ -322094,6 +322402,18 @@
       "Unlocked! “Akane” & “Koro”": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {
+            "Koro Unlocked!": "₺119,99",
+            "Akane Unlocked!": "₺119,99",
+            "Unlocked! “Akane” & “Koro”": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -323932,7 +324252,7 @@
       "Gems Handful": "₺149,99",
       "ALL HEROES BUNDLE_B": "₺1.299,99",
       "Gems Pouch": "₺249,99",
-      "Gems Barrel": "₺499,99",
+      "Gems Barrel": "₺599,99",
       "Hero Malik": "₺249,99",
       "Gems Mountain": "₺4.999,99",
       "Gems Pouch Sale": "₺199,99",
@@ -323946,7 +324266,10 @@
       "Hero Illiana": "₺249,99",
       "Hero Rhodes": "₺299,99",
       "SPELLS OFFER 05": "₺199,99",
-      "MIX OFFER 11": "₺599,99"
+      "MIX OFFER 11": "₺599,99",
+      "Tower Hall Sale": "₺249,99",
+      "Hero Faustus Sale": "₺339,99",
+      "Spell Regson Sale": "₺199,99"
     },
     "minPriceInfo": {
       "SHOWCASE OFFER 07": "₺249,99",
@@ -323995,9 +324318,31 @@
       "Hero Illiana": "₺249,99",
       "Hero Rhodes": "₺249,99",
       "SPELLS OFFER 05": "₺199,99",
-      "MIX OFFER 11": "₺499,99"
+      "MIX OFFER 11": "₺499,99",
+      "Tower Hall Sale": "₺249,99",
+      "Hero Faustus Sale": "₺339,99",
+      "Spell Regson Sale": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {
+            "Tower Hall Sale": "₺249,99",
+            "Hero Faustus Sale": "₺339,99",
+            "Spell Regson Sale": "₺199,99",
+            "Hero Ashbite": "₺399,99",
+            "Tower Owl": "₺299,99",
+            "Spell Aspect of Sol": "₺299,99",
+            "Hero Oni": "₺299,99",
+            "Gems Barrel": "₺599,99",
+            "Tower Wildcat": "₺299,99",
+            "Hero Rhodes": "₺299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796893956134,
@@ -326654,6 +326999,14 @@
     "history": [
       [
         {
+          "timestamp": 1796966530740,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796647436903,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -327704,6 +328057,14 @@
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -328808,6 +329169,14 @@
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796966530740,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -330280,7 +330649,7 @@
     ]
   },
   "6822574853": {
-    "name": "FanEar - All-Day Watch Agent",
+    "name": "Earlet - All-Day Watch Agent",
     "maxPriceInfo": {
       "price": 9.99,
       "formattedPrice": "₺9,99",

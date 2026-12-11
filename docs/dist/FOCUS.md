@@ -23,7 +23,7 @@ So far, we've covered `7` `Countries or Regions` and  `2500` `Apps` <br />Push n
 |2487|1452061743|Automatic|OpenDocument Reader Pro|OpenDocument Reader Pro|OpenDocument Reader Pro|OpenDocument Reader Pro|OpenDocument Reader Pro|OpenDocument Reader Pro|OpenDocument Reader Pro|
 |2486|686378579|Automatic|联系人同步专业版 (Contacts Sync Pro)|聯絡人同步專業版 (Contacts Sync Pro)|聯絡人同步專業版 (Contacts Sync Pro)|聯絡人同步專業版 (Contacts Sync Pro)|Contacts Sync Pro|Contacts Sync Pro|Sincronização de Contatos Pro|
 |2485|6790417429|Automatic|❌|Cut the Rope Remastered|Cut the Rope Remastered|Cut the Rope Remastered|Cut the Rope Remastered|Cut the Rope Remastered|Cut the Rope Remastered|
-|2484|6822574853|Automatic|饭耳 - Watch全天录音智能体|饭耳 - Watch全天录音智能体|饭耳 - Watch全天录音智能体|饭耳 - Watch全天录音智能体|FanEar - All-Day Watch Agent|FanEar - All-Day Watch Agent|饭耳 - Watch全天录音智能体|
+|2484|6822574853|Automatic|小耳 - Watch全天录音智能体（原饭耳App）|小耳 - Watch全天录音智能体（原饭耳App）|小耳 - Watch全天录音智能体（原饭耳App）|小耳 - Watch全天录音智能体（原饭耳App）|Earlet - All-Day Watch Agent|Earlet - All-Day Watch Agent|小耳 - Watch全天录音智能体（原饭耳App）|
 |2483|6817019580|Automatic|❌|Door Kickers 2|Door Kickers 2|Door Kickers 2|Door Kickers 2|Door Kickers 2|Door Kickers 2|
 |2482|6832066524|Automatic|❌|삼국지 군웅혈전|삼국지 군웅혈전|삼국지 군웅혈전|Three Kingdoms: Warlords|Three Kingdoms: Warlords|삼국지 군웅혈전|
 |2481|6838187792|Automatic|❌|異世界防線|異世界防線|異世界防線|Portal Breach: Army Defense|Portal Breach: Army Defense|Portal Breach: Army Defense|
@@ -666,7 +666,7 @@ So far, we've covered `7` `Countries or Regions` and  `2500` `Apps` <br />Push n
 |1844|297328082|Automatic|iComic -comic reader-|iComic -comic reader-|iComic -comic reader-|iComic -comic reader-|iComic -comic reader-|iComic -comic reader-|iComic -comic reader-|
 |1843|434343055|Automatic|Special Symbols: Keyboards|Special Symbols: Keyboards|Special Symbols: Keyboards|Special Symbols: Keyboards|Special Symbols: Keyboards|Special Symbols: Keyboards|Special Symbols: Keyboards|
 |1842|383359044|Automatic|iCircuit|iCircuit|iCircuit|iCircuit|iCircuit|iCircuit|iCircuit|
-|1841|1630887189|Automatic|❌|20 Minutes Till Dawn|20 Minutes Till Dawn|20 Minutes Till Dawn|20 Minutes Till Dawn:Premium|20 Minutes Till Dawn:Premium|20 Minutes Till Dawn|
+|1841|1630887189|Automatic|❌|20 Minutes Till Dawn|20 Minutes Till Dawn|20 Minutes Till Dawn|20 Minutes Till Dawn:Premium|20 Minutes Till Dawn:Premium|20 Minutes Till Dawn:Premium|
 |1840|6759131919|Automatic|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|公開資訊接收站 - 公開資訊觀測站重大訊息快篩|
 |1839|6505016522|Automatic|蜜蜂加速器-极速VPN|蜜蜂加速器-极速VPN|蜜蜂加速器-极速VPN|蜜蜂加速器-极速VPN|MiniBee VPN|MiniBee VPN|MiniBee VPN|
 |1838|351109647|Automatic|圣经工具(现代中文译本)|聖經工具(現代中文譯本)|聖經工具(現代中文譯本)|聖經工具(現代中文譯本)|聖經工具(現代中文譯本)|聖經工具(現代中文譯本)|聖經工具(現代中文譯本)|
