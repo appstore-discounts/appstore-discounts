@@ -5493,6 +5493,14 @@
     "history": [
       [
         {
+          "timestamp": 1797029732492,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1782549339195,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -10529,14 +10537,22 @@
     "trackName": "Fusion Calculator",
     "region": "mo",
     "maxPriceInfo": {
-      "price": 4.99,
-      "formattedPrice": "USD 4.99"
+      "price": 12.99,
+      "formattedPrice": "USD 12.99"
     },
     "minPriceInfo": {
       "price": 4.99,
       "formattedPrice": "USD 4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 12.99,
+          "formattedPrice": "USD 12.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1759857055867,
@@ -80143,7 +80159,7 @@
     "minPriceInfo": {
       "price": 14.99,
       "formattedPrice": "USD 14.99",
-      "創作者通行證每月": "USD 7.99",
+      "創作者通行證每月": "USD 6.99",
       "FCPXML Export": "USD 9.99",
       "Multicam Studio": "USD 12.99",
       "速度斜坡和關鍵幀": "USD 12.99",
@@ -80151,6 +80167,21 @@
       "CoreMelt PaintX Plug-In": "USD 13.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 14.99,
+          "formattedPrice": "USD 14.99",
+          "inAppPurchases": {
+            "創作者通行證每月": "USD 6.99",
+            "FCPXML Export": "USD 9.99",
+            "速度斜坡和關鍵幀": "USD 14.99",
+            "Multicam Studio": "USD 14.99",
+            "每年創作者通行證": "USD 49.99",
+            "CoreMelt PaintX Plug-In": "USD 14.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796966530740,
@@ -100167,6 +100198,14 @@
       "formattedPrice": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796215950620,
@@ -134997,6 +135036,25 @@
     "history": [
       [
         {
+          "timestamp": 1797029732492,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "2年联合VIP会员": "USD 29.99",
+            "《人类简史》英文原版精读课": "USD 79.99",
+            "大学英语_外刊精读 | 2025年度TOP100精选": "USD 29.99",
+            "VIP连续包月": "USD 3.99",
+            "肖维青英文原著精读课-纳尼亚传奇篇": "USD 29.99",
+            "大学英语_外刊精读 | 2021年度TOP100精选": "USD 29.99",
+            "大学英语_外刊精读 | 2022年度TOP100精选": "USD 29.99",
+            "大学英语_外刊精读 | 2024年度TOP100精选": "USD 29.99",
+            "林小鹿英语精读（1-7季合集升级版）": "USD 69.99",
+            "大学英语_外刊精读 | 2023年度TOP100精选": "USD 29.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796966530740,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -137877,6 +137935,25 @@
       "《人类简史》英文原版精读课": "USD 79.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "《人类简史》英文原版精读课": "USD 79.99",
+            "赖世雄中级美语下（视频课）": "USD 14.99",
+            "赖世雄中级美语上（视频课）": "USD 14.99",
+            "大学英语_外刊精读 | 2025年度TOP100精选": "USD 29.99",
+            "On Writing Well 英语原版书精读课": "USD 69.99",
+            "听口直通自由—中高级英语精听": "USD 59.99",
+            "听口直通自由—口语输出课": "USD 39.99",
+            "听口直通自由—语音基础": "USD 5.99",
+            "肖维青英文原著精读课-纳尼亚传奇篇": "USD 29.99",
+            "大学英语_外刊精读 | 2024年度TOP100精选": "USD 29.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796966530740,
@@ -145311,6 +145388,14 @@
       "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1794825673547,
@@ -211116,7 +211201,7 @@
   },
   "6449265626": {
     "trackId": 6449265626,
-    "trackName": "Groic : Listen music togther",
+    "trackName": "Groic：和好友一起聽音樂",
     "region": "mo",
     "maxPriceInfo": {
       "price": 0.99,
@@ -227901,7 +227986,7 @@
   },
   "6798221075": {
     "trackId": 6798221075,
-    "trackName": "Oto Galerici",
+    "trackName": "One Owner",
     "region": "mo",
     "maxPriceInfo": {
       "price": 0.29,
@@ -230909,13 +230994,25 @@
       "Take01 Pro Yearly": "USD 29.99"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "USD 1.99",
+      "price": 0,
+      "formattedPrice": "免費",
       "Take01 Pro Lifetime": "USD 59.99",
       "Take01 Pro Monthly": "USD 4.99",
       "Take01 Pro Yearly": "USD 29.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Take01 Pro Lifetime": "USD 59.99",
+            "Take01 Pro Monthly": "USD 4.99",
+            "Take01 Pro Yearly": "USD 29.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -232128,7 +232225,7 @@
   },
   "6832405958": {
     "trackId": 6832405958,
-    "trackName": "Fingertip Instruments",
+    "trackName": "指尖乐器－腕上演奏",
     "region": "mo",
     "maxPriceInfo": {
       "price": 0.99,

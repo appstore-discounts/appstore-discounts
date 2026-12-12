@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/appstore-discounts/appstore-discounts/rss/cn.xml</id>
     <title>App Store Discounts（CN）</title>
-    <updated>2026-12-11T07:06:06.379Z</updated>
+    <updated>2026-12-12T00:39:08.313Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Eyelly wu</name>
@@ -21,7 +21,7 @@ feedId:157007849019630592+userId:73658201673997312
         <title type="html"><![CDATA[🎉 欢迎订阅 App Store Discounts]]></title>
         <id>welcomecn</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-12-11T07:06:06.381Z</updated>
+        <updated>2026-12-12T00:39:08.315Z</updated>
         <summary type="html"><![CDATA[感谢您订阅我们的 RSS 源，我们是一个致力于为全球用户带来 App Store 最新折扣信息的社区驱动项目。我们的目标是让每一位用户都能第一时间掌握心爱应用的优惠动态，无论是应用本身的价格下调，还是内购项目的限时促销，我们都将为您一网打尽！]]></summary>
         <content type="html"><![CDATA[<p>感谢您订阅我们的 RSS 源，我们是一个致力于为全球用户带来 App Store 最新折扣信息的社区驱动项目。我们的目标是让每一位用户都能第一时间掌握心爱应用的优惠动态，无论是应用本身的价格下调，还是内购项目的限时促销，我们都将为您一网打尽！</p><h1>关于我们的 RSS 源</h1><ul>
   <li>专注于推送 App Store 应用的优惠信息</li><li>只要应用价格降低或内购项降价，我们就会及时推送</li><li>每个应用的优惠信息以单独的 feed 形式呈现</li><li>RSS 源完全开源，您可以随时查看、贡献和添加您关注的应用</li>
@@ -29,9 +29,9 @@ feedId:157007849019630592+userId:73658201673997312
     </entry>
     <entry>
         <title type="html"><![CDATA[统计数据报告]]></title>
-        <id>rankingcnFri, 11 Dec 2026 07:06:06 GMT</id>
+        <id>rankingcnSat, 12 Dec 2026 00:39:08 GMT</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-12-11T07:06:06.381Z</updated>
+        <updated>2026-12-12T00:39:08.315Z</updated>
         <summary type="html"><![CDATA[最新统计数据报告]]></summary>
         <content type="html"><![CDATA[<h2>追踪的国家或地区</h2><ol>
   <li>
@@ -97,6 +97,35 @@ feedId:157007849019630592+userId:73658201673997312
         <b>1</b>
       </td>
       <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1062022008?lang=zh-CN">LumaFusion</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>2</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li><li>
+            <span>App内购买</span><ol>
+              <li>
+                <i>FCPXML Export</i>：<b>1</b>
+              </li><li>
+                <i>创作者通行证每月</i>：<b>1</b>
+              </li><li>
+                <i>创作者年票</i>：<b>1</b>
+              </li><li>
+                <i>CoreMelt PaintX Plug-In</i>：<b>1</b>
+              </li>
+            </ol>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>2</b>
+      </td>
+      <td>
         <a href="https://appstore-discounts.eyelly.me/cn/6444508254?lang=zh-CN">汉末霸业</a>
       </td>
       <td>
@@ -133,7 +162,7 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>2</b>
+        <b>3</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/364876095?lang=zh-CN">Jump Desktop (RDP, VNC, Fluid)</a>
@@ -150,7 +179,7 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>3</b>
+        <b>4</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/625740630?lang=zh-CN">Hairtechapp - Cutting Diagrams</a>
@@ -167,7 +196,7 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>4</b>
+        <b>5</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/931188326?lang=zh-CN">DayCost</a>
@@ -184,7 +213,7 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>5</b>
+        <b>6</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/944118456?lang=zh-CN">EXIF Viewer：照片元数据</a>
@@ -201,7 +230,7 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>6</b>
+        <b>7</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/954982733?lang=zh-CN">Tuner T1 Pro</a>
@@ -212,29 +241,6 @@ feedId:157007849019630592+userId:73658201673997312
             <span>总次数</span>：<b>1</b>
           </li><li>
             <span>价格</span>：<b>1</b>
-          </li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>7</b>
-      </td>
-      <td>
-        <a href="https://appstore-discounts.eyelly.me/cn/1062022008?lang=zh-CN">LumaFusion</a>
-      </td>
-      <td>
-        <ul>
-          <li>
-            <span>总次数</span>：<b>1</b>
-          </li><li>
-            <span>价格</span>：<b>1</b>
-          </li><li>
-            <span>App内购买</span><ol>
-              <li>
-                <i>FCPXML Export</i>：<b>1</b>
-              </li>
-            </ol>
           </li>
         </ul>
       </td>
@@ -261,6 +267,23 @@ feedId:157007849019630592+userId:73658201673997312
         <b>9</b>
       </td>
       <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1236657805?lang=zh-CN">Cube CFOP：F2L、OLL、PLL 魔方公式</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>10</b>
+      </td>
+      <td>
         <a href="https://appstore-discounts.eyelly.me/cn/1441522083?lang=zh-CN">LED弹幕-手持弹幕显示屏，跑马灯滚动字幕</a>
       </td>
       <td>
@@ -281,7 +304,24 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>10</b>
+        <b>11</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1500126852?lang=zh-CN">Chord</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>12</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/1516531425?lang=zh-CN">JSPS APP</a>
@@ -298,7 +338,7 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>11</b>
+        <b>13</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/1662217862?lang=zh-CN">Wipr 2</a>
@@ -321,7 +361,7 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>12</b>
+        <b>14</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/6550914957?lang=zh-CN">打造世界-经典沙盒建造</a>
@@ -360,7 +400,7 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>13</b>
+        <b>15</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/6833608280?lang=zh-CN">FarView 远迹:看更大的世界，去更远的地方</a>
@@ -377,7 +417,7 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>14</b>
+        <b>16</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/6802565793?lang=zh-CN">我不想当班主任-班主任工作台&教师工作台&班级管理</a>
@@ -394,7 +434,7 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>15</b>
+        <b>17</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/6444109272?lang=zh-CN">Kübaj - Hacim Hesaplama</a>
@@ -411,7 +451,7 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>16</b>
+        <b>18</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/6569254072?lang=zh-CN">Watch闪卡</a>
@@ -428,7 +468,7 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>17</b>
+        <b>19</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/6801866888?lang=zh-CN">上次是什么时候 - 家务·保养记录</a>
@@ -445,10 +485,27 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>18</b>
+        <b>20</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/cn/6466390901?lang=zh-CN">旋转音律 Rotaeno</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>21</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6820324856?lang=zh-CN">Take01：提词器与视频工作室</a>
       </td>
       <td>
         <ul>
@@ -1039,6 +1096,267 @@ feedId:157007849019630592+userId:73658201673997312
     </tr>
   </tbody>
 </table>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Take01：提词器与视频工作室]]></title>
+        <id>Take01：提词器与视频工作室-cn-1797029732492</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/6820324856?lang=zh-CN"/>
+        <updated>2026-12-11T22:55:32.492Z</updated>
+        <summary type="html"><![CDATA[价格: ¥15.00 → 免费]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/6820324856?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/e9/40/cfe94003-5f1e-049f-c9fa-c56f021147d6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg" />
+</a><h2>
+  优惠信息（价格：<span>¥15.00</span> → <b>
+  <strong>免费</strong>
+</b><span>[免费 ~ ¥15.00]</span>）
+</h2><h2>全部价格信息</h2><p>
+  价格：<b>免费</b>
+</p><h3>App内购买</h3><ul>
+  <li>
+    Take01 Pro Lifetime：<b>¥398.00</b>
+  </li><li>
+    Take01 Pro Monthly：<b>¥38.00</b>
+  </li><li>
+    Take01 Pro Yearly：<b>¥198.00</b>
+  </li>
+</ul><h2>应用描述</h2><p>
+  Take01 是一款提词器，也是一个人就能用的视频工作室，适用于 iPhone 和 iPhone Duo。在镜头正下方读脚本，免手动录制，让 Apple Intelligence 帮你写脚本、剪掉口误。专为独自出镜、没有团队也没有剪辑师的创始人、教练和创作者打造。
+
+用 AI 写脚本
+把一个想法、一些笔记或一份 PDF 变成 15、30、60 或 90 秒的脚本，由 Apple Intelligence 在你的 iPhone 上或通过 Private Cloud Compute 完成。把任意脚本调整到 30 或 60 秒，改得更口语化，或者生成三个新的开场白。产品名称会保持你写的原样。
+
+视线不离镜头
+脚本就在摄像头正下方，逐字跟随你的声音：无需设置滚动速度。跳过一个词它会跟上，停顿时它会等你。说"Go"开始录制，说"Cut"停止。
+
+一次拍好
+说错了？一句话说了两遍？One Take AI 会重新听一遍录像，剪掉重来、重复、"呃"和长时间停顿，看起来就像你一次就拍好了。原片始终保留。
+
+清晰人声
+一个开关就能去除环境噪音，并把人声调整到适合社交视频的音量。
+
+字幕一字不差
+字幕来自你的脚本，并按你的语速逐字出现，所以人名和专业术语都和你写的一模一样。九种风格，从低调到醒目，可选颜色、字体、特效和大小，还能在 iPhone 上把字幕翻译成其他语言。
+
+你的名字和标志
+为每个导出的视频加上名字条（十种设计可选）和你的标志。
+
+所有比例，没有水印
+导出 9:16 竖屏用于短视频平台，1:1 用于信息流，16:9 用于 YouTube，字幕可以烧录进视频，也可以导出 SRT 文件。
+
+工作室
+在一个地方回看录像、修剪、给最好的一条加星标，并设置字幕、画幅和品牌元素。
+
+为 iPhone Duo 打造
+每种姿态都有自己的用途。合上时，外屏就是你的提词器，紧挨着镜头。像笔记本电脑一样折起时，脚本在上半屏，下半屏是一个大大的录制按钮。完全展开时，工作室把视频放在折痕一侧，工具放在另一侧。录制中合上 Duo，录制也会继续。Take01 同样适用于所有 iPhone。
+
+用链接发送脚本
+面向品牌和代理商：把带有你的标志、字幕风格和拍摄说明的脚本，通过一个链接发给创作者。他们可以免费按你的风格录制。
+
+隐私优先
+无需账户，没有追踪。你的脚本和视频都保存在你的 iPhone 上。
+
+语音指令支持英语、葡萄牙语、西班牙语、法语、德语和意大利语；脚本跟随语音支持更多语言。App 界面为英文。
+
+TAKE01 PRO
+Take01 可免费下载，没有水印。Take01 Pro 增加导出字幕、One Take AI、用 AI 写脚本、你的名字和标志、活动链接以及 4K 录制。One Take AI 和用 AI 写脚本各可免费试用一次。Pro 提供月订阅、含一周免费试用的年订阅，或一次性买断。在 Take01 免费之前就买过？Pro 永久归你。
+
+订阅会自动续期，除非在当前周期结束前至少 24 小时取消。可在你的 Apple 账户设置中管理或取消订阅。
+使用条款：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+隐私政策：https://take01.cc/privacy
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/05/6a/40056aaa-1f53-7022-9141-f61f539192fc/iPhone_01__U00b7_NAIL.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/b8/34/02b83446-854b-bf4e-66d2-48ec37fd9361/iPhone_05__U00b7_START.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/9c/22/0a9c2228-d553-dd88-398f-5676bafd05bb/iPhone_06__U00b7_CAPTION.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/f9/67/3ff96771-65d6-160d-cd46-3ec12b08f730/iPhone_07__U00b7_WRITE.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/b3/74/0cb37490-98c4-fe65-d293-097b5b513576/iPhone_02__U00b7_READ.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/d9/2a/f1d92a6a-3e03-d35d-ce69-5e9144186148/iPhone_03__U00b7_CUT.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/ae/63/84ae63cb-b03c-ed68-c58a-4f5343a4ada1/iPhone_04__U00b7_KEEP.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/6a/1e/c36a1ebb-77f9-0ab0-ab2f-ec8209de2e65/iPhone_09__U00b7_BRAND.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/34/1b/63341b9b-883d-22df-ee9e-fcd9d512f652/iPhone_08__U00b7_POST.png/320x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chord]]></title>
+        <id>Chord-cn-1797029732492</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/1500126852?lang=zh-CN"/>
+        <updated>2026-12-11T22:55:32.492Z</updated>
+        <summary type="html"><![CDATA[价格: ¥22.00 → 免费]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/1500126852?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/5c/64/c35c6421-aaa7-eca5-f1c1-09d5c1159eec/ios-icon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg" />
+</a><h2>
+  优惠信息（价格：<span>¥22.00</span> → <b>
+  <strong>免费</strong>
+</b><span>[免费 ~ ¥22.00]</span>）
+</h2><h2>全部价格信息</h2><p>
+  价格：<b>免费</b>
+</p><h2>应用描述</h2><p>
+  将你的 iPhone、iPad 或 Mac 变成和弦进行工作室与富有表现力的 MIDI 控制器。轻松编排七和弦、九和弦与十一和弦进行，通过触控调制实时塑形音色，并系统提升乐理与视唱练耳能力——一次买断，无订阅。
+
+创作与演奏
+• 和弦进行工作室：支持转位、sus2、sus4、7th、9th、11th 和弦及自然音阶和声引导。内置钢琴与合成器实时演奏及调制推子，也可直接向 Mac 上的 DAW 发送 MIDI。
+• MIDI 控制器：提供 4 推子、8 推子及 XY 触控板布局，支持调制、弯音、表情与延音控制，随时操控你的 DAW。
+• 调制触控板：为缺少实体弯音轮、调制轮和延音踏板的便携 MIDI 键盘提供理想搭档。
+• 智能 MIDI 键盘：支持进行、调式与节奏模式，内置力度调节与调制手势，把手机变成随身 MIDI 键盘。
+
+吉他、尤克里里与 DJ 工具
+• 吉他与尤克里里和弦：清晰查阅和弦指法图，并保存常用和弦组合。
+• 吉他调音器：快速校准主流吉他调弦。
+• 和声混音匹配（Harmonic Match）：瞬间查找兼容调性，让 DJ 混音始终和谐顺滑。
+
+乐理、听音与识谱练习
+• 五度圈与和弦推算：直观学习音级、调式以及和弦与进行的构成规律。
+• 五线谱练习：支持高音谱号与低音谱号视谱训练。
+• 音程、听音与声乐练习：通过互动练习提升音程辨别力与人声音准。
+
+专为音乐人打造
+• 通用购买：一次购买即同时拥有 iPhone、iPad、Mac 与 Apple Watch 版本，无订阅费。
+• 注重隐私：不收集任何用户数据，支持家人共享。
+
+说明：MIDI 输出功能（MIDI 控制器、调制触控板、MIDI 键盘及 MIDI 播放）兼容 macOS Catalina 及更高版本。
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/0c/ad/900cad60-4f7b-7233-59f3-07bf94aa385b/65.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/76/63/22766316-a16d-7c2d-c344-bf49c3e84924/66.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/47/d5/6147d599-ffc4-c6f4-430d-928710091518/67.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/6a/eb/bf6aebfd-f082-cf94-8f6c-e364d5cbcb99/69.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/23/d3/ba23d39c-3603-3e64-92c0-90ecc65aab22/68.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/81/45/118145a3-1812-4394-aab9-76ad1b594862/70.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/77/34/b37734fd-d534-56e3-abf2-d12e33a3e3dd/71.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/55/c7/8855c757-a2ce-e559-c889-47923c99c962/72.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/14/0b/76140b98-cb49-f8e5-35d8-8a38bd6f1400/1.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/04/38/800438ce-0424-a0e9-c3cb-44be05fdb964/2.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/9a/51/589a51f0-3035-877b-be80-ef4e01cddb5a/3.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/ef/71/dfef7148-8acb-8380-ad51-a62177ee72c1/4.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/48/c7/0448c7a3-a7a0-3fd5-7c52-b51e682fb027/5.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/97/02/cc970250-18a1-7054-f616-b20e3340154a/6.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/2f/5c/942f5c51-7d50-9062-a088-a2f83d9e0c3f/7.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/1b/91/a71b91a8-61fc-1c75-a872-95fdaf0be292/8.png/360x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cube CFOP：F2L、OLL、PLL 魔方公式]]></title>
+        <id>Cube CFOP：F2L、OLL、PLL 魔方公式-cn-1797029732492</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/1236657805?lang=zh-CN"/>
+        <updated>2026-12-11T22:55:32.492Z</updated>
+        <summary type="html"><![CDATA[价格: ¥12.00 → ¥8.00]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/1236657805?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/48/62/4a48623b-bcba-d548-5647-b4820b39dd1b/app_icon-0-0-1x_U007epad-0-1-sRGB-85-220.png/60x60bb.jpg" />
+</a><h2>
+  优惠信息（价格：<span>¥12.00</span> → <b>
+  <strong>¥8.00</strong>
+</b><span>[¥8.00 ~ ¥22.00]</span>）
+</h2><h2>全部价格信息</h2><p>
+  价格：<b>¥8.00</b>
+</p><h2>应用描述</h2><p>
+  一次学一种情况，掌握最流行的速拧方法 CFOP。收录全部 F2L、OLL 和 PLL 公式，配合闪卡、测验和计时练习，帮你牢牢记住公式。
+
+CFOP 的每一种情况
+• 41 种 F2L、57 种 OLL 和 21 种 PLL 情况，另有 2-Look OLL 和 2-Look PLL 帮你入门。
+• 许多情况提供备选公式：挑一条顺手的，或者自己编写。编辑器会检查公式能否还原该情况。
+• 在 3D 魔方上观看任意公式，轻点某一步即可播放到那一步。
+• 从四个视角查看任意 F2L、OLL 或 PLL 情况，并为每个视角编写或生成公式。
+• 每种情况都有 Setup，还可添加你自己的别名和备注。
+• 按名称、别名、分组或备注搜索。
+
+用闪卡学习
+• 把正在练习的情况加入“学习中”。
+• 间隔重复会在卡片到期时再次出示它。评分为重来、困难、良好或简单。
+• 随时练习困难卡片、新卡片或随机卡片。
+• 报告：学习日热力图、连续学习天数，以及未来 7 天的到期内容。
+
+练到形成肌肉记忆
+• OLL 识别和 PLL 识别：看图案说出情况名称，并计时。
+• 双面 PLL 测验：像手中拿着魔方一样，从顶面和两个侧面认出 PLL 情况。
+• 随机 AUF 和随机前面颜色：让每种情况带着转动过的顶层、以各种配色出现。
+• F2L 角块测验：推断角块被遮住的色块。
+• 计时练习：为一种情况计时，刷新你的个人最佳。
+
+指南
+• CFOP 方法循序渐进：概览、Cross、F2L、OLL 和 PLL。Cross 指南从小雏菊（daisy）讲起，帮你完成第一个 cross。
+• 还原示例：在 3D 魔方上观看一次完整还原，每一步和每种情况都有标注。
+• 记号：每个转动都在魔方上演示。
+• Finger trick：快速转动背后的 trigger 和握法。
+
+适合你的转法
+• 你的魔方配色和握持方式。
+• 浅色、深色或跟随系统外观。
+• 英语、越南语、简体中文或德语，可在 App 内直接切换。
+• 可在 iPhone、iPad 和 iPhone Duo 上使用，宽屏采用双栏布局，并支持硬件键盘快捷键。
+
+一次购买。无广告、无订阅、无需账户，也不收集使用数据。
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/2d/f2/742df2d0-8661-8a32-6329-c6893d0ea64c/as_iphone_1_cn.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/b7/5e/b8b75e80-018d-7803-fe62-880944b646da/as_iphone_2_cn.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/5f/35/e65f357a-2bee-69a9-d7ef-d59e7c8c9ffb/as_iphone_3_cn.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/ce/75/fdce75f4-0a7e-8c3a-10ac-e4b488f73168/as_iphone_4_cn.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/93/14/ae9314f9-4ff8-f5b8-1190-ac558261ec26/as_iphone_5_cn.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/ed/31/aced3120-81b9-1ea6-7966-0d044e70d806/as_iphone_6_cn.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/83/64/2783647d-1b90-eab7-f9b8-f9cd3556658c/as_iphone_7_cn.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/34/2d/f5342d97-d890-9bb0-d446-569a0bfaf783/as_iphone_8_cn.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/5f/9b/3a5f9b9a-c825-3d71-25c0-6ca8e0e3518b/as_iphone_9_cn.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/19/31/80193129-dd5b-ca52-6607-1e7555ef4b82/as_iphone_10_cn.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/6b/8d/e26b8d38-0cec-4b43-adc9-707dd13a3b0f/as_ipad_1_cn.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/1d/10/471d10bd-cab3-66da-788a-c9f02d2870ed/as_ipad_2_cn.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/11/3f/41113f31-397a-d348-6cec-071a2ec8c2be/as_ipad_3_cn.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/11/9d/fb119d71-0bbd-9197-07cf-1dc3a9b84dc9/as_ipad_4_cn.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/5e/59/855e59b1-bf19-0be0-146a-416be3bf5127/as_ipad_5_cn.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/2b/26/a62b26dd-d620-8a4c-4f15-7f2627377eae/as_ipad_6_cn.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/6e/4f/976e4f6e-ccef-72aa-dccf-c85c5524dae5/as_ipad_7_cn.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/37/f4/da37f422-118d-16a0-05b2-862998e90b18/as_ipad_8_cn.png/360x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LumaFusion]]></title>
+        <id>LumaFusion-cn-1797029732492</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/1062022008?lang=zh-CN"/>
+        <updated>2026-12-11T22:55:32.492Z</updated>
+        <summary type="html"><![CDATA[创作者通行证每月: ¥55.00 → ¥48.00<br/>创作者年票: ¥343.00 → ¥328.00<br/>CoreMelt PaintX Plug-In: ¥148.00 → ¥98.00]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/1062022008?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/52/45/8a5245e8-55d1-cd55-da16-238df7b0ddca/LumaFusionComposerIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg" />
+</a><h2>优惠信息</h2><h3>App内购买</h3><ul>
+  <li>
+    <strong>创作者通行证每月：</strong><span>¥55.00</span> → <b>
+  <strong>¥48.00</strong>
+</b><span>[¥48.00 ~ ¥68.00]</span>
+  </li><li>
+    <strong>创作者年票：</strong><span>¥343.00</span> → <b>
+  <strong>¥328.00</strong>
+</b><span>[¥328.00 ~ ¥498.00]</span>
+  </li><li>
+    <strong>CoreMelt PaintX Plug-In：</strong><span>¥148.00</span> → <b>
+  <strong>¥98.00</strong>
+</b><span>[¥98.00 ~ ¥148.00]</span>
+  </li>
+</ul><h2>全部价格信息</h2><p>
+  价格：<b>¥100.00</b>
+</p><h3>App内购买</h3><ul>
+  <li>
+    创作者通行证每月：<b>¥48.00</b>
+  </li><li>
+    FCPXML Export：<b>¥68.00</b>
+  </li><li>
+    创作者年票：<b>¥328.00</b>
+  </li><li>
+    速度提升和关键帧：<b>¥98.00</b>
+  </li><li>
+    Multicam Studio：<b>¥98.00</b>
+  </li><li>
+    CoreMelt PaintX Plug-In：<b>¥98.00</b>
+  </li>
+</ul><h2>应用描述</h2><p>
+  LumaFusion: 视频编辑的终极叙事体验
+
+欢迎使用App Store 2021年“年度应用程序”和“编辑选择奖”获得者！为全世界的故事讲述者设立黄金标准，提供流畅、直观、专为触摸屏设计的编辑体验。
+
+专业视频编辑轻松完成
+• 6个视频/音频或图形轨道：创建多个图层的合成，流畅处理4K ProRes和HDR媒体。
+• 6个额外的音频轨道：构建您的音效。
+• 终极时间轴：使用世界上最灵活的轨道式和磁性时间线进行流畅编辑。
+• 多种过渡效果：保持您的故事推进。
+• 外部显示器预览：在大屏幕上查看您的作品。
+• 标记、标签和备注：保持有序。
+• 配音：在播放电影的同时进行录制。
+
+分层效果和色彩校正
+• 绿屏、Luma和色度键：用于创意合成。
+• 锁定与加载视频稳定器：保持镜头稳定
+• 强大的色彩校正：打造您自己的外观。
+• 视频波形、矢量和柱状图显示器。
+• LUTs：导入并应用多个 .cube 或 .3dl LUT。
+• 无限关键帧：精确制作动画效果。
+• 可定制的文本和效果预设：保存并分享您最喜欢的动画和样式。
+• 网格和导线：使用标题安全网格、动作安全网格和水平线，精确对齐元素。
+
+高级音频控制
+• 图形均衡器、参数均衡器和声音隔离：微调音频。
+• 关键帧音频水平、平移和均衡器：制作无缝混音。
+• 支持立体声和双单声道音频：非常适合在一个剪辑中使用多个麦克风进行采访。
+• 音频降噪：平衡音乐和对话。
+• 第三方音频插件：增强声音。
+
+创意标题和多层文本
+• 多层标题：将形状、图像和文本组合到图形中。
+• 可自定义的字体、颜色、边框和阴影：设计引人注目的标题
+• 导入自定义字体：增强您的品牌。
+• 保存或分享标题预设：完美适用于协作。
+
+项目灵活性和媒体库
+• 适用于所有用途的宽高比：从宽银幕电影到社交媒体。
+• 帧率从18fps到240fps：灵活适用于任何工作流程。
+• 从照片、Frame.io或直接从USB-C驱动器进行编辑：在任何地方访问您的内容。
+• 从云存储导入媒体：无论存储在哪里。
+
+分享您的杰作
+• 控制分辨率、质量和格式：
+• 将电影分享到社交媒体、本地存储或云端存储。
+• 在多台设备上编辑：无缝传输项目。
+
+增强功能（单独购买，或作为创作者通行证订阅的一部分全部获取 - 见下文）
+• 速度调节和增强关键帧 - 使用这一独特且易于使用的功能创建速度渐变、贝塞尔曲线和缓动效果。
+XML导出：将您的项目发送到Mac版Final Cut Pro
+• 多机位工作室：同步6台摄像机或音频，并点击切换角度
+
+创作者通行证订阅
+• 获取LumaFusion的Storyblocks的全面访问权限：数百万高质量的免版税音乐、SFX和视频，并获取上述所有增强功能。
+
+卓越的免费支持服务
+• 在线教程：www.youtube.com/@LumaTouch
+• 参考指南：luma-touch.com/lumafusion-reference-guide
+• 支持：lumatouch.co/support
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/bc/91/33bc9103-e9cf-6e12-a327-0a1347c9ac09/iPhone-zh-hans-1-Awards.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/e5/22/67e52239-d7aa-c184-abbd-48fdc0382848/iPhone-zh-hans-2-Timeline.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/da/e1/fbdae1b9-460d-d7b5-1521-1a54c2a3b186/iPhone-zh-hans-3-Color.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/15/31/49153114-50ba-6142-1317-2d1df1af9a3d/iPhone-zh-hans-4-Effects.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/d6/80/e5d68010-e0e3-593a-dc08-b7de19e6950f/iPhone-zh-hans-5-Bezier_Curves.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/ad/d0/8fadd0b5-12ca-b51a-87cb-a93bf7531249/iPhone-zh-hans-6-Keyframing.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/21/50/d3215087-8e5b-d358-7846-5f1802eb703e/iPhone-zh-hans-7-Speed.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/11/2e/09112e3e-b5b1-7628-f409-c25d40a2dff6/iPhone-zh-hans-8-Multicam.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/ec/78/51ec788c-c2f1-f64a-ce2d-3e0efe803d01/iPhone-zh-hans-9-Audio.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/02/0c/80020c6e-ec4b-d5c5-51e4-a0eb7555bee1/iPhone-zh-hans-10-Titles.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/21/d7/9321d72b-a360-2bc6-5987-52a380b62e72/zh-hans-1-Awards_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/4d/eb/d04deb2b-1cb6-fc43-9872-806fff5355dd/zh-hans-2-Timeline_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/7c/86/107c86a2-09d2-bfdc-6076-830858114a78/zh-hans-3-Color_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/2b/7f/7e2b7f8a-52d2-bf79-3696-92d50e46033f/zh-hans-4-Effects_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/c8/fd/37c8fdb9-960d-82c5-ec02-482414beb73d/zh-hans-5-Bezier_Curves_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/89/ea/4289ea0d-3ef8-1042-7932-7a8b0698e730/zh-hans-6-Keyframing_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/16/1b/cf161bc6-a42b-21a6-0270-add3dc9efe5f/zh-hans-7-Speed_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/e3/cb/1be3cb7e-cdff-d1fb-7a71-21d18c7f8618/zh-hans-8-Multicam_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/1d/21/281d21bb-5deb-6d37-c3a0-296c172610d3/zh-hans-9-Audio_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/27/e3/ee27e349-0332-aec3-d3cf-352167d7ed8f/zh-hans-10-Titles_ipadPro129.png/360x480bb.jpg" />]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[LumaFusion]]></title>

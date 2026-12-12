@@ -2,7 +2,7 @@
   {
     "trackId": 1062022008,
     "region": "us",
-    "timestamp": 1796966530740,
+    "timestamp": 1797029732492,
     "discounts": [
       {
         "type": "price",
@@ -31,6 +31,13 @@
         "from": "$19.99",
         "to": "$9.99",
         "range": "[$9.99 ~ $19.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "CoreMelt PaintX Plug-In",
+        "from": "$19.99",
+        "to": "$14.99",
+        "range": "[$13.99 ~ $19.99]"
       }
     ],
     "price": 19.99,
@@ -39,6 +46,66 @@
     "trackViewUrl": "https://apps.apple.com/us/app/id1062022008",
     "trackName": "LumaFusion",
     "firstRecordedAt": 1745419646428
+  },
+  {
+    "trackId": 1236657805,
+    "region": "us",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "$1.99",
+        "range": "[$0.99 ~ $2.99]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "$1.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1236657805",
+    "trackName": "Cube CFOP: F2L, OLL & PLL",
+    "firstRecordedAt": 1756541666587
+  },
+  {
+    "trackId": 1500126852,
+    "region": "us",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$3.99",
+        "to": "Free",
+        "range": "[Free ~ $3.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1500126852",
+    "trackName": "Chord",
+    "firstRecordedAt": 1763541298729
+  },
+  {
+    "trackId": 6820324856,
+    "region": "us",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$1.99",
+        "to": "Free",
+        "range": "[Free ~ $1.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6820324856",
+    "trackName": "Take01: Teleprompter Studio",
+    "firstRecordedAt": 1792959935177
   },
   {
     "trackId": 6814254443,
@@ -20723,7 +20790,7 @@
     "formattedPrice": "Free",
     "currency": "USD",
     "trackViewUrl": "https://apps.apple.com/us/app/id6449265626",
-    "trackName": "Groic : Listen music togther",
+    "trackName": "Groic: Listen Music Together",
     "firstRecordedAt": 1762418022058
   },
   {
@@ -21044,7 +21111,7 @@
     "formattedPrice": "Free",
     "currency": "USD",
     "trackViewUrl": "https://apps.apple.com/us/app/id6449265626",
-    "trackName": "Groic : Listen music togther",
+    "trackName": "Groic: Listen Music Together",
     "firstRecordedAt": 1762418022058
   },
   {

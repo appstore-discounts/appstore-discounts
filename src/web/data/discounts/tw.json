@@ -2,6 +2,100 @@
   {
     "trackId": 1062022008,
     "region": "tw",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "創作者通行證每月",
+        "from": "$255.00",
+        "to": "$220.00",
+        "range": "[$220.00 ~ $320.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "每年創作者通行證",
+        "from": "$1,590.00",
+        "to": "$1,490.00",
+        "range": "[$1,490.00 ~ $2,290.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "CoreMelt PaintX Plug-In",
+        "from": "$690.00",
+        "to": "$490.00",
+        "range": "[$485.00 ~ $690.00]"
+      }
+    ],
+    "price": 495,
+    "formattedPrice": "$495.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1062022008",
+    "trackName": "LumaFusion",
+    "firstRecordedAt": 1745419646428
+  },
+  {
+    "trackId": 1236657805,
+    "region": "tw",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$90.00",
+        "to": "$60.00",
+        "range": "[$30.00 ~ $90.00]"
+      }
+    ],
+    "price": 60,
+    "formattedPrice": "$60.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1236657805",
+    "trackName": "Cube CFOP: F2L, OLL & PLL",
+    "firstRecordedAt": 1756541666587
+  },
+  {
+    "trackId": 1500126852,
+    "region": "tw",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$90.00",
+        "to": "免費",
+        "range": "[免費 ~ $90.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1500126852",
+    "trackName": "Chord",
+    "firstRecordedAt": 1763541298729
+  },
+  {
+    "trackId": 6820324856,
+    "region": "tw",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$60.00",
+        "to": "免費",
+        "range": "[免費 ~ $60.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6820324856",
+    "trackName": "Take01: Teleprompter Studio",
+    "firstRecordedAt": 1792959935177
+  },
+  {
+    "trackId": 1062022008,
+    "region": "tw",
     "timestamp": 1796966530740,
     "discounts": [
       {
@@ -20712,7 +20806,7 @@
     "formattedPrice": "免費",
     "currency": "TWD",
     "trackViewUrl": "https://apps.apple.com/tw/app/id6449265626",
-    "trackName": "Groic : Listen music togther",
+    "trackName": "Groic：和好友一起聽音樂",
     "firstRecordedAt": 1762418022058
   },
   {
@@ -21034,7 +21128,7 @@
     "formattedPrice": "免費",
     "currency": "TWD",
     "trackViewUrl": "https://apps.apple.com/tw/app/id6449265626",
-    "trackName": "Groic : Listen music togther",
+    "trackName": "Groic：和好友一起聽音樂",
     "firstRecordedAt": 1762418022058
   },
   {
@@ -26524,7 +26618,7 @@
         "name": "創作者通行證每月",
         "from": "$320.00",
         "to": "$255.00",
-        "range": "[$255.00 ~ $320.00]"
+        "range": "[$220.00 ~ $320.00]"
       },
       {
         "type": "inAppPurchase",
@@ -26545,7 +26639,7 @@
         "name": "每年創作者通行證",
         "from": "$2,290.00",
         "to": "$1,590.00",
-        "range": "[$1,590.00 ~ $2,290.00]"
+        "range": "[$1,490.00 ~ $2,290.00]"
       },
       {
         "type": "inAppPurchase",

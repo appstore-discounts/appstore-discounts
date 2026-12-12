@@ -6046,6 +6046,14 @@
     "history": [
       [
         {
+          "timestamp": 1797029732492,
+          "price": 38,
+          "formattedPrice": "¥38.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1782549339195,
           "price": 8,
           "formattedPrice": "¥8.00",
@@ -13174,14 +13182,22 @@
   "372731237": {
     "name": "Fusion Calculator",
     "maxPriceInfo": {
-      "price": 38,
-      "formattedPrice": "¥38.00"
+      "price": 88,
+      "formattedPrice": "¥88.00"
     },
     "minPriceInfo": {
       "price": 38,
       "formattedPrice": "¥38.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 88,
+          "formattedPrice": "¥88.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1759857055867,
@@ -53149,6 +53165,25 @@
     "history": [
       [
         {
+          "timestamp": 1797029732492,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "纯净模式1个月": "¥6.00",
+            "金紫会员1个月": "¥10.00",
+            "纯净模式12个月": "¥50.00",
+            "纯净模式6个月": "¥30.00",
+            "永久金紫会员": "¥298.00",
+            "纯净模式永久": "¥188.00",
+            "金紫会员12个月": "¥85.00",
+            "金紫会员6个月": "¥50.00",
+            "金紫会员永久": "¥298.00",
+            "下载包8": "¥8.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796586852015,
           "price": 0,
           "formattedPrice": "免费",
@@ -57238,14 +57273,29 @@
     "minPriceInfo": {
       "price": 98,
       "formattedPrice": "¥98.00",
-      "创作者通行证每月": "¥55.00",
+      "创作者通行证每月": "¥48.00",
       "FCPXML Export": "¥68.00",
-      "创作者年票": "¥343.00",
+      "创作者年票": "¥328.00",
       "Multicam Studio": "¥88.00",
       "速度提升和关键帧": "¥88.00",
-      "CoreMelt PaintX Plug-In": "¥104.00"
+      "CoreMelt PaintX Plug-In": "¥98.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 100,
+          "formattedPrice": "¥100.00",
+          "inAppPurchases": {
+            "创作者通行证每月": "¥48.00",
+            "FCPXML Export": "¥68.00",
+            "创作者年票": "¥328.00",
+            "速度提升和关键帧": "¥98.00",
+            "Multicam Studio": "¥98.00",
+            "CoreMelt PaintX Plug-In": "¥98.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796966530740,
@@ -88984,6 +89034,14 @@
     "history": [
       [
         {
+          "timestamp": 1797029732492,
+          "price": 8,
+          "formattedPrice": "¥8.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796215950620,
           "price": 12,
           "formattedPrice": "¥12.00",
@@ -119087,6 +119145,25 @@
     "history": [
       [
         {
+          "timestamp": 1797029732492,
+          "price": 1,
+          "formattedPrice": "¥1.00",
+          "inAppPurchases": {
+            "60钻石": "¥6.00",
+            "畅玩礼包": "¥18.00",
+            "角色-魔法师": "¥68.00",
+            "角色-游侠": "¥18.00",
+            "伙伴礼包-天使": "¥30.00",
+            "英雄礼包I": "¥68.00",
+            "伙伴礼包II-阿奇博尔德": "¥30.00",
+            "Heroic Package#2": "¥68.00",
+            "黄金令": "¥588.00",
+            "青铜令": "¥168.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796966530740,
           "price": 1,
           "formattedPrice": "¥1.00",
@@ -130498,6 +130575,14 @@
       "formattedPrice": "免费"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1794825673547,
@@ -145052,6 +145137,25 @@
       "金钥匙月卡": "¥49.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 1,
+          "formattedPrice": "¥1.00",
+          "inAppPurchases": {
+            "战斗奖励双倍": "¥12.00",
+            "60金砖": "¥6.00",
+            "300金砖": "¥30.00",
+            "120金砖": "¥12.00",
+            "月卡": "¥30.00",
+            "680金砖": "¥68.00",
+            "深度高级特训": "¥98.00",
+            "高级特训": "¥68.00",
+            "980金砖": "¥98.00",
+            "6480金砖": "¥648.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796966530740,
@@ -230000,7 +230104,7 @@
     ]
   },
   "6449265626": {
-    "name": "Groic : Listen music togther",
+    "name": "Groic：和好友一起听音乐",
     "maxPriceInfo": {
       "price": 8,
       "formattedPrice": "¥8.00",
@@ -246339,7 +246443,7 @@
     ]
   },
   "6820324856": {
-    "name": "Take01: Teleprompter Studio",
+    "name": "Take01：提词器与视频工作室",
     "maxPriceInfo": {
       "price": 15,
       "formattedPrice": "¥15.00",
@@ -246348,13 +246452,25 @@
       "Take01 Pro Yearly": "¥198.00"
     },
     "minPriceInfo": {
-      "price": 15,
-      "formattedPrice": "¥15.00",
+      "price": 0,
+      "formattedPrice": "免费",
       "Take01 Pro Lifetime": "¥398.00",
       "Take01 Pro Monthly": "¥38.00",
       "Take01 Pro Yearly": "¥198.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Take01 Pro Lifetime": "¥398.00",
+            "Take01 Pro Monthly": "¥38.00",
+            "Take01 Pro Yearly": "¥198.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,

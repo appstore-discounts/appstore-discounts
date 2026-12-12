@@ -1,5 +1,99 @@
 [
   {
+    "trackId": 1062022008,
+    "region": "hk",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "創作者通行證每月",
+        "from": "HK$ 63.00",
+        "to": "HK$ 58.00",
+        "range": "[HK$ 58.00 ~ HK$ 63.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "每年創作者通行證",
+        "from": "HK$ 400.00",
+        "to": "HK$ 388.00",
+        "range": "[HK$ 388.00 ~ HK$ 488.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "CoreMelt PaintX Plug-In",
+        "from": "HK$ 148.00",
+        "to": "HK$ 118.00",
+        "range": "[HK$ 103.00 ~ HK$ 148.00]"
+      }
+    ],
+    "price": 118,
+    "formattedPrice": "HK$ 118.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id1062022008",
+    "trackName": "LumaFusion",
+    "firstRecordedAt": 1745419646428
+  },
+  {
+    "trackId": 1236657805,
+    "region": "hk",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 22.00",
+        "to": "HK$ 18.00",
+        "range": "[HK$ 8.00 ~ HK$ 22.00]"
+      }
+    ],
+    "price": 18,
+    "formattedPrice": "HK$ 18.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id1236657805",
+    "trackName": "Cube CFOP: F2L, OLL & PLL",
+    "firstRecordedAt": 1756541666587
+  },
+  {
+    "trackId": 1500126852,
+    "region": "hk",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 22.00",
+        "to": "免費",
+        "range": "[免費 ~ HK$ 22.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id1500126852",
+    "trackName": "Chord",
+    "firstRecordedAt": 1763541298729
+  },
+  {
+    "trackId": 6820324856,
+    "region": "hk",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 18.00",
+        "to": "免費",
+        "range": "[免費 ~ HK$ 18.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id6820324856",
+    "trackName": "Take01: Teleprompter Studio",
+    "firstRecordedAt": 1792959935177
+  },
+  {
     "trackId": 682046579,
     "region": "hk",
     "timestamp": 1796966530740,
@@ -20369,7 +20463,7 @@
     "formattedPrice": "免費",
     "currency": "HKD",
     "trackViewUrl": "https://apps.apple.com/hk/app/id6449265626",
-    "trackName": "Groic : Listen music togther",
+    "trackName": "Groic：和好友一起聽音樂",
     "firstRecordedAt": 1762418022058
   },
   {
@@ -20631,7 +20725,7 @@
     "formattedPrice": "免費",
     "currency": "HKD",
     "trackViewUrl": "https://apps.apple.com/hk/app/id6449265626",
-    "trackName": "Groic : Listen music togther",
+    "trackName": "Groic：和好友一起聽音樂",
     "firstRecordedAt": 1762418022058
   },
   {
@@ -26044,7 +26138,7 @@
         "name": "每年創作者通行證",
         "from": "HK$ 488.00",
         "to": "HK$ 400.00",
-        "range": "[HK$ 400.00 ~ HK$ 488.00]"
+        "range": "[HK$ 388.00 ~ HK$ 488.00]"
       },
       {
         "type": "inAppPurchase",

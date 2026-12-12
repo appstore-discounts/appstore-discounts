@@ -2,7 +2,7 @@
   {
     "trackId": 1062022008,
     "region": "pt",
-    "timestamp": 1796966530740,
+    "timestamp": 1797029732492,
     "discounts": [
       {
         "type": "price",
@@ -17,6 +17,13 @@
         "from": "13,99 €",
         "to": "9,99 €",
         "range": "[9,99 € ~ 19,99 €]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "CoreMelt PaintX Plug-In",
+        "from": "22,99 €",
+        "to": "17,99 €",
+        "range": "[15,99 € ~ 22,99 €]"
       }
     ],
     "price": 13.99,
@@ -25,6 +32,66 @@
     "trackViewUrl": "https://apps.apple.com/pt/app/id1062022008",
     "trackName": "LumaFusion",
     "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 1236657805,
+    "region": "pt",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "2,99 €",
+        "to": "1,99 €",
+        "range": "[0,99 € ~ 2,99 €]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "1,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1236657805",
+    "trackName": "Cube CFOP: F2L, OLL & PLL",
+    "firstRecordedAt": 1787251071801
+  },
+  {
+    "trackId": 1500126852,
+    "region": "pt",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "2,99 €",
+        "to": "Gratuito",
+        "range": "[Gratuito ~ 2,99 €]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Gratuito",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1500126852",
+    "trackName": "Chord",
+    "firstRecordedAt": 1763541298729
+  },
+  {
+    "trackId": 6820324856,
+    "region": "pt",
+    "timestamp": 1797029732492,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "1,99 €",
+        "to": "Gratuito",
+        "range": "[Gratuito ~ 1,99 €]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Gratuito",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6820324856",
+    "trackName": "Take01: Teleponto e Estúdio",
+    "firstRecordedAt": 1792959935177
   },
   {
     "trackId": 6478287619,
@@ -20364,7 +20431,7 @@
     "formattedPrice": "Gratuito",
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id6449265626",
-    "trackName": "Groic : Listen music togther",
+    "trackName": "Groic: Ouça música com amigos",
     "firstRecordedAt": 1762418022058
   },
   {
@@ -20605,7 +20672,7 @@
     "formattedPrice": "Gratuito",
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id6449265626",
-    "trackName": "Groic : Listen music togther",
+    "trackName": "Groic: Ouça música com amigos",
     "firstRecordedAt": 1762418022058
   },
   {

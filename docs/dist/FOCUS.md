@@ -8,7 +8,7 @@ So far, we've covered `7` `Countries or Regions` and  `2500` `Apps` <br />Push n
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
 |2500|6761716531|Automatic|Peak Panorama：一眼认出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama|Peak Panorama|Peak Panorama: Reconheça cumes|
-|2499|6840534447|Automatic|❌|棒球人生：傳奇之路|棒球人生：傳奇之路|棒球人生：傳奇之路|棒球人生：傳奇之路|棒球人生：傳奇之路|棒球人生：傳奇之路|
+|2499|6840534447|Automatic|❌|棒球人生：傳奇之路|棒球人生：傳奇之路|棒球人生：傳奇之路|Baseball Legacy: Road to Fame|Baseball Legacy: Road to Fame|棒球人生：傳奇之路|
 |2498|6840534798|Automatic|❌|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|
 |2497|6810914372|Automatic|❌|來地下城入口露營吧。|❌|來地下城入口露營吧。|Dungeon Camp: Campfire RPG|❌|❌|
 |2496|6804233207|Automatic|学纪|学纪|学纪|学纪|学纪|学纪|学纪|
@@ -73,7 +73,7 @@ So far, we've covered `7` `Countries or Regions` and  `2500` `Apps` <br />Push n
 |2437|6822285409|Manual|❌|Skywall：多螢幕直播電視|Skywall：多螢幕直播電視|Skywall：多螢幕直播電視|Skywall: Multiview Live TV|Skywall: Multiview Live TV|Skywall: Multiview em direto|
 |2436|6834179800|Manual|Spaceclear：手机存储空间清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear: Phone Cleaner|Spaceclear: Phone Cleaner|Spaceclear: Limpeza de Memória|
 |2435|550067264|Automatic|❌|客滿餐廳物語|客滿餐廳物語|客滿餐廳物語|Cafeteria Nipponica|Cafeteria Nipponica|Cafeteria Nipponica|
-|2434|6832405958|Automatic|指尖乐器－腕上演奏|Fingertip Instruments|Fingertip Instruments|Fingertip Instruments|Fingertip Instruments|Fingertip Instruments|❌|
+|2434|6832405958|Automatic|指尖乐器－腕上演奏|指尖乐器－腕上演奏|指尖乐器－腕上演奏|指尖乐器－腕上演奏|Fingertip Instruments|Fingertip Instruments|❌|
 |2433|1490656387|Automatic|Incognito — 私密浏览器|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|
 |2432|6756707224|Automatic|❌|都市傳說解體中心|都市傳說解體中心|都市傳說解體中心|Urban Myth Dissolution Center|Urban Myth Dissolution Center|Urban Myth Dissolution Center|
 |2431|392746207|Automatic|Sporløs: Private Browser|Sporløs: Private Browser|Sporløs: Private Browser|Sporløs: Private Browser|Sporløs: Private Browser|Sporløs: Private Browser|Sporløs: Navegador privado|
@@ -132,7 +132,7 @@ So far, we've covered `7` `Countries or Regions` and  `2500` `Apps` <br />Push n
 |2378|6755391836|Automatic|KidoQuiz: 动物百科（完整版）|KidoQuiz: Animals (Full)|KidoQuiz: Animals (Full)|KidoQuiz: Animals (Full)|KidoQuiz: Animals (Full)|KidoQuiz: Animal (Full)|KidoQuiz Animais (Completo)|
 |2377|6804997193|Automatic|❌|星球災變實驗室|星球災變實驗室|星球災變實驗室|Planet Cataclysm Lab|Planet Cataclysm Lab|Laboratório de Cataclismos|
 |2376|6810002638|Automatic|❌|漁樂無窮|漁樂無窮|漁樂無窮|Rich Fish|Rich Fish|❌|
-|2375|6820324856|Automatic|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|
+|2375|6820324856|Automatic|Take01：提词器与视频工作室|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleponto e Estúdio|
 |2374|1658365944|Automatic|DS Download Manager|DS Download Manager|DS Download Manager|DS Download Manager|DS Download Manager|DS Download Manager|DS Download Manager|
 |2373|6761418873|Automatic|Kolluk|Kolluk|Kolluk|Kolluk|Kolluk|Kolluk|Kolluk|
 |2372|6813841355|Automatic|❌|Toastie: grilled cheese game|Toastie: grilled cheese game|Toastie: grilled cheese game|Toastie: grilled cheese game|Toastie: grilled cheese game|Toastie: grilled cheese game|
@@ -241,7 +241,7 @@ So far, we've covered `7` `Countries or Regions` and  `2500` `Apps` <br />Push n
 |2269|655607914|Automatic|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|
 |2268|1334253650|Automatic|❌|AC2PHONE|AC2PHONE|AC2PHONE|AC2PHONE|AC2PHONE|AC2PHONE|
 |2267|6805543429|Automatic|❌|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|
-|2266|6798221075|Automatic|❌|Oto Galerici|Oto Galerici|Oto Galerici|One Owner|One Owner|Oto Galerici|
+|2266|6798221075|Automatic|❌|One Owner|One Owner|One Owner|One Owner|One Owner|One Owner|
 |2265|6742741980|Automatic|十二时辰-顺时养生小组件×运动健康提醒|12 時辰-順時養生小工具&運動健康提醒|12 時辰-順時養生小工具&運動健康提醒|12 時辰-順時養生小工具&運動健康提醒|12 Hour Health - Energy Widget|12 Hour Health - Energy Widget|十二时辰-顺时养生小组件×运动健康提醒|
 |2264|6806721202|Automatic|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|
 |2263|6807992874|Automatic|❌|Galeri: Kurtuluş|Galeri: Kurtuluş|Galeri: Kurtuluş|Galeri: Kurtuluş|Galeri: Kurtuluş|Galeri: Kurtuluş|
@@ -999,7 +999,7 @@ So far, we've covered `7` `Countries or Regions` and  `2500` `Apps` <br />Push n
 |1511|6747325233|Automatic|❌|完蛋！我被美女包围了！2|完蛋！我被美女包围了！2|完蛋！我被美女包围了！2|完蛋！我被美女包围了！2|完蛋！我被美女包围了！2|完蛋！我被美女包围了！2|
 |1510|1346501102|Automatic|FSNotes|FSNotes|FSNotes|FSNotes|FSNotes|FSNotes|FSNotes|
 |1509|6747080984|Automatic|Trigramly|Trigramly|Trigramly|Trigramly|Trigramly|Trigramly|Trigramly|
-|1508|6449265626|Automatic|Groic : Listen music togther|Groic : Listen music togther|Groic : Listen music togther|Groic : Listen music togther|Groic : Listen music togther|Groic : Listen music togther|Groic : Listen music togther|
+|1508|6449265626|Automatic|Groic：和好友一起听音乐|Groic：和好友一起聽音樂|Groic：和好友一起聽音樂|Groic：和好友一起聽音樂|Groic: Listen Music Together|Groic: Listen Music Together|Groic: Ouça música com amigos|
 |1507|911208088|Automatic|❌|DRAGON QUEST III|DRAGON QUEST III|DRAGON QUEST III|DRAGON QUEST III|DRAGON QUEST III|DRAGON QUEST III|
 |1506|1020967894|Automatic|GPS诊断 - 卫星测试工具和坐标|GPS診斷 - 衛星測試工具和坐標|GPS診斷 - 衛星測試工具和坐標|GPS診斷 - 衛星測試工具和坐標|GPS Diagnostic: Satellite Test|GPS Diagnostic: Satellite Test|GPS Diagnostic: Teste Satélite|
 |1505|982457990|Automatic|❌|求生無限-無限流大冒險|求生無限-無限流大冒險|求生無限-無限流大冒險|Cross Infinity:God's Dimension|Cross Infinity:God's Dimension|求生无限 - 单机经典无限流大冒险|

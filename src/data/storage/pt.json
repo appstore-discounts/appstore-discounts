@@ -4187,6 +4187,14 @@
     "history": [
       [
         {
+          "timestamp": 1797029732492,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1782549339195,
           "price": 0.99,
           "formattedPrice": "0,99 €",
@@ -7233,14 +7241,22 @@
   "372731237": {
     "name": "Fusion Calculator",
     "maxPriceInfo": {
-      "price": 5.99,
-      "formattedPrice": "5,99 €"
+      "price": 14.99,
+      "formattedPrice": "14,99 €"
     },
     "minPriceInfo": {
       "price": 5.99,
       "formattedPrice": "5,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 14.99,
+          "formattedPrice": "14,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1761797674362,
@@ -9816,6 +9832,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797029732492,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "Shooting Stars - Bubble Bust World 2": "0,99 €",
+            "Struck by Lightning - Bubble Bust World 3": "1,99 €",
+            "World 2 - Level Pack 2": "0,99 €",
+            "Pack of 30 Fireballs": "1,99 €",
+            "Pack of 5 Bumpers": "0,99 €",
+            "Pack of 10 Fireballs": "0,99 €",
+            "World 3 - Level Pack 2": "0,99 €",
+            "Pack of 15 Bumpers": "1,99 €",
+            "Pack of 500 Tokens": "0,99 €",
+            "MEGA Bubble Popper Pack": "8,99 €"
+          }
+        },
         {
           "timestamp": 1796966530740,
           "price": 0.99,
@@ -25231,7 +25264,11 @@
       "60DiamondPack": "0,99 €",
       "186000 Coin Pack": "29,99 €",
       "26700 Coin Pack": "5,99 €",
-      "110000 Coin Pack": "19,99 €"
+      "110000 Coin Pack": "19,99 €",
+      "4500 Coin Pack": "0,99 €",
+      "10000 Coin Pack": "1,99 €",
+      "50000 Coin Pack": "9,99 €",
+      "78000 Coin Pack": "14,99 €"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -25245,9 +25282,32 @@
       "60DiamondPack": "0,99 €",
       "186000 Coin Pack": "29,99 €",
       "26700 Coin Pack": "5,99 €",
-      "110000 Coin Pack": "19,99 €"
+      "110000 Coin Pack": "19,99 €",
+      "4500 Coin Pack": "0,99 €",
+      "10000 Coin Pack": "1,99 €",
+      "50000 Coin Pack": "9,99 €",
+      "78000 Coin Pack": "14,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "4500 Coin Pack": "0,99 €",
+            "10000 Coin Pack": "1,99 €",
+            "50000 Coin Pack": "9,99 €",
+            "78000 Coin Pack": "14,99 €",
+            "110000 Coin Pack": "19,99 €",
+            "26700 Coin Pack": "5,99 €",
+            "186000 Coin Pack": "29,99 €",
+            "60DiamondPack": "0,99 €",
+            "135DiamondPack": "1,99 €",
+            "350DiamondPack": "5,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1792081393556,
@@ -25636,6 +25696,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797029732492,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "Sandbox Unlock All Parts": "8,99 €",
+            "Sandbox Unlock Standard Parts": "8,99 €",
+            "Mission 16 Gold": "1,99 €",
+            "Nooleus X Parts Pack": "3,99 €",
+            "Transponder Module": "0,99 €",
+            "Mission 12 Skip": "0,99 €",
+            "Mission Free Unlock-All": "5,99 €",
+            "1000 Quick Launches": "3,99 €",
+            "Mission 15 Gold": "1,99 €",
+            "Mission 15 Skip": "0,99 €"
+          }
+        },
         {
           "timestamp": 1796966530740,
           "price": 1.99,
@@ -29770,6 +29847,22 @@
     "history": [
       [
         {
+          "timestamp": 1797029732492,
+          "price": 3.49,
+          "formattedPrice": "3,49 €",
+          "inAppPurchases": {
+            "Torre Liberar Todas as Melhorias": "0,99 €",
+            "Bundle O' Monkey Money": "3,49 €",
+            "Monte de Dinheiro": "5,99 €",
+            "Cofre de Fichas": "9,99 €",
+            "Dinheiro de Macaco": "0,99 €",
+            "Passe de Nível": "0,99 €",
+            "Modo Dinheiro Dobrado": "9,99 €",
+            "Cofre de Dinheiro": "22,99 €",
+            "Bundle O' Tokens": "2,99 €"
+          }
+        },
+        {
           "timestamp": 1796966530740,
           "price": 3.49,
           "formattedPrice": "3,49 €",
@@ -32329,6 +32422,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797029732492,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "Mix It Up": "0,00 €",
+            "The Ellen Show": "0,00 €",
+            "Happy Holidays": "1,99 €",
+            "Just For Kids": "0,00 €",
+            "Ellen Premiere Week in NYC": "1,99 €",
+            "Build Your Own Deck": "2,99 €",
+            "Good News!": "2,99 €",
+            "Ocean Vacation": "0,00 €",
+            "Wish You Were Here": "1,99 €",
+            "Express Yourself": "1,99 €"
+          }
+        },
         {
           "timestamp": 1796966530740,
           "price": 1.99,
@@ -51112,6 +51222,19 @@
     "history": [
       [
         {
+          "timestamp": 1797029732492,
+          "price": 13.99,
+          "formattedPrice": "13,99 €",
+          "inAppPurchases": {
+            "Creator Pass Monthly": "7,99 €",
+            "Creator Pass Yearly": "59,99 €",
+            "Rampa de velocidade": "17,99 €",
+            "FCPXML Export": "9,99 €",
+            "Multicam Studio": "17,99 €",
+            "CoreMelt PaintX Plug-In": "17,99 €"
+          }
+        },
+        {
           "timestamp": 1796966530740,
           "price": 13.99,
           "formattedPrice": "13,99 €",
@@ -55331,7 +55454,17 @@
       "应援十次": "3,99 €",
       "幸运转盘": "17,99 €",
       "寻宝十次": "3,99 €",
-      "邀请函": "17,99 €"
+      "邀请函": "17,99 €",
+      "60钻石": "0,99 €",
+      "300钻石": "3,99 €",
+      "980钻石": "17,99 €",
+      "1980钻石": "34,99 €",
+      "3280钻石": "59,99 €",
+      "6480钻石": "99,99 €",
+      "普通商会签约": "6,99 €",
+      "高级商会签约": "39,99 €",
+      "商会支援计划一": "0,99 €",
+      "商会支援计划二": "1,99 €"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -55355,9 +55488,38 @@
       "应援十次": "3,99 €",
       "幸运转盘": "17,99 €",
       "寻宝十次": "3,99 €",
-      "邀请函": "17,99 €"
+      "邀请函": "17,99 €",
+      "60钻石": "0,99 €",
+      "300钻石": "3,99 €",
+      "980钻石": "17,99 €",
+      "1980钻石": "34,99 €",
+      "3280钻石": "59,99 €",
+      "6480钻石": "99,99 €",
+      "普通商会签约": "6,99 €",
+      "高级商会签约": "39,99 €",
+      "商会支援计划一": "0,99 €",
+      "商会支援计划二": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "60钻石": "0,99 €",
+            "300钻石": "3,99 €",
+            "980钻石": "17,99 €",
+            "1980钻石": "34,99 €",
+            "3280钻石": "59,99 €",
+            "6480钻石": "99,99 €",
+            "普通商会签约": "6,99 €",
+            "高级商会签约": "39,99 €",
+            "商会支援计划一": "0,99 €",
+            "商会支援计划二": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796786228216,
@@ -64605,6 +64767,14 @@
       "formattedPrice": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796215950620,
@@ -84384,6 +84554,25 @@
     "history": [
       [
         {
+          "timestamp": 1797029732492,
+          "price": 4.99,
+          "formattedPrice": "4,99 €",
+          "inAppPurchases": {
+            "Explorer Pack": "11,99 €",
+            "The Complete Collection": "39,99 €",
+            "Euro Trip": "3,99 €",
+            "Enchanted Forest Board": "6,99 €",
+            "New York 2121 Board": "6,99 €",
+            "New York 2121": "14,99 €",
+            "Welcome Offer": "19,99 €",
+            "Promotion": "19,99 €",
+            "The Dragon": "3,49 €",
+            "Golden Dice": "4,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796786228216,
           "price": 4.99,
           "formattedPrice": "4,99 €",
@@ -92808,6 +92997,14 @@
     "history": [
       [
         {
+          "timestamp": 1797029732492,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1794825673547,
           "price": 2.99,
           "formattedPrice": "2,99 €",
@@ -101046,7 +101243,9 @@
       "Pop Culture Mix Pack 2": "1,99 €",
       "Mystery Mix Pack 18": "1,99 €",
       "Generations 90s Mix Pack 2": "1,99 €",
-      "Winter Holidays Bundle": "6,49 €"
+      "Winter Holidays Bundle": "6,49 €",
+      "Generations 70s Mix 2 Pack": "1,99 €",
+      "Generations 70s Mix 1 Pack": "1,99 €"
     },
     "minPriceInfo": {
       "price": 1.99,
@@ -101088,9 +101287,30 @@
       "Pop Culture Mix Pack 2": "1,99 €",
       "Mystery Mix Pack 18": "1,99 €",
       "Generations 90s Mix Pack 2": "1,99 €",
-      "Winter Holidays Bundle": "6,49 €"
+      "Winter Holidays Bundle": "6,49 €",
+      "Generations 70s Mix 2 Pack": "1,99 €",
+      "Generations 70s Mix 1 Pack": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "Midnight Deck": "9,99 €",
+            "Unlock Taboo Premium": "2,99 €",
+            "Mystery Mix Pack 1": "1,99 €",
+            "Fun & Games Sports Mix Pack 1": "1,99 €",
+            "Celebrity Musicians Pack": "1,99 €",
+            "Wild World Adventure Pack": "1,99 €",
+            "Midnight Bedroom Pack": "2,99 €",
+            "Word Bonanza Bundle": "19,99 €",
+            "Generations 70s Mix 2 Pack": "1,99 €",
+            "Generations 70s Mix 1 Pack": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1792812452311,
@@ -142438,7 +142658,7 @@
     ]
   },
   "6449265626": {
-    "name": "Groic : Listen music togther",
+    "name": "Groic: Ouça música com amigos",
     "maxPriceInfo": {
       "price": 0.99,
       "formattedPrice": "0,99 €",
@@ -158645,7 +158865,7 @@
     ]
   },
   "6798221075": {
-    "name": "Oto Galerici",
+    "name": "One Owner",
     "maxPriceInfo": {
       "price": 0.29,
       "formattedPrice": "0,29 €",
@@ -161602,7 +161822,7 @@
     ]
   },
   "6820324856": {
-    "name": "Take01: Teleprompter Studio",
+    "name": "Take01: Teleponto e Estúdio",
     "maxPriceInfo": {
       "price": 1.99,
       "formattedPrice": "1,99 €",
@@ -161611,13 +161831,25 @@
       "Take01 Pro Yearly": "34,99 €"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "1,99 €",
+      "price": 0,
+      "formattedPrice": "Gratuito",
       "Take01 Pro Lifetime": "69,99 €",
       "Take01 Pro Monthly": "5,99 €",
       "Take01 Pro Yearly": "34,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797029732492,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Take01 Pro Lifetime": "69,99 €",
+            "Take01 Pro Monthly": "5,99 €",
+            "Take01 Pro Yearly": "34,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
