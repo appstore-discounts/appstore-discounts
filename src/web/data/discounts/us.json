@@ -2,6 +2,60 @@
   {
     "trackId": 1062022008,
     "region": "us",
+    "timestamp": 1797083320949,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Creator Pass Monthly",
+        "from": "$9.99",
+        "to": "$6.99",
+        "range": "[$6.99 ~ $9.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Creator Pass Yearly",
+        "from": "$69.99",
+        "to": "$49.99",
+        "range": "[$49.99 ~ $69.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "CoreMelt PaintX Plug-In",
+        "from": "$19.99",
+        "to": "$14.99",
+        "range": "[$13.99 ~ $19.99]"
+      }
+    ],
+    "price": 19.99,
+    "formattedPrice": "$19.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1062022008",
+    "trackName": "LumaFusion",
+    "firstRecordedAt": 1745419646428
+  },
+  {
+    "trackId": 6463616555,
+    "region": "us",
+    "timestamp": 1797083320949,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Ultimate Bundle",
+        "from": "$39.99",
+        "to": "$29.99",
+        "range": "[$29.99 ~ $64.99]"
+      }
+    ],
+    "price": 4.99,
+    "formattedPrice": "$4.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6463616555",
+    "trackName": "Ticket to Ride®",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 1062022008,
+    "region": "us",
     "timestamp": 1797029732492,
     "discounts": [
       {

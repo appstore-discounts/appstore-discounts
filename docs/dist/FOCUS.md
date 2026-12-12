@@ -1,12 +1,17 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2500` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2505` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2505|6819187251|Automatic|❌|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|
+|2504|6840575853|Automatic|❌|朝鮮戰隊：單機像素自走棋|朝鮮戰隊：單機像素自走棋|朝鮮戰隊：單機像素自走棋|Joseon Squad: Roguelike|Joseon Squad: Roguelike|Joseon Squad: Roguelike|
+|2503|6844616500|Automatic|❌|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|
+|2502|6843719347|Automatic|❌|Stamped: Border Crossing|Stamped: Border Crossing|Stamped: Border Crossing|Stamped: Border Crossing|Stamped: Border Crossing|Carimbo: Posto de Fronteira|
+|2501|6737513240|Automatic|❌|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|
 |2500|6761716531|Automatic|Peak Panorama：一眼认出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama|Peak Panorama|Peak Panorama: Reconheça cumes|
 |2499|6840534447|Automatic|❌|棒球人生：傳奇之路|棒球人生：傳奇之路|棒球人生：傳奇之路|Baseball Legacy: Road to Fame|Baseball Legacy: Road to Fame|棒球人生：傳奇之路|
 |2498|6840534798|Automatic|❌|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|
@@ -234,7 +239,7 @@ So far, we've covered `7` `Countries or Regions` and  `2500` `Apps` <br />Push n
 |2276|732245213|Automatic|Voice Analyst: 音高与音量|Voice Analyst: 音調和音量|Voice Analyst: 音調和音量|Voice Analyst: 音調和音量|Voice Analyst: Pitch & Volume|Voice Analyst: Pitch & Volume|Voice Analyst: Tom e Volume|
 |2275|6720703028|Automatic|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|
 |2274|6467631665|Automatic|备货追踪|備貨追蹤|備貨追蹤|備貨追蹤|Stock Tracker for AS|Stock Tracker for AS|备货追踪|
-|2273|6760237050|Automatic|Mil GPS PRO - Military GPS|Mil GPS PRO - Military GPS|Mil GPS PRO - Military GPS|Mil GPS PRO - Military GPS|Mil GPS PRO - Military GPS|Mil GPS PRO - Military GPS|Mil GPS PRO - Military GPS|
+|2273|6760237050|Automatic|MilGPS PRO|MilGPS PRO|MilGPS PRO|MilGPS PRO|MilGPS PRO|MilGPS PRO|MilGPS PRO|
 |2272|6800616114|Automatic|play_music_theory|play_music_theory|play_music_theory|play_music_theory|play_music_theory|play_music_theory|play_music_theory|
 |2271|6749684876|Automatic|❌|阿爾基奧涅：化學拼圖|阿爾基奧涅：化學拼圖|阿爾基奧涅：化學拼圖|Alcyone: Chemistry Puzzle|Alcyone: Chemistry Puzzle|Alcyone: Chemistry Puzzle|
 |2270|6799335271|Automatic|奇趣小医生-三假医院 肚肚扫描 CT扫描 肚子有虫 身体检查|奇趣小醫生-肚肚检查肚子透视胃部B超X光模拟儿童过家家小医院|奇趣小醫生-肚肚检查肚子透视胃部B超X光模拟儿童过家家小医院|奇趣小醫生-肚肚检查肚子透视胃部B超X光模拟儿童过家家小医院|Funny Doctor - Kids Tummy Scan|Funny Doctor - Kids Tummy Scan|奇趣小医生-三假医院 肚肚扫描 CT扫描 肚子有虫 身体检查|
@@ -1618,7 +1623,7 @@ So far, we've covered `7` `Countries or Regions` and  `2500` `Apps` <br />Push n
 |892|1537362903|Automatic|❌|Neighbours back From Hell|Neighbours back From Hell|Neighbours back From Hell|Neighbours back From Hell|Neighbours back From Hell|Neighbours back From Hell|
 |891|338893931|Automatic|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|
 |890|596026805|Automatic|PhotoPills|PhotoPills|PhotoPills|PhotoPills|PhotoPills|PhotoPills|PhotoPills|
-|889|1448573670|Automatic|冒险与征服-暗黑单机RPG角色扮演挂机游戏|Adventurer Legends|Adventurer Legends|Adventurer Legends|Adventurer Legends|暗黑冒险者放置版-单机rpg角色扮演挂机手游|Adventurer Legends|
+|889|1448573670|Automatic|冒险与征服-暗黑单机RPG角色扮演挂机游戏|冒险与征服-暗黑单机RPG角色扮演挂机游戏|冒险与征服-暗黑单机RPG角色扮演挂机游戏|冒险与征服-暗黑单机RPG角色扮演挂机游戏|Adventurer Legends|暗黑冒险者放置版-单机rpg角色扮演挂机手游|冒险与征服-暗黑单机RPG角色扮演挂机游戏|
 |888|1619733202|Automatic|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|
 |887|6450058135|Automatic|❌|Unpacking|Unpacking|Unpacking|Unpacking|Unpacking|Unpacking|
 |886|304731501|Automatic|Tempo - Metronome 节拍器|Tempo - Metronome 節拍器|Tempo - Metronome 節拍器|Tempo - Metronome 節拍器|Tempo - Metronome with Setlist|Tempo - Metronome with Setlist|Tempo Metrônomo com Repertório|

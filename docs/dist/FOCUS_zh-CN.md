@@ -1,12 +1,17 @@
 
 # 关注焦点
-当前已收录 `7` 个 `国家或地区` 和 `2500` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
+当前已收录 `7` 个 `国家或地区` 和 `2505` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
 > 特别说明：下表中 `❌` 表示在当前 `国家或地区` 的 `App Store` 不存在该应用<br/>
 >         如果列表中的某些应用频繁的在打折，吸引你安装使用，你也成功被吸引安装使用了，但最终使用体验却很差卸载了应用。对于类似情况欢迎反馈到 `Issue` ，同一个应用反馈的次数超过 `10` 次，该应用的折扣信息推送极有可能会被禁止<br/>
 >         目前被 ~~删除线~~ 标记的应用表示已被禁止推送通知<br/>
 
 |序号|App ID|添加方式|中国大陆（cn）|中国香港（hk）|中国澳门（mo）|中国台湾（tw）|美国（us）|土耳其（tr）|葡萄牙（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2505|6819187251|自动|❌|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|
+|2504|6840575853|自动|❌|朝鮮戰隊：單機像素自走棋|朝鮮戰隊：單機像素自走棋|朝鮮戰隊：單機像素自走棋|Joseon Squad: Roguelike|Joseon Squad: Roguelike|Joseon Squad: Roguelike|
+|2503|6844616500|自动|❌|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|
+|2502|6843719347|自动|❌|Stamped: Border Crossing|Stamped: Border Crossing|Stamped: Border Crossing|Stamped: Border Crossing|Stamped: Border Crossing|Carimbo: Posto de Fronteira|
+|2501|6737513240|自动|❌|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|
 |2500|6761716531|自动|Peak Panorama：一眼认出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama|Peak Panorama|Peak Panorama: Reconheça cumes|
 |2499|6840534447|自动|❌|棒球人生：傳奇之路|棒球人生：傳奇之路|棒球人生：傳奇之路|Baseball Legacy: Road to Fame|Baseball Legacy: Road to Fame|棒球人生：傳奇之路|
 |2498|6840534798|自动|❌|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|
@@ -234,7 +239,7 @@
 |2276|732245213|自动|Voice Analyst: 音高与音量|Voice Analyst: 音調和音量|Voice Analyst: 音調和音量|Voice Analyst: 音調和音量|Voice Analyst: Pitch & Volume|Voice Analyst: Pitch & Volume|Voice Analyst: Tom e Volume|
 |2275|6720703028|自动|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|Rheumatoid Arthritis (RA)|
 |2274|6467631665|自动|备货追踪|備貨追蹤|備貨追蹤|備貨追蹤|Stock Tracker for AS|Stock Tracker for AS|备货追踪|
-|2273|6760237050|自动|Mil GPS PRO - Military GPS|Mil GPS PRO - Military GPS|Mil GPS PRO - Military GPS|Mil GPS PRO - Military GPS|Mil GPS PRO - Military GPS|Mil GPS PRO - Military GPS|Mil GPS PRO - Military GPS|
+|2273|6760237050|自动|MilGPS PRO|MilGPS PRO|MilGPS PRO|MilGPS PRO|MilGPS PRO|MilGPS PRO|MilGPS PRO|
 |2272|6800616114|自动|play_music_theory|play_music_theory|play_music_theory|play_music_theory|play_music_theory|play_music_theory|play_music_theory|
 |2271|6749684876|自动|❌|阿爾基奧涅：化學拼圖|阿爾基奧涅：化學拼圖|阿爾基奧涅：化學拼圖|Alcyone: Chemistry Puzzle|Alcyone: Chemistry Puzzle|Alcyone: Chemistry Puzzle|
 |2270|6799335271|自动|奇趣小医生-三假医院 肚肚扫描 CT扫描 肚子有虫 身体检查|奇趣小醫生-肚肚检查肚子透视胃部B超X光模拟儿童过家家小医院|奇趣小醫生-肚肚检查肚子透视胃部B超X光模拟儿童过家家小医院|奇趣小醫生-肚肚检查肚子透视胃部B超X光模拟儿童过家家小医院|Funny Doctor - Kids Tummy Scan|Funny Doctor - Kids Tummy Scan|奇趣小医生-三假医院 肚肚扫描 CT扫描 肚子有虫 身体检查|
@@ -1618,7 +1623,7 @@
 |892|1537362903|自动|❌|Neighbours back From Hell|Neighbours back From Hell|Neighbours back From Hell|Neighbours back From Hell|Neighbours back From Hell|Neighbours back From Hell|
 |891|338893931|自动|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|
 |890|596026805|自动|PhotoPills|PhotoPills|PhotoPills|PhotoPills|PhotoPills|PhotoPills|PhotoPills|
-|889|1448573670|自动|冒险与征服-暗黑单机RPG角色扮演挂机游戏|Adventurer Legends|Adventurer Legends|Adventurer Legends|Adventurer Legends|暗黑冒险者放置版-单机rpg角色扮演挂机手游|Adventurer Legends|
+|889|1448573670|自动|冒险与征服-暗黑单机RPG角色扮演挂机游戏|冒险与征服-暗黑单机RPG角色扮演挂机游戏|冒险与征服-暗黑单机RPG角色扮演挂机游戏|冒险与征服-暗黑单机RPG角色扮演挂机游戏|Adventurer Legends|暗黑冒险者放置版-单机rpg角色扮演挂机手游|冒险与征服-暗黑单机RPG角色扮演挂机游戏|
 |888|1619733202|自动|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|
 |887|6450058135|自动|❌|Unpacking|Unpacking|Unpacking|Unpacking|Unpacking|Unpacking|
 |886|304731501|自动|Tempo - Metronome 节拍器|Tempo - Metronome 節拍器|Tempo - Metronome 節拍器|Tempo - Metronome 節拍器|Tempo - Metronome with Setlist|Tempo - Metronome with Setlist|Tempo Metrônomo com Repertório|
