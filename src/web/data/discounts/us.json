@@ -1,23 +1,43 @@
 [
   {
-    "trackId": 484090401,
+    "trackId": 6828960722,
     "region": "us",
-    "timestamp": 1797140977354,
+    "timestamp": 1797195455538,
     "discounts": [
       {
-        "type": "inAppPurchase",
-        "name": "Pack 65 credits",
-        "from": "$5.99",
-        "to": "$2.99",
-        "range": "[$2.99 ~ $5.99]"
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "$0.29",
+        "range": "[$0.29 ~ $2.99]"
       }
     ],
-    "price": 3.99,
-    "formattedPrice": "$3.99",
+    "price": 0.29,
+    "formattedPrice": "$0.29",
     "currency": "USD",
-    "trackViewUrl": "https://apps.apple.com/us/app/id484090401",
-    "trackName": "Akinator VIP",
-    "firstRecordedAt": 1787838577561
+    "trackViewUrl": "https://apps.apple.com/us/app/id6828960722",
+    "trackName": "Grounds Up: Business Tycoon",
+    "firstRecordedAt": 1794044344582
+  },
+  {
+    "trackId": 6835441691,
+    "region": "us",
+    "timestamp": 1797195455538,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$9.49",
+        "to": "$6.90",
+        "range": "[$5.99 ~ $9.49]"
+      }
+    ],
+    "price": 6.9,
+    "formattedPrice": "$6.90",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6835441691",
+    "trackName": "Mini Three Kingdoms: Conquest",
+    "firstRecordedAt": 1796500511222
   },
   {
     "trackId": 6502453075,
@@ -58,26 +78,6 @@
     "trackViewUrl": "https://apps.apple.com/us/app/id6477535804",
     "trackName": "Vault of the Void",
     "firstRecordedAt": 1745560983791
-  },
-  {
-    "trackId": 6828960722,
-    "region": "us",
-    "timestamp": 1797140977354,
-    "discounts": [
-      {
-        "type": "price",
-        "name": "Price",
-        "from": "$2.99",
-        "to": "$1.99",
-        "range": "[$0.99 ~ $2.99]"
-      }
-    ],
-    "price": 1.99,
-    "formattedPrice": "$1.99",
-    "currency": "USD",
-    "trackViewUrl": "https://apps.apple.com/us/app/id6828960722",
-    "trackName": "Grounds Up: Business Tycoon",
-    "firstRecordedAt": 1794044344582
   },
   {
     "trackId": 6817336623,
@@ -1654,7 +1654,7 @@
         "name": "Price",
         "from": "$2.99",
         "to": "$1.99",
-        "range": "[$0.99 ~ $2.99]"
+        "range": "[$0.29 ~ $2.99]"
       }
     ],
     "price": 1.99,

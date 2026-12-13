@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 6828960722,
+    "region": "mo",
+    "timestamp": 1797195455538,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 1.99",
+        "to": "USD 0.29",
+        "range": "[USD 0.29 ~ USD 2.99]"
+      }
+    ],
+    "price": 0.29,
+    "formattedPrice": "USD 0.29",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6828960722",
+    "trackName": "Grounds Up: Business Tycoon",
+    "firstRecordedAt": 1794044344582
+  },
+  {
     "trackId": 6502453075,
     "region": "mo",
     "timestamp": 1797140977354,
@@ -1933,7 +1953,7 @@
         "name": "Price",
         "from": "USD 2.99",
         "to": "USD 0.99",
-        "range": "[USD 0.99 ~ USD 2.99]"
+        "range": "[USD 0.29 ~ USD 2.99]"
       }
     ],
     "price": 0.99,

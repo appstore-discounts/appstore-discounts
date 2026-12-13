@@ -248,7 +248,7 @@
 |2269|655607914|自动|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|
 |2268|1334253650|自动|❌|AC2PHONE|AC2PHONE|AC2PHONE|AC2PHONE|AC2PHONE|AC2PHONE|
 |2267|6805543429|自动|❌|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|
-|2266|6798221075|自动|❌|One Owner|One Owner|One Owner|One Owner|One Owner Car Dealer Simulator|One Owner Car Dealer Simulator|
+|2266|6798221075|自动|❌|One Owner Car Dealer Simulator|One Owner Car Dealer Simulator|One Owner Car Dealer Simulator|One Owner Car Dealer Simulator|One Owner Car Dealer Simulator|One Owner Car Dealer Simulator|
 |2265|6742741980|自动|十二时辰-顺时养生小组件×运动健康提醒|12 時辰-順時養生小工具&運動健康提醒|12 時辰-順時養生小工具&運動健康提醒|12 時辰-順時養生小工具&運動健康提醒|12 Hour Health - Energy Widget|12 Hour Health - Energy Widget|十二时辰-顺时养生小组件×运动健康提醒|
 |2264|6806721202|自动|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|
 |2263|6807992874|自动|❌|Galeri: Kurtuluş|Galeri: Kurtuluş|Galeri: Kurtuluş|Galeri: Kurtuluş|Galeri: Kurtuluş|Galeri: Kurtuluş|
@@ -1625,7 +1625,7 @@
 |892|1537362903|自动|❌|Neighbours back From Hell|Neighbours back From Hell|Neighbours back From Hell|Neighbours back From Hell|Neighbours back From Hell|Neighbours back From Hell|
 |891|338893931|自动|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|Prepware Aviation Maintenance|
 |890|596026805|自动|PhotoPills|PhotoPills|PhotoPills|PhotoPills|PhotoPills|PhotoPills|PhotoPills|
-|889|1448573670|自动|冒险与征服-暗黑单机RPG角色扮演挂机游戏|冒险与征服-暗黑单机RPG角色扮演挂机游戏|冒险与征服-暗黑单机RPG角色扮演挂机游戏|冒险与征服-暗黑单机RPG角色扮演挂机游戏|Adventurer Legends|暗黑冒险者放置版-单机rpg角色扮演挂机手游|冒险与征服-暗黑单机RPG角色扮演挂机游戏|
+|889|1448573670|自动|冒险与征服-暗黑单机RPG角色扮演挂机游戏|Adventurer Legends|Adventurer Legends|Adventurer Legends|Adventurer Legends|暗黑冒险者放置版-单机rpg角色扮演挂机手游|Adventurer Legends|
 |888|1619733202|自动|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|的士地方筆試 2024 Pro|
 |887|6450058135|自动|❌|Unpacking|Unpacking|Unpacking|Unpacking|Unpacking|Unpacking|
 |886|304731501|自动|Tempo - Metronome 节拍器|Tempo - Metronome 節拍器|Tempo - Metronome 節拍器|Tempo - Metronome 節拍器|Tempo - Metronome with Setlist|Tempo - Metronome with Setlist|Tempo Metrônomo com Repertório|

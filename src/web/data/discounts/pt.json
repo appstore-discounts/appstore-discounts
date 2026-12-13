@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 6828960722,
+    "region": "pt",
+    "timestamp": 1797195455538,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "1,99 €",
+        "to": "0,29 €",
+        "range": "[0,29 € ~ 2,99 €]"
+      }
+    ],
+    "price": 0.29,
+    "formattedPrice": "0,29 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6828960722",
+    "trackName": "Grounds Up: Jogo de Gestão",
+    "firstRecordedAt": 1794462892032
+  },
+  {
+    "trackId": 6835441691,
+    "region": "pt",
+    "timestamp": 1797195455538,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "9,49 €",
+        "to": "6,90 €",
+        "range": "[6,90 € ~ 9,49 €]"
+      }
+    ],
+    "price": 6.9,
+    "formattedPrice": "6,90 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6835441691",
+    "trackName": "미니삼국지: 천하통일",
+    "firstRecordedAt": 1796500511222
+  },
+  {
     "trackId": 6477535804,
     "region": "pt",
     "timestamp": 1797140977354,
@@ -1833,7 +1873,7 @@
         "name": "Price",
         "from": "2,99 €",
         "to": "0,99 €",
-        "range": "[0,99 € ~ 2,99 €]"
+        "range": "[0,29 € ~ 2,99 €]"
       }
     ],
     "price": 0.99,

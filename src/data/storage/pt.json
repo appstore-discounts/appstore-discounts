@@ -5934,6 +5934,23 @@
     "history": [
       [
         {
+          "timestamp": 1797195455538,
+          "price": 29.99,
+          "formattedPrice": "29,99 €",
+          "inAppPurchases": {
+            "forScore Pro": "17,99 €",
+            "forScore Pro 30-Day Pass": "2,99 €",
+            "Händel: The Mutopia Collection": "0,00 €",
+            "Rameau: The Mutopia Collection": "0,00 €",
+            "Brahms: The Mutopia Collection": "0,00 €",
+            "Verdi: The Mutopia Collection": "0,00 €",
+            "Liszt: The Mutopia Collection": "0,00 €",
+            "Satie: The Mutopia Collection": "0,00 €",
+            "Haydn: The Mutopia Collection": "0,00 €",
+            "Schumann: The Mutopia Collection": "0,00 €"
+          }
+        },
+        {
           "timestamp": 1797140977354,
           "price": 29.99,
           "formattedPrice": "29,99 €",
@@ -16085,6 +16102,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797195455538,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "The Machine: Bride of Pin•bot™ + Medieval Madness™": "5,99 €",
+            "Gorgar™ + Monster Bash™": "5,99 €",
+            "Theatre of Magic® Pinball Table": "2,99 €",
+            "Fun House™ + Circqus Voltaire™": "5,99 €",
+            "Ripley's Believe It or Not® Pinball Table": "1,99 €",
+            "Black Knight™ + Creature from the Black Lagoon™": "5,99 €",
+            "Black Hole™ Pinball Table": "1,99 €",
+            "Elvira and the Party Monsters™ + No Good Gofers™": "5,99 €",
+            "Taxi™ + Harley-Davidson® 3rd Edition": "5,99 €",
+            "Pack de três mesas de lançamento": "1,99 €"
+          }
+        },
         {
           "timestamp": 1797140977354,
           "price": 0.99,
@@ -46229,13 +46263,31 @@
     "name": "Watch Tuner Lite",
     "maxPriceInfo": {
       "price": 1.99,
-      "formattedPrice": "1,99 €"
+      "formattedPrice": "1,99 €",
+      "Timegrapher Display": "2,99 €",
+      "Amplitude": "0,99 €",
+      "Beat Error": "0,99 €"
     },
     "minPriceInfo": {
       "price": 0,
-      "formattedPrice": "Gratuito"
+      "formattedPrice": "Gratuito",
+      "Timegrapher Display": "2,99 €",
+      "Amplitude": "0,99 €",
+      "Beat Error": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797195455538,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Timegrapher Display": "2,99 €",
+            "Amplitude": "0,99 €",
+            "Beat Error": "0,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1792147638203,
@@ -62966,6 +63018,21 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797195455538,
+          "price": 7.79,
+          "formattedPrice": "7,79 €",
+          "inAppPurchases": {
+            "Pacote de DLC": "0,00 €",
+            "Texturas em alta definição": "0,00 €",
+            "Edição Preta": "0,00 €",
+            "Estradas e Pistas": "0,00 €",
+            "Estilo Coupé": "0,00 €",
+            "Melhores Britânicos": "0,00 €",
+            "Lendas do Turismo": "0,00 €",
+            "Pacote de Arrancada": "0,00 €"
+          }
+        },
         {
           "timestamp": 1797140977354,
           "price": 7.79,
@@ -79976,7 +80043,7 @@
     ]
   },
   "1448573670": {
-    "name": "冒险与征服-暗黑单机RPG角色扮演挂机游戏",
+    "name": "Adventurer Legends",
     "maxPriceInfo": {
       "price": 0.99,
       "formattedPrice": "0,99 €",
@@ -163162,10 +163229,18 @@
       "formattedPrice": "2,99 €"
     },
     "minPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "0,99 €"
+      "price": 0.29,
+      "formattedPrice": "0,29 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797195455538,
+          "price": 0.29,
+          "formattedPrice": "0,29 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795835123378,
@@ -163860,6 +163935,25 @@
     "history": [
       [
         {
+          "timestamp": 1797195455538,
+          "price": 1.39,
+          "formattedPrice": "1,39 €",
+          "inAppPurchases": {
+            "Pacote definitivo Deluxe": "14,99 €",
+            "Pacote definitivo": "9,49 €",
+            "Pacote inicial (48 h)": "4,99 €",
+            "Injeção de dinheiro 100k": "1,29 €",
+            "1 M de dinheiro do jogo": "3,99 €",
+            "Expansão: Imóveis": "2,99 €",
+            "Expansão: Posto de Combustível": "2,99 €",
+            "Sem anúncios": "2,99 €",
+            "Upgrade para o Deluxe": "5,49 €",
+            "Upgrade para o definitivo": "4,49 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796135398116,
           "price": 0,
           "formattedPrice": "Gratuito",
@@ -164253,10 +164347,18 @@
       "formattedPrice": "9,49 €"
     },
     "minPriceInfo": {
-      "price": 6.99,
-      "formattedPrice": "6,99 €"
+      "price": 6.9,
+      "formattedPrice": "6,90 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797195455538,
+          "price": 6.9,
+          "formattedPrice": "6,90 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796846435300,
@@ -164450,13 +164552,25 @@
     "name": "回到民國做老蔣",
     "maxPriceInfo": {
       "price": 1.99,
-      "formattedPrice": "1,99 €"
+      "formattedPrice": "1,99 €",
+      "開發者支持包：架空戰役": "6,99 €"
     },
     "minPriceInfo": {
       "price": 1.99,
-      "formattedPrice": "1,99 €"
+      "formattedPrice": "1,99 €",
+      "開發者支持包：架空戰役": "6,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797195455538,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "開發者支持包：架空戰役": "6,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797083320949,
