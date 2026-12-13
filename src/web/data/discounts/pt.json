@@ -1,5 +1,85 @@
 [
   {
+    "trackId": 6477535804,
+    "region": "pt",
+    "timestamp": 1797140977354,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "7,99 €",
+        "to": "3,99 €",
+        "range": "[2,99 € ~ 7,99 €]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "3,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6477535804",
+    "trackName": "Vault of the Void",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 6502453075,
+    "region": "pt",
+    "timestamp": 1797140977354,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "7,99 €",
+        "to": "4,79 €",
+        "range": "[4,79 € ~ 9,99 €]"
+      }
+    ],
+    "price": 4.79,
+    "formattedPrice": "4,79 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6502453075",
+    "trackName": "Balatro",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 6753721284,
+    "region": "pt",
+    "timestamp": 1797140977354,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "BikeControl Pro",
+        "from": "27,99 €",
+        "to": "2,79 €",
+        "range": "[2,79 € ~ 27,99 €]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Gratuito",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6753721284",
+    "trackName": "BikeControl: Virtual Shifting",
+    "firstRecordedAt": 1778874489166
+  },
+  {
+    "trackId": 6817336623,
+    "region": "pt",
+    "timestamp": 1797140977354,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "0,99 €",
+        "to": "Gratuito",
+        "range": "[Gratuito ~ 0,99 €]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Gratuito",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6817336623",
+    "trackName": "LoopTake: Seamless Video Loops",
+    "firstRecordedAt": 1795140089529
+  },
+  {
     "trackId": 1062022008,
     "region": "pt",
     "timestamp": 1797029732492,
@@ -14310,7 +14390,7 @@
         "name": "Price",
         "from": "7,99 €",
         "to": "5,59 €",
-        "range": "[5,59 € ~ 9,99 €]"
+        "range": "[4,79 € ~ 9,99 €]"
       }
     ],
     "price": 5.59,
@@ -21012,7 +21092,7 @@
         "name": "Price",
         "from": "7,99 €",
         "to": "5,59 €",
-        "range": "[5,59 € ~ 9,99 €]"
+        "range": "[4,79 € ~ 9,99 €]"
       }
     ],
     "price": 5.59,
@@ -24271,7 +24351,7 @@
         "name": "Price",
         "from": "9,99 €",
         "to": "7,99 €",
-        "range": "[5,59 € ~ 9,99 €]"
+        "range": "[4,79 € ~ 9,99 €]"
       }
     ],
     "price": 7.99,

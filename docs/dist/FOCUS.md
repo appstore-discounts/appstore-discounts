@@ -1,12 +1,14 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2505` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2507` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2507|964294239|Automatic|❌|Blind Drive|Blind Drive|Blind Drive|Blind Drive|Blind Drive|Blind Drive|
+|2506|6827752976|Automatic|❌|偶像養成：成為經紀公司代表|偶像養成：成為經紀公司代表|偶像養成：成為經紀公司代表|Idol Tycoon: Be the Agency CEO|Idol Tycoon: Be the Agency CEO|아이돌 키우기: 기획사 대표가 되다|
 |2505|6819187251|Automatic|❌|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|
 |2504|6840575853|Automatic|❌|朝鮮戰隊：單機像素自走棋|朝鮮戰隊：單機像素自走棋|朝鮮戰隊：單機像素自走棋|Joseon Squad: Roguelike|Joseon Squad: Roguelike|Joseon Squad: Roguelike|
 |2503|6844616500|Automatic|❌|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|
@@ -246,7 +248,7 @@ So far, we've covered `7` `Countries or Regions` and  `2505` `Apps` <br />Push n
 |2269|655607914|Automatic|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|Drumtune PRO | Drum Tuner|
 |2268|1334253650|Automatic|❌|AC2PHONE|AC2PHONE|AC2PHONE|AC2PHONE|AC2PHONE|AC2PHONE|
 |2267|6805543429|Automatic|❌|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|護士投考全攻略 NurseReady|
-|2266|6798221075|Automatic|❌|One Owner|One Owner|One Owner|One Owner|One Owner|One Owner|
+|2266|6798221075|Automatic|❌|One Owner|One Owner|One Owner|One Owner|One Owner Car Dealer Simulator|One Owner Car Dealer Simulator|
 |2265|6742741980|Automatic|十二时辰-顺时养生小组件×运动健康提醒|12 時辰-順時養生小工具&運動健康提醒|12 時辰-順時養生小工具&運動健康提醒|12 時辰-順時養生小工具&運動健康提醒|12 Hour Health - Energy Widget|12 Hour Health - Energy Widget|十二时辰-顺时养生小组件×运动健康提醒|
 |2264|6806721202|Automatic|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|M8 Music Tracker|
 |2263|6807992874|Automatic|❌|Galeri: Kurtuluş|Galeri: Kurtuluş|Galeri: Kurtuluş|Galeri: Kurtuluş|Galeri: Kurtuluş|Galeri: Kurtuluş|
@@ -1594,7 +1596,7 @@ So far, we've covered `7` `Countries or Regions` and  `2505` `Apps` <br />Push n
 |921|1492041539|Automatic|❌|FINAL FANTASY VI|FINAL FANTASY VI|FINAL FANTASY VI|FINAL FANTASY VI|FINAL FANTASY VI|FINAL FANTASY VI|
 |920|1498778559|Automatic|MindPage|MindPage|MindPage|MindPage|MindPage|MindPage|MindPage - Mind Map|
 |919|1533709428|Automatic|❌|Pocket City 2|Pocket City 2|Pocket City 2|Pocket City 2|Pocket City 2|Pocket City: Cidade de Bolso 2|
-|918|1559871386|Automatic|ehliyet sınav sorular 2026 #1|ehliyet sınav sorular 2026 #1|ehliyet sınav sorular 2026 #1|ehliyet sınav sorular 2026 #1|ehliyet sınav sorular 2026 #1|ehliyet sınav sorular 2026 #1|ehliyet sınav sorular 2026 #1|
+|918|1559871386|Automatic|ehliyet sınav sorulari 2027 #1|ehliyet sınav sorulari 2027 #1|ehliyet sınav sorulari 2027 #1|ehliyet sınav sorulari 2027 #1|ehliyet sınav sorulari 2027 #1|ehliyet sınav sorulari 2027 #1|ehliyet sınav sorulari 2027 #1|
 |917|1560779038|Automatic|伤寒论条阅|伤寒论条阅|伤寒论条阅|伤寒论条阅|伤寒论条阅|伤寒论条阅|伤寒论条阅|
 |916|6450680262|Automatic|❌|CMSPlayer|CMSPlayer|CMSPlayer|CMSPlayer|CMSPlayer|CMSPlayer|
 |915|6443750571|Automatic|EmoGuard - 关键字拦截器|EmoGuard - 關鍵字攔截器|EmoGuard - 關鍵字攔截器|EmoGuard - 關鍵字攔截器|EmoGuard - Keyword Blocker|EmoGuard - Keyword Blocker|EmoGuard - Keyword Blocker|

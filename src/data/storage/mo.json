@@ -69486,6 +69486,27 @@
       ]
     ]
   },
+  "964294239": {
+    "name": "Blind Drive",
+    "maxPriceInfo": {
+      "price": 3.99,
+      "formattedPrice": "USD 3.99"
+    },
+    "minPriceInfo": {
+      "price": 3.99,
+      "formattedPrice": "USD 3.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797140977354,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "964708975": {
     "name": "古诗文网-唐诗宋词古文典籍",
     "maxPriceInfo": {
@@ -78671,13 +78692,40 @@
     "name": "Litchi for DJI Drones",
     "maxPriceInfo": {
       "price": 24.99,
-      "formattedPrice": "USD 24.99"
+      "formattedPrice": "USD 24.99",
+      "Litchi Plus": "USD 39.99",
+      "Litchi Pro": "USD 199.00",
+      "Litchi Fly (owner price)": "USD 24.99",
+      "Litchi Fly (upgrade)": "USD 15.00",
+      "Litchi Fly": "USD 39.99",
+      "Litchi Essentials": "USD 24.99"
     },
     "minPriceInfo": {
       "price": 24.99,
-      "formattedPrice": "USD 24.99"
+      "formattedPrice": "USD 24.99",
+      "Litchi Plus": "USD 39.99",
+      "Litchi Pro": "USD 199.00",
+      "Litchi Fly (owner price)": "USD 24.99",
+      "Litchi Fly (upgrade)": "USD 15.00",
+      "Litchi Fly": "USD 39.99",
+      "Litchi Essentials": "USD 24.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797140977354,
+          "price": 24.99,
+          "formattedPrice": "USD 24.99",
+          "inAppPurchases": {
+            "Litchi Plus": "USD 39.99",
+            "Litchi Pro": "USD 199.00",
+            "Litchi Fly (owner price)": "USD 24.99",
+            "Litchi Fly (upgrade)": "USD 15.00",
+            "Litchi Fly": "USD 39.99",
+            "Litchi Essentials": "USD 24.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1745568184983,
@@ -145004,6 +145052,14 @@
     "history": [
       [
         {
+          "timestamp": 1797140977354,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 0.39,
           "formattedPrice": "USD 0.39",
@@ -154115,7 +154171,7 @@
     ]
   },
   "1559871386": {
-    "name": "ehliyet sınav sorular 2026 #1",
+    "name": "ehliyet sınav sorulari 2027 #1",
     "maxPriceInfo": {
       "price": 14.99,
       "formattedPrice": "USD 14.99"
@@ -158047,6 +158103,14 @@
       "formattedPrice": "USD 0.39"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797140977354,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -186454,10 +186518,18 @@
       "formattedPrice": "USD 9.99"
     },
     "minPriceInfo": {
-      "price": 6.29,
-      "formattedPrice": "USD 6.29"
+      "price": 5.39,
+      "formattedPrice": "USD 5.39"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797140977354,
+          "price": 5.39,
+          "formattedPrice": "USD 5.39",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1786464021561,
@@ -193018,7 +193090,9 @@
       "Airbus A320neo": "USD 3.99",
       "Boeing 747-400": "USD 1.99",
       "Airbus A321 XLR": "USD 3.99",
-      "EC135": "USD 0.99"
+      "EC135": "USD 0.99",
+      "Kodiak 100": "USD 2.99",
+      "Airbus A330-300": "USD 3.99"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -193050,9 +193124,30 @@
       "Airbus A320neo": "USD 3.99",
       "Boeing 747-400": "USD 1.99",
       "Airbus A321 XLR": "USD 3.99",
-      "EC135": "USD 0.99"
+      "EC135": "USD 0.99",
+      "Kodiak 100": "USD 2.99",
+      "Airbus A330-300": "USD 3.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797140977354,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
+          "inAppPurchases": {
+            "Kodiak 100": "USD 2.99",
+            "Airbus A330-300": "USD 3.99",
+            "Airbus A321 XLR": "USD 3.99",
+            "Boeing 787-9": "USD 3.99",
+            "Airbus A320neo": "USD 3.99",
+            "Me 262": "USD 1.99",
+            "Boeing 737-800": "USD 2.99",
+            "Airbus A350-1000": "USD 3.99",
+            "Robin DR400": "USD 0.99",
+            "Boeing 777F": "USD 1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796215950620,
@@ -197238,6 +197333,17 @@
       "The Weaver": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797140977354,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
+          "inAppPurchases": {
+            "The Weaver": "USD 2.99",
+            "Developer Supporter Pack": "USD 2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793382301850,
@@ -218334,6 +218440,25 @@
     "history": [
       [
         {
+          "timestamp": 1797140977354,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "SENSI RANKED iPhone 15 a 17 Pro Max": "USD 1.99",
+            "SENSI RANKED iPhone 13 a 14 Pro Max": "USD 1.99",
+            "SENSI RANKED iPhone X a 12 Pro Max": "USD 1.99",
+            "SENSI RANKED VIP iPhone 3 a 8 Plus": "USD 1.99",
+            "SENSI iPhone 15 a 17 Pro Max": "USD 1.99",
+            "SENSI iPhone 13 a 14 Pro Max": "USD 1.99",
+            "SENSI iPhone X a 12 Pro Max": "USD 1.99",
+            "SENSI APOSTADO/X1 iPhone 3 a 8 Plus": "USD 1.99",
+            "Clone Sensi – 3 Clonagens": "USD 1.99",
+            "Clone de Sensi": "USD 0.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797083320949,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -227985,13 +228110,25 @@
     "name": "LoopTake: Seamless Video Loops",
     "maxPriceInfo": {
       "price": 0.99,
-      "formattedPrice": "USD 0.99"
+      "formattedPrice": "USD 0.99",
+      "LoopTake Lifetime Unlock": "USD 0.99"
     },
     "minPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "USD 0.99"
+      "price": 0,
+      "formattedPrice": "免費",
+      "LoopTake Lifetime Unlock": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797140977354,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "LoopTake Lifetime Unlock": "USD 0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795140089529,
@@ -229067,6 +229204,27 @@
           "timestamp": 1797083320949,
           "price": 14.99,
           "formattedPrice": "USD 14.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6827752976": {
+    "name": "偶像養成：成為經紀公司代表",
+    "maxPriceInfo": {
+      "price": 0.49,
+      "formattedPrice": "USD 0.49"
+    },
+    "minPriceInfo": {
+      "price": 0.49,
+      "formattedPrice": "USD 0.49"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797140977354,
+          "price": 0.49,
+          "formattedPrice": "USD 0.49",
           "inAppPurchases": {}
         }
       ]

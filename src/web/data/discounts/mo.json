@@ -1,5 +1,65 @@
 [
   {
+    "trackId": 6502453075,
+    "region": "mo",
+    "timestamp": 1797140977354,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 8.99",
+        "to": "USD 5.39",
+        "range": "[USD 5.39 ~ USD 9.99]"
+      }
+    ],
+    "price": 5.39,
+    "formattedPrice": "USD 5.39",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6502453075",
+    "trackName": "Balatro",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 6477535804,
+    "region": "mo",
+    "timestamp": 1797140977354,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 6.99",
+        "to": "USD 3.99",
+        "range": "[USD 2.99 ~ USD 6.99]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "USD 3.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6477535804",
+    "trackName": "虛空穹牢",
+    "firstRecordedAt": 1745560983791
+  },
+  {
+    "trackId": 6817336623,
+    "region": "mo",
+    "timestamp": 1797140977354,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 0.99",
+        "to": "免費",
+        "range": "[免費 ~ USD 0.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6817336623",
+    "trackName": "LoopTake: Seamless Video Loops",
+    "firstRecordedAt": 1795140089529
+  },
+  {
     "trackId": 1062022008,
     "region": "mo",
     "timestamp": 1797029732492,
@@ -14162,7 +14222,7 @@
         "name": "Price",
         "from": "USD 8.99",
         "to": "USD 6.29",
-        "range": "[USD 6.29 ~ USD 9.99]"
+        "range": "[USD 5.39 ~ USD 9.99]"
       }
     ],
     "price": 6.29,
@@ -24158,7 +24218,7 @@
         "name": "Price",
         "from": "USD 9.99",
         "to": "USD 8.99",
-        "range": "[USD 6.29 ~ USD 9.99]"
+        "range": "[USD 5.39 ~ USD 9.99]"
       }
     ],
     "price": 8.99,

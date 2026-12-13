@@ -1,5 +1,105 @@
 [
   {
+    "trackId": 484090401,
+    "region": "us",
+    "timestamp": 1797140977354,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Pack 65 credits",
+        "from": "$5.99",
+        "to": "$2.99",
+        "range": "[$2.99 ~ $5.99]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "$3.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id484090401",
+    "trackName": "Akinator VIP",
+    "firstRecordedAt": 1787838577561
+  },
+  {
+    "trackId": 6502453075,
+    "region": "us",
+    "timestamp": 1797140977354,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$9.99",
+        "to": "$5.99",
+        "range": "[$5.99 ~ $9.99]"
+      }
+    ],
+    "price": 5.99,
+    "formattedPrice": "$5.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6502453075",
+    "trackName": "Balatro",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 6477535804,
+    "region": "us",
+    "timestamp": 1797140977354,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$6.99",
+        "to": "$3.99",
+        "range": "[$2.99 ~ $6.99]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "$3.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6477535804",
+    "trackName": "Vault of the Void",
+    "firstRecordedAt": 1745560983791
+  },
+  {
+    "trackId": 6828960722,
+    "region": "us",
+    "timestamp": 1797140977354,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "$1.99",
+        "range": "[$0.99 ~ $2.99]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "$1.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6828960722",
+    "trackName": "Grounds Up: Business Tycoon",
+    "firstRecordedAt": 1794044344582
+  },
+  {
+    "trackId": 6817336623,
+    "region": "us",
+    "timestamp": 1797140977354,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$0.99",
+        "to": "Free",
+        "range": "[Free ~ $0.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6817336623",
+    "trackName": "LoopTake: Seamless Video Loops",
+    "firstRecordedAt": 1795140089529
+  },
+  {
     "trackId": 1062022008,
     "region": "us",
     "timestamp": 1797083320949,
@@ -14465,7 +14565,7 @@
         "name": "Price",
         "from": "$9.99",
         "to": "$6.99",
-        "range": "[$6.99 ~ $9.99]"
+        "range": "[$5.99 ~ $9.99]"
       }
     ],
     "price": 6.99,
@@ -21507,7 +21607,7 @@
         "name": "Price",
         "from": "$9.99",
         "to": "$6.99",
-        "range": "[$6.99 ~ $9.99]"
+        "range": "[$5.99 ~ $9.99]"
       }
     ],
     "price": 6.99,
@@ -26371,7 +26471,7 @@
         "name": "Price",
         "from": "$9.99",
         "to": "$6.99",
-        "range": "[$6.99 ~ $9.99]"
+        "range": "[$5.99 ~ $9.99]"
       }
     ],
     "price": 6.99,
@@ -29584,7 +29684,7 @@
         "name": "Price",
         "from": "$9.99",
         "to": "$6.99",
-        "range": "[$6.99 ~ $9.99]"
+        "range": "[$5.99 ~ $9.99]"
       }
     ],
     "price": 6.99,
