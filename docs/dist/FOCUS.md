@@ -11,7 +11,7 @@ So far, we've covered `7` `Countries or Regions` and  `2507` `Apps` <br />Push n
 |2506|6827752976|Automatic|❌|偶像養成：成為經紀公司代表|偶像養成：成為經紀公司代表|偶像養成：成為經紀公司代表|Idol Tycoon: Be the Agency CEO|Idol Tycoon: Be the Agency CEO|아이돌 키우기: 기획사 대표가 되다|
 |2505|6819187251|Automatic|❌|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|
 |2504|6840575853|Automatic|❌|朝鮮戰隊：單機像素自走棋|朝鮮戰隊：單機像素自走棋|朝鮮戰隊：單機像素自走棋|Joseon Squad: Roguelike|Joseon Squad: Roguelike|Joseon Squad: Roguelike|
-|2503|6844616500|Automatic|❌|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|
+|2503|6844616500|Automatic|❌|回到民國做老蔣|回到民國做老蔣|回到民國做老蔣|Republic: As Chiang Kai-shek|Republic: As Chiang Kai-shek|回到民國做老蔣|
 |2502|6843719347|Automatic|❌|Stamped: Border Crossing|Stamped: Border Crossing|Stamped: Border Crossing|Stamped: Border Crossing|Stamped: Border Crossing|Carimbo: Posto de Fronteira|
 |2501|6737513240|Automatic|❌|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|
 |2500|6761716531|Automatic|Peak Panorama：一眼认出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama|Peak Panorama|Peak Panorama: Reconheça cumes|
@@ -134,7 +134,7 @@ So far, we've covered `7` `Countries or Regions` and  `2507` `Apps` <br />Push n
 |2383|1659211813|Automatic|动森圈圈|動森圈圈|動森圈圈|動森圈圈|Nook Circle - ACNH Guide|Nook Circle - ACNH Guide|动森圈圈|
 |2382|6803329435|Automatic|Chromagraph Camera|Chromagraph Camera|Chromagraph Camera|Chromagraph Camera|Chromagraph Camera|Chromagraph Camera|Chromagraph Camera|
 |2381|447149103|Automatic|❌|Reckless Getaway|Reckless Getaway|Reckless Getaway|Reckless Getaway|Reckless Getaway|Reckless Getaway|
-|2380|6822194774|Automatic|TypeDraw|TypeDraw|TypeDraw|TypeDraw|TypeDraw|TypeDraw|TypeDraw|
+|2380|6822194774|Automatic|TypeDraw: Your Notebook|TypeDraw: Your Notebook|TypeDraw: Your Notebook|TypeDraw: Your Notebook|TypeDraw: Your Notebook|TypeDraw: Your Notebook|TypeDraw: Your Notebook|
 |2379|6821872148|Automatic|Duopaper: 折叠屏全景壁纸，展开发现画中隐藏的小惊喜|Duopaper: 摺疊螢幕全景桌布，展開發現畫裡隱藏的驚喜|Duopaper: 摺疊螢幕全景桌布，展開發現畫裡隱藏的驚喜|Duopaper: 摺疊螢幕全景桌布，展開發現畫裡隱藏的驚喜|Duopaper: Panoramic Wallpapers|Duopaper: Panoramic Wallpapers|Duopaper: Fundos HD para ecrãs|
 |2378|6755391836|Automatic|KidoQuiz: 动物百科（完整版）|KidoQuiz: Animals (Full)|KidoQuiz: Animals (Full)|KidoQuiz: Animals (Full)|KidoQuiz: Animals (Full)|KidoQuiz: Animal (Full)|KidoQuiz Animais (Completo)|
 |2377|6804997193|Automatic|❌|星球災變實驗室|星球災變實驗室|星球災變實驗室|Planet Cataclysm Lab|Planet Cataclysm Lab|Laboratório de Cataclismos|
