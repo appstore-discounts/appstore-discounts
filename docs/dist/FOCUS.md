@@ -1,12 +1,16 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2507` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2511` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2511|480645514|Automatic|Drawing with Carl|Drawing with Carl|Drawing with Carl|Drawing with Carl|Drawing with Carl|Drawing with Carl|Drawing with Carl|
+|2510|1044950341|Automatic|Streaks Workout|Streaks Workout|Streaks Workout|Streaks Workout|Streaks Workout|Streaks Workout|Streaks Workout|
+|2509|6817490072|Automatic|❌|Vineyard Director: Tycoon Sim|Vineyard Director: Tycoon Sim|Vineyard Director: Tycoon Sim|Vineyard Director|Vineyard Director: Tycoon Sim|Vineyard Director: Tycoon Sim|
+|2508|6828510797|Automatic|❌|Lineman Simulator: Line Crew|Lineman Simulator: Line Crew|Lineman Simulator: Line Crew|Lineman Simulator: Line Crew|Lineman Simulator: Line Crew|Lineman Simulator: Line Crew|
 |2507|964294239|Automatic|❌|Blind Drive|Blind Drive|Blind Drive|Blind Drive|Blind Drive|Blind Drive|
 |2506|6827752976|Automatic|❌|偶像養成：成為經紀公司代表|偶像養成：成為經紀公司代表|偶像養成：成為經紀公司代表|Idol Tycoon: Be the Agency CEO|Idol Tycoon: Be the Agency CEO|아이돌 키우기: 기획사 대표가 되다|
 |2505|6819187251|Automatic|❌|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|
@@ -1317,7 +1321,7 @@ So far, we've covered `7` `Countries or Regions` and  `2507` `Apps` <br />Push n
 |1200|1168579372|Automatic|玄易-生辰八字排盘六爻占卜奇门遁甲命理工具|玄易-專業生辰八字排盤四柱子平命理六爻占蔔奇門遁甲占蔔工具|玄易-專業生辰八字排盤四柱子平命理六爻占蔔奇門遁甲占蔔工具|玄易-專業生辰八字排盤四柱子平命理六爻占蔔奇門遁甲占蔔工具|玄易-专业生辰八字排盘四柱子平命理六爻占卜奇门遁甲占卜工具|玄易-专业生辰八字排盘四柱子平命理六爻占卜奇门遁甲占卜工具|玄易-生辰八字排盘六爻占卜奇门遁甲命理工具|
 |1199|1368013995|Automatic|❌|Dicey Dungeons|Dicey Dungeons|Dicey Dungeons|Dicey Dungeons|Dicey Dungeons|Dicey Dungeons|
 |1198|1203896014|Automatic|❌|Freeways|Freeways|Freeways|Freeways|Freeways|Freeways|
-|1197|6448201153|Automatic|WOL — wake on lan|WOL — wake on lan|WOL — wake on lan|WOL — wake on lan|WOL — wake on lan|WOL — wake on lan|WOL — wake on lan|
+|1197|6448201153|Automatic|WOL：远程唤醒电脑|WOL：遠端喚醒電腦|WOL：遠端喚醒電腦|WOL：遠端喚醒電腦|WOL — wake on lan|WOL — wake on lan|WOL: Ligar PC remotamente|
 |1196|1575414319|Automatic|❌|Dune: Imperium|Dune: Imperium|Dune: Imperium|Dune: Imperium|Dune: Imperium|Dune: Imperium|
 |1195|1566275194|Automatic|❌|森林露營物語|森林露營物語|森林露營物語|Forest Camp Story|Forest Camp Story|Forest Camp Story|
 |1194| ~~6747758553~~ |Automatic| ~~❌~~ | ~~Grand Agent: It Call~~ | ~~❌~~ | ~~Grand Agent: It Call~~ | ~~Grand Agent: It Call~~ | ~~Grand Agent: It Call~~ | ~~❌~~ |
@@ -1699,7 +1703,7 @@ So far, we've covered `7` `Countries or Regions` and  `2507` `Apps` <br />Push n
 |818|6444435974|Automatic|❌|VARIOUS DAYLIFE Mobile|VARIOUS DAYLIFE Mobile|VARIOUS DAYLIFE Mobile|VARIOUS DAYLIFE Mobile|VARIOUS DAYLIFE Mobile|VARIOUS DAYLIFE Mobile|
 |817|755018884|Automatic|新概念英语专业版 - 英语美语全四册|新概念英语专业版 - 英语美语全四册|新概念英语专业版 - 英语美语全四册|❌|新概念英语专业版 - 英语美语全四册|新概念英语专业版 - 英语美语全四册|新概念英语专业版 - 英语美语全四册|
 |816|1319618742|Automatic|❌|Getting Over It|Getting Over It|Getting Over It|Getting Over It|Getting Over It|Getting Over It|
-|815|1423115391|Automatic|Führerschein 2026 GOLD|Führerschein 2026 GOLD|Führerschein 2026 GOLD|Führerschein 2026 GOLD|Führerschein 2026 GOLD|Führerschein 2026 GOLD|Führerschein 2026 GOLD|
+|815|1423115391|Automatic|Führerschein 2027 GOLD|Führerschein 2027 GOLD|Führerschein 2027 GOLD|Führerschein 2027 GOLD|Führerschein 2027 GOLD|Führerschein 2027 GOLD|Führerschein 2027 GOLD|
 |814|6474207287|Automatic|❌|Wagotabi（和語旅）：學習日語|Wagotabi（和語旅）：學習日語|Wagotabi（和語旅）：學習日語|Wagotabi: Learn Japanese|Wagotabi: Learn Japanese|Wagotabi: Aprender Japonês|
 |813|497880658|Automatic|J23 - Release Dates & Restocks|J23 - Release Dates & Restocks|J23 - Release Dates & Restocks|J23 - Release Dates & Restocks|J23 - Release Dates & Restocks|J23 - Release Dates & Restocks|J23 - Release Dates & Restocks|
 |812|1108935309|Automatic|20 Watch Games - Classic Pack|20 Watch Games - Classic Pack|20 Watch Games - Classic Pack|20 Watch Games - Classic Pack|20 Watch Games - Classic Pack|20 Watch Games - Classic Pack|20 Watch Games - Classic Pack|
@@ -1742,7 +1746,7 @@ So far, we've covered `7` `Countries or Regions` and  `2507` `Apps` <br />Push n
 |775|1513814705|Automatic|计算器键盘 - 快人一步|計算機鍵盤 - 快人一步|計算機鍵盤 - 快人一步|計算機鍵盤 - 快人一步|Calculator Keyboard - Faster|Calculator Keyboard - Faster|CalculatorKB|
 |774|1543183092|Automatic|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|
 |773|6744311159|Automatic|魔王终局|❌|❌|❌|❌|❌|❌|
-|772|6740014272|Automatic|果园合成 - 手表订单解谜|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|
+|772|6740014272|Automatic|手表合成游戏 合集|Watch  Merge Games For Watch|Watch  Merge Games For Watch|Watch  Merge Games For Watch|Watch  Merge Games For Watch|Watch  Merge Games For Watch|Watch  Merge Games For Watch|
 |771|6742253703|Automatic|❌|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|
 |770|6463440317|Automatic|❌|❌|❌|Online Kaza Tutanağı|Online Kaza Tutanağı|Online Kaza Tutanağı|❌|
 |769|6502287918|Automatic|❌|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|❌|
@@ -2436,7 +2440,7 @@ So far, we've covered `7` `Countries or Regions` and  `2507` `Apps` <br />Push n
 |81|6480159520|Manual|转录大师 - 录音转文字、实时离线转录|Whisper Pen - 語音轉文字|Whisper Pen - 語音轉文字|Whisper Pen - 語音轉文字|Whisper Pen - Speech to Text|Whisper Pen - Speech to Text|Whisper Pen - Fala para Texto|
 |80|966489322|Manual|生辰 — 桌面时间小组件|生辰 — 桌面时间小组件|生辰 — 桌面时间小组件|生辰 — 桌面时间小组件|生辰 — 桌面时间小组件|生辰 — 桌面时间小组件|生辰 — 桌面时间小组件|
 |79|898876435|Manual|巧摄专业版：风光摄影计划神器|Planit巧攝專業版：风光攝影計劃神器|Planit巧攝專業版：风光攝影計劃神器|Planit巧攝專業版：风光攝影計劃神器|Planit Pro: Photo Planner|Planit Pro: Photo Planner|Planit Pro: Photo Planner|
-|78|1062745479|Manual|HeartWatch: 心脏和活动监测器|HeartWatch: 監測心率|HeartWatch: 監測心率|HeartWatch: 監測心率|HeartWatch: Heart Rate Monitor|HeartWatch: Heart Rate Monitor|HeartWatch: Monitor Frequência|
+|78|1062745479|Manual|HeartWatch: 心率监测与心脏健康|HeartWatch: 心率監測與心臟健康|HeartWatch: 心率監測與心臟健康|HeartWatch: 心率監測與心臟健康|HeartWatch Heart Rate Monitor|HeartWatch: Heart Rate Tracker|HeartWatch: Batimento Cardíaco|
 |77|6476963352|Manual|万能生成器|万能生成器|万能生成器|万能生成器|万能生成器|万能生成器|万能生成器|
 |76|1459076631|Manual|隐形守护者|隐形守护者|隐形守护者|❌|隐形守护者|❌|❌|
 |75|1660014964|Manual|飞越13号房|❌|❌|❌|❌|❌|❌|

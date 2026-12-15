@@ -32533,16 +32533,26 @@
     "trackName": "Heart Murmurs Pro",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99",
+      "price": 199.99,
+      "formattedPrice": "₺199,99",
       "Full Library": "₺299,99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
-      "Full Library": "₺249,99"
+      "Full Library": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {
+            "Full Library": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -42036,6 +42046,29 @@
           "timestamp": 1777310837567,
           "price": 499.99,
           "formattedPrice": "₺499,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "480645514": {
+    "trackId": 480645514,
+    "trackName": "Drawing with Carl",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
+    },
+    "minPriceInfo": {
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
           "inAppPurchases": {}
         }
       ]
@@ -53787,7 +53820,11 @@
       "60DiamondPack": "₺59,99",
       "186000 Coin Pack": "₺1.799,99",
       "26700 Coin Pack": "₺299,99",
-      "110000 Coin Pack": "₺999,99"
+      "110000 Coin Pack": "₺999,99",
+      "4500 Coin Pack": "₺59,99",
+      "10000 Coin Pack": "₺119,99",
+      "50000 Coin Pack": "₺599,99",
+      "78000 Coin Pack": "₺799,99"
     },
     "minPriceInfo": {
       "price": 49.99,
@@ -53801,9 +53838,32 @@
       "60DiamondPack": "₺49,99",
       "186000 Coin Pack": "₺1.499,99",
       "26700 Coin Pack": "₺249,99",
-      "110000 Coin Pack": "₺999,99"
+      "110000 Coin Pack": "₺999,99",
+      "4500 Coin Pack": "₺59,99",
+      "10000 Coin Pack": "₺119,99",
+      "50000 Coin Pack": "₺599,99",
+      "78000 Coin Pack": "₺799,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "4500 Coin Pack": "₺59,99",
+            "10000 Coin Pack": "₺119,99",
+            "50000 Coin Pack": "₺599,99",
+            "78000 Coin Pack": "₺799,99",
+            "110000 Coin Pack": "₺999,99",
+            "26700 Coin Pack": "₺299,99",
+            "186000 Coin Pack": "₺1.799,99",
+            "60DiamondPack": "₺59,99",
+            "135DiamondPack": "₺119,99",
+            "350DiamondPack": "₺299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -54404,11 +54464,11 @@
     "maxPriceInfo": {
       "price": 299.99,
       "formattedPrice": "₺299,99",
-      "Rookie Pack": "₺149,99",
-      "Gearhead Pack": "₺249,99",
-      "Street Racer Pack": "₺449,99",
-      "Speed Demon Pack": "₺749,99",
-      "Most Wanted Cash Pack": "₺1.249,99"
+      "Rookie Pack": "₺184,99",
+      "Gearhead Pack": "₺309,99",
+      "Street Racer Pack": "₺559,99",
+      "Speed Demon Pack": "₺929,99",
+      "Most Wanted Cash Pack": "₺1.549,99"
     },
     "minPriceInfo": {
       "price": 229.99,
@@ -54420,6 +54480,20 @@
       "Most Wanted Cash Pack": "₺999,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Rookie Pack": "₺184,99",
+            "Gearhead Pack": "₺309,99",
+            "Street Racer Pack": "₺559,99",
+            "Most Wanted Cash Pack": "₺1.549,99",
+            "Speed Demon Pack": "₺929,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -78294,14 +78368,22 @@
     "trackName": "常春藤核心英文字彙",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99"
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
     },
     "minPriceInfo": {
       "price": 199.99,
       "formattedPrice": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1771930576512,
@@ -102621,6 +102703,14 @@
     "history": [
       [
         {
+          "timestamp": 1797327159394,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797083320949,
           "price": 599.99,
           "formattedPrice": "₺599,99",
@@ -104566,6 +104656,57 @@
           "price": 199.99,
           "formattedPrice": "₺199,99",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1044950341": {
+    "trackId": 1044950341,
+    "trackName": "Streaks Workout",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 299.99,
+      "formattedPrice": "₺299,99",
+      "Complete Library": "₺599,99",
+      "Iron Core": "₺249,99",
+      "Next Level": "₺249,99",
+      "Mobility Bundle": "₺599,99",
+      "Core Bundle": "₺599,99",
+      "Cardio Bundle": "₺599,99",
+      "Strength Bundle": "₺599,99",
+      "Jump Street": "₺249,99",
+      "Bell Ringer": "₺249,99"
+    },
+    "minPriceInfo": {
+      "price": 299.99,
+      "formattedPrice": "₺299,99",
+      "Complete Library": "₺599,99",
+      "Iron Core": "₺249,99",
+      "Next Level": "₺249,99",
+      "Mobility Bundle": "₺599,99",
+      "Core Bundle": "₺599,99",
+      "Cardio Bundle": "₺599,99",
+      "Strength Bundle": "₺599,99",
+      "Jump Street": "₺249,99",
+      "Bell Ringer": "₺249,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Complete Library": "₺599,99",
+            "Iron Core": "₺249,99",
+            "Next Level": "₺249,99",
+            "Mobility Bundle": "₺599,99",
+            "Core Bundle": "₺599,99",
+            "Cardio Bundle": "₺599,99",
+            "Strength Bundle": "₺599,99",
+            "Jump Street": "₺249,99",
+            "Bell Ringer": "₺249,99"
+          }
         }
       ]
     ]
@@ -107890,7 +108031,7 @@
   },
   "1062745479": {
     "trackId": 1062745479,
-    "trackName": "HeartWatch: Heart Rate Monitor",
+    "trackName": "HeartWatch: Heart Rate Tracker",
     "region": "tr",
     "maxPriceInfo": {
       "price": 599.99,
@@ -150272,8 +150413,8 @@
     "trackName": "Infinity Tank Battle",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 499.99,
-      "formattedPrice": "₺499,99",
+      "price": 599.99,
+      "formattedPrice": "₺599,99",
       "500 Tickets": "₺599,99",
       "200 Tickets": "₺299,99",
       "50 Tickets": "₺119,99",
@@ -150288,6 +150429,19 @@
       "Golden Pass": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {
+            "500 Tickets": "₺599,99",
+            "200 Tickets": "₺299,99",
+            "50 Tickets": "₺119,99",
+            "Golden Pass": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -162467,7 +162621,7 @@
   },
   "1423115391": {
     "trackId": 1423115391,
-    "trackName": "Führerschein 2026 GOLD",
+    "trackName": "Führerschein 2027 GOLD",
     "region": "tr",
     "maxPriceInfo": {
       "price": 599.99,
@@ -181962,7 +182116,8 @@
       "Goblet Kintsugi Token": "₺199,99",
       "The Hologram Pack": "₺599,99",
       "Origami Token Sale": "₺149,99",
-      "The Kintsugi Pack": "₺2.499,99"
+      "The Kintsugi Pack": "₺2.499,99",
+      "Ultimate Edition Seasonal Sale": "₺1.499,99"
     },
     "minPriceInfo": {
       "price": 229.99,
@@ -182223,9 +182378,29 @@
       "Goblet Kintsugi Token": "₺199,99",
       "The Hologram Pack": "₺599,99",
       "Origami Token Sale": "₺149,99",
-      "The Kintsugi Pack": "₺2.499,99"
+      "The Kintsugi Pack": "₺2.499,99",
+      "Ultimate Edition Seasonal Sale": "₺1.499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Explorer Pack": "₺699,99",
+            "Orient Express": "₺249,99",
+            "New York 2121 Board": "₺399,99",
+            "Golden Dice": "₺299,99",
+            "The Complete Collection": "₺1.999,99",
+            "Speed Die": "₺999,99",
+            "The Ultimate Edition Welcome Offer": "₺1.499,99",
+            "Victorian London Board": "₺399,99",
+            "Welcome Offer": "₺1.299,99",
+            "Ultimate Edition Seasonal Sale": "₺1.499,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797240284362,
@@ -255934,6 +256109,25 @@
     "history": [
       [
         {
+          "timestamp": 1797327159394,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Base Game": "₺2.599,00",
+            "Separate Ways": "₺349,00",
+            "Charm: 'Green Herb'": "₺35,99",
+            "Weapon Upgrade Ticket x1 (B)": "₺105,00",
+            "Extra DLC Pack": "₺769,00",
+            "Charm: 'Handgun Ammo'": "₺35,99",
+            "Weapon Upgrade Ticket x1 (A)": "₺105,00",
+            "Attaché Case: 'Gold'": "₺35,99",
+            "Weapon Upgrade Ticket x1 (F)": "₺105,00",
+            "Weapon Upgrade Ticket x1 (E)": "₺105,00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797195455538,
           "price": 0,
           "formattedPrice": "Free",
@@ -292339,7 +292533,7 @@
   },
   "6740014272": {
     "trackId": 6740014272,
-    "trackName": "Fruit Merge: Orchard Orders",
+    "trackName": "Watch  Merge Games For Watch",
     "region": "tr",
     "maxPriceInfo": {
       "price": 59.99,
@@ -307496,8 +307690,8 @@
     "trackName": "Etiket Tofask Online",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99",
+      "price": 119.99,
+      "formattedPrice": "₺119,99",
       "SÜRMEK İÇİN KAMYON SATIN AL": "₺199,99"
     },
     "minPriceInfo": {
@@ -307506,6 +307700,16 @@
       "SÜRMEK İÇİN KAMYON SATIN AL": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "SÜRMEK İÇİN KAMYON SATIN AL": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -327966,6 +328170,14 @@
     "history": [
       [
         {
+          "timestamp": 1797327159394,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -329584,6 +329796,25 @@
       "Spell Regson Sale": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {
+            "Hero Faustus Sale": "₺339,99",
+            "Tower Hall Sale": "₺249,99",
+            "Spell Regson Sale": "₺199,99",
+            "Gems Pouch": "₺299,99",
+            "ALL TOWERS BUNDLE": "₺1.299,99",
+            "Hero Ashbite": "₺399,99",
+            "Hero Osnir": "₺299,99",
+            "Hero Oni": "₺299,99",
+            "Tower Owl": "₺299,99",
+            "Hero Drakkan": "₺399,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797240284362,
@@ -332089,13 +332320,37 @@
     "region": "tr",
     "maxPriceInfo": {
       "price": 9.99,
-      "formattedPrice": "₺9,99"
+      "formattedPrice": "₺9,99",
+      "Big Capital": "₺99,99",
+      "Capital": "₺49,99",
+      "Pocket Money": "₺19,99",
+      "Dealer Pro": "₺79,99",
+      "Starter Pack": "₺29,99"
     },
     "minPriceInfo": {
       "price": 9.99,
-      "formattedPrice": "₺9,99"
+      "formattedPrice": "₺9,99",
+      "Big Capital": "₺99,99",
+      "Capital": "₺49,99",
+      "Pocket Money": "₺19,99",
+      "Dealer Pro": "₺79,99",
+      "Starter Pack": "₺29,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "Big Capital": "₺99,99",
+            "Capital": "₺49,99",
+            "Pocket Money": "₺19,99",
+            "Dealer Pro": "₺79,99",
+            "Starter Pack": "₺29,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1790999952664,
@@ -333703,14 +333958,22 @@
     "trackName": "Rich Fish",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1792969306156,
@@ -336783,6 +337046,52 @@
           "timestamp": 1797140977354,
           "price": 29.99,
           "formattedPrice": "₺29,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6817490072": {
+    "trackId": 6817490072,
+    "trackName": "Vineyard Director: Tycoon Sim",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 99.99,
+      "formattedPrice": "₺99,99"
+    },
+    "minPriceInfo": {
+      "price": 99.99,
+      "formattedPrice": "₺99,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 99.99,
+          "formattedPrice": "₺99,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6828510797": {
+    "trackId": 6828510797,
+    "trackName": "Lineman Simulator: Line Crew",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
+    },
+    "minPriceInfo": {
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
           "inAppPurchases": {}
         }
       ]

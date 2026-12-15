@@ -1,5 +1,65 @@
 [
   {
+    "trackId": 451697322,
+    "region": "tw",
+    "timestamp": 1797327159394,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Full Library",
+        "from": "$150.00",
+        "to": "$90.00",
+        "range": "[$90.00 ~ $150.00]"
+      }
+    ],
+    "price": 90,
+    "formattedPrice": "$90.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id451697322",
+    "trackName": "Heart Murmurs Pro",
+    "firstRecordedAt": 1763735158536
+  },
+  {
+    "trackId": 1020541183,
+    "region": "tw",
+    "timestamp": 1797327159394,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$320.00",
+        "to": "免費",
+        "range": "[免費 ~ $320.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1020541183",
+    "trackName": "電影精靈 - 專業視頻編輯和電影製作",
+    "firstRecordedAt": 1722784406759
+  },
+  {
+    "trackId": 6752662508,
+    "region": "tw",
+    "timestamp": 1797327159394,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$30.00",
+        "to": "免費",
+        "range": "[免費 ~ $30.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6752662508",
+    "trackName": "足跡·TimeTrails GPS軌跡記錄",
+    "firstRecordedAt": 1788345787844
+  },
+  {
     "trackId": 6828960722,
     "region": "tw",
     "timestamp": 1797195455538,
@@ -3300,7 +3360,7 @@
     "formattedPrice": "$30.00",
     "currency": "TWD",
     "trackViewUrl": "https://apps.apple.com/tw/app/id6448201153",
-    "trackName": "WOL — wake on lan",
+    "trackName": "WOL：遠端喚醒電腦",
     "firstRecordedAt": 1751617058383
   },
   {

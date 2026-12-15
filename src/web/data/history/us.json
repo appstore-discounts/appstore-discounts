@@ -2144,6 +2144,25 @@
     "history": [
       [
         {
+          "timestamp": 1797327159394,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "1000 coins": "$0.99",
+            "10,000 coins": "$1.99",
+            "30,000 coins": "$2.99",
+            "1000 candies": "$0.99",
+            "500 eggs": "$0.99",
+            "10000 candies": "$2.99",
+            "5000 eggs": "$1.99",
+            "10,000 gold": "$0.99",
+            "100,000 gold": "$1.99",
+            "100,000 coins": "$3.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797240284362,
           "price": 1.99,
           "formattedPrice": "$1.99",
@@ -4837,6 +4856,25 @@
       "All Sweeteners": "$39.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {
+            "Guitar & Bass Sweeteners": "$5.99",
+            "Tuning Tools": "$9.99",
+            "Harmonic Tuning": "$19.99",
+            "Bluegrass Sweeteners": "$5.99",
+            "Extended Frequency Modes": "$4.99",
+            "Full Discounted Upgrade Pack": "$59.99",
+            "Steel Guitar Sweeteners": "$14.99",
+            "Orchestral Sweeteners": "$5.99",
+            "Keyboard Sweeteners": "$19.99",
+            "Buzz Feiten Pack": "$5.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797240284362,
@@ -33116,9 +33154,19 @@
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
-      "Full Library": "$4.99"
+      "Full Library": "$2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {
+            "Full Library": "$2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1788909174789,
@@ -38810,6 +38858,29 @@
           "timestamp": 1777310837567,
           "price": 9.99,
           "formattedPrice": "$9.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "480645514": {
+    "trackId": 480645514,
+    "trackName": "Drawing with Carl",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "$5.99"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "$5.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 5.99,
+          "formattedPrice": "$5.99",
           "inAppPurchases": {}
         }
       ]
@@ -68083,6 +68154,25 @@
     "history": [
       [
         {
+          "timestamp": 1797327159394,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {
+            "Toyota 2008 Enhanced Diagnostics": "$14.99",
+            "Toyota 2007 Enhanced Diagnostics": "$14.99",
+            "Toyota 2021 Enhanced": "$14.99",
+            "Toyota 2006 Enhanced Diagnostics": "$14.99",
+            "Ford 2006 Enhanced Diagnostics": "$14.99",
+            "Toyota 2005 Enhanced Diagnostics": "$14.99",
+            "Ford 2005 Enhanced Diagnostics": "$14.99",
+            "Toyota 2020 Enhanced": "$14.99",
+            "Toyota 2018 Enhanced": "$14.99",
+            "Toyota 2019 Enhanced": "$14.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797240284362,
           "price": 9.99,
           "formattedPrice": "$9.99",
@@ -93273,6 +93363,25 @@
     "history": [
       [
         {
+          "timestamp": 1797327159394,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "Unlock all stages": "$0.99",
+            "Free Checkpoints": "$0.99",
+            "Atom": "$0.99",
+            "Chloe": "$0.99",
+            "B.I.G.": "$0.99",
+            "Snake": "$0.99",
+            "Tiger": "$0.99",
+            "Large Coin Pack": "$2.99",
+            "Small Coin Pack": "$0.99",
+            "Emo": "$0.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1794547025179,
           "price": 0.99,
           "formattedPrice": "$0.99",
@@ -107805,6 +107914,14 @@
     "history": [
       [
         {
+          "timestamp": 1797327159394,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1794112817031,
           "price": 9.99,
           "formattedPrice": "$9.99",
@@ -109837,6 +109954,60 @@
           "price": 3.99,
           "formattedPrice": "$3.99",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1044950341": {
+    "trackId": 1044950341,
+    "trackName": "Streaks Workout",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "$4.99",
+      "Strength Bundle": "$9.99",
+      "Complete Library": "$9.99",
+      "Mobility Bundle": "$9.99",
+      "Core Bundle": "$9.99",
+      "Bell Ringer": "$4.99",
+      "Recharge": "$2.99",
+      "Pull Your Weight": "$3.99",
+      "Cardio Bundle": "$9.99",
+      "Ring Chaser": "$2.99",
+      "Limber Up": "$3.99"
+    },
+    "minPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "$4.99",
+      "Strength Bundle": "$9.99",
+      "Complete Library": "$9.99",
+      "Mobility Bundle": "$9.99",
+      "Core Bundle": "$9.99",
+      "Bell Ringer": "$4.99",
+      "Recharge": "$2.99",
+      "Pull Your Weight": "$3.99",
+      "Cardio Bundle": "$9.99",
+      "Ring Chaser": "$2.99",
+      "Limber Up": "$3.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "Strength Bundle": "$9.99",
+            "Complete Library": "$9.99",
+            "Mobility Bundle": "$9.99",
+            "Core Bundle": "$9.99",
+            "Bell Ringer": "$4.99",
+            "Recharge": "$2.99",
+            "Pull Your Weight": "$3.99",
+            "Cardio Bundle": "$9.99",
+            "Ring Chaser": "$2.99",
+            "Limber Up": "$3.99"
+          }
         }
       ]
     ]
@@ -117038,7 +117209,7 @@
   },
   "1062745479": {
     "trackId": 1062745479,
-    "trackName": "HeartWatch: Heart Rate Monitor",
+    "trackName": "HeartWatch Heart Rate Monitor",
     "region": "us",
     "maxPriceInfo": {
       "price": 8.99,
@@ -157836,6 +158007,19 @@
     "history": [
       [
         {
+          "timestamp": 1797327159394,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {
+            "Golden Pass": "$1.99",
+            "200 Tickets": "$4.99",
+            "50 Tickets": "$1.99",
+            "500 Tickets": "$9.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1794462892032,
           "price": 0,
           "formattedPrice": "Free",
@@ -176126,7 +176310,7 @@
   },
   "1423115391": {
     "trackId": 1423115391,
-    "trackName": "Führerschein 2026 GOLD",
+    "trackName": "Führerschein 2027 GOLD",
     "region": "us",
     "maxPriceInfo": {
       "price": 8.99,
@@ -215351,6 +215535,14 @@
     "history": [
       [
         {
+          "timestamp": 1797327159394,
+          "price": 3.99,
+          "formattedPrice": "$3.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797029732492,
           "price": 0,
           "formattedPrice": "Free",
@@ -236130,6 +236322,25 @@
       "Sports and Celebrity Bundle": "$4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Midnight Deck": "$9.99",
+            "Unlock Taboo Premium": "$2.99",
+            "Generations Gen Z Pack": "$1.99",
+            "Word Bonanza Bundle": "$19.99",
+            "Welcome Offer": "$9.99",
+            "Midnight Bedroom Pack": "$2.99",
+            "Midnight Night Out Pack": "$2.99",
+            "Mystery Mix Pack 1": "$1.99",
+            "Holiday Christmas Pack 2": "$1.99",
+            "Midnight Mix Pack 1": "$2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797240284362,
@@ -332107,7 +332318,7 @@
   },
   "6740014272": {
     "trackId": 6740014272,
-    "trackName": "Fruit Merge: Orchard Orders",
+    "trackName": "Watch  Merge Games For Watch",
     "region": "us",
     "maxPriceInfo": {
       "price": 0.99,
@@ -351025,6 +351236,19 @@
       "Küçük Altın Çantası": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Büyük Altın Sandığı": "$4.99",
+            "Orta Altın Sandığı": "$2.99",
+            "Mega Altın Hazinesi": "$9.99",
+            "Küçük Altın Çantası": "$0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793615736419,
@@ -378225,6 +378449,14 @@
     "history": [
       [
         {
+          "timestamp": 1797327159394,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1791263120623,
           "price": 0.99,
           "formattedPrice": "$0.99",
@@ -381178,13 +381410,37 @@
     "region": "us",
     "maxPriceInfo": {
       "price": 0.99,
-      "formattedPrice": "$0.99"
+      "formattedPrice": "$0.99",
+      "Big Capital": "$5.99",
+      "Capital": "$2.99",
+      "Pocket Money": "$0.99",
+      "Dealer Pro": "$4.99",
+      "Starter Pack": "$1.99"
     },
     "minPriceInfo": {
       "price": 0.99,
-      "formattedPrice": "$0.99"
+      "formattedPrice": "$0.99",
+      "Big Capital": "$5.99",
+      "Capital": "$2.99",
+      "Pocket Money": "$0.99",
+      "Dealer Pro": "$4.99",
+      "Starter Pack": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "Big Capital": "$5.99",
+            "Capital": "$2.99",
+            "Pocket Money": "$0.99",
+            "Dealer Pro": "$4.99",
+            "Starter Pack": "$1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1790999952664,
@@ -384381,7 +384637,8 @@
       "Stock Market Add-on": "$8.49",
       "5M In-Game Cash": "$24.99",
       "Ultimate Deluxe": "$39.49",
-      "Upgrade to Ultimate": "$11.49"
+      "Upgrade to Ultimate": "$11.49",
+      "Insider Eye": "$6.49"
     },
     "minPriceInfo": {
       "price": 0,
@@ -384397,9 +384654,29 @@
       "Stock Market Add-on": "$8.49",
       "5M In-Game Cash": "$24.99",
       "Ultimate Deluxe": "$39.49",
-      "Upgrade to Ultimate": "$11.49"
+      "Upgrade to Ultimate": "$11.49",
+      "Insider Eye": "$6.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {
+            "Starter Set (48h Deal)": "$13.49",
+            "Cash Boost 100k": "$3.49",
+            "Ultimate Pack": "$24.99",
+            "1M In-Game Cash": "$9.99",
+            "Ultimate Deluxe": "$39.49",
+            "Remove Ads": "$8.49",
+            "Gas Station Add-on": "$8.49",
+            "Insider Eye": "$6.49",
+            "Real Estate Add-on": "$8.49",
+            "5M In-Game Cash": "$24.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797195455538,
@@ -385335,8 +385612,8 @@
     "trackName": "Stamped: Border Crossing",
     "region": "us",
     "maxPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "$0.99",
+      "price": 1.99,
+      "formattedPrice": "$1.99",
       "Senior officer": "$0.99",
       "100 Ink": "$9.99",
       "15 Ink": "$1.99",
@@ -385353,6 +385630,20 @@
       "40 Ink": "$4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Senior officer": "$0.99",
+            "100 Ink": "$9.99",
+            "15 Ink": "$1.99",
+            "Officer's Case": "$2.99",
+            "40 Ink": "$4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797083320949,
@@ -385410,6 +385701,52 @@
           "timestamp": 1797140977354,
           "price": 0.49,
           "formattedPrice": "$0.49",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6817490072": {
+    "trackId": 6817490072,
+    "trackName": "Vineyard Director",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "$1.99"
+    },
+    "minPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "$1.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6828510797": {
+    "trackId": 6828510797,
+    "trackName": "Lineman Simulator: Line Crew",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "$5.99"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "$5.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797327159394,
+          "price": 5.99,
+          "formattedPrice": "$5.99",
           "inAppPurchases": {}
         }
       ]

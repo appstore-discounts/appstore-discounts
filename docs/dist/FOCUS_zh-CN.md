@@ -1,12 +1,16 @@
 
 # 关注焦点
-当前已收录 `7` 个 `国家或地区` 和 `2507` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
+当前已收录 `7` 个 `国家或地区` 和 `2511` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
 > 特别说明：下表中 `❌` 表示在当前 `国家或地区` 的 `App Store` 不存在该应用<br/>
 >         如果列表中的某些应用频繁的在打折，吸引你安装使用，你也成功被吸引安装使用了，但最终使用体验却很差卸载了应用。对于类似情况欢迎反馈到 `Issue` ，同一个应用反馈的次数超过 `10` 次，该应用的折扣信息推送极有可能会被禁止<br/>
 >         目前被 ~~删除线~~ 标记的应用表示已被禁止推送通知<br/>
 
 |序号|App ID|添加方式|中国大陆（cn）|中国香港（hk）|中国澳门（mo）|中国台湾（tw）|美国（us）|土耳其（tr）|葡萄牙（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2511|480645514|自动|Drawing with Carl|Drawing with Carl|Drawing with Carl|Drawing with Carl|Drawing with Carl|Drawing with Carl|Drawing with Carl|
+|2510|1044950341|自动|Streaks Workout|Streaks Workout|Streaks Workout|Streaks Workout|Streaks Workout|Streaks Workout|Streaks Workout|
+|2509|6817490072|自动|❌|Vineyard Director: Tycoon Sim|Vineyard Director: Tycoon Sim|Vineyard Director: Tycoon Sim|Vineyard Director|Vineyard Director: Tycoon Sim|Vineyard Director: Tycoon Sim|
+|2508|6828510797|自动|❌|Lineman Simulator: Line Crew|Lineman Simulator: Line Crew|Lineman Simulator: Line Crew|Lineman Simulator: Line Crew|Lineman Simulator: Line Crew|Lineman Simulator: Line Crew|
 |2507|964294239|自动|❌|Blind Drive|Blind Drive|Blind Drive|Blind Drive|Blind Drive|Blind Drive|
 |2506|6827752976|自动|❌|偶像養成：成為經紀公司代表|偶像養成：成為經紀公司代表|偶像養成：成為經紀公司代表|Idol Tycoon: Be the Agency CEO|Idol Tycoon: Be the Agency CEO|아이돌 키우기: 기획사 대표가 되다|
 |2505|6819187251|自动|❌|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|SALT PILGRIM|
@@ -1317,7 +1321,7 @@
 |1200|1168579372|自动|玄易-生辰八字排盘六爻占卜奇门遁甲命理工具|玄易-專業生辰八字排盤四柱子平命理六爻占蔔奇門遁甲占蔔工具|玄易-專業生辰八字排盤四柱子平命理六爻占蔔奇門遁甲占蔔工具|玄易-專業生辰八字排盤四柱子平命理六爻占蔔奇門遁甲占蔔工具|玄易-专业生辰八字排盘四柱子平命理六爻占卜奇门遁甲占卜工具|玄易-专业生辰八字排盘四柱子平命理六爻占卜奇门遁甲占卜工具|玄易-生辰八字排盘六爻占卜奇门遁甲命理工具|
 |1199|1368013995|自动|❌|Dicey Dungeons|Dicey Dungeons|Dicey Dungeons|Dicey Dungeons|Dicey Dungeons|Dicey Dungeons|
 |1198|1203896014|自动|❌|Freeways|Freeways|Freeways|Freeways|Freeways|Freeways|
-|1197|6448201153|自动|WOL — wake on lan|WOL — wake on lan|WOL — wake on lan|WOL — wake on lan|WOL — wake on lan|WOL — wake on lan|WOL — wake on lan|
+|1197|6448201153|自动|WOL：远程唤醒电脑|WOL：遠端喚醒電腦|WOL：遠端喚醒電腦|WOL：遠端喚醒電腦|WOL — wake on lan|WOL — wake on lan|WOL: Ligar PC remotamente|
 |1196|1575414319|自动|❌|Dune: Imperium|Dune: Imperium|Dune: Imperium|Dune: Imperium|Dune: Imperium|Dune: Imperium|
 |1195|1566275194|自动|❌|森林露營物語|森林露營物語|森林露營物語|Forest Camp Story|Forest Camp Story|Forest Camp Story|
 |1194| ~~6747758553~~ |自动| ~~❌~~ | ~~Grand Agent: It Call~~ | ~~❌~~ | ~~Grand Agent: It Call~~ | ~~Grand Agent: It Call~~ | ~~Grand Agent: It Call~~ | ~~❌~~ |
@@ -1699,7 +1703,7 @@
 |818|6444435974|自动|❌|VARIOUS DAYLIFE Mobile|VARIOUS DAYLIFE Mobile|VARIOUS DAYLIFE Mobile|VARIOUS DAYLIFE Mobile|VARIOUS DAYLIFE Mobile|VARIOUS DAYLIFE Mobile|
 |817|755018884|自动|新概念英语专业版 - 英语美语全四册|新概念英语专业版 - 英语美语全四册|新概念英语专业版 - 英语美语全四册|❌|新概念英语专业版 - 英语美语全四册|新概念英语专业版 - 英语美语全四册|新概念英语专业版 - 英语美语全四册|
 |816|1319618742|自动|❌|Getting Over It|Getting Over It|Getting Over It|Getting Over It|Getting Over It|Getting Over It|
-|815|1423115391|自动|Führerschein 2026 GOLD|Führerschein 2026 GOLD|Führerschein 2026 GOLD|Führerschein 2026 GOLD|Führerschein 2026 GOLD|Führerschein 2026 GOLD|Führerschein 2026 GOLD|
+|815|1423115391|自动|Führerschein 2027 GOLD|Führerschein 2027 GOLD|Führerschein 2027 GOLD|Führerschein 2027 GOLD|Führerschein 2027 GOLD|Führerschein 2027 GOLD|Führerschein 2027 GOLD|
 |814|6474207287|自动|❌|Wagotabi（和語旅）：學習日語|Wagotabi（和語旅）：學習日語|Wagotabi（和語旅）：學習日語|Wagotabi: Learn Japanese|Wagotabi: Learn Japanese|Wagotabi: Aprender Japonês|
 |813|497880658|自动|J23 - Release Dates & Restocks|J23 - Release Dates & Restocks|J23 - Release Dates & Restocks|J23 - Release Dates & Restocks|J23 - Release Dates & Restocks|J23 - Release Dates & Restocks|J23 - Release Dates & Restocks|
 |812|1108935309|自动|20 Watch Games - Classic Pack|20 Watch Games - Classic Pack|20 Watch Games - Classic Pack|20 Watch Games - Classic Pack|20 Watch Games - Classic Pack|20 Watch Games - Classic Pack|20 Watch Games - Classic Pack|
@@ -1742,7 +1746,7 @@
 |775|1513814705|自动|计算器键盘 - 快人一步|計算機鍵盤 - 快人一步|計算機鍵盤 - 快人一步|計算機鍵盤 - 快人一步|Calculator Keyboard - Faster|Calculator Keyboard - Faster|CalculatorKB|
 |774|1543183092|自动|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|
 |773|6744311159|自动|魔王终局|❌|❌|❌|❌|❌|❌|
-|772|6740014272|自动|果园合成 - 手表订单解谜|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|Fruit Merge: Orchard Orders|
+|772|6740014272|自动|手表合成游戏 合集|Watch  Merge Games For Watch|Watch  Merge Games For Watch|Watch  Merge Games For Watch|Watch  Merge Games For Watch|Watch  Merge Games For Watch|Watch  Merge Games For Watch|
 |771|6742253703|自动|❌|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|
 |770|6463440317|自动|❌|❌|❌|Online Kaza Tutanağı|Online Kaza Tutanağı|Online Kaza Tutanağı|❌|
 |769|6502287918|自动|❌|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|❌|
@@ -2436,7 +2440,7 @@
 |81|6480159520|手动|转录大师 - 录音转文字、实时离线转录|Whisper Pen - 語音轉文字|Whisper Pen - 語音轉文字|Whisper Pen - 語音轉文字|Whisper Pen - Speech to Text|Whisper Pen - Speech to Text|Whisper Pen - Fala para Texto|
 |80|966489322|手动|生辰 — 桌面时间小组件|生辰 — 桌面时间小组件|生辰 — 桌面时间小组件|生辰 — 桌面时间小组件|生辰 — 桌面时间小组件|生辰 — 桌面时间小组件|生辰 — 桌面时间小组件|
 |79|898876435|手动|巧摄专业版：风光摄影计划神器|Planit巧攝專業版：风光攝影計劃神器|Planit巧攝專業版：风光攝影計劃神器|Planit巧攝專業版：风光攝影計劃神器|Planit Pro: Photo Planner|Planit Pro: Photo Planner|Planit Pro: Photo Planner|
-|78|1062745479|手动|HeartWatch: 心脏和活动监测器|HeartWatch: 監測心率|HeartWatch: 監測心率|HeartWatch: 監測心率|HeartWatch: Heart Rate Monitor|HeartWatch: Heart Rate Monitor|HeartWatch: Monitor Frequência|
+|78|1062745479|手动|HeartWatch: 心率监测与心脏健康|HeartWatch: 心率監測與心臟健康|HeartWatch: 心率監測與心臟健康|HeartWatch: 心率監測與心臟健康|HeartWatch Heart Rate Monitor|HeartWatch: Heart Rate Tracker|HeartWatch: Batimento Cardíaco|
 |77|6476963352|手动|万能生成器|万能生成器|万能生成器|万能生成器|万能生成器|万能生成器|万能生成器|
 |76|1459076631|手动|隐形守护者|隐形守护者|隐形守护者|❌|隐形守护者|❌|❌|
 |75|1660014964|手动|飞越13号房|❌|❌|❌|❌|❌|❌|
