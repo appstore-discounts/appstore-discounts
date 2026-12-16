@@ -1,14 +1,22 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2515` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2523` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2523|1055636344|Automatic|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|
+|2522|1458109152|Automatic|SWAM Alto Sax|SWAM Alto Sax|SWAM Alto Sax|SWAM Alto Sax|SWAM Alto Sax|SWAM Alto Sax|SWAM Alto Sax|
+|2521|1458110649|Automatic|SWAM Soprano Sax|SWAM Soprano Sax|SWAM Soprano Sax|SWAM Soprano Sax|SWAM Soprano Sax|SWAM Soprano Sax|SWAM Soprano Sax|
+|2520|1458132239|Automatic|SWAM Violin|SWAM Violin|SWAM Violin|SWAM Violin|SWAM Violin|SWAM Violin|SWAM Violin|
+|2519|1540779621|Automatic|AU3FX:Space|AU3FX:Space|AU3FX:Space|AU3FX:Space|AU3FX:Space|AU3FX:Space|AU3FX:Space|
+|2518|1553676660|Automatic|AUVideoPlayer|AUVideoPlayer|AUVideoPlayer|AUVideoPlayer|AUVideoPlayer|AUVideoPlayer|AUVideoPlayer|
+|2517|6477912240|Automatic|空音迷你笛子|空音迷你笛子|空音迷你笛子|空音迷你笛子|❌|❌|❌|
+|2516|6845569679|Automatic|❌|放置修仙：九境飛升|放置修仙：九境飛升|放置修仙：九境飛升|放置修仙：九境飛升|放置修仙：九境飛升|放置修仙：九境飛升|
 |2515|6752631667|Automatic|召唤三国:锦绣江山|❌|❌|❌|❌|❌|❌|
-|2514|6833069370|Automatic|❌|Tactly：AI 鍵盤與回覆|Tactly：AI 鍵盤與回覆|Tactly：AI 鍵盤與回覆|Tactly: AI Reply Keyboard|Tactly: AI Reply Keyboard|Tactly: Teclado com IA|
+|2514|6833069370|Automatic|Tactly - 猫猫陪你打字的键盘|Tactly：AI 鍵盤與回覆|Tactly：AI 鍵盤與回覆|Tactly：AI 鍵盤與回覆|Tactly: AI Reply Keyboard|Tactly: AI Reply Keyboard|Tactly: Teclado com IA|
 |2513|6825995553|Automatic|❌|Ember Outpost: Colony Sim|Ember Outpost: Colony Sim|Ember Outpost: Colony Sim|Ember Outpost: Colony Sim|Ember Outpost: Colony Sim|Ember Outpost: Colony Sim|
 |2512|6829757012|Automatic|Dual Actions|Dual Actions|Dual Actions|Dual Actions|Dual Actions|Dual Actions|Dual Actions|
 |2511|480645514|Automatic|Drawing with Carl|Drawing with Carl|Drawing with Carl|Drawing with Carl|Drawing with Carl|Drawing with Carl|Drawing with Carl|
@@ -519,7 +527,7 @@ So far, we've covered `7` `Countries or Regions` and  `2515` `Apps` <br />Push n
 |2006|1434964023|Automatic|❌|Arcade Watch Games|Arcade Watch Games|Arcade Watch Games|Arcade Watch Games|Arcade Watch Games|Jogos de Relógio Arcade|
 |2005|1483947937|Automatic|❌|Hidden Through Time|Hidden Through Time|Hidden Through Time|Hidden Through Time|Hidden Through Time|Hidden Through Time|
 |2004|6757171842|Automatic|❌|Green Pond Town|Green Pond Town|Green Pond Town|Green Pond Town|Green Pond Town|Green Pond Town|
-|2003|6756825085|Automatic|Stao: Standing Desk Reminder|Stao: Standing Desk Reminder|Stao: Standing Desk Reminder|Stao: Standing Desk Reminder|Stao: Standing Desk Reminder|Stao: Standing Desk Reminder|Stao - Timer Mesa Elevável|
+|2003|6756825085|Automatic|Stao: Standing Desk Reminder|Stao: Standing Desk Reminder|Stao: Standing Desk Reminder|Stao: Standing Desk Reminder|Stao: Standing Desk Reminder|Stao: Standing Desk Reminder|Stao: Secretária Elevatória|
 |2002|294236771|Automatic|ICOON 全球图解词典|ICOON picture dictionary|ICOON picture dictionary|ICOON picture dictionary|ICOON picture dictionary|ICOON picture dictionary|Dicionário de imagens ICOON|
 |2001|6761413198|Automatic|❌|That's not my Neighbor.|That's not my Neighbor.|That's not my Neighbor.|That's not my Neighbor.|That's not my Neighbor.|That's not my Neighbor.|
 |2000|1558620021|Automatic|Munda Biddi Trail Guide|Munda Biddi Trail Guide|Munda Biddi Trail Guide|Munda Biddi Trail Guide|Munda Biddi Trail Guide|Munda Biddi Trail Guide|Munda Biddi Trail Guide|
@@ -1114,7 +1122,7 @@ So far, we've covered `7` `Countries or Regions` and  `2515` `Apps` <br />Push n
 |1411|6633427774|Automatic|为了吾王-多人联机策略跑团|❌|❌|❌|❌|❌|❌|
 |1410|6472942395|Automatic|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|Explorer for Sketchfab|
 |1409|1451559391|Automatic|Phone Buddy：丢失提醒|Phone Buddy：遺失提示|Phone Buddy：遺失提示|Phone Buddy：遺失提示|Phone Buddy Phone Lost Alert|Phone Buddy Phone Lost Alert|Phone Buddy: aviso de perda|
-|1408|1390595686|Automatic|❌|蒼穹之歌|蒼穹之歌|蒼穹之歌|Firmament Ode|Firmament Ode|Firmament Ode|
+|1408|1390595686|Automatic|❌|蒼穹之歌|蒼穹之歌|蒼穹之歌|Firmament Ode|Firmament Ode|蒼穹之歌|
 |1407|1070462618|Automatic|❌|Hero Emblems II|Hero Emblems II|Hero Emblems II|Hero Emblems II|Hero Emblems II|Hero Emblems II|
 |1406|1104742864|Automatic|中医诊所系统|中醫診所系統|中醫診所系統|中醫診所系統|TCM Clinic System|TCM Clinic System|中醫診所系統|
 |1405|1452151266|Automatic|压力单位转换|壓力單位轉換|壓力單位轉換|壓力單位轉換|Pressure Units Converter|Pressure Units Converter|Pressure Units Converter|
@@ -1750,7 +1758,7 @@ So far, we've covered `7` `Countries or Regions` and  `2515` `Apps` <br />Push n
 |775|1513814705|Automatic|计算器键盘 - 快人一步|計算機鍵盤 - 快人一步|計算機鍵盤 - 快人一步|計算機鍵盤 - 快人一步|Calculator Keyboard - Faster|Calculator Keyboard - Faster|CalculatorKB|
 |774|1543183092|Automatic|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|YKS Konu, Deneme, Soru Takibi|
 |773|6744311159|Automatic|魔王终局|❌|❌|❌|❌|❌|❌|
-|772|6740014272|Automatic|手表合成游戏 合集|Watch  Merge Games For Watch|Watch  Merge Games For Watch|Watch  Merge Games For Watch|Watch  Merge Games For Watch|Watch  Merge Games For Watch|Watch  Merge Games For Watch|
+|772|6740014272|Automatic|手表游戏合集：合成大西瓜|手錶遊戲合集：合成大西瓜|手錶遊戲合集：合成大西瓜|手錶遊戲合集：合成大西瓜|Merge Games for Watch|Merge Games for Watch|Jogos de fusão para Watch|
 |771|6742253703|Automatic|❌|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|Slime 3K: Rise Against Despot|
 |770|6463440317|Automatic|❌|❌|❌|Online Kaza Tutanağı|Online Kaza Tutanağı|Online Kaza Tutanağı|❌|
 |769|6502287918|Automatic|❌|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|PPSSPP Gold - PSP emulator|❌|

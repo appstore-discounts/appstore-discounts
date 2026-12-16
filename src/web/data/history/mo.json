@@ -50213,6 +50213,14 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1790790015131,
           "price": 2.99,
           "formattedPrice": "USD 2.99",
@@ -50860,6 +50868,14 @@
       "formattedPrice": "USD 0.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 0.49,
+          "formattedPrice": "USD 0.49",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1793820298773,
@@ -74596,6 +74612,20 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 0.79,
+          "formattedPrice": "USD 0.79",
+          "inAppPurchases": {
+            "1400 顆寶石": "USD 79.99",
+            "650 顆寶石": "USD 40.99",
+            "250 顆寶石": "USD 15.99",
+            "120 顆寶石": "USD 7.99",
+            "50 顆寶石": "USD 3.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1794977944693,
           "price": 2.49,
           "formattedPrice": "USD 2.49",
@@ -79871,6 +79901,42 @@
       ]
     ]
   },
+  "1055636344": {
+    "trackId": 1055636344,
+    "trackName": "AUM - Audio Mixer",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 24.99,
+      "formattedPrice": "USD 24.99",
+      "Huge Tip": "USD 9.99",
+      "Large Tip": "USD 4.99",
+      "Medium Tip": "USD 1.99",
+      "Small Tip": "USD 0.99"
+    },
+    "minPriceInfo": {
+      "price": 24.99,
+      "formattedPrice": "USD 24.99",
+      "Huge Tip": "USD 9.99",
+      "Large Tip": "USD 4.99",
+      "Medium Tip": "USD 1.99",
+      "Small Tip": "USD 0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 24.99,
+          "formattedPrice": "USD 24.99",
+          "inAppPurchases": {
+            "Huge Tip": "USD 9.99",
+            "Large Tip": "USD 4.99",
+            "Medium Tip": "USD 1.99",
+            "Small Tip": "USD 0.99"
+          }
+        }
+      ]
+    ]
+  },
   "1055650930": {
     "trackId": 1055650930,
     "trackName": "Codenames: Word Board Game",
@@ -82613,6 +82679,14 @@
       "formattedPrice": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1790790015131,
@@ -109330,6 +109404,14 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1794329315472,
           "price": 2.99,
           "formattedPrice": "USD 2.99",
@@ -120934,14 +121016,27 @@
       "Eternal Embers DLC": "USD 3.99"
     },
     "minPriceInfo": {
-      "price": 0.9,
-      "formattedPrice": "USD 0.90",
+      "price": 0.79,
+      "formattedPrice": "USD 0.79",
       "Immortal Throne DLC": "USD 3.99",
       "Ragnarök DLC": "USD 3.99",
       "Atlantis DLC": "USD 3.99",
       "Eternal Embers DLC": "USD 3.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 0.79,
+          "formattedPrice": "USD 0.79",
+          "inAppPurchases": {
+            "Immortal Throne DLC": "USD 3.99",
+            "Ragnarök DLC": "USD 3.99",
+            "Atlantis DLC": "USD 3.99",
+            "Eternal Embers DLC": "USD 3.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794977944693,
@@ -133090,6 +133185,14 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 1.59,
+          "formattedPrice": "USD 1.59",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1794977944693,
           "price": 7.49,
           "formattedPrice": "USD 7.49",
@@ -133760,6 +133863,75 @@
           "timestamp": 1745362938822,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1458109152": {
+    "trackId": 1458109152,
+    "trackName": "SWAM Alto Sax",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 29.99,
+      "formattedPrice": "USD 29.99"
+    },
+    "minPriceInfo": {
+      "price": 29.99,
+      "formattedPrice": "USD 29.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 29.99,
+          "formattedPrice": "USD 29.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1458110649": {
+    "trackId": 1458110649,
+    "trackName": "SWAM Soprano Sax",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 29.99,
+      "formattedPrice": "USD 29.99"
+    },
+    "minPriceInfo": {
+      "price": 29.99,
+      "formattedPrice": "USD 29.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 29.99,
+          "formattedPrice": "USD 29.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1458132239": {
+    "trackId": 1458132239,
+    "trackName": "SWAM Violin",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 29.99,
+      "formattedPrice": "USD 29.99"
+    },
+    "minPriceInfo": {
+      "price": 29.99,
+      "formattedPrice": "USD 29.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 29.99,
+          "formattedPrice": "USD 29.99",
           "inAppPurchases": {}
         }
       ]
@@ -137343,6 +137515,16 @@
       "ATOM RPG - Supporter Pack": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 9.99,
+          "formattedPrice": "USD 9.99",
+          "inAppPurchases": {
+            "ATOM RPG - Supporter Pack": "USD 2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796586852015,
@@ -144890,6 +145072,25 @@
       "Starter Package": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {
+            "Prime Gemma 2500": "USD 10.99",
+            "Tamer Kit": "USD 0.99",
+            "Evoker Kit": "USD 0.99",
+            "Master Package": "USD 10.99",
+            "Prime Gemma 1200": "USD 5.99",
+            "Spray kit": "USD 2.99",
+            "Ascensio Kit": "USD 2.99",
+            "Zenith Islands DLC Sale": "USD 1.99",
+            "Prime Dimension DLC Sale": "USD 1.99",
+            "Crystal Offer Sale": "USD 5.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797399393801,
@@ -152570,6 +152771,14 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 1.59,
+          "formattedPrice": "USD 1.59",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1794977944693,
           "price": 3.99,
           "formattedPrice": "USD 3.99",
@@ -153013,6 +153222,14 @@
       "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797399393801,
@@ -153709,6 +153926,29 @@
           "timestamp": 1748073762688,
           "price": 7.99,
           "formattedPrice": "USD 7.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1540779621": {
+    "trackId": 1540779621,
+    "trackName": "AU3FX:Space",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
+    },
+    "minPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
           "inAppPurchases": {}
         }
       ]
@@ -155291,6 +155531,29 @@
           "timestamp": 1745328692670,
           "price": 14.99,
           "formattedPrice": "USD 14.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1553676660": {
+    "trackId": 1553676660,
+    "trackName": "AUVideoPlayer",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "USD 5.99"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "USD 5.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 5.99,
+          "formattedPrice": "USD 5.99",
           "inAppPurchases": {}
         }
       ]
@@ -159886,6 +160149,14 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795726836879,
           "price": 0.49,
           "formattedPrice": "USD 0.49",
@@ -163431,6 +163702,14 @@
       "formattedPrice": "USD 3.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796075969051,
@@ -170689,10 +170968,18 @@
       "formattedPrice": "USD 2.99"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "USD 1.99"
+      "price": 1.49,
+      "formattedPrice": "USD 1.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 1.49,
+          "formattedPrice": "USD 1.49",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1753798671296,
@@ -172462,6 +172749,25 @@
       "Special Daily Pack11": "USD 3.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "All Unit Groups": "USD 12.99",
+            "All Heroes": "USD 14.99",
+            "Hero Dragon Kosmos": "USD 6.99",
+            "Hero Gauntlet": "USD 4.99",
+            "pack 21": "USD 7.99",
+            "Special Daily Pack20": "USD 2.99",
+            "Special Daily Pack19": "USD 1.99",
+            "Special Daily Pack18": "USD 3.99",
+            "Special Daily Pack17": "USD 3.99",
+            "Special Daily Pack16": "USD 2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795804914527,
@@ -176144,6 +176450,14 @@
       "formattedPrice": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1753798671296,
@@ -199839,7 +200153,7 @@
   },
   "6740014272": {
     "trackId": 6740014272,
-    "trackName": "Watch  Merge Games For Watch",
+    "trackName": "手錶遊戲合集：合成大西瓜",
     "region": "mo",
     "maxPriceInfo": {
       "price": 0.99,
@@ -208242,6 +208556,14 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1791987672821,
           "price": 7.99,
           "formattedPrice": "USD 7.99",
@@ -210332,10 +210654,18 @@
       "formattedPrice": "USD 4.99"
     },
     "minPriceInfo": {
-      "price": 4.99,
-      "formattedPrice": "USD 4.99"
+      "price": 2.49,
+      "formattedPrice": "USD 2.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 2.49,
+          "formattedPrice": "USD 2.49",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1758885000317,
@@ -219375,10 +219705,18 @@
       "formattedPrice": "USD 4.99"
     },
     "minPriceInfo": {
-      "price": 4.99,
-      "formattedPrice": "USD 4.99"
+      "price": 2.49,
+      "formattedPrice": "USD 2.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 2.49,
+          "formattedPrice": "USD 2.49",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1774965011733,
@@ -224220,6 +224558,14 @@
       "20 fuel to storage": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796966530740,
@@ -229634,8 +229980,8 @@
       "塔樓森林精靈大廳": "USD 4.99"
     },
     "minPriceInfo": {
-      "price": 6.99,
-      "formattedPrice": "USD 6.99",
+      "price": 4.99,
+      "formattedPrice": "USD 4.99",
       "展示 禮包 6": "USD 4.99",
       "展示 禮包 5": "USD 5.99",
       "展示 禮包 4": "USD 4.99",
@@ -229675,6 +230021,25 @@
       "塔樓森林精靈大廳": "USD 4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {
+            "全塔禮包": "USD 19.99",
+            "全法術禮包": "USD 12.99",
+            "全英雄禮包": "USD 24.99",
+            "英雄 德拉坎": "USD 6.99",
+            "塔 鍊金術師小屋": "USD 2.99",
+            "英雄 鬼侍": "USD 4.99",
+            "英雄 伊格納斯": "USD 2.99",
+            "英雄 阿什彼特": "USD 6.99",
+            "一把寶石": "USD 2.99",
+            "塔樓森林精靈大廳": "USD 4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796215950620,
@@ -230657,6 +231022,14 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796966530740,
           "price": 3.99,
           "formattedPrice": "USD 3.99",
@@ -231297,8 +231670,8 @@
       "鑽石 1,000 個": "USD 0.99"
     },
     "minPriceInfo": {
-      "price": 3.99,
-      "formattedPrice": "USD 3.99",
+      "price": 2.99,
+      "formattedPrice": "USD 2.99",
       "鑽石 48,000 個": "USD 24.99",
       "鑽石 26,000 個": "USD 14.99",
       "鑽石 12,000 個": "USD 9.99",
@@ -231307,6 +231680,21 @@
       "鑽石 1,000 個": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {
+            "鑽石 48,000 個": "USD 24.99",
+            "鑽石 26,000 個": "USD 14.99",
+            "鑽石 12,000 個": "USD 9.99",
+            "鑽石 8,000 個": "USD 6.99",
+            "鑽石 3,600 個": "USD 2.99",
+            "鑽石 1,000 個": "USD 0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1792600862887,
@@ -233452,10 +233840,18 @@
       "formattedPrice": "USD 5.99"
     },
     "minPriceInfo": {
-      "price": 5.99,
-      "formattedPrice": "USD 5.99"
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795494082908,
@@ -234747,6 +235143,68 @@
           "price": 1.99,
           "formattedPrice": "USD 1.99",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6477912240": {
+    "trackId": 6477912240,
+    "trackName": "空音迷你笛子",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6845569679": {
+    "trackId": 6845569679,
+    "trackName": "放置修仙：九境飛升",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 0.29,
+      "formattedPrice": "USD 0.29",
+      "化神加倍卡": "USD 19.99",
+      "全部加倍禮包": "USD 8.99",
+      "便利功能包": "USD 4.99",
+      "修為加倍卡": "USD 4.99",
+      "新手禮包": "USD 0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.29,
+      "formattedPrice": "USD 0.29",
+      "化神加倍卡": "USD 19.99",
+      "全部加倍禮包": "USD 8.99",
+      "便利功能包": "USD 4.99",
+      "修為加倍卡": "USD 4.99",
+      "新手禮包": "USD 0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 0.29,
+          "formattedPrice": "USD 0.29",
+          "inAppPurchases": {
+            "化神加倍卡": "USD 19.99",
+            "全部加倍禮包": "USD 8.99",
+            "便利功能包": "USD 4.99",
+            "修為加倍卡": "USD 4.99",
+            "新手禮包": "USD 0.99"
+          }
         }
       ]
     ]

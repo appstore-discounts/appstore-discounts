@@ -61599,6 +61599,14 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 18,
+          "formattedPrice": "HK$ 18.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1790790015131,
           "price": 22,
           "formattedPrice": "HK$ 22.00",
@@ -91552,6 +91560,20 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "50 顆寶石": "HK$ 32.00",
+            "1400 顆寶石": "HK$ 588.00",
+            "650 顆寶石": "HK$ 328.00",
+            "250 顆寶石": "HK$ 128.00",
+            "120 顆寶石": "HK$ 58.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1794977944693,
           "price": 22,
           "formattedPrice": "HK$ 22.00",
@@ -100275,6 +100297,40 @@
       ]
     ]
   },
+  "1055636344": {
+    "name": "AUM - Audio Mixer",
+    "maxPriceInfo": {
+      "price": 188,
+      "formattedPrice": "HK$ 188.00",
+      "Huge Tip": "HK$ 88.00",
+      "Large Tip": "HK$ 38.00",
+      "Medium Tip": "HK$ 18.00",
+      "Small Tip": "HK$ 8.00"
+    },
+    "minPriceInfo": {
+      "price": 188,
+      "formattedPrice": "HK$ 188.00",
+      "Huge Tip": "HK$ 88.00",
+      "Large Tip": "HK$ 38.00",
+      "Medium Tip": "HK$ 18.00",
+      "Small Tip": "HK$ 8.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 188,
+          "formattedPrice": "HK$ 188.00",
+          "inAppPurchases": {
+            "Huge Tip": "HK$ 88.00",
+            "Large Tip": "HK$ 38.00",
+            "Medium Tip": "HK$ 18.00",
+            "Small Tip": "HK$ 8.00"
+          }
+        }
+      ]
+    ]
+  },
   "1055650930": {
     "name": "Codenames: Word Board Game",
     "maxPriceInfo": {
@@ -103268,6 +103324,14 @@
       "formattedPrice": "HK$ 22.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1790790015131,
@@ -144160,6 +144224,25 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 32,
+          "formattedPrice": "HK$ 32.00",
+          "inAppPurchases": {
+            "DLC \"卡牌遊戲\"": "HK$ 32.00",
+            "原版怪獸繼承卡牌包": "HK$ 148.00",
+            "怪獸繼承": "HK$ 38.00",
+            "覺醒魔王完整卡牌包": "HK$ 228.00",
+            "原版設施卡牌包": "HK$ 68.00",
+            "原版魔王完整卡牌包": "HK$ 228.00",
+            "原版地宮卡牌包": "HK$ 148.00",
+            "原版魔王權能卡牌包": "HK$ 148.00",
+            "原版魔王加速卡牌包": "HK$ 68.00",
+            "原版怪獸卡牌包": "HK$ 68.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797399393801,
           "price": 32,
           "formattedPrice": "HK$ 32.00",
@@ -157561,6 +157644,19 @@
       "Eternal Embers DLC": "HK$ 36.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "Immortal Throne DLC": "HK$ 38.00",
+            "Ragnarök DLC": "HK$ 38.00",
+            "Atlantis DLC": "HK$ 38.00",
+            "Eternal Embers DLC": "HK$ 38.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794977944693,
@@ -176548,6 +176644,14 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 15,
+          "formattedPrice": "HK$ 15.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1794977944693,
           "price": 68,
           "formattedPrice": "HK$ 68.00",
@@ -177200,6 +177304,69 @@
           "timestamp": 1745362938822,
           "price": 8,
           "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1458109152": {
+    "name": "SWAM Alto Sax",
+    "maxPriceInfo": {
+      "price": 228,
+      "formattedPrice": "HK$ 228.00"
+    },
+    "minPriceInfo": {
+      "price": 228,
+      "formattedPrice": "HK$ 228.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 228,
+          "formattedPrice": "HK$ 228.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1458110649": {
+    "name": "SWAM Soprano Sax",
+    "maxPriceInfo": {
+      "price": 228,
+      "formattedPrice": "HK$ 228.00"
+    },
+    "minPriceInfo": {
+      "price": 228,
+      "formattedPrice": "HK$ 228.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 228,
+          "formattedPrice": "HK$ 228.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1458132239": {
+    "name": "SWAM Violin",
+    "maxPriceInfo": {
+      "price": 228,
+      "formattedPrice": "HK$ 228.00"
+    },
+    "minPriceInfo": {
+      "price": 228,
+      "formattedPrice": "HK$ 228.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 228,
+          "formattedPrice": "HK$ 228.00",
           "inAppPurchases": {}
         }
       ]
@@ -180311,6 +180478,16 @@
       "ATOM RPG - Supporter Pack": "HK$ 22.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 88,
+          "formattedPrice": "HK$ 88.00",
+          "inAppPurchases": {
+            "ATOM RPG - Supporter Pack": "HK$ 22.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796586852015,
@@ -202825,6 +203002,14 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 15,
+          "formattedPrice": "HK$ 15.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1794977944693,
           "price": 38,
           "formattedPrice": "HK$ 38.00",
@@ -203297,6 +203482,14 @@
       "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797399393801,
@@ -203985,6 +204178,27 @@
           "timestamp": 1748073762688,
           "price": 58,
           "formattedPrice": "HK$ 58.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1540779621": {
+    "name": "AU3FX:Space",
+    "maxPriceInfo": {
+      "price": 38,
+      "formattedPrice": "HK$ 38.00"
+    },
+    "minPriceInfo": {
+      "price": 38,
+      "formattedPrice": "HK$ 38.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
           "inAppPurchases": {}
         }
       ]
@@ -206235,6 +206449,27 @@
           "timestamp": 1745328692670,
           "price": 98,
           "formattedPrice": "HK$ 98.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1553676660": {
+    "name": "AUVideoPlayer",
+    "maxPriceInfo": {
+      "price": 48,
+      "formattedPrice": "HK$ 48.00"
+    },
+    "minPriceInfo": {
+      "price": 48,
+      "formattedPrice": "HK$ 48.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 48,
+          "formattedPrice": "HK$ 48.00",
           "inAppPurchases": {}
         }
       ]
@@ -215166,6 +215401,14 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795726836879,
           "price": 2,
           "formattedPrice": "HK$ 2.00",
@@ -218880,6 +219123,14 @@
       "formattedPrice": "HK$ 32.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 32,
+          "formattedPrice": "HK$ 32.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796075969051,
@@ -226266,10 +226517,18 @@
       "formattedPrice": "HK$ 22.00"
     },
     "minPriceInfo": {
-      "price": 18,
-      "formattedPrice": "HK$ 18.00"
+      "price": 11,
+      "formattedPrice": "HK$ 11.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 11,
+          "formattedPrice": "HK$ 11.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1753798671296,
@@ -227998,6 +228257,25 @@
       "Hero Bomett On Sale": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "All Unit Groups": "HK$ 98.00",
+            "All Heroes": "HK$ 118.00",
+            "Hero Dragon Kosmos": "HK$ 58.00",
+            "Unit Group Jaegers": "HK$ 58.00",
+            "Hero Red Dragon": "HK$ 48.00",
+            "Unit Group Rebooted Ascendii": "HK$ 22.00",
+            "Hero Red Dragon On Sale": "HK$ 32.00",
+            "Hero Zhara": "HK$ 38.00",
+            "Unit Group Planterras": "HK$ 22.00",
+            "Hero Gauntlet": "HK$ 38.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796893956134,
@@ -235471,6 +235749,14 @@
       "formattedPrice": "HK$ 22.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1753798671296,
@@ -249177,6 +249463,25 @@
       "五子良將": "HK$ 48.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 48,
+          "formattedPrice": "HK$ 48.00",
+          "inAppPurchases": {
+            "自創武將": "HK$ 22.00",
+            "戰國七雄": "HK$ 48.00",
+            "自創武將朝代特色兵種補丁": "HK$ 58.00",
+            "楚漢爭霸": "HK$ 48.00",
+            "自創寶物": "HK$ 18.00",
+            "五子良將": "HK$ 48.00",
+            "群雄爭霸": "HK$ 22.00",
+            "無雙戰神": "HK$ 48.00",
+            "鎮海神威": "HK$ 22.00",
+            "自創地圖": "HK$ 32.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796893956134,
@@ -274849,7 +275154,8 @@
       "C90GTx": "HK$ 8.00",
       "F4U Corsair": "HK$ 8.00",
       "Junkers Ju 52": "HK$ 8.00",
-      "CRJ900": "HK$ 8.00"
+      "CRJ900": "HK$ 8.00",
+      "Airbus A330-300": "HK$ 32.00"
     },
     "minPriceInfo": {
       "price": 8,
@@ -274885,9 +275191,29 @@
       "C90GTx": "HK$ 8.00",
       "F4U Corsair": "HK$ 8.00",
       "Junkers Ju 52": "HK$ 8.00",
-      "CRJ900": "HK$ 8.00"
+      "CRJ900": "HK$ 8.00",
+      "Airbus A330-300": "HK$ 32.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 32,
+          "formattedPrice": "HK$ 32.00",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "HK$ 38.00",
+            "Global scenery - 12 months": "HK$ 148.00",
+            "The Aircraft Bundle": "HK$ 188.00",
+            "Boeing 777-300ER": "HK$ 18.00",
+            "Global scenery - 3 months": "HK$ 58.00",
+            "Airbus A330-300": "HK$ 32.00",
+            "Airbus A350-1000": "HK$ 32.00",
+            "Airbus A380": "HK$ 18.00",
+            "Boeing 787-10": "HK$ 18.00",
+            "Boeing 747-400": "HK$ 18.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797399393801,
@@ -284645,7 +284971,7 @@
     ]
   },
   "6740014272": {
-    "name": "Watch  Merge Games For Watch",
+    "name": "手錶遊戲合集：合成大西瓜",
     "maxPriceInfo": {
       "price": 8,
       "formattedPrice": "HK$ 8.00"
@@ -296858,6 +297184,14 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 48,
+          "formattedPrice": "HK$ 48.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1791987672821,
           "price": 78,
           "formattedPrice": "HK$ 78.00",
@@ -299874,10 +300208,18 @@
       "formattedPrice": "HK$ 38.00"
     },
     "minPriceInfo": {
-      "price": 38,
-      "formattedPrice": "HK$ 38.00"
+      "price": 19,
+      "formattedPrice": "HK$ 19.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 19,
+          "formattedPrice": "HK$ 19.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1758885000317,
@@ -309393,10 +309735,18 @@
       "formattedPrice": "HK$ 38.00"
     },
     "minPriceInfo": {
-      "price": 38,
-      "formattedPrice": "HK$ 38.00"
+      "price": 19,
+      "formattedPrice": "HK$ 19.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 19,
+          "formattedPrice": "HK$ 19.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1774965011733,
@@ -310810,6 +311160,25 @@
       "魔界通行證2": "HK$ 22.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 48,
+          "formattedPrice": "HK$ 48.00",
+          "inAppPurchases": {
+            "魔界擴充通行證": "HK$ 48.00",
+            "深淵開拓者": "HK$ 88.00",
+            "尼奧貝希摩斯": "HK$ 18.00",
+            "超越精華": "HK$ 228.00",
+            "隱月造型套裝": "HK$ 88.00",
+            "新的統治者": "HK$ 48.00",
+            "魔界通行證1": "HK$ 22.00",
+            "時間旅行者": "HK$ 48.00",
+            "永恆方舟": "HK$ 228.00",
+            "婚禮造型套裝": "HK$ 88.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797399393801,
@@ -314691,6 +315060,14 @@
       "20 fuel to storage": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796966530740,
@@ -319593,6 +319970,25 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "付費角色・艾德瑞克": "HK$ 8.00",
+            "付費角色・墨蘭": "HK$ 8.00",
+            "組合・光之騎士團": "HK$ 88.00",
+            "付費角色・伊蕾娜": "HK$ 8.00",
+            "付費角色・菲涅": "HK$ 8.00",
+            "付費角色・艾洛溫": "HK$ 8.00",
+            "付費角色・蘿潔爾": "HK$ 8.00",
+            "主題包・哈爾布倫": "HK$ 8.00",
+            "組合・月蝕": "HK$ 38.00",
+            "付費角色・薩爾古爾": "HK$ 8.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797399393801,
           "price": 8,
           "formattedPrice": "HK$ 8.00",
@@ -320282,8 +320678,8 @@
       "混合 禮包 13": "HK$ 88.00"
     },
     "minPriceInfo": {
-      "price": 58,
-      "formattedPrice": "HK$ 58.00",
+      "price": 38,
+      "formattedPrice": "HK$ 38.00",
       "展示 禮包 6": "HK$ 38.00",
       "展示 禮包 5": "HK$ 48.00",
       "展示 禮包 4": "HK$ 38.00",
@@ -320331,6 +320727,25 @@
       "混合 禮包 13": "HK$ 88.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {
+            "英雄浮士德促銷": "HK$ 48.00",
+            "塔樓森林精靈大廳促銷": "HK$ 32.00",
+            "混合 禮包 13": "HK$ 88.00",
+            "全塔禮包": "HK$ 148.00",
+            "法術死亡裁決促銷": "HK$ 22.00",
+            "全英雄禮包": "HK$ 188.00",
+            "全法術禮包": "HK$ 98.00",
+            "英雄 德拉坎": "HK$ 58.00",
+            "英雄 阿什彼特": "HK$ 58.00",
+            "塔樓貓頭鷹騎士": "HK$ 38.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797327159394,
@@ -322443,6 +322858,14 @@
     "history": [
       [
         {
+          "timestamp": 1797439460651,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796966530740,
           "price": 32,
           "formattedPrice": "HK$ 32.00",
@@ -323067,8 +323490,8 @@
       "鑽石 1,000 個": "HK$ 2.00"
     },
     "minPriceInfo": {
-      "price": 32,
-      "formattedPrice": "HK$ 32.00",
+      "price": 22,
+      "formattedPrice": "HK$ 22.00",
       "鑽石 48,000 個": "HK$ 168.00",
       "鑽石 26,000 個": "HK$ 98.00",
       "鑽石 12,000 個": "HK$ 68.00",
@@ -323077,6 +323500,21 @@
       "鑽石 1,000 個": "HK$ 2.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
+          "inAppPurchases": {
+            "鑽石 48,000 個": "HK$ 168.00",
+            "鑽石 26,000 個": "HK$ 98.00",
+            "鑽石 12,000 個": "HK$ 68.00",
+            "鑽石 8,000 個": "HK$ 58.00",
+            "鑽石 3,600 個": "HK$ 28.00",
+            "鑽石 1,000 個": "HK$ 2.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1792600862887,
@@ -325088,10 +325526,18 @@
       "formattedPrice": "HK$ 45.00"
     },
     "minPriceInfo": {
-      "price": 45,
-      "formattedPrice": "HK$ 45.00"
+      "price": 38,
+      "formattedPrice": "HK$ 38.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795494082908,
@@ -326385,6 +326831,64 @@
           "price": 18,
           "formattedPrice": "HK$ 18.00",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6477912240": {
+    "name": "空音迷你笛子",
+    "maxPriceInfo": {
+      "price": 8,
+      "formattedPrice": "HK$ 8.00"
+    },
+    "minPriceInfo": {
+      "price": 8,
+      "formattedPrice": "HK$ 8.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6845569679": {
+    "name": "放置修仙：九境飛升",
+    "maxPriceInfo": {
+      "price": 2,
+      "formattedPrice": "HK$ 2.00",
+      "化神加倍卡": "HK$ 148.00",
+      "全部加倍禮包": "HK$ 68.00",
+      "便利功能包": "HK$ 38.00",
+      "修為加倍卡": "HK$ 38.00",
+      "新手禮包": "HK$ 8.00"
+    },
+    "minPriceInfo": {
+      "price": 2,
+      "formattedPrice": "HK$ 2.00",
+      "化神加倍卡": "HK$ 148.00",
+      "全部加倍禮包": "HK$ 68.00",
+      "便利功能包": "HK$ 38.00",
+      "修為加倍卡": "HK$ 38.00",
+      "新手禮包": "HK$ 8.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797439460651,
+          "price": 2,
+          "formattedPrice": "HK$ 2.00",
+          "inAppPurchases": {
+            "化神加倍卡": "HK$ 148.00",
+            "全部加倍禮包": "HK$ 68.00",
+            "便利功能包": "HK$ 38.00",
+            "修為加倍卡": "HK$ 38.00",
+            "新手禮包": "HK$ 8.00"
+          }
         }
       ]
     ]

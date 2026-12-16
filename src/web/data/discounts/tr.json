@@ -1,5 +1,65 @@
 [
   {
+    "trackId": 1346580540,
+    "region": "tr",
+    "timestamp": 1797439460651,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Bundle",
+        "from": "₺599,99",
+        "to": "₺299,99",
+        "range": "[₺249,99 ~ ₺599,99]"
+      }
+    ],
+    "price": 119.99,
+    "formattedPrice": "₺119,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1346580540",
+    "trackName": "Motorsport Manager Mobile 3",
+    "firstRecordedAt": 1764944922886
+  },
+  {
+    "trackId": 6760948683,
+    "region": "tr",
+    "timestamp": 1797439460651,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺249,99",
+        "to": "₺199,99",
+        "range": "[₺29,99 ~ ₺249,99]"
+      }
+    ],
+    "price": 199.99,
+    "formattedPrice": "₺199,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6760948683",
+    "trackName": "Digline: Cosy Mining",
+    "firstRecordedAt": 1781276299651
+  },
+  {
+    "trackId": 6812927976,
+    "region": "tr",
+    "timestamp": 1797439460651,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺249,99",
+        "to": "₺199,99",
+        "range": "[₺49,99 ~ ₺249,99]"
+      }
+    ],
+    "price": 199.99,
+    "formattedPrice": "₺199,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6812927976",
+    "trackName": "Enchanted Survival: Magic RPG",
+    "firstRecordedAt": 1791507612931
+  },
+  {
     "trackId": 459189186,
     "region": "tr",
     "timestamp": 1797399393801,
@@ -3198,7 +3258,7 @@
         "name": "Price",
         "from": "₺49,99",
         "to": "₺29,99",
-        "range": "[₺29,99 ~ ₺49,99]"
+        "range": "[₺29,99 ~ ₺59,99]"
       }
     ],
     "price": 29.99,
@@ -15614,7 +15674,7 @@
         "name": "Price",
         "from": "₺49,99",
         "to": "₺29,99",
-        "range": "[₺29,99 ~ ₺49,99]"
+        "range": "[₺29,99 ~ ₺59,99]"
       }
     ],
     "price": 29.99,
