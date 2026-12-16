@@ -1,5 +1,146 @@
 [
   {
+    "trackId": 459189186,
+    "region": "pt",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "9,99 €",
+        "to": "1,99 €",
+        "range": "[1,99 € ~ 9,99 €]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "1,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id459189186",
+    "trackName": "Machinarium",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 1062022008,
+    "region": "pt",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Rampa de velocidade",
+        "from": "17,99 €",
+        "to": "9,99 €",
+        "range": "[9,99 € ~ 19,99 €]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "FCPXML Export",
+        "from": "9,99 €",
+        "to": "6,99 €",
+        "range": "[6,99 € ~ 19,99 €]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Multicam Studio",
+        "from": "17,99 €",
+        "to": "9,99 €",
+        "range": "[9,99 € ~ 19,99 €]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "CoreMelt PaintX Plug-In",
+        "from": "22,99 €",
+        "to": "11,99 €",
+        "range": "[11,99 € ~ 22,99 €]"
+      }
+    ],
+    "price": 13.99,
+    "formattedPrice": "13,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1062022008",
+    "trackName": "LumaFusion",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 1538124245,
+    "region": "pt",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "0,99 €",
+        "to": "Gratuito",
+        "range": "[Gratuito ~ 0,99 €]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Gratuito",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1538124245",
+    "trackName": "where I put it",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 6572290447,
+    "region": "pt",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "9,99 €",
+        "to": "7,99 €",
+        "range": "[7,99 € ~ 9,99 €]"
+      }
+    ],
+    "price": 7.99,
+    "formattedPrice": "7,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6572290447",
+    "trackName": "Backpack Battles",
+    "firstRecordedAt": 1770195234527
+  },
+  {
+    "trackId": 6742404565,
+    "region": "pt",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "6,99 €",
+        "to": "3,99 €",
+        "range": "[3,99 € ~ 6,99 €]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "3,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6742404565",
+    "trackName": "Minishoot' Adventures",
+    "firstRecordedAt": 1779720817988
+  },
+  {
+    "trackId": 6801980968,
+    "region": "pt",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "1,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 1,99 €]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "0,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6801980968",
+    "trackName": "Tower & Mercenaries",
+    "firstRecordedAt": 1790160655952
+  },
+  {
     "trackId": 451697322,
     "region": "pt",
     "timestamp": 1797327159394,
@@ -196,14 +337,14 @@
         "name": "FCPXML Export",
         "from": "13,99 €",
         "to": "9,99 €",
-        "range": "[9,99 € ~ 19,99 €]"
+        "range": "[6,99 € ~ 19,99 €]"
       },
       {
         "type": "inAppPurchase",
         "name": "CoreMelt PaintX Plug-In",
         "from": "22,99 €",
         "to": "17,99 €",
-        "range": "[15,99 € ~ 22,99 €]"
+        "range": "[11,99 € ~ 22,99 €]"
       }
     ],
     "price": 13.99,
@@ -9961,7 +10102,7 @@
         "name": "Price",
         "from": "2,99 €",
         "to": "0,99 €",
-        "range": "[0,99 € ~ 2,99 €]"
+        "range": "[0,99 € ~ 3,99 €]"
       }
     ],
     "price": 0.99,
@@ -14510,7 +14651,7 @@
         "name": "Price",
         "from": "9,99 €",
         "to": "8,99 €",
-        "range": "[8,99 € ~ 9,99 €]"
+        "range": "[7,99 € ~ 9,99 €]"
       }
     ],
     "price": 8.99,
@@ -26208,21 +26349,21 @@
         "name": "FCPXML Export",
         "from": "19,99 €",
         "to": "13,99 €",
-        "range": "[9,99 € ~ 19,99 €]"
+        "range": "[6,99 € ~ 19,99 €]"
       },
       {
         "type": "inAppPurchase",
         "name": "Rampa de velocidade",
         "from": "19,99 €",
         "to": "13,99 €",
-        "range": "[13,99 € ~ 19,99 €]"
+        "range": "[9,99 € ~ 19,99 €]"
       },
       {
         "type": "inAppPurchase",
         "name": "Multicam Studio",
         "from": "19,99 €",
         "to": "13,99 €",
-        "range": "[13,99 € ~ 19,99 €]"
+        "range": "[9,99 € ~ 19,99 €]"
       }
     ],
     "price": 19.99,
@@ -27442,21 +27583,21 @@
         "name": "Rampa de velocidade",
         "from": "19,99 €",
         "to": "14,99 €",
-        "range": "[13,99 € ~ 19,99 €]"
+        "range": "[9,99 € ~ 19,99 €]"
       },
       {
         "type": "inAppPurchase",
         "name": "FCPXML Export",
         "from": "19,99 €",
         "to": "14,99 €",
-        "range": "[9,99 € ~ 19,99 €]"
+        "range": "[6,99 € ~ 19,99 €]"
       },
       {
         "type": "inAppPurchase",
         "name": "Multicam Studio",
         "from": "19,99 €",
         "to": "14,99 €",
-        "range": "[13,99 € ~ 19,99 €]"
+        "range": "[9,99 € ~ 19,99 €]"
       }
     ],
     "price": 19.99,
@@ -32636,28 +32777,28 @@
         "name": "Rampa de velocidade",
         "from": "19,99 €",
         "to": "13,99 €",
-        "range": "[13,99 € ~ 19,99 €]"
+        "range": "[9,99 € ~ 19,99 €]"
       },
       {
         "type": "inAppPurchase",
         "name": "FCPXML Export",
         "from": "19,99 €",
         "to": "13,99 €",
-        "range": "[9,99 € ~ 19,99 €]"
+        "range": "[6,99 € ~ 19,99 €]"
       },
       {
         "type": "inAppPurchase",
         "name": "Multicam Studio",
         "from": "19,99 €",
         "to": "13,99 €",
-        "range": "[13,99 € ~ 19,99 €]"
+        "range": "[9,99 € ~ 19,99 €]"
       },
       {
         "type": "inAppPurchase",
         "name": "CoreMelt PaintX Plug-In",
         "from": "22,99 €",
         "to": "15,99 €",
-        "range": "[15,99 € ~ 22,99 €]"
+        "range": "[11,99 € ~ 22,99 €]"
       }
     ],
     "price": 19.99,
@@ -34728,7 +34869,7 @@
         "name": "Price",
         "from": "2,99 €",
         "to": "1,99 €",
-        "range": "[0,99 € ~ 2,99 €]"
+        "range": "[0,99 € ~ 3,99 €]"
       }
     ],
     "price": 1.99,

@@ -1,5 +1,165 @@
 [
   {
+    "trackId": 459189186,
+    "region": "us",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$9.99",
+        "to": "$1.99",
+        "range": "[$1.99 ~ $9.99]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "$1.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id459189186",
+    "trackName": "Machinarium",
+    "firstRecordedAt": 1745362938822
+  },
+  {
+    "trackId": 1044950341,
+    "region": "us",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Bell Ringer",
+        "from": "$4.99",
+        "to": "$3.99",
+        "range": "[$3.99 ~ $4.99]"
+      }
+    ],
+    "price": 4.99,
+    "formattedPrice": "$4.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1044950341",
+    "trackName": "Streaks Workout",
+    "firstRecordedAt": 1797327159394
+  },
+  {
+    "trackId": 1538124245,
+    "region": "us",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$0.99",
+        "to": "Free",
+        "range": "[Free ~ $0.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1538124245",
+    "trackName": "where I put it",
+    "firstRecordedAt": 1723994479838
+  },
+  {
+    "trackId": 6572290447,
+    "region": "us",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$9.99",
+        "to": "$6.99",
+        "range": "[$6.99 ~ $9.99]"
+      }
+    ],
+    "price": 6.99,
+    "formattedPrice": "$6.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6572290447",
+    "trackName": "Backpack Battles",
+    "firstRecordedAt": 1770195234527
+  },
+  {
+    "trackId": 6742404565,
+    "region": "us",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$5.99",
+        "to": "$3.99",
+        "range": "[$3.99 ~ $5.99]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "$3.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6742404565",
+    "trackName": "Minishoot' Adventures",
+    "firstRecordedAt": 1779720817988
+  },
+  {
+    "trackId": 6748895212,
+    "region": "us",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$5.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $5.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6748895212",
+    "trackName": "Bluetooth Toolbox-BLE Debugger",
+    "firstRecordedAt": 1788518474386
+  },
+  {
+    "trackId": 6801980968,
+    "region": "us",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$1.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $1.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6801980968",
+    "trackName": "Tower & Mercenaries",
+    "firstRecordedAt": 1790160655952
+  },
+  {
+    "trackId": 6758677190,
+    "region": "us",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$6.99",
+        "to": "$3.99",
+        "range": "[$3.99 ~ $6.99]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "$3.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6758677190",
+    "trackName": "ReefLens: Reef & Scuba Camera",
+    "firstRecordedAt": 1791042403719
+  },
+  {
     "trackId": 451697322,
     "region": "us",
     "timestamp": 1797327159394,
@@ -9758,7 +9918,7 @@
         "name": "Price",
         "from": "$2.99",
         "to": "$0.99",
-        "range": "[$0.99 ~ $2.99]"
+        "range": "[$0.99 ~ $3.99]"
       }
     ],
     "price": 0.99,
@@ -14625,7 +14785,7 @@
         "name": "Price",
         "from": "$9.99",
         "to": "$7.99",
-        "range": "[$7.99 ~ $9.99]"
+        "range": "[$6.99 ~ $9.99]"
       }
     ],
     "price": 7.99,
@@ -35724,7 +35884,7 @@
         "name": "Price",
         "from": "$2.99",
         "to": "$1.99",
-        "range": "[$0.99 ~ $2.99]"
+        "range": "[$0.99 ~ $3.99]"
       }
     ],
     "price": 1.99,

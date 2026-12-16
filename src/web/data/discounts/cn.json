@@ -1,5 +1,133 @@
 [
   {
+    "trackId": 1062022008,
+    "region": "cn",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "FCPXML Export",
+        "from": "¥68.00",
+        "to": "¥53.80",
+        "range": "[¥53.80 ~ ¥148.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "速度提升和关键帧",
+        "from": "¥98.00",
+        "to": "¥73.80",
+        "range": "[¥73.80 ~ ¥148.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Multicam Studio",
+        "from": "¥98.00",
+        "to": "¥73.80",
+        "range": "[¥73.80 ~ ¥148.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "CoreMelt PaintX Plug-In",
+        "from": "¥98.00",
+        "to": "¥87.00",
+        "range": "[¥87.00 ~ ¥148.00]"
+      }
+    ],
+    "price": 100,
+    "formattedPrice": "¥100.00",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id1062022008",
+    "trackName": "LumaFusion",
+    "firstRecordedAt": 1745419646428
+  },
+  {
+    "trackId": 1538124245,
+    "region": "cn",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥8.00",
+        "to": "免费",
+        "range": "[免费 ~ ¥8.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免费",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id1538124245",
+    "trackName": "哪里哪里",
+    "firstRecordedAt": 1723994479838
+  },
+  {
+    "trackId": 1595313870,
+    "region": "cn",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "年度会员",
+        "from": "¥48.00",
+        "to": "¥28.00",
+        "range": "[¥28.00 ~ ¥48.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "月度会员",
+        "from": "¥12.00",
+        "to": "¥8.00",
+        "range": "[¥8.00 ~ ¥12.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免费",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id1595313870",
+    "trackName": "瓦尔登 - 日程管理，待办计划，一个就够",
+    "firstRecordedAt": 1722784406759
+  },
+  {
+    "trackId": 6748895212,
+    "region": "cn",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥8.00",
+        "to": "¥3.00",
+        "range": "[¥3.00 ~ ¥8.00]"
+      }
+    ],
+    "price": 3,
+    "formattedPrice": "¥3.00",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id6748895212",
+    "trackName": "蓝牙调试工具箱 - 蓝牙调试助手、蓝牙助手、蓝牙调试、BLE",
+    "firstRecordedAt": 1788518474386
+  },
+  {
+    "trackId": 6758677190,
+    "region": "cn",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥48.00",
+        "to": "¥28.00",
+        "range": "[¥28.00 ~ ¥48.00]"
+      }
+    ],
+    "price": 28,
+    "formattedPrice": "¥28.00",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id6758677190",
+    "trackName": "ReefLens: Reef & Scuba Camera",
+    "firstRecordedAt": 1791042403719
+  },
+  {
     "trackId": 1020541183,
     "region": "cn",
     "timestamp": 1797327159394,
@@ -83,7 +211,7 @@
         "name": "CoreMelt PaintX Plug-In",
         "from": "¥148.00",
         "to": "¥98.00",
-        "range": "[¥98.00 ~ ¥148.00]"
+        "range": "[¥87.00 ~ ¥148.00]"
       }
     ],
     "price": 100,
@@ -170,7 +298,7 @@
         "name": "FCPXML Export",
         "from": "¥89.80",
         "to": "¥68.00",
-        "range": "[¥68.00 ~ ¥148.00]"
+        "range": "[¥53.80 ~ ¥148.00]"
       }
     ],
     "price": 100,
@@ -14488,7 +14616,7 @@
         "name": "FCPXML Export",
         "from": "¥148.00",
         "to": "¥89.80",
-        "range": "[¥68.00 ~ ¥148.00]"
+        "range": "[¥53.80 ~ ¥148.00]"
       },
       {
         "type": "inAppPurchase",
@@ -14502,14 +14630,14 @@
         "name": "速度提升和关键帧",
         "from": "¥148.00",
         "to": "¥89.80",
-        "range": "[¥88.00 ~ ¥148.00]"
+        "range": "[¥73.80 ~ ¥148.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "Multicam Studio",
         "from": "¥148.00",
         "to": "¥89.80",
-        "range": "[¥88.00 ~ ¥148.00]"
+        "range": "[¥73.80 ~ ¥148.00]"
       }
     ],
     "price": 198,
@@ -15407,21 +15535,21 @@
         "name": "FCPXML Export",
         "from": "¥148.00",
         "to": "¥88.00",
-        "range": "[¥68.00 ~ ¥148.00]"
+        "range": "[¥53.80 ~ ¥148.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "Multicam Studio",
         "from": "¥148.00",
         "to": "¥88.00",
-        "range": "[¥88.00 ~ ¥148.00]"
+        "range": "[¥73.80 ~ ¥148.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "速度提升和关键帧",
         "from": "¥148.00",
         "to": "¥88.00",
-        "range": "[¥88.00 ~ ¥148.00]"
+        "range": "[¥73.80 ~ ¥148.00]"
       }
     ],
     "price": 98,
@@ -18549,28 +18677,28 @@
         "name": "FCPXML Export",
         "from": "¥148.00",
         "to": "¥104.00",
-        "range": "[¥68.00 ~ ¥148.00]"
+        "range": "[¥53.80 ~ ¥148.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "Multicam Studio",
         "from": "¥148.00",
         "to": "¥104.00",
-        "range": "[¥88.00 ~ ¥148.00]"
+        "range": "[¥73.80 ~ ¥148.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "速度提升和关键帧",
         "from": "¥148.00",
         "to": "¥104.00",
-        "range": "[¥88.00 ~ ¥148.00]"
+        "range": "[¥73.80 ~ ¥148.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "CoreMelt PaintX Plug-In",
         "from": "¥148.00",
         "to": "¥104.00",
-        "range": "[¥98.00 ~ ¥148.00]"
+        "range": "[¥87.00 ~ ¥148.00]"
       }
     ],
     "price": 98,

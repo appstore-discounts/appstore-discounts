@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/appstore-discounts/appstore-discounts/rss/pt.xml</id>
     <title>App Store Discounts（PT）</title>
-    <updated>2026-12-15T11:17:14.786Z</updated>
+    <updated>2026-12-16T07:21:17.344Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Eyelly wu</name>
@@ -21,7 +21,7 @@ feedId:206907475259680768+userId:73658201673997312
         <title type="html"><![CDATA[🎉 Welcome to subscribe to App Store Discounts]]></title>
         <id>welcomept</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-12-15T11:17:14.786Z</updated>
+        <updated>2026-12-16T07:21:17.345Z</updated>
         <summary type="html"><![CDATA[Thank you for subscribing to our RSS feed. We are a community-driven project dedicated to bringing the latest App Store discount information to users worldwide. Our goal is to ensure that every user can stay up-to-date with the promotional activities of their favorite apps, whether it's price reductions on the apps themselves or limited-time promotions for in-app purchases. We will cover them all for you!]]></summary>
         <content type="html"><![CDATA[<p>Thank you for subscribing to our RSS feed. We are a community-driven project dedicated to bringing the latest App Store discount information to users worldwide. Our goal is to ensure that every user can stay up-to-date with the promotional activities of their favorite apps, whether it's price reductions on the apps themselves or limited-time promotions for in-app purchases. We will cover them all for you!</p><h1>About our RSS feed</h1><ul>
   <li>Focused on delivering App Store app discount information</li><li>Whenever an app's price drops or in-app purchases go on sale, we will promptly send you a notification</li><li>Each app's discount information is presented in a separate feed</li><li>The RSS feed is completely open-source, allowing you to view, contribute, and add your favorite apps at any time</li>
@@ -29,9 +29,9 @@ feedId:206907475259680768+userId:73658201673997312
     </entry>
     <entry>
         <title type="html"><![CDATA[Statistical Data Report]]></title>
-        <id>rankingptTue, 15 Dec 2026 11:17:14 GMT</id>
+        <id>rankingptWed, 16 Dec 2026 07:21:17 GMT</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-12-15T11:17:14.786Z</updated>
+        <updated>2026-12-16T07:21:17.345Z</updated>
         <summary type="html"><![CDATA[Latest Statistics Data Report]]></summary>
         <content type="html"><![CDATA[<h2>Country or Region Tracked</h2><ol>
   <li>Mainland China(CN)</li><li>Hong Kong, China(HK)</li><li>Macao, China(MO)</li><li>Taiwan, China(TW)</li><li>United States(US)</li><li>Türkiye(TR)</li><li>
@@ -51,13 +51,13 @@ feedId:206907475259680768+userId:73658201673997312
     <tr>
       <td>All</td>
       <td>
-        <b>2511</b>
+        <b>2515</b>
       </td>
       <td>
         <b>209</b>
       </td>
       <td>
-        <b>2302</b>
+        <b>2306</b>
       </td>
       <td>
         <b>108</b>
@@ -68,13 +68,13 @@ feedId:206907475259680768+userId:73658201673997312
         <b>PT</b>
       </td>
       <td>
-        <b>2189</b>
+        <b>2192</b>
       </td>
       <td>
         <b>152</b>
       </td>
       <td>
-        <b>2037</b>
+        <b>2040</b>
       </td>
       <td>
         <b>34</b>
@@ -102,15 +102,19 @@ feedId:206907475259680768+userId:73658201673997312
       <td>
         <ul>
           <li>
-            <span>Total Times</span>：<b>2</b>
+            <span>Total Times</span>：<b>3</b>
           </li><li>
             <span>Price</span>：<b>1</b>
           </li><li>
             <span>Compras integradas</span><ol>
               <li>
-                <i>FCPXML Export</i>：<b>1</b>
+                <i>FCPXML Export</i>：<b>2</b>
               </li><li>
-                <i>CoreMelt PaintX Plug-In</i>：<b>1</b>
+                <i>CoreMelt PaintX Plug-In</i>：<b>2</b>
+              </li><li>
+                <i>Rampa de velocidade</i>：<b>1</b>
+              </li><li>
+                <i>Multicam Studio</i>：<b>1</b>
               </li>
             </ol>
           </li>
@@ -237,6 +241,23 @@ feedId:206907475259680768+userId:73658201673997312
         <b>7</b>
       </td>
       <td>
+        <a href="https://appstore-discounts.eyelly.me/pt/459189186?lang=en">Machinarium</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>Total Times</span>：<b>1</b>
+          </li><li>
+            <span>Price</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>8</b>
+      </td>
+      <td>
         <a href="https://appstore-discounts.eyelly.me/pt/484090401?lang=en">Akinator VIP</a>
       </td>
       <td>
@@ -257,7 +278,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>8</b>
+        <b>9</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/550067264?lang=en">Cafeteria Nipponica</a>
@@ -274,7 +295,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>9</b>
+        <b>10</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/625740630?lang=en">Hairtechapp - Cutting Diagrams</a>
@@ -291,7 +312,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>10</b>
+        <b>11</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/882362024?lang=en">Ace Attorney: Dual Destinies</a>
@@ -318,7 +339,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>11</b>
+        <b>12</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/931188326?lang=en">DayCost Pro - Personal Finance</a>
@@ -335,7 +356,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>12</b>
+        <b>13</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/944118456?lang=en">EXIF Viewer Tool by Fluntro</a>
@@ -352,7 +373,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>13</b>
+        <b>14</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/954982733?lang=en">Tuner T1 Pro</a>
@@ -369,7 +390,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>14</b>
+        <b>15</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/994157520?lang=en">1942 Pacific Front Premium</a>
@@ -386,7 +407,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>15</b>
+        <b>16</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1001096601?lang=en">1941 Frozen Front Premium</a>
@@ -403,7 +424,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>16</b>
+        <b>17</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1012298403?lang=en">Don't Starve: Pocket Edition</a>
@@ -420,7 +441,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>17</b>
+        <b>18</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1065791514?lang=en">The Ramen Sensei</a>
@@ -437,7 +458,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>18</b>
+        <b>19</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1136993233?lang=en">Apollo Justice Ace Attorney</a>
@@ -460,7 +481,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>19</b>
+        <b>20</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1147297267?lang=en">Don't Starve: Shipwrecked</a>
@@ -477,7 +498,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>20</b>
+        <b>21</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1194938970?lang=en">Miracle行车记录仪-开车必备智能安全助手</a>
@@ -494,7 +515,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>21</b>
+        <b>22</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1236657805?lang=en">Cube CFOP: F2L, OLL & PLL</a>
@@ -511,7 +532,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>22</b>
+        <b>23</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1239299402?lang=en">Street Fighter IV CE</a>
@@ -528,7 +549,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>23</b>
+        <b>24</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1321340307?lang=en">Pool Slide Story</a>
@@ -545,7 +566,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>24</b>
+        <b>25</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1339054344?lang=en">Monster Hunter Stories</a>
@@ -562,7 +583,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>25</b>
+        <b>26</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1411823462?lang=en">7Days : Backer</a>
@@ -579,7 +600,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>26</b>
+        <b>27</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1439886655?lang=en">Cultist Simulator</a>
@@ -596,7 +617,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>27</b>
+        <b>28</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1465288147?lang=en">ATOM RPG</a>
@@ -613,7 +634,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>28</b>
+        <b>29</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1500126852?lang=en">Chord</a>
@@ -630,7 +651,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>29</b>
+        <b>30</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1516531425?lang=en">JSPS APP</a>
@@ -647,7 +668,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>30</b>
+        <b>31</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/1530345628?lang=en">Hot Springs Story2</a>
@@ -664,27 +685,10 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>31</b>
-      </td>
-      <td>
-        <a href="https://appstore-discounts.eyelly.me/pt/1566275194?lang=en">Forest Camp Story</a>
-      </td>
-      <td>
-        <ul>
-          <li>
-            <span>Total Times</span>：<b>1</b>
-          </li><li>
-            <span>Price</span>：<b>1</b>
-          </li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td>
         <b>32</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/pt/1604675493?lang=en">Descenders</a>
+        <a href="https://appstore-discounts.eyelly.me/pt/1538124245?lang=en">where I put it</a>
       </td>
       <td>
         <ul>
@@ -701,7 +705,7 @@ feedId:206907475259680768+userId:73658201673997312
         <b>33</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/pt/1614771445?lang=en">Rotaeno</a>
+        <a href="https://appstore-discounts.eyelly.me/pt/1566275194?lang=en">Forest Camp Story</a>
       </td>
       <td>
         <ul>
@@ -718,7 +722,7 @@ feedId:206907475259680768+userId:73658201673997312
         <b>34</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/pt/1621065119?lang=en">Ace Attorney Trilogy</a>
+        <a href="https://appstore-discounts.eyelly.me/pt/1604675493?lang=en">Descenders</a>
       </td>
       <td>
         <ul>
@@ -735,7 +739,7 @@ feedId:206907475259680768+userId:73658201673997312
         <b>35</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/pt/1625083646?lang=en">Endling</a>
+        <a href="https://appstore-discounts.eyelly.me/pt/1614771445?lang=en">Rotaeno</a>
       </td>
       <td>
         <ul>
@@ -752,7 +756,7 @@ feedId:206907475259680768+userId:73658201673997312
         <b>36</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/pt/1631867592?lang=en">Jumbo Airport Story</a>
+        <a href="https://appstore-discounts.eyelly.me/pt/1621065119?lang=en">Ace Attorney Trilogy</a>
       </td>
       <td>
         <ul>
@@ -769,7 +773,7 @@ feedId:206907475259680768+userId:73658201673997312
         <b>37</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/pt/1644917705?lang=en">Cyber Manhunt</a>
+        <a href="https://appstore-discounts.eyelly.me/pt/1625083646?lang=en">Endling</a>
       </td>
       <td>
         <ul>
@@ -786,7 +790,7 @@ feedId:206907475259680768+userId:73658201673997312
         <b>38</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/pt/6787626708?lang=en">Car Dealership Tycoon Sim</a>
+        <a href="https://appstore-discounts.eyelly.me/pt/1631867592?lang=en">Jumbo Airport Story</a>
       </td>
       <td>
         <ul>
@@ -803,7 +807,7 @@ feedId:206907475259680768+userId:73658201673997312
         <b>39</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/pt/6802565793?lang=en">我不想当班主任-班主任工作台&教师工作台&班级管理</a>
+        <a href="https://appstore-discounts.eyelly.me/pt/1644917705?lang=en">Cyber Manhunt</a>
       </td>
       <td>
         <ul>
@@ -818,6 +822,40 @@ feedId:206907475259680768+userId:73658201673997312
     <tr>
       <td>
         <b>40</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/pt/6787626708?lang=en">Car Dealership Tycoon Sim</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>Total Times</span>：<b>1</b>
+          </li><li>
+            <span>Price</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>41</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/pt/6802565793?lang=en">我不想当班主任-班主任工作台&教师工作台&班级管理</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>Total Times</span>：<b>1</b>
+          </li><li>
+            <span>Price</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>42</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6448928429?lang=en">Parking Mafia: ONLİNE</a>
@@ -840,7 +878,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>41</b>
+        <b>43</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6744878177?lang=en">Final Frontier Story</a>
@@ -857,7 +895,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>42</b>
+        <b>44</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6503427918?lang=en">Legends of Heropolis DX</a>
@@ -874,7 +912,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>43</b>
+        <b>45</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6444109272?lang=en">Kübaj - Hacim Hesaplama</a>
@@ -891,7 +929,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>44</b>
+        <b>46</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6468572535?lang=en">Cavern Adventurers</a>
@@ -908,7 +946,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>45</b>
+        <b>47</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6737434503?lang=en">將星三國 - 單機開放劇情三國遊戲</a>
@@ -925,7 +963,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>46</b>
+        <b>48</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6502623166?lang=en">金武江湖 - 單機金庸群俠傳復刻</a>
@@ -942,7 +980,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>47</b>
+        <b>49</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6670749900?lang=en">再戰江湖 - 金庸群俠傳MOD復刻</a>
@@ -959,7 +997,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>48</b>
+        <b>50</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6476342802?lang=en">Skel and Defense</a>
@@ -976,7 +1014,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>49</b>
+        <b>51</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6569254072?lang=en">QuickNotes: Cards no Watch</a>
@@ -993,7 +1031,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>50</b>
+        <b>52</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6812927976?lang=en">Enchanted Survival: RPG Loot</a>
@@ -1010,7 +1048,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>51</b>
+        <b>53</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6760948683?lang=en">Digline: Mineração Relaxante</a>
@@ -1027,7 +1065,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>52</b>
+        <b>54</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6746944662?lang=en">Voidloop</a>
@@ -1044,7 +1082,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>53</b>
+        <b>55</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6801866888?lang=en">Quando foi? - O último dia</a>
@@ -1061,7 +1099,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>54</b>
+        <b>56</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6757846100?lang=en">This Aint Even Poker, Ya Joker</a>
@@ -1078,7 +1116,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>55</b>
+        <b>57</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6760114671?lang=en">Internet Speed Limiter</a>
@@ -1095,7 +1133,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>56</b>
+        <b>58</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6446021269?lang=en">MEGA MAN X DiVE Offline</a>
@@ -1112,7 +1150,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>57</b>
+        <b>59</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6670190133?lang=en">Doraemon Dorayaki Shop Story</a>
@@ -1129,7 +1167,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>58</b>
+        <b>60</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6814254443?lang=en">Pixel Miner: Jogo de Cavar</a>
@@ -1146,7 +1184,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>59</b>
+        <b>61</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6816896250?lang=en">Tiny Computers</a>
@@ -1163,7 +1201,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>60</b>
+        <b>62</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6820324856?lang=en">Take01: Teleponto e Estúdio</a>
@@ -1180,7 +1218,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>61</b>
+        <b>63</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6817336623?lang=en">LoopTake: Seamless Video Loops</a>
@@ -1197,7 +1235,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>62</b>
+        <b>64</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6753721284?lang=en">BikeControl: Virtual Shifting</a>
@@ -1220,7 +1258,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>63</b>
+        <b>65</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6477535804?lang=en">Vault of the Void</a>
@@ -1237,7 +1275,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>64</b>
+        <b>66</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6502453075?lang=en">Balatro</a>
@@ -1254,7 +1292,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>65</b>
+        <b>67</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6835441691?lang=en">미니삼국지: 천하통일</a>
@@ -1271,7 +1309,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>66</b>
+        <b>68</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6828960722?lang=en">Grounds Up: Jogo de Gestão</a>
@@ -1288,7 +1326,7 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>67</b>
+        <b>69</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6758677190?lang=en">ReefLens: Reef & Scuba Camera</a>
@@ -1305,10 +1343,61 @@ feedId:206907475259680768+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>68</b>
+        <b>70</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/pt/6752662508?lang=en">TimeTrails: Registo GPS</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>Total Times</span>：<b>1</b>
+          </li><li>
+            <span>Price</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>71</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/pt/6801980968?lang=en">Tower & Mercenaries</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>Total Times</span>：<b>1</b>
+          </li><li>
+            <span>Price</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>72</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/pt/6742404565?lang=en">Minishoot' Adventures</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>Total Times</span>：<b>1</b>
+          </li><li>
+            <span>Price</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>73</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/pt/6572290447?lang=en">Backpack Battles</a>
       </td>
       <td>
         <ul>
@@ -1640,6 +1729,302 @@ feedId:206907475259680768+userId:73658201673997312
 </table>]]></content>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Tower & Mercenaries]]></title>
+        <id>Tower &amp; Mercenaries-pt-1797399393801</id>
+        <link href="https://appstore-discounts.eyelly.me/pt/6801980968?lang=en"/>
+        <updated>2026-12-16T05:36:33.801Z</updated>
+        <summary type="html"><![CDATA[Price: 1,99 € → 0,99 €]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/pt/6801980968?lang=en">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/b2/03/99b203c1-0331-fd87-f37b-c7e52ef43e6c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg" />
+</a><h2>
+  Discount Information（Price：<span>1,99 €</span> → <b>
+  <strong>0,99 €</strong>
+</b><span>[0,99 € ~ 1,99 €]</span>）
+</h2><h2>All Price Information</h2><p>
+  Price：<b>0,99 €</b>
+</p><h3>Compras integradas</h3><ul>
+  <li>
+    Pacote de tema · Natal：<b>0,99 €</b>
+  </li><li>
+    Pacote · Natal do Eclipse：<b>0,99 €</b>
+  </li><li>
+    Pacote · Natal de Escamacinza：<b>0,99 €</b>
+  </li><li>
+    Pacote · Natal dos cavaleiros：<b>1,99 €</b>
+  </li><li>
+    Pacote · Presentes lendários：<b>5,99 €</b>
+  </li><li>
+    Pacote · Noite do Papai Noel：<b>2,99 €</b>
+  </li><li>
+    Pacote · Trenó e oficina：<b>3,99 €</b>
+  </li><li>
+    Pacote · Cantigas e estrelas：<b>2,99 €</b>
+  </li><li>
+    Ceifador da noite feliz：<b>0,49 €</b>
+  </li><li>
+    Dançarina do laço vermelho：<b>0,49 €</b>
+  </li>
+</ul><h2>Application Description</h2><p>
+  Recrute mercenários, treine-os e envie-os a uma torre de 999 andares neste jogo de gestão de guilda com batalhas automáticas. Você está no comando.
+
+Uma torre liga mundos. Atravesse um reino em ruínas, bambuzais envoltos em névoa e um império de aço e pólvora rumo ao ninho do dragão. Conquiste 50 andares e entre no Abismo a partir do andar 51. A subida continua depois do andar 100.
+
+[Recrute e treine]
+Conheça mercenários de várias raças e classes. Avalie o potencial de cada um e distribua treino, descanso e salário. Idade, fadiga e moral pesam na força do grupo. Divida os equipamentos e melhore as instalações antes da próxima expedição.
+
+[Monte o grupo e assista]
+As batalhas acontecem sozinhas. Seu trabalho é escolher quem segura a frente, quem cura e quem ataca a retaguarda inimiga. Prepare o grupo e as relíquias para as mutações de cada andar.
+
+[Guarde a história dos companheiros]
+Conheça heróis únicos e suas missões de vínculo, e acompanhe crescimento, aposentadoria, morte e renascimento. Dentro da torre, encontre outras guildas para negociar ou lutar. A crônica e o compêndio guardam essas histórias.
+
+[Escolha o próximo desafio]
+Masmorras de materiais, caçadas semanais, contratos do Abismo e vantagens dão novos objetivos.
+
+Gire um iPad na horizontal e cada tela muda para uma visão ampla.
+Dá para jogar offline. Não precisa de conta.
+Sem anúncios nem assinaturas. Uma compra leva você até o final no andar 999.
+Há itens opcionais no app (apoio ao desenvolvedor, visuais, heróis pagos). Nenhum é necessário para jogar.
+한국어 · English · 日本語 · 繁體中文 · Français · Deutsch · Italiano · Español · Português
+</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/61/c6/f761c6b4-fb28-3407-2977-ad641782f527/01-battle.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/5a/53/af5a53c1-b981-fba6-15aa-db4f63dac633/02-rogue.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/0b/5a/410b5ad8-513e-2cd0-7ca9-7fa8057ff17a/03-lounge.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/0c/40/050c408a-b011-f0aa-f101-f3bd5ff4c38b/04-gallery.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/a2/72/9aa272f3-e3b5-cd2a-9cbe-d1eebc8b98d8/05-towers.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/e4/b2/1ae4b208-25b3-9e6c-0ff3-d67ce51f0de9/06-home.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/a0/32/2ea032c8-eac2-fa9a-7767-90362c71e61a/07-condition.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/d0/f5/5ad0f57b-7f9c-b939-8053-857d6fb80e5b/08-ashBattle.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/03/b3/ec03b3ce-1454-e26d-f844-3d6df4c20009/09-story.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/34/8b/5d348b2c-6e49-e794-42ed-650de535d438/01-fight.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/07/60/9c0760c3-071b-87b6-6100-e6a335f3b64f/02-towers.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/b4/ca/6ab4cabe-ff70-52a0-4d67-c130e4000485/03-home.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/9b/40/c09b40a9-a85f-0268-ed44-0bc502050570/04-party.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/98/e3/bf98e3ee-1c4b-2d50-de92-3d0487505e13/05-raidGate.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/0f/53/700f53e7-e084-1278-9ba4-23c52227b05d/06-roster.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/49/8d/19498deb-5073-c79d-7c87-69c945a0c0ca/07-fight2.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/ee/bd/27eebd21-24d6-0070-e685-ec390b523497/08-gallery.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/ab/3d/81ab3d25-ff77-546d-d4cd-606d21b86941/09-named-events.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/98/ea/f198ea85-2425-20c9-a1ff-8dbc69ecb46b/10-story.png/360x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Minishoot' Adventures]]></title>
+        <id>Minishoot' Adventures-pt-1797399393801</id>
+        <link href="https://appstore-discounts.eyelly.me/pt/6742404565?lang=en"/>
+        <updated>2026-12-16T05:36:33.801Z</updated>
+        <summary type="html"><![CDATA[Price: 6,99 € → 3,99 €]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/pt/6742404565?lang=en">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/5f/26/3f5f2672-c038-55c6-9dcf-c30aac5565cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg" />
+</a><h2>
+  Discount Information（Price：<span>6,99 €</span> → <b>
+  <strong>3,99 €</strong>
+</b><span>[3,99 € ~ 6,99 €]</span>）
+</h2><h2>All Price Information</h2><p>
+  Price：<b>3,99 €</b>
+</p><h2>Application Description</h2><p>
+  Minishoot' Adventures is a complete premium adventure that blends twin-stick shooting, open-world exploration, and handcrafted dungeon discovery.
+
+Fly through a mysterious world, rescue your friends, unlock powerful upgrades, and take on intense bullet-hell bosses. Designed for pure gameplay, Minishoot' Adventures keeps the focus on movement, combat, secrets, and discovery.
+
+No long tutorials. No filler. Just a dense, polished adventure you can play on iPhone and iPad.
+
+• Explore a handcrafted open world full of secrets
+
+• Fight fast, readable twin-stick battles
+
+• Defeat dungeon bosses and unlock new abilities
+
+• Upgrade your ship and open new paths
+
+• Play with touch controls or a game controller
+
+• A complete premium game experience
+
+Perfect for players who love Zelda-like exploration, metroidvania progression, arcade shooting, and compact premium games.
+
+[System Requirements] Requires approximately 1.6GB of RAM. Actual game performance may vary depending on your iOS device model.
+
+Contact Us: support.m@indieark.com
+</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/8a/07/5f8a07b8-cf84-78ff-1a63-9733d881af8e/_U56fe_U4e001284x2778.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/b6/f4/8eb6f4b1-d385-6a53-9bad-544414f8e3aa/_U56fe_U4e8c1284x2778.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/8a/18/7a8a180a-23d6-010b-7cff-fce65c628eca/_U56fe_U4e091284x2778.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/01/ef/0001ef5d-2bed-53df-3de5-807be9d63194/_U56fe_U56db_U7ad6_U54111284x2778.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/b9/06/44b9060a-b0be-9591-c86a-3cf27bb860eb/_U56fe_U4e941284x2778.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/53/cc/fa53cc0c-f745-d32f-1323-87107fda4329/_U56fe_U4e002064x2752-ipad.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/ed/d6/44edd64e-5a34-2db2-8fdb-86ea8e3b0c3e/_U56fe_U4e8c2064x2752.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/58/47/9f584715-2df2-73bd-34f8-823ba47d2ec3/_U56fe_U4e092064x2752.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/51/48/29514875-9d61-40c8-3723-fdb457a0e75f/_U56fe_U56db_U7ad6_U54112064x2752.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/8e/6f/cb8e6f32-bdf3-f329-b367-c4b708ab8d5c/_U56fe_U4e942064x2752.png/360x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Backpack Battles]]></title>
+        <id>Backpack Battles-pt-1797399393801</id>
+        <link href="https://appstore-discounts.eyelly.me/pt/6572290447?lang=en"/>
+        <updated>2026-12-16T05:36:33.801Z</updated>
+        <summary type="html"><![CDATA[Price: 9,99 € → 7,99 €]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/pt/6572290447?lang=en">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/41/87/8d4187c3-ac82-25df-f403-2e963f39e4f3/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/60x60bb.jpg" />
+</a><h2>
+  Discount Information（Price：<span>9,99 €</span> → <b>
+  <strong>7,99 €</strong>
+</b><span>[7,99 € ~ 9,99 €]</span>）
+</h2><h2>All Price Information</h2><p>
+  Price：<b>7,99 €</b>
+</p><h2>Application Description</h2><p>
+  [We recommend a total device RAM of 4GB or higher; otherwise, the app may crash due to insufficient memory.]
+
+In Backpack Battles, you fight with your backpack full of items! It matters what you buy, and especially how you place them. The smarter you place your items, the stronger you'll be!
+
+Items come in different shapes, sizes, prices, and rarities. Combine them into even stronger equipment: brew powerful potions, craft legendary weapons, or even hatch a dragon friend!
+
+Face the backpack builds of other real players. See what they came up with, and counter them to win.
+
+Test your limits in Ranked Mode and climb the leaderboard! Or relax in Unranked Mode with low pressure. Both modes have no time limits, so take your time to organize your backpack!
+
+Join our community for discussion and support!
+
+Discord: https://discord.gg/PKPGxFpgFA
+
+Facebook Group: https://www.facebook.com/share/g/1AtWHngD8v/
+
+New Player Guide Video on Youtube：https://www.youtube.com/watch?v=TFtuXBw4bDM
+
+Contact Us：support.m@indieark.com
+</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/0f/63/160f6352-4b16-dd5e-a71b-4eac76fa9986/_U82f1__U56fe1_2622x1206.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/2b/39/562b3994-5ee5-ec2b-d849-be4fbe5cad99/_U82f1__U56fe2_2622x1206.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/be/01/74be01e0-03b6-37d0-c83b-f932e5feda3c/_U82f1__U56fe3_2622x1206.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/15/a9/1a15a94e-5056-6e8a-91c0-29d0322fc0cc/_U82f1__U56fe4_2622x1206.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/3d/94/543d9458-5dba-f911-aa68-dcbc3bf1ac76/_U82f1__U56fe5_2622x1206.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/01/3f/cc013f79-3bf4-5430-f31e-c5e398a83cc0/_U82f1__U56fe1_2752x2064.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/91/e4/8d91e410-2530-6997-b94f-845dfd9fd689/_U82f1__U56fe2_2752x2064.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/de/0a/2ede0ae0-803a-f2cc-e635-8d9f07c30d08/_U82f1__U56fe3_2752x2064.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/04/8a/d8048a46-aa30-84d0-c8cf-d120a4e143da/_U82f1__U56fe4_2752x2064.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/d2/84/73d28423-7935-6c36-e4da-7a98cc3ad6f1/_U82f1__U56fe5_2752x2064.png/360x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LumaFusion]]></title>
+        <id>LumaFusion-pt-1797399393801</id>
+        <link href="https://appstore-discounts.eyelly.me/pt/1062022008?lang=en"/>
+        <updated>2026-12-16T05:36:33.801Z</updated>
+        <summary type="html"><![CDATA[Rampa de velocidade: 17,99 € → 9,99 €<br/>FCPXML Export: 9,99 € → 6,99 €<br/>Multicam Studio: 17,99 € → 9,99 €<br/>CoreMelt PaintX Plug-In: 17,99 € → 11,99 €]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/pt/1062022008?lang=en">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/52/45/8a5245e8-55d1-cd55-da16-238df7b0ddca/LumaFusionComposerIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg" />
+</a><h2>Discount Information</h2><h3>Compras integradas</h3><ul>
+  <li>
+    <strong>Rampa de velocidade：</strong><span>17,99 €</span> → <b>
+  <strong>9,99 €</strong>
+</b><span>[9,99 € ~ 19,99 €]</span>
+  </li><li>
+    <strong>FCPXML Export：</strong><span>9,99 €</span> → <b>
+  <strong>6,99 €</strong>
+</b><span>[6,99 € ~ 19,99 €]</span>
+  </li><li>
+    <strong>Multicam Studio：</strong><span>17,99 €</span> → <b>
+  <strong>9,99 €</strong>
+</b><span>[9,99 € ~ 19,99 €]</span>
+  </li><li>
+    <strong>CoreMelt PaintX Plug-In：</strong><span>17,99 €</span> → <b>
+  <strong>11,99 €</strong>
+</b><span>[11,99 € ~ 22,99 €]</span>
+  </li>
+</ul><h2>All Price Information</h2><p>
+  Price：<b>13,99 €</b>
+</p><h3>Compras integradas</h3><ul>
+  <li>
+    Creator Pass Monthly：<b>7,99 €</b>
+  </li><li>
+    Creator Pass Yearly：<b>59,99 €</b>
+  </li><li>
+    Rampa de velocidade：<b>9,99 €</b>
+  </li><li>
+    FCPXML Export：<b>6,99 €</b>
+  </li><li>
+    Multicam Studio：<b>9,99 €</b>
+  </li><li>
+    CoreMelt PaintX Plug-In：<b>11,99 €</b>
+  </li>
+</ul><h2>Application Description</h2><p>
+  LumaFusion: a melhor experiência narrativa para edição de vídeos
+
+Bem-vindo ao "App do Ano 2021" da App Store e vencedor do Editors' Choice Award! O padrão ouro para criadores de conteúdo no mundo todo. Uma experiência de edição fluida, intuitiva, projetada para telas sensíveis ao toque.
+
+EDIÇÃO PROFISSIONAL FACILITADA
+• Seis faixas de vídeo/áudio ou gráficos: crie edições de múltiplas camadas com manuseio fácil de mídia 4K ProRes e HDR.
+• Seis faixas de áudio adicionais: construa seu ambiente sonoro.
+• A linha do tempo ideal: edição fluente usando a linha do tempo magnética e guiada mais flexível do mundo.
+• Muitas transições: mantenha sua história em movimento.
+• Prévia no monitor externo: veja em uma tela grande.
+• Marcadores, tags e notas: mantenha-se organizado.
+• Locução: grave VO enquanto reproduz seu filme.
+
+EFEITOS EM CAMADAS E CORREÇÃO DE COR
+• Tela verde, luma e chroma key: para a composição criativa.
+• Estabilizador de vídeo Lock & Load: mantenha sua filmagem estável.
+• Correção de cores poderosa: crie o seu próprio visual.
+• Formas de onda de vídeo, escopo vetorial e histograma.
+• LUTs: Importe e aplique múltiplas LUTs .cube ou .3dl.
+• Quadros-chave ilimitados: anime efeitos com precisão.
+• Presets de textos e efeitos personalizáveis: salve e compartilhe suas animações e visuais favoritos.
+• Grades e guias: alinhe elementos com título seguro, ação segura e linha de horizonte.
+
+CONTROLE DE ÁUDIO AVANÇADO
+• Equalizador gráfico, equalizador paramétrico e isolamento de voz: sintonize o áudio.
+• Níveis de áudio de quadro-chave, panorâmica e equalizador: crie mixagens perfeitas.
+• Suporte para áudio estéreo e mono duplo: para entrevistas com vários microfones em um clipe.
+• Redução de áudio: equilibre sua música e seu diálogo.
+• Plug-ins de áudio externos: aprimore seu som.
+
+TÍTULOS CRIATIVOS E TEXTO MULTICAMADAS
+• Títulos multicamadas: combine formas, imagens e textos em seu gráfico.
+• Fontes, cores, bordas e sombras personalizáveis: crie títulos atrativos.
+• Importe fontes personalizadas: fortaleça sua marca.
+• Salve e compartilhe presets de títulos: perfeito para colaboração.
+
+FLEXIBILIDADE DE PROJETOS E BIBLIOTECA DE MÍDIA
+• Proporções para todos os usos: do cinema panorâmico às redes sociais.
+• Taxas de quadros de 18 fps a 240 fps: flexibilidade para qualquer cenário.
+• Edite a partir das Fotos, Frame.io e diretamente de unidades USB-C: acesse seu conteúdo em qualquer lugar.
+• Importe mídias do armazenamento na nuvem: onde quer que você as armazene.
+
+COMPARTILHE SUAS OBRAS-PRIMAS
+• Controle resolução, qualidade e formato.
+• Compartilhar filmes em redes sociais, armazenamento local ou armazenamento em nuvem.
+• Edite em vários dispositivos: transfira projetos com facilidade.
+
+RECURSOS AVANÇADOS (compre individualmente ou obtenha TODOS como parte da assinatura do Creator Pass - veja abaixo)
+• Aceleração de Velocidade e Keyframing Aprimorado - Crie rampas de velocidade, curvas de Bézier e easing com este recurso único e fácil de usar.
+• Exportação XML: Exporte seu projeto para o Final Cut Pro para Mac
+• Multicam Studio: sincronize 6 câmeras ou áudio e toque para alternar ângulos
+
+ASSINATURA CREATOR PASS
+• Obtenha acesso total ao Storyblocks para LumaFusion: milhões de músicas, efeitos sonoros e vídeos isentos de direitos autorais de alta qualidade, além de obter todos os recursos aprimorados acima.
+
+SUPORTE GRATUITO EXTRAORDINÁRIO
+• Tutoriais on-line: www.youtube.com/@LumaTouch
+• Guia de referência: luma-touch.com/lumafusion-reference-guide
+• Suporte: lumatouch.co/support
+</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/4c/79/314c791b-84f8-e62f-e791-4cf25bdfba1a/iPhone-pt-br-1-Awards.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/40/e1/1240e11c-6937-2b7f-e77c-569e9afcd1d5/iPhone-pt-br-2-Timeline.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/73/78/2073787a-9aa8-47a7-c213-84a381f4bf01/iPhone-pt-br-3-Color.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/6d/74/7e6d7411-e511-1011-a76b-1e655a0ab410/iPhone-pt-br-4-Effects.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/2a/97/dd2a97ae-33a1-aaa1-be49-84527c2543c4/iPhone-pt-br-5-Bezier_Curves.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/6e/56/ce6e56a0-f35c-a944-1071-e1850ff7e574/iPhone-pt-br-6-Keyframing.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/f6/fa/6ef6fada-8303-e43a-d2dd-0b2aa5a744b0/iPhone-pt-br-7-Speed.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/53/b5/9f53b56a-865d-c30d-791a-f4cfc8d8670c/iPhone-pt-br-8-Multicam.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/96/50/1a96501c-0fed-56f9-6642-c64a8c127ae2/iPhone-pt-br-9-Audio.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/8d/e1/b58de1c7-7d60-6609-d8a3-2f3728c92d0f/iPhone-pt-br-10-Titles.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/b7/0c/5bb70c2c-3dab-cb7a-06ca-4d28a108f1ba/pt-br-1-Awards_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/96/d9/9a96d98e-28fd-0b90-9e5a-91ce15d49f68/pt-br-2-Timeline_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/2c/bf/c62cbf6c-181b-8aaf-8b8b-6cc0281c10d4/pt-br-3-Color_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/f7/22/56f722c6-0db4-ad47-303e-7fc937351c78/pt-br-4-Effects_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/68/60/2b686045-c2ac-2cbc-3cc8-894d898f9ea9/pt-br-5-Bezier_Curves_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/93/de/f093de47-9220-68ea-9afb-00c512792e3b/pt-br-6-Keyframing_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/45/af/5e45af76-c248-f4ef-4d11-157cf1fa8d1b/pt-br-7-Speed_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/83/e8/fe83e8d3-6b71-963e-ffac-dd900c3cafac/pt-br-8-Multicam_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/69/69/4a6969ce-7ebe-e3e0-8816-2e2d238d8919/pt-br-9-Audio_ipadPro129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/29/e0/1d29e0f8-85eb-ea9e-4a6e-019500ef0ebe/pt-br-10-Titles_ipadPro129.png/360x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Machinarium]]></title>
+        <id>Machinarium-pt-1797399393801</id>
+        <link href="https://appstore-discounts.eyelly.me/pt/459189186?lang=en"/>
+        <updated>2026-12-16T05:36:33.801Z</updated>
+        <summary type="html"><![CDATA[Price: 9,99 € → 1,99 €]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/pt/459189186?lang=en">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/36/24/08/3624088e-d974-7fa9-4c12-a1da2cb6ab21/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/60x60bb.jpg" />
+</a><h2>
+  Discount Information（Price：<span>9,99 €</span> → <b>
+  <strong>1,99 €</strong>
+</b><span>[1,99 € ~ 9,99 €]</span>）
+</h2><h2>All Price Information</h2><p>
+  Price：<b>1,99 €</b>
+</p><h2>Application Description</h2><p>
+  Machinarium é o premiado jogo de aventura independente desenvolvido pelos criadores de Samorost, Botanicula e CHUCHEL.
+
+Ajude o robô Josef a salvar sua namorada Berta, sequestrada pela gangue Blackcap Brotherhood.
+
+Absolutamente fantástico - TouchArcade
+4/4 - USA TODAY
+4/4 - SlideToPlay
+9/10 - Pocket Gamer
+
+Prêmios:
+- IGF, Excellence in Visual Art Award
+- Gamasutra, Best Indie Game Of The Year
+- VGChartz.com, Best Indie Game Of The Year
+</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/60/ad/60/60ad608a-7649-22e1-e626-e76865e918e2/pr_source.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/1b/a5/6f/1ba56f69-452d-acdb-4741-24e5d0b6d2f6/pr_source.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/59/c3/0c/59c30cfb-5a96-fdd9-e365-dd50b2cb5555/pr_source.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/25/a7/6e/25a76edc-98cb-8b5e-cc7f-111060924f3a/pr_source.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/08/84/2c/08842c2e-7454-631c-3529-a41d1331a74b/pr_source.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/e3/8c/8a/e38c8a63-4ec5-5ce7-7162-81a37a17c689/pr_source.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/7b/6b/2d/7b6b2df5-5890-acff-d4e5-b8803fc7d000/pr_source.jpg/406x228bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/95/a4/de/95a4de76-dcb4-c146-17dd-c57c701092f3/pr_source.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/33/c9/07/33c907bf-23ee-2216-b3cc-5c2d34b11b6d/pr_source.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/b9/e6/13/b9e613b6-fb7b-9038-4d6b-537d6afbf686/pr_source.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/d7/b7/9a/d7b79a2b-336c-f087-3503-0d5796e017e1/pr_source.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/79/26/98/7926980d-8f34-2865-5bb6-17dd3ceb40b1/pr_source.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/82/fd/60/82fd600c-a6b3-6720-3627-4bf678a097d1/pr_source.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/c3/95/bd/c395bd69-2a92-16d2-54d7-9ca4a5b0b4dc/pr_source.jpg/552x414bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[where I put it]]></title>
+        <id>where I put it-pt-1797399393801</id>
+        <link href="https://appstore-discounts.eyelly.me/pt/1538124245?lang=en"/>
+        <updated>2026-12-16T05:36:33.801Z</updated>
+        <summary type="html"><![CDATA[Price: 0,99 € → Gratuito]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/pt/1538124245?lang=en">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/a1/0d/21/a10d2125-4b9c-fd22-8da3-7b27244b65e1/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/60x60bb.jpg" />
+</a><h2>
+  Discount Information（Price：<span>0,99 €</span> → <b>
+  <strong>Gratuito</strong>
+</b><span>[Gratuito ~ 0,99 €]</span>）
+</h2><h2>All Price Information</h2><p>
+  Price：<b>Gratuito</b>
+</p><h2>Application Description</h2><p>
+  A simple cleanup management app that will quickly find your search!
+
+Do you have trouble Looking for items?
+
+Find your item quickly with "where I put it”!
+
+Build a house, make furniture, assign lockers, and put all your belongings.
+
+Books, important collections, hobby tools, children's toys, seasonal clothes, and items of recollections, the app will help you organize all things in the house.
+</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/87/8f/26/878f26d8-3bfb-7b34-8457-68288ebf9b11/d2d74057-d441-42e8-8efc-fc79ddaac276_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2020-12-18_at_14.43.23.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/a0/df/e0/a0dfe0e6-ee65-146e-fa6b-819f60802753/04c60d7d-3382-46a7-be27-745568d59417_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2020-12-18_at_14.41.28.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/e9/22/08/e9220813-b1e3-0e01-e596-2f207d32bc2c/3707644c-d15d-4cff-9c12-93c679b14ecf_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2020-12-18_at_14.42.13.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/2c/51/94/2c51948f-7ef9-3f30-232e-8891c994e540/a421d76e-fee2-44e6-92ba-ce1622cdb89c_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2020-12-18_at_14.43.34.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/61/60/ef/6160efb9-95e6-e0af-2031-2447d8c6f6a6/597bfdb4-ac27-4999-91a1-e6af596a1031_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2020-12-18_at_14.41.14.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/91/a7/c6/91a7c603-041c-b79b-add0-d131009c1e48/311e69c2-2197-4b8c-942a-5088f243807a_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2020-12-18_at_14.42.08.png/392x696bb.png" />]]></content>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[ReefLens: Reef & Scuba Camera]]></title>
         <id>ReefLens: Reef &amp; Scuba Camera-pt-1797327159394</id>
         <link href="https://appstore-discounts.eyelly.me/pt/6758677190?lang=en"/>
@@ -1916,276 +2301,5 @@ PAGUE UMA VEZ, NADA MAIS PARA COMPRAR
 
 Todas as empresas, pessoas e o dinheiro do jogo são inventados. Nada aqui é aconselhamento financeiro.
 </p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/96/ec/9a96eca6-fea6-50c7-85a5-f4a25989c6f2/01-empire.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/67/4b/6e674b6b-403f-7fc4-70b5-d9c92462e45e/02-rich-list.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/44/2e/52442e74-3e69-4141-8696-4fb2b39a7625/03-cafe.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/e6/de/28e6de65-ea9d-2227-00bd-225b30b32e8a/04-hotel.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/0a/ce/380ace5e-da95-ae46-a4c6-86b6f1af68c5/05-stock-market.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/7e/2e/577e2e7d-1a31-a89a-d3ca-ccb0de724c4e/06-ai-lab.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/9a/6e/9e9a6efe-ddef-7fe5-fc9c-7b1b952c946b/07-board.png/320x480bb.jpg" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[LoopTake: Seamless Video Loops]]></title>
-        <id>LoopTake: Seamless Video Loops-pt-1797140977354</id>
-        <link href="https://appstore-discounts.eyelly.me/pt/6817336623?lang=en"/>
-        <updated>2026-12-13T05:49:37.354Z</updated>
-        <summary type="html"><![CDATA[Price: 0,99 € → Gratuito]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/pt/6817336623?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/17/88/df1788ba-5459-a0f7-a7de-221f93743156/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg" />
-</a><h2>
-  Discount Information（Price：<span>0,99 €</span> → <b>
-  <strong>Gratuito</strong>
-</b><span>[Gratuito ~ 0,99 €]</span>）
-</h2><h2>All Price Information</h2><p>
-  Price：<b>Gratuito</b>
-</p><h3>Compras integradas</h3><ul>
-  <li>
-    LoopTake Exportação：<b>0,99 €</b>
-  </li>
-</ul><h2>Application Description</h2><p>
-  Faz com que o fim do teu vídeo pareça o início.
-
-O LoopTake ajuda-te a transformar clips gravados ou importados em loops de vídeo fluidos e contínuos — automaticamente ou com controlo preciso fotograma a fotograma.
-
-AUTO — ENCONTRA O TEU MELHOR LOOP
-
-Deixa o LoopTake procurar no teu vídeo pontos de início e fim que combinem de forma natural.
-
-Usa a Área de foco para indicar ao LoopTake o que é mais importante na imagem. Compara o melhor resultado com sugestões alternativas, pré-visualiza o resultado e escolhe o loop que funciona melhor para o teu clip.
-
-MANUAL — TU TENS O CONTROLO
-
-Preferes decidir tudo tu mesmo?
-
-• Define com precisão os pontos START e END  
-• Compara fotogramas com a sobreposição MATCH  
-• Ajusta o teu loop fotograma a fotograma  
-• Usa zoom, grelha e ferramentas de alinhamento  
-• Pré-visualiza cada ajuste antes de exportar
-
-GRAVA, IMPORTA, PRÉ-VISUALIZA E EXPORTA
-
-Grava diretamente no LoopTake ou importa um vídeo existente. Pré-visualiza o teu loop terminado, guarda-o no dispositivo ou partilha-o onde publicas o teu conteúdo.
-
-FEITO PARA CRIADORES
-
-• Pesquisa automática de loops  
-• Área de foco para melhores resultados  
-• Sugestões alternativas de loops  
-• Edição manual precisa  
-• Ajuste fotograma a fotograma  
-• Pré-visualização antes da exportação  
-• Processamento de vídeo diretamente no dispositivo  
-• Não é necessária uma conta  
-• Sem publicidade nem ferramentas de análise
-
-Uma app simples. Uma única compra.
-
-Encontra o teu loop. Torna-o teu.
-
-LoopTake por LOOSE METHOD.
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/87/59/ec875907-5e34-1e08-0601-7e46c5569f8e/1179x2556bb_PT_FINAL.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/4f/1b/224f1b4e-dd69-8d97-165f-9683f9d006b1/1179x2556bb__U00287_U0029_PT.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/5d/3f/2c5d3f70-6dd9-a4c4-1bb5-b61a539e4fcf/1179x2556bb__U00284_U0029_PT.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/fb/e0/e6fbe09f-12c1-4db7-beed-fc98a375dc69/1179x2556bb__U00282_U0029_PT.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/69/59/72695922-e6bc-4e12-9bd8-da84429df3d3/1179x2556bb__U00281_U0029_PT.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/f7/ab/4ef7ab9a-c069-a5cf-15b0-e5d0683098ba/1179x2556bb__U00286_U0029_PT_FINAL.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/fe/ba/cffeba69-9286-b936-79d4-3bcbaea529d4/1179x2556bb__U00285_U0029_PT_FINAL.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/87/78/8487780c-93a0-9cfa-23ed-02470f6e9bd5/1179x2556bb__U00283_U0029_PT_FINAL.png/320x480bb.jpg" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[BikeControl: Virtual Shifting]]></title>
-        <id>BikeControl: Virtual Shifting-pt-1797140977354</id>
-        <link href="https://appstore-discounts.eyelly.me/pt/6753721284?lang=en"/>
-        <updated>2026-12-13T05:49:37.354Z</updated>
-        <summary type="html"><![CDATA[BikeControl Pro: 27,99 € → 2,79 €]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/pt/6753721284?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/04/63/930463ac-94b4-a565-bb76-c7b21c1ec494/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg" />
-</a><h2>Discount Information</h2><h3>Compras integradas</h3><ul>
-  <li>
-    <strong>BikeControl Pro：</strong><span>27,99 €</span> → <b>
-  <strong>2,79 €</strong>
-</b><span>[2,79 € ~ 27,99 €]</span>
-  </li>
-</ul><h2>All Price Information</h2><p>
-  Price：<b>Gratuito</b>
-</p><h3>Compras integradas</h3><ul>
-  <li>
-    BikeControl Pro：<b>2,79 €</b>
-  </li><li>
-    Full Version Unlock：<b>5,99 €</b>
-  </li><li>
-    Pro Forever：<b>49,99 €</b>
-  </li><li>
-    BikeControl Pro - Yearly：<b>24,99 €</b>
-  </li>
-</ul><h2>Application Description</h2><p>
-  Add virtual shifting to any indoor training app.
-
-BikeControl (formerly SwiftControl) turns a controller you already own into a virtual shifter: Shimano Di2, SRAM AXS / eTap, WHEELTOP EDS, Zwift Click, Zwift Play, Zwift Ride, CYCPLUS BC2, Thinkrider VS200, a Bluetooth remote or a gamepad.
-
-WHAT YOU CAN DO
-▶ Virtual gear shifting - in apps that support it natively, and in apps that do not
-▶ Steering and turning
-▶ Adjust workout intensity
-▶ Control music on your device
-▶ Tune everything around shifting: gear count, ratios, gearing
-▶ More? If you can do it by keyboard, mouse or touch, you can do it with BikeControl
-
-WORKS WITH
-Officially supported, built in natively: MyWhoosh, Rouvy, TrainingPeaks Virtual, Strappo
-Also supported: Zwift, Biketerra, FulGaz and any other app you can drive by keyboard or touch
-
-BikeControl applies the gear change at the trainer and sends the resulting resistance to the app, so virtual shifting works even in apps that have no virtual shifting of their own.
-
-SHIMANO Di2 AND SRAM AXS
-Pair the road shifters you already ride outdoors and use them to shift virtual gears indoors. No extra hardware, no adapters.
-
-SUPPORTED CONTROLLERS
-▶ Zwift Click, Click v2, Ride and Play
-▶ Shimano Di2
-▶ SRAM AXS and eTap, every individual button
-▶ WHEELTOP EDS
-▶ Wahoo Kickr Bike Shift, Pro, V1 and V2
-▶ CYCPLUS BC2 and Thinkrider VS200 virtual shifters
-▶ Elite Sterzo Smart and Elite Square Smart Frame, for steering
-▶ Gamepads, Bluetooth HID devices and keyboards
-▶ Your phone on the handlebar, steering with its sensors
-
-OPEN SOURCE
-BikeControl is open source: https://github.com/OpenBikeControl/bikecontrol
-
-PRIVACY
-▶ BikeControl only accesses your screen to perform the gestures you configure
-▶ All gesture configurations stay on your device
-▶ No personal data is collected or transmitted
-
-Not affiliated with or endorsed by Zwift, Inc., Shimano, SRAM, Wahoo or Elite.
-
-Terms of use: https://bikecontrol.app/terms-of-use
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/c2/71/f7c2716b-e0be-1aa7-2601-fee8428353bc/01_editor_iphone65.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/79/d0/5279d0e7-a63b-d6d2-47c1-66de32813904/02_editor_iphone65.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/7d/f7/657df757-99f9-5d53-26f4-1ffc9a2da6b0/03_editor_iphone65.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/e5/a7/ade5a70f-0ec2-3c09-5bd3-e70492eeb7a4/04_editor_iphone65.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/1e/3a/821e3a08-c4ce-a106-fe2f-56d46e2590cc/05_editor_iphone65.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/e6/3a/7fe63aed-d263-50ef-b725-da026551426b/06_editor_iphone65.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/5a/cb/9e5acb6b-5fa9-d4d8-fec7-0805011fb812/01_editor_ipad129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/6f/5c/6b6f5c96-8b62-60e6-ee86-a1352d743608/02_editor_ipad129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/f8/4e/22f84e8c-73a4-bca2-cba9-c33e192cb92f/03_editor_ipad129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/83/f9/5483f986-dc32-5691-7e50-af534987a18b/04_editor_ipad129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/b0/e0/3ab0e05a-902f-ce86-9dd0-3f1fdc7d27f5/05_editor_ipad129.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/5d/06/8f5d06ec-1728-fbf0-0460-0d25cc5fc35f/06_editor_ipad129.png/360x480bb.jpg" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Vault of the Void]]></title>
-        <id>Vault of the Void-pt-1797140977354</id>
-        <link href="https://appstore-discounts.eyelly.me/pt/6477535804?lang=en"/>
-        <updated>2026-12-13T05:49:37.354Z</updated>
-        <summary type="html"><![CDATA[Price: 7,99 € → 3,99 €]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/pt/6477535804?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/3b/46/da3b46e4-a919-2059-4b11-2fddcbc23b66/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/60x60bb.jpg" />
-</a><h2>
-  Discount Information（Price：<span>7,99 €</span> → <b>
-  <strong>3,99 €</strong>
-</b><span>[2,99 € ~ 7,99 €]</span>）
-</h2><h2>All Price Information</h2><p>
-  Price：<b>3,99 €</b>
-</p><h3>Compras integradas</h3><ul>
-  <li>
-    The Weaver：<b>2,99 €</b>
-  </li><li>
-    Developer Supporter Pack：<b>2,99 €</b>
-  </li>
-</ul><h2>Application Description</h2><p>
-  Crie e planeje sua estratégia com a construção de baralho dinâmica do Vault of the Void!
-
-Crossplay entre PC/Móvel agora está disponível!
-
-Vault of the Void é um jogo para um jogador, com pouca aleatoriedade (RNG), feito para deixar o poder em suas mãos. Construa, transforme e itere o seu baralho continuamente enquanto avança em sua partida - ou até mesmo antes de cada batalha, com um baralho contendo exatamente 20 cartas antes de cada luta.
-
-Preveja quais inimigos você irá enfrentar antes de cada encontro, te permitindo a chance de planejar cuidadosamente sua estratégia. Sem eventos aleatórios, o seu sucesso está em suas mãos - e sua criatividade e habilidade definem suas chances de vitória!
-
-CARACTERÍSTICAS
-- Escolha entre 4 classes diferentes, cada uma com um estilo de jogo completamente diferente!
-- Transforme constantemente o seu baralho com 440+ cartas diferentes!
-- Batalhe 90+ monstros assustadores enquanto embarca em seu caminho para O Vazio.
-- Mude seu estilo de jogo com 320+ Artefatos.
-- Infunda suas cartas com Pedras do Vazio diferentes - levando a combinações intermináveis!
-- Crossplay entre PC/Móvel: continue de onde parou a qualquer momento!
-- Um jogo de cartas colecionável roguelike onde o poder está em suas mãos, e sem RNG.
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/9f/06/a89f066c-2e86-a5e4-b677-938b5b5d6bbd/89a6d248-a0de-4e42-a9f8-6efee9672ef0_1.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/c5/bb/cfc5bbe2-5461-7c69-20af-ee0358f5badd/d1bd7c79-bc40-424c-a3ed-53d63a1e9dac_3.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/ab/ce/31abcefe-4a9b-0b81-4603-5e474a401f11/57e44edf-a7b1-4de1-8498-d0059dd56398_2.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/5b/f0/e65bf08c-847c-37b7-fc45-71cdce4cf84c/9708b258-03f1-44b9-b640-a220037a3469_4.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/bb/27/adbb27c2-3dcd-a921-acc9-ec0425662b22/145161b2-f43e-4e08-a196-cafa65ff36fd_5.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/30/1e/8e301e04-e5d1-e9f8-5895-9ad0c2bcb82d/3bc2340d-aa61-438b-991a-1739f2b76e60_6.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/01/7a/f8017a94-7460-15f0-4b45-afb7f7df9121/c0c7e0d1-33cc-42f0-abca-ce4755688bf2_1.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/f2/f1/c9f2f1bb-550a-e5e9-69d1-0615a5424601/225834f8-2672-4946-a3db-e22d393ca0d1_2.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/ed/08/6eed0813-7cae-5198-65fe-8ff20b43de05/4ba0573b-302c-45d5-b55a-c0d8c71ae2f2_3.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/d5/8b/bed58bb0-c908-7ee2-6862-754024510b9a/95198494-b345-4a27-82ad-d235b1039322_4.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/a9/45/1ba945e3-1dfd-77c7-ee2e-d7d50a0a4bee/29fa49e4-4995-416b-ba68-b044f1a4cade_5.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/11/de/bf11de3e-ecd5-9d23-afe4-278993ec7fd3/e10ae7e1-5a81-40a5-878a-25626fc225d0_6.png/360x480bb.jpg" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Balatro]]></title>
-        <id>Balatro-pt-1797140977354</id>
-        <link href="https://appstore-discounts.eyelly.me/pt/6502453075?lang=en"/>
-        <updated>2026-12-13T05:49:37.354Z</updated>
-        <summary type="html"><![CDATA[Price: 7,99 € → 4,79 €]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/pt/6502453075?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/a7/c0/1aa7c0eb-434a-5a6a-774c-b02a6b702fc1/iOS_AppIcon_Premium-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg" />
-</a><h2>
-  Discount Information（Price：<span>7,99 €</span> → <b>
-  <strong>4,79 €</strong>
-</b><span>[4,79 € ~ 9,99 €]</span>）
-</h2><h2>All Price Information</h2><p>
-  Price：<b>4,79 €</b>
-</p><h2>Application Description</h2><p>
-  Damos-te a boas-vindas ao jogo oficial do Balatro!
-
-Altamente viciante e satisfatório, Balatro consiste numa combinação mágica de jogos de cartas como Solitário e Póquer e dá-te a possibilidade de quebrares as regras de uma forma nunca antes vista!
-O teu objetivo é ultrapassares as Boss Blinds conseguindo mãos fortes de póquer. 
-Encontra novos Jokers que mudam o jogo e criam incríveis e entusiasmantes combinações! Ganha fichas suficientes para ultrapassares os astutos bosses e encontra baralhos e mãos de bónus ocultos enquanto jogas. 
-Serve-te de todo o tipo de ajudas para derrotares o boss principal, ultrapassares o desafio final e venceres o jogo.
-
-Características:
-
-Cada sessão é diferente: cada item recolhido, cada carta descartada e cada joker podem mudar drasticamente o rumo do jogo.
-Vários itens de jogo: descobre mais de 150 Jokers, cada um com poderes especiais. Usa-os com baralhos diferentes, mehora cartas e vouchers para conseguires pontuações melhores.
-Diferentes modos de jogo: Desfruta do modo de campanha e do modo de desafio.
-Espetacular arte pixelizada: Regressa à era dos CRTs e desfruta de uma arte pixelizada rica em detalhes e criada de forma manual.
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/ef/1a/0aef1a33-3904-b894-d918-6d6c8784d395/cfea781b-f855-429b-8ba3-f309776ecf3c_1_Balatro_Screenshot_iOS_2208x1242_POR.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/b5/cc/9fb5ccc1-39f3-25eb-a766-40021da5cf93/b8aa803d-be47-4cdc-9260-91fca95c7bfe_2_Balatro_Screenshot_iOS_2208x1242_POR.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/14/ba/a714ba73-4fff-73f9-5a6d-2eea50ce32d4/d62cb064-73f3-4bfa-943a-b702227039e4_3_Balatro_Screenshot_iOS_2208x1242_POR.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/80/31/1c803189-74b9-ee53-4916-4e6c9536a6a4/0e1b5709-479c-4059-b23e-ce1c9dca7530_4_Balatro_Screenshot_iOS_2208x1242_POR.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/62/15/e76215bb-89c8-d16b-1d9f-088db713c517/7d86b342-2f85-4c98-9288-8d1bc5e0505f_5_Balatro_Screenshot_iOS_2208x1242_POR.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/07/3e/03073eb9-9149-95ac-89a8-e6aac081d930/84ea5e0d-ce70-4f09-9422-ecf6e771581c_6_Balatro_Screenshot_iOS_2208x1242_POR.png/406x228bb.png" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/38/f9/ec38f9c3-976c-c3dd-46aa-2f4b79ad8317/0aae5896-84b3-4083-81ad-b2a9110f2112_1_Balatro_Screenshot_iOS_2732x2048_POR_01.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/8a/18/208a185c-733b-0533-5aae-5a970f7e5033/f7d7f32e-fa01-4d47-ab54-706fb13bd070_2_Balatro_Screenshot_iOS_2732x2048_POR_01.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/a6/91/79a691f8-3b27-c4e2-d608-ceb7bcc90bf6/a3ded3db-520d-4b5f-ba1c-9ee35f5f85d2_3_Balatro_Screenshot_iOS_2732x2048_POR_01.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/ba/bc/90babc33-45c8-27a2-11a5-38d7694906cc/0313a6c8-870e-483b-b195-f0c7d6750fc0_4_Balatro_Screenshot_iOS_2732x2048_POR_01.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/b9/71/9ab9711f-9f9e-856c-20fd-9626f6e04b8f/fa08fa4a-2b0c-48ae-97eb-971d2c5530c9_5_Balatro_Screenshot_iOS_2732x2048_POR_01.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/5a/2e/8b5a2e36-670f-ee6a-4f50-6067c3f64df5/571f2105-1a03-4a2d-b639-b4a3bc5c393e_6_Balatro_Screenshot_iOS_2732x2048_POR_01.png/552x414bb.png" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fitness Amigo+]]></title>
-        <id>Fitness Amigo+-pt-1797083320949</id>
-        <link href="https://appstore-discounts.eyelly.me/pt/443646748?lang=en"/>
-        <updated>2026-12-12T13:48:40.949Z</updated>
-        <summary type="html"><![CDATA[Premium: 43,99 € → 22,99 €]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/pt/443646748?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/6e/b1/236eb1c6-d105-0fd1-aa5e-b70fd54213a0/AppIcon-FB-Pro-1x_U007emarketing-0-7-0-85-220-0.png/60x60bb.jpg" />
-</a><h2>Discount Information</h2><h3>Compras integradas</h3><ul>
-  <li>
-    <strong>Premium：</strong><span>43,99 €</span> → <b>
-  <strong>22,99 €</strong>
-</b><span>[9,99 € ~ 43,99 €]</span>
-  </li>
-</ul><h2>All Price Information</h2><p>
-  Price：<b>3,99 €</b>
-</p><h3>Compras integradas</h3><ul>
-  <li>
-    Premium：<b>22,99 €</b>
-  </li>
-</ul><h2>Application Description</h2><p>
-  75% desconto !!! 12 HORAS venda! Acaba de atualizar e agora tem 1700 + exercícios e mais de 1000 vídeos em HD!
-
-Descobrir o porquê ginásio frequentadores estão migrando para Fitness Amigo! Com 1700 + exercícios únicos à sua disposição, que vai revolucionar o seu regime de treinamento. Com este aplicativo, você vai encontrar o processo de acompanhamento de exercícios simples e fácil, a fim de sustentar a sua motivação e fazer cumprir o seu compromisso com suas metas de fitness.
-
-- Características principais ---
-
-- 1700 + exercícios únicos!
-- 1000 vídeos em HD
-- Exercícios abrangentes para todos os principais equipamentos, incluindo barra, ez curl bar, halteres, kettlebells, bandas de resistência, e bolas de estabilidade
-- Exercício categorização (core, parte inferior do corpo, peito, ombros, costas, braços, cardio, trechos)
-- 4000+ fotos de exercícios e animações (resolução de tela retina)
-- Instruções do exercício detalhada e categorizações musculares
-- Capacidades para adicionar seus próprios exercícios personalizados e exercícios favoritos
-
-Interface amigável
-- Acompanhamento de exercícios simples e rápida
-- Barra de pesquisa para encontrar rapidamente os seus exercícios favoritos
-
-75+ rotinas de treino
-- Repertório diverso de rotinas de exercícios, incluindo exercícios para mulheres
-- Rotinas específicas para seus objetivos (construir peito grande, bumbum tom, perder peso, e mais!)
-- rotinas específicas para o seu equipamento (bandas de resistência, kettlebells, peso corporal única, etc.)
-- Construa suas próprias rotinas de treino
-
-acompanhamento de métricas de corpo
-- Acompanhe o seu peso corporal e métricas (tórax, braços, coxas, etc)
-- Graph seu progresso corpo
-
-Sharing App Saúde da Apple
-- Integra-se com a Apple App Saúde (Configurações -> Planos de Apple Saúde App Sharing)
-
-Upgrade para premium para acesso ilimitado a programas Premium e exercícios Playpen Freeplay, vídeos HD, áudio dinâmico e motivacional, resumos de treino e-mail com dicas e conselhos sobre uma vida saudável, apoio prioritário com subscrição iTunes renovável.
-
-E muitos outros recursos para que você possa melhorar a sua experiência de treino. Você não vai se decepcionar quando você treinar duro com Fitness Amigo.
-
-We offer auto-renewing subscriptions with the following specifications:
-- Subscriptions are 1 month or 12 months long
-- Subscriptions are $9.99 USD per month or $29.99 USD per year.
-- Payment will be charged to iTunes Account at confirmation of purchase
-- Subscription automatically renews unless auto-renew is turned off at least 24-hours before the end of the current period
-- Account will be charged for renewal within 24-hours prior to the end of the current period, and identify the cost of the renewal
-- Subscriptions may be managed by the user and auto-renewal may be turned off by going to the user's Account Settings after purchase
-- No cancellation of the current subscription is allowed during active subscription period
-- Any unused portion of a free trial period, if offered, will be forfeited when the user purchases a subscription to that publication.
-- our Privacy Policy and terms of use: https://www.azumio.com/page/privacypolicy
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple30/v4/96/12/75/961275af-e0e2-cf7f-a9b1-4319723854dc/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple18/v4/e0/3d/42/e03d421f-8061-02c9-8bf3-5ede07dd2a8e/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple20/v4/0d/ec/b0/0decb030-ce04-8c00-bcb7-0ea3e6f2c81f/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple30/v4/88/87/61/8887611b-e9a1-8a25-41e4-471eb27e3078/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple30/v4/5a/3e/fa/5a3efa38-a6ea-1ae2-be22-35442da07b18/pr_source.png/392x696bb.png" />]]></content>
     </entry>
 </feed>

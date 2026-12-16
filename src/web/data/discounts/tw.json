@@ -1,5 +1,166 @@
 [
   {
+    "trackId": 459189186,
+    "region": "tw",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$190.00",
+        "to": "$60.00",
+        "range": "[$60.00 ~ $190.00]"
+      }
+    ],
+    "price": 60,
+    "formattedPrice": "$60.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id459189186",
+    "trackName": "機械迷城 (Machinarium)",
+    "firstRecordedAt": 1745362938822
+  },
+  {
+    "trackId": 951627022,
+    "region": "tw",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Photomyne membership",
+        "from": "$1,990.00",
+        "to": "$690.00",
+        "range": "[$690.00 ~ $1,990.00]"
+      }
+    ],
+    "price": 60,
+    "formattedPrice": "$60.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id951627022",
+    "trackName": "照片掃描儀加強版",
+    "firstRecordedAt": 1794977944693
+  },
+  {
+    "trackId": 1062022008,
+    "region": "tw",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "速度斜坡和關鍵幀",
+        "from": "$490.00",
+        "to": "$365.00",
+        "range": "[$365.00 ~ $690.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "FCPXML Export",
+        "from": "$320.00",
+        "to": "$265.00",
+        "range": "[$265.00 ~ $590.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Multicam Studio",
+        "from": "$490.00",
+        "to": "$365.00",
+        "range": "[$365.00 ~ $590.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "CoreMelt PaintX Plug-In",
+        "from": "$490.00",
+        "to": "$430.00",
+        "range": "[$430.00 ~ $690.00]"
+      }
+    ],
+    "price": 495,
+    "formattedPrice": "$495.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1062022008",
+    "trackName": "LumaFusion",
+    "firstRecordedAt": 1745419646428
+  },
+  {
+    "trackId": 1538124245,
+    "region": "tw",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$30.00",
+        "to": "免費",
+        "range": "[免費 ~ $30.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1538124245",
+    "trackName": "where I put it",
+    "firstRecordedAt": 1723994479838
+  },
+  {
+    "trackId": 6742404565,
+    "region": "tw",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$190.00",
+        "to": "$120.00",
+        "range": "[$120.00 ~ $190.00]"
+      }
+    ],
+    "price": 120,
+    "formattedPrice": "$120.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6742404565",
+    "trackName": "Minishoot' Adventures",
+    "firstRecordedAt": 1779720817988
+  },
+  {
+    "trackId": 6801980968,
+    "region": "tw",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$60.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $60.00]"
+      }
+    ],
+    "price": 30,
+    "formattedPrice": "$30.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6801980968",
+    "trackName": "塔與傭兵團",
+    "firstRecordedAt": 1790160655952
+  },
+  {
+    "trackId": 6758677190,
+    "region": "tw",
+    "timestamp": 1797399393801,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$220.00",
+        "to": "$120.00",
+        "range": "[$120.00 ~ $220.00]"
+      }
+    ],
+    "price": 120,
+    "formattedPrice": "$120.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6758677190",
+    "trackName": "ReefLens: Reef & Scuba Camera",
+    "firstRecordedAt": 1791042403719
+  },
+  {
     "trackId": 451697322,
     "region": "tw",
     "timestamp": 1797327159394,
@@ -163,7 +324,7 @@
         "name": "CoreMelt PaintX Plug-In",
         "from": "$690.00",
         "to": "$490.00",
-        "range": "[$485.00 ~ $690.00]"
+        "range": "[$430.00 ~ $690.00]"
       }
     ],
     "price": 495,
@@ -250,7 +411,7 @@
         "name": "FCPXML Export",
         "from": "$415.00",
         "to": "$320.00",
-        "range": "[$320.00 ~ $590.00]"
+        "range": "[$265.00 ~ $590.00]"
       }
     ],
     "price": 495,
@@ -9901,7 +10062,7 @@
         "name": "Price",
         "from": "$90.00",
         "to": "$30.00",
-        "range": "[$30.00 ~ $90.00]"
+        "range": "[$30.00 ~ $120.00]"
       }
     ],
     "price": 30,
@@ -26765,14 +26926,14 @@
         "name": "FCPXML Export",
         "from": "$590.00",
         "to": "$415.00",
-        "range": "[$320.00 ~ $590.00]"
+        "range": "[$265.00 ~ $590.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "Multicam Studio",
         "from": "$590.00",
         "to": "$415.00",
-        "range": "[$390.00 ~ $590.00]"
+        "range": "[$365.00 ~ $590.00]"
       },
       {
         "type": "inAppPurchase",
@@ -26786,7 +26947,7 @@
         "name": "速度斜坡和關鍵幀",
         "from": "$690.00",
         "to": "$415.00",
-        "range": "[$390.00 ~ $690.00]"
+        "range": "[$365.00 ~ $690.00]"
       }
     ],
     "price": 990,
@@ -27991,21 +28152,21 @@
         "name": "Multicam Studio",
         "from": "$590.00",
         "to": "$390.00",
-        "range": "[$390.00 ~ $590.00]"
+        "range": "[$365.00 ~ $590.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "FCPXML Export",
         "from": "$590.00",
         "to": "$390.00",
-        "range": "[$320.00 ~ $590.00]"
+        "range": "[$265.00 ~ $590.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "速度斜坡和關鍵幀",
         "from": "$690.00",
         "to": "$390.00",
-        "range": "[$390.00 ~ $690.00]"
+        "range": "[$365.00 ~ $690.00]"
       }
     ],
     "price": 690,
@@ -33690,28 +33851,28 @@
         "name": "FCPXML Export",
         "from": "$590.00",
         "to": "$415.00",
-        "range": "[$320.00 ~ $590.00]"
+        "range": "[$265.00 ~ $590.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "Multicam Studio",
         "from": "$590.00",
         "to": "$415.00",
-        "range": "[$390.00 ~ $590.00]"
+        "range": "[$365.00 ~ $590.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "速度斜坡和關鍵幀",
         "from": "$690.00",
         "to": "$485.00",
-        "range": "[$390.00 ~ $690.00]"
+        "range": "[$365.00 ~ $690.00]"
       },
       {
         "type": "inAppPurchase",
         "name": "CoreMelt PaintX Plug-In",
         "from": "$690.00",
         "to": "$485.00",
-        "range": "[$485.00 ~ $690.00]"
+        "range": "[$430.00 ~ $690.00]"
       }
     ],
     "price": 990,
@@ -35723,7 +35884,7 @@
         "name": "Price",
         "from": "$90.00",
         "to": "$60.00",
-        "range": "[$30.00 ~ $90.00]"
+        "range": "[$30.00 ~ $120.00]"
       }
     ],
     "price": 60,
