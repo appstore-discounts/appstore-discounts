@@ -1,12 +1,13 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2528` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2529` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2529|1631986299|Automatic|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|
 |2528|346896838|Automatic|SiteSucker|SiteSucker|SiteSucker|SiteSucker|SiteSucker|SiteSucker|SiteSucker|
 |2527|6846733943|Automatic|❌|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|
 |2526|6841177668|Automatic|❌|Minecraft Dungeons|Minecraft Dungeons|Minecraft Dungeons|Minecraft Dungeons|Minecraft Dungeons|Minecraft Dungeons|
@@ -1609,7 +1610,7 @@ So far, we've covered `7` `Countries or Regions` and  `2528` `Apps` <br />Push n
 |929|1491196899|Automatic|❌|Papa's Bakeria To Go!|Papa's Bakeria To Go!|Papa's Bakeria To Go!|Papa's Bakeria To Go!|Papa's Bakeria To Go!|Papa's Bakeria To Go!|
 |928|1559183447|Automatic|PoPo日记 - 心情日记本,记录情绪手账和记事本|PoPo日记 - 心情日记本,记录情绪手账和记事本|PoPo日记 - 心情日记本,记录情绪手账和记事本|PoPo日记 - 心情日记本,记录情绪手账和记事本|PoPo日记 - 心情日记本,记录情绪手账和记事本|PoPo日记 - 心情日记本,记录情绪手账和记事本|PoPo日记 - 心情日记本,记录情绪手账和记事本|
 |927|1041260001|Automatic|❌|FINAL FANTASY Ⅸ|FINAL FANTASY Ⅸ|FINAL FANTASY Ⅸ|FINAL FANTASY Ⅸ|FINAL FANTASY Ⅸ|FINAL FANTASY Ⅸ|
-|926|1059218666|Automatic|Litchi for DJI Drones|Litchi for DJI Drones|Litchi for DJI Drones|Litchi for DJI Drones|Litchi for DJI Drones|Litchi for DJI Drones|Litchi for DJI Drones|
+|926|1059218666|Automatic|Litchi for DJI Drones|Litchi：DJI 無人機飛行 App|Litchi：DJI 無人機飛行 App|Litchi：DJI 無人機飛行 App|Litchi for DJI Drones|Litchi for DJI Drones|Litchi para Drones DJI|
 |925|1059911569|Automatic|❌|Rusty Lake Hotel|Rusty Lake Hotel|Rusty Lake Hotel|Rusty Lake Hotel|Rusty Lake Hotel|Rusty Lake Hotel|
 |924|1202650514|Automatic|HealthFit|HealthFit|HealthFit|HealthFit|HealthFit|HealthFit|HealthFit|
 |923|1230231705|Automatic|❌|The Witness|The Witness|The Witness|The Witness|The Witness|The Witness|

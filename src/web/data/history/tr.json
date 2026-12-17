@@ -34372,6 +34372,23 @@
     "history": [
       [
         {
+          "timestamp": 1797535874667,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Ripley's Believe It or Not® Pinball Table": "₺119,99",
+            "The Machine: Bride of Pin•bot™ + Medieval Madness™": "₺299,99",
+            "Theatre of Magic® Pinball Table": "₺199,99",
+            "Black Hole™ Pinball Table": "₺119,99",
+            "Monster Bash™": "₺249,99",
+            "Gorgar™ + Monster Bash™": "₺299,99",
+            "Fun House™ + Circqus Voltaire™": "₺299,99",
+            "The Machine: Bride of Pin•bot™": "₺199,99",
+            "Fun House™": "₺199,99",
+            "Black Knight™ + Creature from the Black Lagoon™": "₺299,99"
+          }
+        },
+        {
           "timestamp": 1797510411626,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -85553,6 +85570,18 @@
     "history": [
       [
         {
+          "timestamp": 1797535874667,
+          "price": 35.99,
+          "formattedPrice": "₺35,99",
+          "inAppPurchases": {
+            "All the Light (Huge Tip)": "₺599,99",
+            "More Light (Medium Tip)": "₺249,99",
+            "A Little Light (Small Tip)": "₺59,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796500511222,
           "price": 359.99,
           "formattedPrice": "₺359,99",
@@ -107891,8 +107920,8 @@
       "Litchi Essentials": "₺1.499,99"
     },
     "minPriceInfo": {
-      "price": 999.99,
-      "formattedPrice": "₺999,99",
+      "price": 0,
+      "formattedPrice": "Free",
       "Litchi Plus": "₺1.999,99",
       "Litchi Pro": "₺9.999,99",
       "Litchi Fly (owner price)": "₺1.499,99",
@@ -107901,6 +107930,21 @@
       "Litchi Essentials": "₺1.499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797535874667,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Litchi Plus": "₺2.499,99",
+            "Litchi Pro": "₺11.999,99",
+            "Litchi Fly (owner price)": "₺1.499,99",
+            "Litchi Fly (upgrade)": "₺1.000,00",
+            "Litchi Fly": "₺2.499,99",
+            "Litchi Essentials": "₺1.499,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797240284362,
@@ -149656,10 +149700,10 @@
       "Super Mega Smashing Tip": "₺1.999,99",
       "Super Smashing Tip": "₺999,99",
       "Super Mega Tip": "₺599,99",
-      "Mega Tip": "₺299,99",
-      "Super Tip": "₺249,99",
-      "Small Tip": "₺49,99",
-      "Large Tip": "₺199,99"
+      "Mega Tip": "₺399,99",
+      "Super Tip": "₺299,99",
+      "Small Tip": "₺59,99",
+      "Large Tip": "₺249,99"
     },
     "minPriceInfo": {
       "price": 39.99,
@@ -149679,6 +149723,25 @@
       "Large Tip": "₺179,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797535874667,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Micro Tip": "₺59,99",
+            "Small Tip": "₺59,99",
+            "Medium Tip": "₺119,99",
+            "Large Tip": "₺249,99",
+            "Super Tip": "₺299,99",
+            "Mega Tip": "₺399,99",
+            "Super Mega Tip": "₺599,99",
+            "Super Smashing Tip": "₺999,99",
+            "Super Mega Smashing Tip": "₺1.999,99",
+            "The Ultimate Tip": "₺3.499,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -183125,6 +183188,25 @@
       "Ultimate Edition Seasonal Sale": "₺1.499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797535874667,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Orient Express": "₺249,99",
+            "Explorer Pack": "₺699,99",
+            "New York 2121 Board": "₺399,99",
+            "The Unicorn": "₺199,99",
+            "The Complete Collection": "₺1.999,99",
+            "Golden Dice": "₺299,99",
+            "Speed Die": "₺999,99",
+            "Victorian London Board": "₺399,99",
+            "The Ultimate Edition Welcome Offer": "₺1.499,99",
+            "Welcome Offer": "₺1.299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797399393801,
@@ -247646,6 +247728,29 @@
       ]
     ]
   },
+  "1631986299": {
+    "trackId": 1631986299,
+    "trackName": "漆黑的魅影-UNFATHOMABLE NIGHT",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
+    },
+    "minPriceInfo": {
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797535874667,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "1632719015": {
     "trackId": 1632719015,
     "trackName": "Guardian OL2",
@@ -311468,6 +311573,23 @@
     "history": [
       [
         {
+          "timestamp": 1797535874667,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "5 ticket": "₺19,99",
+            "passatb8": "₺59,99",
+            "5 gold": "₺19,99",
+            "sonsuz paket": "₺249,99",
+            "15 gold": "₺39,99",
+            "30000 money": "₺19,99",
+            "10 gold": "₺29,99",
+            "15 ticket": "₺39,99",
+            "10 ticket": "₺29,99",
+            "20 gold": "₺49,99"
+          }
+        },
+        {
           "timestamp": 1797464801014,
           "price": 0,
           "formattedPrice": "Free",
@@ -318359,8 +318481,8 @@
     "trackName": "My Classic-Retro Console",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99",
+      "price": 199.99,
+      "formattedPrice": "₺199,99",
       "My Classic Pro": "₺249,99"
     },
     "minPriceInfo": {
@@ -318369,6 +318491,16 @@
       "My Classic Pro": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797535874667,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {
+            "My Classic Pro": "₺249,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1772535071513,
