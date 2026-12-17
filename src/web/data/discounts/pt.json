@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 1576521142,
+    "region": "pt",
+    "timestamp": 1797482829953,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "5,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 5,99 €]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "0,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1576521142",
+    "trackName": "SOULVARS",
+    "firstRecordedAt": 1761797674362
+  },
+  {
     "trackId": 645797558,
     "region": "pt",
     "timestamp": 1797464801014,
@@ -3682,7 +3702,7 @@
         "name": "Price",
         "from": "5,99 €",
         "to": "1,99 €",
-        "range": "[1,99 € ~ 5,99 €]"
+        "range": "[0,99 € ~ 5,99 €]"
       }
     ],
     "price": 1.99,
@@ -16625,7 +16645,7 @@
         "name": "Price",
         "from": "5,99 €",
         "to": "1,99 €",
-        "range": "[1,99 € ~ 5,99 €]"
+        "range": "[0,99 € ~ 5,99 €]"
       }
     ],
     "price": 1.99,
@@ -23281,7 +23301,7 @@
         "name": "Price",
         "from": "5,99 €",
         "to": "1,99 €",
-        "range": "[1,99 € ~ 5,99 €]"
+        "range": "[0,99 € ~ 5,99 €]"
       }
     ],
     "price": 1.99,

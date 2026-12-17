@@ -1,12 +1,14 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2523` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2525` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2525|6840866819|Automatic|Beer Tap: Fill Up|Beer Tap: Fill Up|Beer Tap: Fill Up|Beer Tap: Fill Up|Beer Tap: Fill Up|Beer Tap: Fill Up|❌|
+|2524|6832087760|Automatic|Chord Lab|Chord Lab|Chord Lab|Chord Lab|Chord Lab: Chord Synth|Chord Lab: Chord Synth|Chord Lab|
 |2523|1055636344|Automatic|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|
 |2522|1458109152|Automatic|SWAM Alto Sax|SWAM Alto Sax|SWAM Alto Sax|SWAM Alto Sax|SWAM Alto Sax|SWAM Alto Sax|SWAM Alto Sax|
 |2521|1458110649|Automatic|SWAM Soprano Sax|SWAM Soprano Sax|SWAM Soprano Sax|SWAM Soprano Sax|SWAM Soprano Sax|SWAM Soprano Sax|SWAM Soprano Sax|
@@ -2417,7 +2419,7 @@ So far, we've covered `7` `Countries or Regions` and  `2523` `Apps` <br />Push n
 |116|703265535|Manual|FocusDots · 专注于当下|FocusDots · 專注於當下|FocusDots · 專注於當下|FocusDots · 專注於當下|FocusDots · Focus What Matters|FocusDots · Focus What Matters|FocusDots · Focus What Matters|
 |115|6479307181|Manual|灵体侦测器: 能量、超自然现象幽灵探测器|靈體偵測器: 能量、超自然感測雷達|靈體偵測器: 能量、超自然感測雷達|靈體偵測器: 能量、超自然感測雷達|Ghost Detector: Haunted Radar|Ghost Detector: Haunted Radar|Detector Fantasmas: Radar EMF|
 |114| ~~488674899~~ |Manual| ~~雨雷達-實時天氣圖。 亞洲和中國。°~~ | ~~雨雷達 ° -實時天氣圖~~ | ~~雨雷達 ° -實時天氣圖~~ | ~~雨雷達 ° -實時天氣圖~~ | ~~RAIN RADAR °- sky weather NOAA~~ | ~~RAIN RADAR ° live weather maps~~ | ~~❌~~ |
-|113|1636719674|Manual|锁屏启动 - 应用秒开，灵动岛万能锁屏桌面小组件相机控制中心|鎖屏啟動 - 應用秒開，萬能桌鎖屏面小組件靈動島相機控制中心|鎖屏啟動 - 應用秒開，萬能桌鎖屏面小組件靈動島相機控制中心|鎖屏啟動 - 應用秒開，萬能桌鎖屏面小組件靈動島相機控制中心|Lock Launcher - Launch Apps|Lock Launcher - Launch Apps|Lock Launcher - Launch Apps|
+|113|1636719674|Manual|锁屏启动 - 应用秒开，灵动岛万能锁屏桌面小组件相机控制中心|鎖屏啟動 - 應用秒開，萬能桌面鎖屏小組件動態島相機控制中心|鎖屏啟動 - 應用秒開，萬能桌面鎖屏小組件動態島相機控制中心|鎖屏啟動 - 應用秒開，萬能桌面鎖屏小組件動態島相機控制中心|Lock Launcher - Launch Apps|Lock Launcher - Launch Apps|Lock Launcher - Launch Apps|
 |112|1543163106|Manual|末剑二|❌|❌|❌|❌|❌|❌|
 |111|6443812780|Manual|我的水世界求生|❌|❌|❌|❌|❌|❌|
 |110|1344655035|Manual|蜡烛人|❌|❌|❌|❌|❌|❌|

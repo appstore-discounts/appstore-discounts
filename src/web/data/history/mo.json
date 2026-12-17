@@ -582,6 +582,22 @@
     "history": [
       [
         {
+          "timestamp": 1797482829953,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "Tyrannosaurus Rex Skin Pack": "USD 0.99",
+            "Dance Pack Too": "USD 0.99",
+            "Medieval Pack": "USD 0.99",
+            "Alien Pack": "USD 0.99",
+            "Holiday Skin Pack": "USD 0.99",
+            "Shark Pack": "USD 0.99",
+            "The Pimp Pack": "USD 0.99",
+            "Japanese Skin Pack": "USD 0.99",
+            "Mafia Pack": "USD 0.99"
+          }
+        },
+        {
           "timestamp": 1797464801014,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -148316,15 +148332,54 @@
       "price": 5.99,
       "formattedPrice": "USD 5.99",
       "Luwian Pro Annual Membership": "USD 14.99",
-      "Luwian Pro Monthly Membership": "USD 2.99"
+      "Luwian Pro Monthly Membership": "USD 2.99",
+      "Starter Annual": "USD 12.99",
+      "Ultra Monthly": "USD 29.99",
+      "Ultra Annual": "USD 249.99",
+      "Studio Monthly": "USD 19.99",
+      "Studio Annual": "USD 199.99",
+      "Pro Annual": "USD 89.99",
+      "Pro Monthly": "USD 8.99",
+      "Plus Annual": "USD 59.99",
+      "Plus Monthly": "USD 5.99",
+      "Micro Monthly": "USD 0.99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免費",
       "Luwian Pro Annual Membership": "USD 14.99",
-      "Luwian Pro Monthly Membership": "USD 2.99"
+      "Luwian Pro Monthly Membership": "USD 2.99",
+      "Starter Annual": "USD 12.99",
+      "Ultra Monthly": "USD 29.99",
+      "Ultra Annual": "USD 249.99",
+      "Studio Monthly": "USD 19.99",
+      "Studio Annual": "USD 199.99",
+      "Pro Annual": "USD 89.99",
+      "Pro Monthly": "USD 8.99",
+      "Plus Annual": "USD 59.99",
+      "Plus Monthly": "USD 5.99",
+      "Micro Monthly": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797482829953,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Starter Annual": "USD 12.99",
+            "Ultra Monthly": "USD 29.99",
+            "Ultra Annual": "USD 249.99",
+            "Studio Monthly": "USD 19.99",
+            "Studio Annual": "USD 199.99",
+            "Pro Annual": "USD 89.99",
+            "Pro Monthly": "USD 8.99",
+            "Plus Annual": "USD 59.99",
+            "Plus Monthly": "USD 5.99",
+            "Micro Monthly": "USD 0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1765824087672,
@@ -160957,10 +161012,18 @@
       "formattedPrice": "USD 4.99"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "USD 1.99"
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797482829953,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795964879867,
@@ -176651,7 +176714,7 @@
   },
   "1636719674": {
     "trackId": 1636719674,
-    "trackName": "鎖屏啟動 - 應用秒開，萬能桌鎖屏面小組件靈動島相機控制中心",
+    "trackName": "鎖屏啟動 - 應用秒開，萬能桌面鎖屏小組件動態島相機控制中心",
     "region": "mo",
     "maxPriceInfo": {
       "price": 0,
@@ -194880,7 +194943,9 @@
       "+1,000,000CR": "USD 7.99",
       "+500,000CR": "USD 4.99",
       "+50,000CR": "USD 0.99",
-      "+250,000CR": "USD 2.99"
+      "+250,000CR": "USD 2.99",
+      "Premium Pack": "USD 9.99",
+      "Remove ADS": "USD 2.99"
     },
     "minPriceInfo": {
       "price": 1.99,
@@ -194888,9 +194953,26 @@
       "+1,000,000CR": "USD 7.99",
       "+500,000CR": "USD 4.99",
       "+50,000CR": "USD 0.99",
-      "+250,000CR": "USD 2.99"
+      "+250,000CR": "USD 2.99",
+      "Premium Pack": "USD 9.99",
+      "Remove ADS": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797482829953,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "Premium Pack": "USD 9.99",
+            "Remove ADS": "USD 2.99",
+            "+1,000,000CR": "USD 7.99",
+            "+500,000CR": "USD 4.99",
+            "+50,000CR": "USD 0.99",
+            "+250,000CR": "USD 2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1765824087672,
@@ -235239,6 +235321,52 @@
             "修為加倍卡": "USD 4.99",
             "新手禮包": "USD 0.99"
           }
+        }
+      ]
+    ]
+  },
+  "6840866819": {
+    "trackId": 6840866819,
+    "trackName": "Beer Tap: Fill Up",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797482829953,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6832087760": {
+    "trackId": 6832087760,
+    "trackName": "Chord Lab",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
+    },
+    "minPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797482829953,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {}
         }
       ]
     ]
