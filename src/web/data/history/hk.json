@@ -244959,14 +244959,22 @@
     "trackName": "PediaTools",
     "region": "hk",
     "maxPriceInfo": {
-      "price": 32,
-      "formattedPrice": "HK$ 32.00"
+      "price": 38,
+      "formattedPrice": "HK$ 38.00"
     },
     "minPriceInfo": {
       "price": 22,
       "formattedPrice": "HK$ 22.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797464801014,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1769259319916,
@@ -318472,7 +318480,7 @@
   },
   "6756825085": {
     "trackId": 6756825085,
-    "trackName": "Stao: Standing Desk Reminder",
+    "trackName": "Stao：升降桌站立提醒",
     "region": "hk",
     "maxPriceInfo": {
       "price": 22,
@@ -329238,10 +329246,18 @@
       "formattedPrice": "HK$ 58.00"
     },
     "minPriceInfo": {
-      "price": 58,
-      "formattedPrice": "HK$ 58.00"
+      "price": 48,
+      "formattedPrice": "HK$ 48.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797464801014,
+          "price": 48,
+          "formattedPrice": "HK$ 48.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1794072509143,

@@ -39016,6 +39016,25 @@
     "history": [
       [
         {
+          "timestamp": 1797464801014,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Chapter N": "$3.99",
+            "Chapter D": "$4.99",
+            "Chapter L": "$9.99",
+            "Chapter T": "$4.99",
+            "Chapter R": "$4.99",
+            "Chapter 0": "$4.99",
+            "Chapter K": "$4.99",
+            "Chapter 10": "$4.99",
+            "Chapter 9": "$4.99",
+            "Chapter S": "$4.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1794632787864,
           "price": 1.99,
           "formattedPrice": "$1.99",
@@ -96640,15 +96659,33 @@
       "price": 1.99,
       "formattedPrice": "$1.99",
       "Photomyne account": "$47.99",
-      "Photomyne membership": "$29.99"
+      "Photomyne membership": "$29.99",
+      "Restore photo credits": "$3.99",
+      "Legacy Transfer": "$9.99",
+      "Magic motion credits": "$1.99"
     },
     "minPriceInfo": {
       "price": 1.99,
       "formattedPrice": "$1.99",
       "Photomyne account": "$19.99",
-      "Photomyne membership": "$19.99"
+      "Photomyne membership": "$19.99",
+      "Restore photo credits": "$3.99",
+      "Legacy Transfer": "$9.99",
+      "Magic motion credits": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797464801014,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Restore photo credits": "$3.99",
+            "Legacy Transfer": "$9.99",
+            "Magic motion credits": "$1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795286667018,
@@ -133285,6 +133322,25 @@
       "Wagon of Gems": "$99.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797464801014,
+          "price": 0.29,
+          "formattedPrice": "$0.29",
+          "inAppPurchases": {
+            "Buy 100 Gems": "$0.99",
+            "Fistful of Gems": "$4.99",
+            "Pouch of Gems": "$9.99",
+            "A Chest of Gems": "$49.99",
+            "Wagon of Gems": "$99.99",
+            "A Large Bag of Gems": "$19.99",
+            "Double Bonus": "$1.99",
+            "Boxer Big Deal Pack": "$1.99",
+            "Genius Big Deal Pack": "$1.99",
+            "Double backpack slots": "$1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793507830430,
@@ -277246,14 +277302,22 @@
   "1661526326": {
     "name": "PediaTools",
     "maxPriceInfo": {
-      "price": 3.99,
-      "formattedPrice": "$3.99"
+      "price": 4.99,
+      "formattedPrice": "$4.99"
     },
     "minPriceInfo": {
       "price": 2.99,
       "formattedPrice": "$2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797464801014,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1769259319916,
@@ -312808,7 +312872,8 @@
       "+50,000CR": "$0.99",
       "+1,000,000CR": "$7.99",
       "+250,000CR": "$2.99",
-      "+500,000CR": "$4.99"
+      "+500,000CR": "$4.99",
+      "Remove ADS": "$2.99"
     },
     "minPriceInfo": {
       "price": 1.99,
@@ -312816,9 +312881,24 @@
       "+50,000CR": "$0.99",
       "+1,000,000CR": "$7.99",
       "+250,000CR": "$2.99",
-      "+500,000CR": "$4.99"
+      "+500,000CR": "$4.99",
+      "Remove ADS": "$2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797464801014,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "+50,000CR": "$0.99",
+            "+250,000CR": "$2.99",
+            "+1,000,000CR": "$7.99",
+            "+500,000CR": "$4.99",
+            "Remove ADS": "$2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1745328692670,
@@ -379411,6 +379491,12 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797464801014,
+          "price": 0.29,
+          "formattedPrice": "$0.29",
+          "inAppPurchases": {}
+        },
         {
           "timestamp": 1797399393801,
           "price": 1.99,

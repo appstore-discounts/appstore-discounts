@@ -582,6 +582,24 @@
     "history": [
       [
         {
+          "timestamp": 1797464801014,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "Tyrannosaurus Rex Skin Pack": "USD 0.99",
+            "Halloween Skin Pack": "USD 0.99",
+            "Holiday Skin Pack": "USD 0.99",
+            "Dance Pack Too": "USD 0.99",
+            "Alien Pack": "USD 0.99",
+            "Ice Monster Skin Pack": "USD 0.99",
+            "Retro Games SkinPack": "USD 0.99",
+            "Medieval Pack": "USD 0.99",
+            "Japanese Skin Pack": "USD 0.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1793754208144,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -181931,14 +181949,22 @@
     "trackName": "PediaTools",
     "region": "mo",
     "maxPriceInfo": {
-      "price": 3.99,
-      "formattedPrice": "USD 3.99"
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
     },
     "minPriceInfo": {
       "price": 2.99,
       "formattedPrice": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797464801014,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1769259319916,
@@ -223776,7 +223802,7 @@
   },
   "6756825085": {
     "trackId": 6756825085,
-    "trackName": "Stao: Standing Desk Reminder",
+    "trackName": "Stao：升降桌站立提醒",
     "region": "mo",
     "maxPriceInfo": {
       "price": 2.99,
@@ -232886,10 +232912,18 @@
       "formattedPrice": "USD 6.99"
     },
     "minPriceInfo": {
-      "price": 6.99,
-      "formattedPrice": "USD 6.99"
+      "price": 5.59,
+      "formattedPrice": "USD 5.59"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797464801014,
+          "price": 5.59,
+          "formattedPrice": "USD 5.59",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1794072509143,
