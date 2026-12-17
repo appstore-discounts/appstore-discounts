@@ -1,12 +1,15 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2525` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2528` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2528|346896838|Automatic|SiteSucker|SiteSucker|SiteSucker|SiteSucker|SiteSucker|SiteSucker|SiteSucker|
+|2527|6846733943|Automatic|❌|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|
+|2526|6841177668|Automatic|❌|Minecraft Dungeons|Minecraft Dungeons|Minecraft Dungeons|Minecraft Dungeons|Minecraft Dungeons|Minecraft Dungeons|
 |2525|6840866819|Automatic|Beer Tap: Fill Up|Beer Tap: Fill Up|Beer Tap: Fill Up|Beer Tap: Fill Up|Beer Tap: Fill Up|Beer Tap: Fill Up|❌|
 |2524|6832087760|Automatic|Chord Lab|Chord Lab|Chord Lab|Chord Lab|Chord Lab: Chord Synth|Chord Lab: Chord Synth|Chord Lab|
 |2523|1055636344|Automatic|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|AUM - Audio Mixer|
@@ -2322,7 +2325,7 @@ So far, we've covered `7` `Countries or Regions` and  `2525` `Apps` <br />Push n
 |213|6463616555|Automatic|❌|Ticket to Ride®|Ticket to Ride®|Ticket to Ride®|Ticket to Ride®|Ticket to Ride®|Ticket to Ride®|
 |212|6477835115|Automatic|❌|Papa's Paleteria To Go!|Papa's Paleteria To Go!|Papa's Paleteria To Go!|Papa's Paleteria To Go!|Papa's Paleteria To Go!|Papa's Paleteria To Go!|
 |211|6449003064|Automatic|Goblin Tools|Goblin Tools|Goblin Tools|Goblin Tools|Goblin Tools|Goblin Tools|Goblin Tools|
-|210|6670199903|Automatic|❌|StreetPro Racing|StreetPro Racing|StreetPro Racing|StreetPro Racing|StreetPro Racing|StreetPro Racing|
+|210|6670199903|Automatic|❌|StreetPro: Driving Simulator|StreetPro: Driving Simulator|StreetPro: Driving Simulator|StreetPro: Driving Simulator|StreetPro: Driving Simulator|StreetPro: Driving Simulator|
 |209| ~~6505058041~~ |Automatic| ~~❌~~ | ~~Quakeline~~ | ~~Quakeline~~ | ~~Quakeline~~ | ~~Quakeline~~ | ~~Quakeline~~ | ~~Quakeline~~ |
 |208|6744445187|Automatic|❌|The Platform - Survive|The Platform - Survive|The Platform - Survive|The Platform - Survive|The Platform - Survive|❌|
 |207|6469419567|Automatic|❌|Overwinter Survival|Overwinter Survival|Overwinter Survival|Overwinter Survival|Overwinter Survival|Overwinter Survival|
