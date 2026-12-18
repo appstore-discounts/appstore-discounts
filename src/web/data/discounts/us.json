@@ -1,5 +1,505 @@
 [
   {
+    "trackId": 510249014,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$0.99",
+        "to": "Free",
+        "range": "[Free ~ $0.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id510249014",
+    "trackName": "Level HD.",
+    "firstRecordedAt": 1721960142187
+  },
+  {
+    "trackId": 1027403357,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$1.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $1.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1027403357",
+    "trackName": "One Way: The Elevator",
+    "firstRecordedAt": 1748552546748
+  },
+  {
+    "trackId": 1059911569,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$1.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $1.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1059911569",
+    "trackName": "Rusty Lake Hotel",
+    "firstRecordedAt": 1745568184983
+  },
+  {
+    "trackId": 1142016085,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $2.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1142016085",
+    "trackName": "Rusty Lake: Roots",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 1159700098,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "$1.99",
+        "range": "[$1.99 ~ $4.99]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "$1.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1159700098",
+    "trackName": "To the Moon",
+    "firstRecordedAt": 1721960142187
+  },
+  {
+    "trackId": 1160943124,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$0.99",
+        "to": "Free",
+        "range": "[Free ~ $1.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1160943124",
+    "trackName": "Speech to Text : Voice to Text",
+    "firstRecordedAt": 1752329477829
+  },
+  {
+    "trackId": 1444636541,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Yearly Subscription",
+        "from": "$39.99",
+        "to": "$29.99",
+        "range": "[$7.99 ~ $39.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1444636541",
+    "trackName": "Photomator – Photo Editor",
+    "firstRecordedAt": 1723994479838
+  },
+  {
+    "trackId": 1453808408,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "$1.99",
+        "range": "[$1.99 ~ $2.99]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "$1.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1453808408",
+    "trackName": "Juicy Realm",
+    "firstRecordedAt": 1722784406759
+  },
+  {
+    "trackId": 1472184189,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $2.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1472184189",
+    "trackName": "The White Door",
+    "firstRecordedAt": 1745375383677
+  },
+  {
+    "trackId": 1511788295,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$8.99",
+        "to": "$5.99",
+        "range": "[$5.99 ~ $8.99]"
+      }
+    ],
+    "price": 5.99,
+    "formattedPrice": "$5.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1511788295",
+    "trackName": "Crying Suns",
+    "firstRecordedAt": 1757700886286
+  },
+  {
+    "trackId": 1512838461,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "Free",
+        "range": "[Free ~ $2.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1512838461",
+    "trackName": "DayCircle - Day counter",
+    "firstRecordedAt": 1722784406759
+  },
+  {
+    "trackId": 1518385711,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$0.99",
+        "to": "$0.29",
+        "range": "[$0.29 ~ $0.99]"
+      }
+    ],
+    "price": 0.29,
+    "formattedPrice": "$0.29",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1518385711",
+    "trackName": "Mindcell",
+    "firstRecordedAt": 1795476365275
+  },
+  {
+    "trackId": 1580067723,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "$0.99",
+        "range": "[$0.39 ~ $2.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1580067723",
+    "trackName": "Wall of insanity",
+    "firstRecordedAt": 1745614934030
+  },
+  {
+    "trackId": 1619867109,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "$3.99",
+        "range": "[$3.99 ~ $4.99]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "$3.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1619867109",
+    "trackName": "Finding Paradise",
+    "firstRecordedAt": 1754960505653
+  },
+  {
+    "trackId": 1642601792,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $2.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1642601792",
+    "trackName": "The Past Within",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 1665706687,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $2.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1665706687",
+    "trackName": "Underground Blossom",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 6459738231,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$59.99",
+        "to": "$29.99",
+        "range": "[$29.99 ~ $59.99]"
+      }
+    ],
+    "price": 29.99,
+    "formattedPrice": "$29.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6459738231",
+    "trackName": "Lies of P",
+    "firstRecordedAt": 1725636889563
+  },
+  {
+    "trackId": 6740814979,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $2.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6740814979",
+    "trackName": "Follow the meaning",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 6449046261,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$0.99",
+        "to": "$0.29",
+        "range": "[$0.29 ~ $2.00]"
+      }
+    ],
+    "price": 0.29,
+    "formattedPrice": "$0.29",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6449046261",
+    "trackName": "Crystania Wars 2-Roguelike TD",
+    "firstRecordedAt": 1745431369334
+  },
+  {
+    "trackId": 6740755738,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "$2.49",
+        "range": "[$2.49 ~ $4.99]"
+      }
+    ],
+    "price": 2.49,
+    "formattedPrice": "$2.49",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6740755738",
+    "trackName": "Lost in Fantaland",
+    "firstRecordedAt": 1751271520560
+  },
+  {
+    "trackId": 6742139144,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$6.99",
+        "to": "$4.89",
+        "range": "[$1.99 ~ $6.99]"
+      }
+    ],
+    "price": 4.89,
+    "formattedPrice": "$4.89",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6742139144",
+    "trackName": "Nekopara Love Project Vol.1",
+    "firstRecordedAt": 1755249235896
+  },
+  {
+    "trackId": 6740197039,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$6.99",
+        "to": "$1.99",
+        "range": "[$1.99 ~ $6.99]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "$1.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6740197039",
+    "trackName": "Shambles: Sons of Apocalypse",
+    "firstRecordedAt": 1786279688892
+  },
+  {
+    "trackId": 6748751735,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "$2.99",
+        "range": ""
+      }
+    ],
+    "price": 2.99,
+    "formattedPrice": "$2.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6748751735",
+    "trackName": "Servant of the Lake",
+    "firstRecordedAt": 1786561258693
+  },
+  {
+    "trackId": 6760401505,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$24.99",
+        "to": "$14.99",
+        "range": "[$14.99 ~ $24.99]"
+      }
+    ],
+    "price": 14.99,
+    "formattedPrice": "$14.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6760401505",
+    "trackName": "Fantasy Life i",
+    "firstRecordedAt": 1787230045740
+  },
+  {
+    "trackId": 6786115854,
+    "region": "us",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$9.99",
+        "to": "$5.99",
+        "range": "[$4.99 ~ $9.99]"
+      }
+    ],
+    "price": 5.99,
+    "formattedPrice": "$5.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6786115854",
+    "trackName": "No More Slimes!!: Idle Action",
+    "firstRecordedAt": 1787838577561
+  },
+  {
     "trackId": 1059218666,
     "region": "us",
     "timestamp": 1797535874667,
@@ -1980,7 +2480,7 @@
         "name": "Price",
         "from": "$0.99",
         "to": "$0.39",
-        "range": "[$0.39 ~ $0.99]"
+        "range": "[$0.29 ~ $0.99]"
       }
     ],
     "price": 0.39,
@@ -9406,7 +9906,7 @@
         "name": "Price",
         "from": "$5.99",
         "to": "$2.99",
-        "range": "[$1.99 ~ $5.99]"
+        "range": "[$1.99 ~ $6.99]"
       }
     ],
     "price": 2.99,
@@ -13965,7 +14465,7 @@
         "name": "Price",
         "from": "$6.99",
         "to": "$5.99",
-        "range": "[Free ~ $6.99]"
+        "range": "[Free ~ $7.99]"
       }
     ],
     "price": 5.99,
@@ -35426,7 +35926,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$3.99",
-        "range": "[$3.99 ~ $4.99]"
+        "range": "[$2.49 ~ $4.99]"
       }
     ],
     "price": 3.99,
@@ -52531,7 +53031,7 @@
         "name": "Price",
         "from": "$6.99",
         "to": "Free",
-        "range": "[Free ~ $6.99]"
+        "range": "[Free ~ $7.99]"
       }
     ],
     "price": 0,
@@ -54951,7 +55451,7 @@
         "name": "Price",
         "from": "$6.99",
         "to": "$3.99",
-        "range": "[Free ~ $6.99]"
+        "range": "[Free ~ $7.99]"
       }
     ],
     "price": 3.99,

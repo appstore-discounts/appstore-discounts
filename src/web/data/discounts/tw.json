@@ -1,5 +1,125 @@
 [
   {
+    "trackId": 1160943124,
+    "region": "tw",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$30.00",
+        "to": "免費",
+        "range": "[免費 ~ $60.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1160943124",
+    "trackName": "Speech to Text : Voice to Text",
+    "firstRecordedAt": 1752329477829
+  },
+  {
+    "trackId": 1472184189,
+    "region": "tw",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$90.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $90.00]"
+      }
+    ],
+    "price": 30,
+    "formattedPrice": "$30.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1472184189",
+    "trackName": "The White Door",
+    "firstRecordedAt": 1745375383677
+  },
+  {
+    "trackId": 6740814979,
+    "region": "tw",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$90.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $90.00]"
+      }
+    ],
+    "price": 30,
+    "formattedPrice": "$30.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6740814979",
+    "trackName": "Follow the meaning",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 6449046261,
+    "region": "tw",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$30.00",
+        "to": "$10.00",
+        "range": "[$10.00 ~ $60.00]"
+      }
+    ],
+    "price": 10,
+    "formattedPrice": "$10.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6449046261",
+    "trackName": "水晶戰爭2-精品生存Roguelike策略塔防單機獨立遊戲",
+    "firstRecordedAt": 1745431369334
+  },
+  {
+    "trackId": 6760401505,
+    "region": "tw",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$790.00",
+        "to": "$470.00",
+        "range": "[$470.00 ~ $790.00]"
+      }
+    ],
+    "price": 470,
+    "formattedPrice": "$470.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6760401505",
+    "trackName": "奇幻生活ｉ",
+    "firstRecordedAt": 1787230045740
+  },
+  {
+    "trackId": 6749684876,
+    "region": "tw",
+    "timestamp": 1797585099531,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "永久方案",
+        "from": "$290.00",
+        "to": "$250.00",
+        "range": "[$220.00 ~ $290.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6749684876",
+    "trackName": "阿爾基奧涅：化學拼圖",
+    "firstRecordedAt": 1789225426600
+  },
+  {
     "trackId": 510249014,
     "region": "tw",
     "timestamp": 1797535874667,
@@ -9748,7 +9868,7 @@
         "name": "Price",
         "from": "$190.00",
         "to": "$90.00",
-        "range": "[$60.00 ~ $190.00]"
+        "range": "[$60.00 ~ $250.00]"
       }
     ],
     "price": 90,
@@ -14293,7 +14413,7 @@
         "name": "Price",
         "from": "$220.00",
         "to": "$190.00",
-        "range": "[免費 ~ $220.00]"
+        "range": "[免費 ~ $290.00]"
       }
     ],
     "price": 190,
@@ -14413,7 +14533,7 @@
         "name": "Price",
         "from": "$220.00",
         "to": "$190.00",
-        "range": "[免費 ~ $220.00]"
+        "range": "[免費 ~ $290.00]"
       }
     ],
     "price": 190,
@@ -53071,7 +53191,7 @@
         "name": "Price",
         "from": "$220.00",
         "to": "免費",
-        "range": "[免費 ~ $220.00]"
+        "range": "[免費 ~ $290.00]"
       }
     ],
     "price": 0,
@@ -55813,7 +55933,7 @@
         "name": "Price",
         "from": "$220.00",
         "to": "$120.00",
-        "range": "[免費 ~ $220.00]"
+        "range": "[免費 ~ $290.00]"
       }
     ],
     "price": 120,
@@ -55853,7 +55973,7 @@
         "name": "Price",
         "from": "$220.00",
         "to": "$120.00",
-        "range": "[免費 ~ $220.00]"
+        "range": "[免費 ~ $290.00]"
       }
     ],
     "price": 120,
