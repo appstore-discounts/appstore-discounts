@@ -1,12 +1,15 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2532` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2535` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2535|740191225|Automatic|❌|737 Flight Simulator|737 Flight Simulator|737 Flight Simulator|737 Flight Simulator|737 Flight Simulator|737 Flight Simulator|
+|2534|6844039835|Automatic|❌|Outbreak Colony: 殭屍生存RTS|Outbreak Colony: 殭屍生存RTS|Outbreak Colony: 殭屍生存RTS|Outbreak Colony: Horde Defense|Outbreak Colony: Horde Defence|Outbreak Colony: Defesa zombie|
+|2533|6828562360|Automatic|CrackGate|CrackGate|CrackGate|CrackGate|CrackGate|CrackGate|CrackGate|
 |2532|949490225|Automatic|Print to Size – 匹配打印|Print to Size|Print to Size|Print to Size|Print to Size|Print to Size|Print to Size|
 |2531|6756336898|Automatic|三国英雄传奇-开局千抽自选SSR|❌|❌|❌|❌|❌|❌|
 |2530|6846028603|Automatic|❌|這座小鎮有點強|這座小鎮有點強|這座小鎮有點強|這座小鎮有點強|這座小鎮有點強|這座小鎮有點強|

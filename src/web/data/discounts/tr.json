@@ -1,5 +1,85 @@
 [
   {
+    "trackId": 6742457882,
+    "region": "tr",
+    "timestamp": 1797614772528,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Deco Plus",
+        "from": "₺124,99",
+        "to": "₺81,99",
+        "range": "[₺81,99 ~ ₺124,99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6742457882",
+    "trackName": "Deco: Wallpaper & Stickers",
+    "firstRecordedAt": 1745384546601
+  },
+  {
+    "trackId": 6760838876,
+    "region": "tr",
+    "timestamp": 1797614772528,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺59,99",
+        "to": "Free",
+        "range": "[Free ~ ₺59,99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6760838876",
+    "trackName": "Oldi - Phone Camera",
+    "firstRecordedAt": 1779809260240
+  },
+  {
+    "trackId": 6785263681,
+    "region": "tr",
+    "timestamp": 1797614772528,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺19,99",
+        "to": "₺9,99",
+        "range": "[₺8,99 ~ ₺19,99]"
+      }
+    ],
+    "price": 9.99,
+    "formattedPrice": "₺9,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6785263681",
+    "trackName": "Garage King | Sanayi",
+    "firstRecordedAt": 1783565841644
+  },
+  {
+    "trackId": 6807992874,
+    "region": "tr",
+    "timestamp": 1797614772528,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺19,99",
+        "to": "₺9,99",
+        "range": "[₺9,99 ~ ₺19,99]"
+      }
+    ],
+    "price": 9.99,
+    "formattedPrice": "₺9,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6807992874",
+    "trackName": "Galeri: Kurtuluş",
+    "firstRecordedAt": 1789036952061
+  },
+  {
     "trackId": 1160943124,
     "region": "tr",
     "timestamp": 1797585099531,
@@ -1757,7 +1837,7 @@
         "name": "Price",
         "from": "₺249,99",
         "to": "₺199,99",
-        "range": "[₺49,99 ~ ₺249,99]"
+        "range": "[₺49,99 ~ ₺299,99]"
       }
     ],
     "price": 199.99,
@@ -7253,7 +7333,7 @@
         "name": "Price",
         "from": "₺199,99",
         "to": "₺49,99",
-        "range": "[₺49,99 ~ ₺249,99]"
+        "range": "[₺49,99 ~ ₺299,99]"
       }
     ],
     "price": 49.99,
@@ -7573,7 +7653,7 @@
         "name": "Price",
         "from": "₺249,99",
         "to": "₺149,99",
-        "range": "[₺49,99 ~ ₺249,99]"
+        "range": "[₺49,99 ~ ₺299,99]"
       }
     ],
     "price": 149.99,
@@ -9627,7 +9707,7 @@
         "name": "Deco Plus",
         "from": "₺124,99",
         "to": "₺104,99",
-        "range": "[₺104,99 ~ ₺124,99]"
+        "range": "[₺81,99 ~ ₺124,99]"
       }
     ],
     "price": 0,

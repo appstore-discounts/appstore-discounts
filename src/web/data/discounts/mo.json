@@ -1,5 +1,105 @@
 [
   {
+    "trackId": 495937600,
+    "region": "mo",
+    "timestamp": 1797614772528,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 4.99",
+        "to": "USD 0.99",
+        "range": "[USD 0.99 ~ USD 4.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "USD 0.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id495937600",
+    "trackName": "The Tiny Bang Story",
+    "firstRecordedAt": 1759327934089
+  },
+  {
+    "trackId": 1437211990,
+    "region": "mo",
+    "timestamp": 1797614772528,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 6.99",
+        "to": "USD 0.99",
+        "range": "[USD 0.99 ~ USD 6.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "USD 0.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id1437211990",
+    "trackName": "地下城與治療者 : Raid Manager",
+    "firstRecordedAt": 1751072431721
+  },
+  {
+    "trackId": 1490100895,
+    "region": "mo",
+    "timestamp": 1797614772528,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 4.99",
+        "to": "USD 1.99",
+        "range": "[USD 1.99 ~ USD 4.99]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "USD 1.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id1490100895",
+    "trackName": "Happy Game :)",
+    "firstRecordedAt": 1769480796092
+  },
+  {
+    "trackId": 6504841512,
+    "region": "mo",
+    "timestamp": 1797614772528,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 4.99",
+        "to": "USD 2.49",
+        "range": "[USD 2.49 ~ USD 4.99]"
+      }
+    ],
+    "price": 2.49,
+    "formattedPrice": "USD 2.49",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6504841512",
+    "trackName": "Halls of Torment: Premium",
+    "firstRecordedAt": 1745334141417
+  },
+  {
+    "trackId": 6760838876,
+    "region": "mo",
+    "timestamp": 1797614772528,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 0.99",
+        "to": "免費",
+        "range": "[免費 ~ USD 0.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6760838876",
+    "trackName": "Oldi - Phone Camera",
+    "firstRecordedAt": 1779809260240
+  },
+  {
     "trackId": 1160943124,
     "region": "mo",
     "timestamp": 1797585099531,
@@ -7626,7 +7726,7 @@
         "name": "Price",
         "from": "USD 4.99",
         "to": "USD 2.99",
-        "range": "[USD 2.99 ~ USD 4.99]"
+        "range": "[USD 2.49 ~ USD 4.99]"
       }
     ],
     "price": 2.99,
@@ -9770,7 +9870,7 @@
         "name": "Price",
         "from": "USD 5.99",
         "to": "USD 2.99",
-        "range": "[USD 1.99 ~ USD 6.99]"
+        "range": "[USD 0.99 ~ USD 6.99]"
       }
     ],
     "price": 2.99,
@@ -13535,7 +13635,7 @@
         "name": "Price",
         "from": "USD 4.99",
         "to": "USD 3.49",
-        "range": "[USD 2.99 ~ USD 4.99]"
+        "range": "[USD 2.49 ~ USD 4.99]"
       }
     ],
     "price": 3.49,
@@ -14277,7 +14377,7 @@
         "name": "Price",
         "from": "USD 6.99",
         "to": "USD 5.99",
-        "range": "[免費 ~ USD 6.99]"
+        "range": "[免費 ~ USD 7.99]"
       }
     ],
     "price": 5.99,
@@ -18078,7 +18178,7 @@
         "name": "Price",
         "from": "USD 4.99",
         "to": "USD 2.99",
-        "range": "[USD 2.99 ~ USD 4.99]"
+        "range": "[USD 2.49 ~ USD 4.99]"
       }
     ],
     "price": 2.99,
@@ -22988,7 +23088,7 @@
         "name": "Price",
         "from": "USD 4.99",
         "to": "USD 2.99",
-        "range": "[USD 2.99 ~ USD 4.99]"
+        "range": "[USD 2.49 ~ USD 4.99]"
       }
     ],
     "price": 2.99,
@@ -26828,7 +26928,7 @@
         "name": "Price",
         "from": "USD 4.99",
         "to": "USD 2.99",
-        "range": "[USD 2.99 ~ USD 4.99]"
+        "range": "[USD 2.49 ~ USD 4.99]"
       }
     ],
     "price": 2.99,
@@ -30451,7 +30551,7 @@
         "name": "Price",
         "from": "USD 4.99",
         "to": "USD 2.99",
-        "range": "[USD 2.99 ~ USD 4.99]"
+        "range": "[USD 2.49 ~ USD 4.99]"
       }
     ],
     "price": 2.99,
@@ -34888,7 +34988,7 @@
         "name": "Price",
         "from": "USD 4.99",
         "to": "USD 2.99",
-        "range": "[USD 2.99 ~ USD 4.99]"
+        "range": "[USD 2.49 ~ USD 4.99]"
       }
     ],
     "price": 2.99,
@@ -39239,7 +39339,7 @@
         "name": "Price",
         "from": "USD 4.99",
         "to": "USD 2.99",
-        "range": "[USD 2.99 ~ USD 4.99]"
+        "range": "[USD 2.49 ~ USD 4.99]"
       }
     ],
     "price": 2.99,
@@ -46484,7 +46584,7 @@
         "name": "Price",
         "from": "USD 4.99",
         "to": "USD 3.99",
-        "range": "[USD 2.99 ~ USD 4.99]"
+        "range": "[USD 2.49 ~ USD 4.99]"
       }
     ],
     "price": 3.99,
@@ -50981,7 +51081,7 @@
         "name": "Price",
         "from": "USD 6.99",
         "to": "免費",
-        "range": "[免費 ~ USD 6.99]"
+        "range": "[免費 ~ USD 7.99]"
       }
     ],
     "price": 0,
@@ -53407,7 +53507,7 @@
         "name": "Price",
         "from": "USD 6.99",
         "to": "USD 3.99",
-        "range": "[免費 ~ USD 6.99]"
+        "range": "[免費 ~ USD 7.99]"
       }
     ],
     "price": 3.99,

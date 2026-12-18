@@ -60184,6 +60184,22 @@
     "history": [
       [
         {
+          "timestamp": 1797614772528,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {
+            "Bundle O' Monkey Money": "₺199,99",
+            "Tower Unlock All Upgrades": "₺59,99",
+            "Pile O' Monkey Money": "₺199,99",
+            "500 Monkey Money": "₺59,99",
+            "Vault O' Tokens": "₺599,99",
+            "Double Cash Mode": "₺599,99",
+            "Vault O' Monkey Money": "₺1.299,99",
+            "Rank Up": "₺59,99",
+            "Bigger Beacons": "₺59,99"
+          }
+        },
+        {
           "timestamp": 1797585099531,
           "price": 199.99,
           "formattedPrice": "₺199,99",
@@ -78082,6 +78098,39 @@
       ]
     ]
   },
+  "740191225": {
+    "trackId": 740191225,
+    "trackName": "737 Flight Simulator",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 119.99,
+      "formattedPrice": "₺119,99",
+      "All planes": "₺119,99",
+      "Unlock all missions immediatelly": "₺59,99",
+      "Mission builder": "₺249,99"
+    },
+    "minPriceInfo": {
+      "price": 119.99,
+      "formattedPrice": "₺119,99",
+      "All planes": "₺119,99",
+      "Unlock all missions immediatelly": "₺59,99",
+      "Mission builder": "₺249,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "All planes": "₺119,99",
+            "Unlock all missions immediatelly": "₺59,99",
+            "Mission builder": "₺249,99"
+          }
+        }
+      ]
+    ]
+  },
   "744321889": {
     "trackId": 744321889,
     "trackName": "Unicode Pad Pro with keyboards",
@@ -86879,14 +86928,22 @@
     "trackName": "The Pyraplex",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 229.99,
       "formattedPrice": "₺229,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -263660,7 +263717,7 @@
     "maxPriceInfo": {
       "price": 59.99,
       "formattedPrice": "₺59,99",
-      "2025春イースタースキン": "₺49,99",
+      "2025春イースタースキン": "₺59,99",
       "2025春さくらスキン": "₺19,99",
       "2025春ネモフィラスキン": "₺19,99",
       "2025春いちごスキン": "₺19,99",
@@ -263725,6 +263782,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797614772528,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Wacky Halloween Set": "₺59,99",
+            "2025春イースタースキン": "₺59,99",
+            "Halloween Party": "₺59,99",
+            "Pixel Hero's Journey": "₺59,99",
+            "Waterside": "₺59,99",
+            "Night Chill": "₺59,99",
+            "Secret Church": "₺59,99",
+            "Wizard's Room": "₺29,99",
+            "Starry Night": "₺59,99",
+            "Mysterious Underwater Land": "₺29,99"
+          }
+        },
         {
           "timestamp": 1797585099531,
           "price": 59.99,
@@ -269871,10 +269945,10 @@
       "Kotte PQ 32000": "₺49,99",
       "Claas Xerion 5000": "₺99,99",
       "John Deere 8R 410": "₺119,99",
-      "Mack Trucks Black Anthem 6x4": "₺99,99",
-      "Farmet Fantom 1250 Pro": "₺49,99",
-      "JCB 541-70 AGRI PRO": "₺99,99",
-      "Krone BiG M 450": "₺99,99"
+      "Mack Trucks Black Anthem 6x4": "₺119,99",
+      "Farmet Fantom 1250 Pro": "₺59,99",
+      "JCB 541-70 AGRI PRO": "₺119,99",
+      "Krone BiG M 450": "₺119,99"
     },
     "minPriceInfo": {
       "price": 79.99,
@@ -269902,6 +269976,25 @@
       "Krone BiG M 450": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 229,
+          "formattedPrice": "₺229,00",
+          "inAppPurchases": {
+            "200'000 Coins": "₺59,99",
+            "1'000'000 Coins": "₺199,99",
+            "Mack Trucks Black Anthem 6x4": "₺119,99",
+            "500'000 Coins": "₺119,99",
+            "Farmet Fantom 1250 Pro": "₺59,99",
+            "JCB 541-70 AGRI PRO": "₺119,99",
+            "Krone BiG M 450": "₺119,99",
+            "John Deere 8R 410": "₺119,99",
+            "New Holland T8.435 Genesis": "₺119,99",
+            "Case IH Speed-Tiller": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796415697681,
@@ -293526,9 +293619,19 @@
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
-      "Deco Plus": "₺104,99"
+      "Deco Plus": "₺81,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Deco Plus": "₺81,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1792522570183,
@@ -324904,11 +325007,21 @@
       "Oldi Unlimited": "₺29,99"
     },
     "minPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99",
+      "price": 0,
+      "formattedPrice": "Free",
       "Oldi Unlimited": "₺29,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Oldi Unlimited": "₺29,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -326955,6 +327068,14 @@
       "formattedPrice": "₺8,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1791263120623,
@@ -330635,6 +330756,14 @@
       "formattedPrice": "₺9,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1791263120623,
@@ -335982,14 +336111,22 @@
     "trackName": "Tiny Computers",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797464801014,
@@ -338982,7 +339119,8 @@
       "Orange Blitz": "₺119,99",
       "White Blitz": "₺119,99",
       "Midnight": "₺119,99",
-      "Change Valet": "₺199,99"
+      "Change Valet": "₺199,99",
+      "Edit Names": "₺399,99"
     },
     "minPriceInfo": {
       "price": 399.99,
@@ -338996,9 +339134,29 @@
       "Orange Blitz": "₺119,99",
       "White Blitz": "₺119,99",
       "Midnight": "₺119,99",
-      "Change Valet": "₺199,99"
+      "Change Valet": "₺199,99",
+      "Edit Names": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {
+            "Edit Names": "₺399,99",
+            "Windmill Whip": "₺119,99",
+            "Ton-ton": "₺119,99",
+            "Maverick": "₺119,99",
+            "Blue Blitz": "₺119,99",
+            "Brushed": "₺119,99",
+            "Teal Blitz": "₺119,99",
+            "Orange Blitz": "₺119,99",
+            "White Blitz": "₺119,99",
+            "Midnight": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796438769522,
@@ -339625,6 +339783,52 @@
           "timestamp": 1797552806722,
           "price": 399.99,
           "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6844039835": {
+    "trackId": 6844039835,
+    "trackName": "Outbreak Colony: Horde Defence",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 184.99,
+      "formattedPrice": "₺184,99"
+    },
+    "minPriceInfo": {
+      "price": 184.99,
+      "formattedPrice": "₺184,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 184.99,
+          "formattedPrice": "₺184,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6828562360": {
+    "trackId": 6828562360,
+    "trackName": "CrackGate",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
+    },
+    "minPriceInfo": {
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
           "inAppPurchases": {}
         }
       ]

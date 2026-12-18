@@ -193458,8 +193458,8 @@
   "6473332700": {
     "name": "逐鹿 - 历史沙盘战棋",
     "maxPriceInfo": {
-      "price": 45,
-      "formattedPrice": "¥45.00",
+      "price": 48,
+      "formattedPrice": "¥48.00",
       "自创武将": "¥24.00",
       "战国七雄": "¥36.00",
       "楚汉争霸": "¥36.00",
@@ -193526,6 +193526,25 @@
       "地图存档": "¥12.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 48,
+          "formattedPrice": "¥48.00",
+          "inAppPurchases": {
+            "自创武将": "¥18.00",
+            "战国七雄": "¥36.00",
+            "群雄争霸": "¥18.00",
+            "楚汉争霸": "¥36.00",
+            "自创地图": "¥24.00",
+            "无双战神": "¥36.00",
+            "镇海神威": "¥18.00",
+            "自创武将朝代特色兵种补丁": "¥48.00",
+            "重振汉室": "¥18.00",
+            "冠绝天下": "¥36.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797585099531,
@@ -243494,11 +243513,21 @@
       "Oldi 无限": "¥3.00"
     },
     "minPriceInfo": {
-      "price": 8,
-      "formattedPrice": "¥8.00",
+      "price": 0,
+      "formattedPrice": "免费",
       "Oldi 无限": "¥3.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Oldi 无限": "¥3.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794578326520,
@@ -248979,14 +249008,22 @@
   "6768040383": {
     "name": "GR Snap - 理光GR无线传图",
     "maxPriceInfo": {
-      "price": 50,
-      "formattedPrice": "¥50.00"
+      "price": 68,
+      "formattedPrice": "¥68.00"
     },
     "minPriceInfo": {
       "price": 50,
       "formattedPrice": "¥50.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 68,
+          "formattedPrice": "¥68.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795118369176,
@@ -249490,6 +249527,27 @@
             "98元礼包": "¥98.00",
             "648元礼包": "¥648.00"
           }
+        }
+      ]
+    ]
+  },
+  "6828562360": {
+    "name": "CrackGate",
+    "maxPriceInfo": {
+      "price": 15,
+      "formattedPrice": "¥15.00"
+    },
+    "minPriceInfo": {
+      "price": 15,
+      "formattedPrice": "¥15.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797614772528,
+          "price": 15,
+          "formattedPrice": "¥15.00",
+          "inAppPurchases": {}
         }
       ]
     ]
