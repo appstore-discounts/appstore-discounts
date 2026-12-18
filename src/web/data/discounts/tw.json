@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 443646748,
+    "region": "tw",
+    "timestamp": 1797629887047,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Premium",
+        "from": "$620.00",
+        "to": "$300.00",
+        "range": "[$300.00 ~ $1,260.00]"
+      }
+    ],
+    "price": 120,
+    "formattedPrice": "$120.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id443646748",
+    "trackName": "健身夥伴+：健身房鍛煉",
+    "firstRecordedAt": 1788900351663
+  },
+  {
     "trackId": 495937600,
     "region": "tw",
     "timestamp": 1797614772528,
@@ -18,33 +38,6 @@
     "trackViewUrl": "https://apps.apple.com/tw/app/id495937600",
     "trackName": "The Tiny Bang Story",
     "firstRecordedAt": 1759327934089
-  },
-  {
-    "trackId": 966489322,
-    "region": "tw",
-    "timestamp": 1797614772528,
-    "discounts": [
-      {
-        "type": "inAppPurchase",
-        "name": "生辰-季度会员",
-        "from": "$390.00",
-        "to": "$90.00",
-        "range": "[$90.00 ~ $390.00]"
-      },
-      {
-        "type": "inAppPurchase",
-        "name": "永久会员",
-        "from": "$490.00",
-        "to": "$390.00",
-        "range": "[$390.00 ~ $690.00]"
-      }
-    ],
-    "price": 0,
-    "formattedPrice": "免費",
-    "currency": "TWD",
-    "trackViewUrl": "https://apps.apple.com/tw/app/id966489322",
-    "trackName": "生辰 — 桌面时间小组件",
-    "firstRecordedAt": 1721960142187
   },
   {
     "trackId": 1437211990,

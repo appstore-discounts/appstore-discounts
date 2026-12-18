@@ -115596,12 +115596,25 @@
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
-      "All Access Yearly": "₺1.499,99",
+      "All Access Yearly": "₺799,99",
       "Early Access Weekly": "₺99,99",
       "All Access Weekly": "₺249,99",
       "Early Weeks Annual Offer": "₺799,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797629887047,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "All Access Yearly": "₺799,99",
+            "All Access Weekly": "₺249,99",
+            "Early Access Weekly": "₺99,99",
+            "Early Weeks Annual Offer": "₺799,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1789601594897,
@@ -133169,16 +133182,16 @@
       "US$99.9 Chips": "₺5.999,99",
       "US$29.99 Chips": "₺1.999,99",
       "US$49.9 Chips": "₺2.999,99",
-      "$10,000 chips": "₺49,99",
-      "$33,000 chips": "₺149,99",
-      "$120,000 chips": "₺499,99",
-      "$250,000 chips": "₺999,99",
-      "$650,000 chips": "₺2.499,99",
-      "$1,500,000 chips": "₺4.999,99",
-      "$1,000,000 chips": "₺49,99",
-      "$5,000,000 chips": "₺149,99",
-      "$50,000,000 chips": "₺499,99",
-      "$200,000,000 chips": "₺999,99"
+      "$10,000 chips": "₺59,99",
+      "$33,000 chips": "₺199,99",
+      "$120,000 chips": "₺599,99",
+      "$250,000 chips": "₺1.299,99",
+      "$650,000 chips": "₺2.999,99",
+      "$1,500,000 chips": "₺5.999,99",
+      "$1,000,000 chips": "₺59,99",
+      "$5,000,000 chips": "₺199,99",
+      "$50,000,000 chips": "₺599,99",
+      "$200,000,000 chips": "₺1.299,99"
     },
     "minPriceInfo": {
       "price": 599.99,
@@ -133201,6 +133214,25 @@
       "$200,000,000 chips": "₺899,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797629887047,
+          "price": 799.99,
+          "formattedPrice": "₺799,99",
+          "inAppPurchases": {
+            "$10,000 chips": "₺59,99",
+            "$33,000 chips": "₺199,99",
+            "$120,000 chips": "₺599,99",
+            "$250,000 chips": "₺1.299,99",
+            "$650,000 chips": "₺2.999,99",
+            "$1,500,000 chips": "₺5.999,99",
+            "$1,000,000 chips": "₺59,99",
+            "$5,000,000 chips": "₺199,99",
+            "$50,000,000 chips": "₺599,99",
+            "$200,000,000 chips": "₺1.299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -266698,6 +266730,25 @@
     "history": [
       [
         {
+          "timestamp": 1797629887047,
+          "price": 229,
+          "formattedPrice": "₺229,00",
+          "inAppPurchases": {
+            "1'000'000 Coins": "₺199,99",
+            "200'000 Coins": "₺59,99",
+            "500'000 Coins": "₺119,99",
+            "Amazone CITAN 15001-C": "₺59,99",
+            "New Holland T8.435 Genesis": "₺119,99",
+            "ClaasLexion8900+ConvioFlex1380": "₺199,99",
+            "Krone BiG Pack 1290 HDP VC": "₺59,99",
+            "Case IH Speed-Tiller": "₺59,99",
+            "KINZE 3665 Blue Drive": "₺59,99",
+            "Versatile 4WD 620": "₺119,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797614772528,
           "price": 229,
           "formattedPrice": "₺229,00",
@@ -290300,6 +290351,16 @@
     "history": [
       [
         {
+          "timestamp": 1797629887047,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Deco Plus": "₺104,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797614772528,
           "price": 0,
           "formattedPrice": "Free",
@@ -308495,6 +308556,25 @@
       "50 ticket": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797629887047,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "5 ticket": "₺19,99",
+            "passatb8": "₺59,99",
+            "5 gold": "₺19,99",
+            "sonsuz paket": "₺249,99",
+            "10 ticket": "₺29,99",
+            "15 gold": "₺39,99",
+            "30000 money": "₺19,99",
+            "10 gold": "₺29,99",
+            "porches": "₺59,99",
+            "15 ticket": "₺39,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797535874667,
@@ -327597,7 +327677,8 @@
       "MIX OFFER 11": "₺599,99",
       "Tower Hall Sale": "₺249,99",
       "Hero Faustus Sale": "₺339,99",
-      "Spell Regson Sale": "₺199,99"
+      "Spell Regson Sale": "₺199,99",
+      "MIX OFFER 13": "₺799,99"
     },
     "minPriceInfo": {
       "SHOWCASE OFFER 07": "₺249,99",
@@ -327649,9 +327730,29 @@
       "MIX OFFER 11": "₺499,99",
       "Tower Hall Sale": "₺249,99",
       "Hero Faustus Sale": "₺339,99",
-      "Spell Regson Sale": "₺199,99"
+      "Spell Regson Sale": "₺199,99",
+      "MIX OFFER 13": "₺799,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797629887047,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Tower Hall Sale": "₺249,99",
+            "Hero Faustus Sale": "₺339,99",
+            "Spell Regson Sale": "₺199,99",
+            "Hero Drakkan": "₺399,99",
+            "MIX OFFER 13": "₺799,99",
+            "Tower Sniper": "₺399,99",
+            "ALL TOWERS BUNDLE": "₺1.299,99",
+            "Gems Handful": "₺199,99",
+            "Hero Ashbite": "₺399,99",
+            "Gems Pouch": "₺299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797464801014,
@@ -332575,13 +332676,25 @@
     "name": "Grounds Up: Business Tycoon",
     "maxPriceInfo": {
       "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "formattedPrice": "₺149,99",
+      "Compete monthly": "₺119,99"
     },
     "minPriceInfo": {
       "price": 19.99,
-      "formattedPrice": "₺19,99"
+      "formattedPrice": "₺19,99",
+      "Compete monthly": "₺119,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797629887047,
+          "price": 19.99,
+          "formattedPrice": "₺19,99",
+          "inAppPurchases": {
+            "Compete monthly": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797195455538,

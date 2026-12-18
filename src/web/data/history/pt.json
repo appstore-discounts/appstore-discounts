@@ -6165,6 +6165,23 @@
     "history": [
       [
         {
+          "timestamp": 1797629887047,
+          "price": 29.99,
+          "formattedPrice": "29,99 €",
+          "inAppPurchases": {
+            "forScore Pro": "17,99 €",
+            "forScore Pro 30-Day Pass": "2,99 €",
+            "Tchaikovsky: The Mutopia Collection": "0,00 €",
+            "Brahms: The Mutopia Collection": "0,00 €",
+            "Liszt: The Mutopia Collection": "0,00 €",
+            "Händel: The Mutopia Collection": "0,00 €",
+            "Satie: The Mutopia Collection": "0,00 €",
+            "Haydn: The Mutopia Collection": "0,00 €",
+            "Schumann: The Mutopia Collection": "0,00 €",
+            "Rameau: The Mutopia Collection": "0,00 €"
+          }
+        },
+        {
           "timestamp": 1797614772528,
           "price": 29.99,
           "formattedPrice": "29,99 €",
@@ -20854,7 +20871,10 @@
       "30.000 Geniz (7.500 GRÁTIS)": "1,99 €",
       "Pacote de 65 créditos": "2,99 €",
       "Pacote de 40 créditos": "3,99 €",
-      "Pacote de 15 créditos": "1,99 €"
+      "Pacote de 15 créditos": "1,99 €",
+      "Pacote de 25 créditos": "6,99 €",
+      "Pacote de 50 créditos": "9,99 €",
+      "Pacote 5 créditos": "1,99 €"
     },
     "minPriceInfo": {
       "price": 3.99,
@@ -20867,9 +20887,26 @@
       "30.000 Geniz (7.500 GRÁTIS)": "1,99 €",
       "Pacote de 65 créditos": "2,99 €",
       "Pacote de 40 créditos": "1,99 €",
-      "Pacote de 15 créditos": "1,99 €"
+      "Pacote de 15 créditos": "1,99 €",
+      "Pacote de 25 créditos": "6,99 €",
+      "Pacote de 50 créditos": "9,99 €",
+      "Pacote 5 créditos": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797629887047,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {
+            "Pacote de 5 créditos": "0,99 €",
+            "Pacote de 15 créditos": "1,99 €",
+            "Pacote de 25 créditos": "6,99 €",
+            "Pacote de 50 créditos": "9,99 €",
+            "Pacote 5 créditos": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796647436903,
@@ -31028,6 +31065,22 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797629887047,
+          "price": 3.49,
+          "formattedPrice": "3,49 €",
+          "inAppPurchases": {
+            "Torre Liberar Todas as Melhorias": "0,99 €",
+            "Bundle O' Monkey Money": "3,49 €",
+            "Monte de Dinheiro": "5,99 €",
+            "Cofre de Fichas": "9,99 €",
+            "Dinheiro de Macaco": "0,99 €",
+            "Passe de Nível": "0,99 €",
+            "Modo Dinheiro Dobrado": "9,99 €",
+            "Cofre de Dinheiro": "22,99 €",
+            "Bundle O' Tokens": "2,99 €"
+          }
+        },
         {
           "timestamp": 1797614772528,
           "price": 3.49,
@@ -66294,6 +66347,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797629887047,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "Total Package": "17,99 €",
+            "Magic Package": "9,99 €",
+            "Feature Package": "3,99 €",
+            "Awakening Package": "49,99 €",
+            "Automatic Package": "17,99 €",
+            "Ring Package": "29,99 €",
+            "18000 Rebirth Stones": "49,99 €",
+            "8400 Rebirth Stones": "29,99 €",
+            "2400 Rebirth Stones": "9,99 €",
+            "1100 Rebirth Stones": "3,99 €"
+          }
+        },
         {
           "timestamp": 1797614772528,
           "price": 0.99,
@@ -169907,13 +169977,25 @@
     "region": "pt",
     "maxPriceInfo": {
       "price": 2.99,
-      "formattedPrice": "2,99 €"
+      "formattedPrice": "2,99 €",
+      "Compete mensal": "1,99 €"
     },
     "minPriceInfo": {
       "price": 0.29,
-      "formattedPrice": "0,29 €"
+      "formattedPrice": "0,29 €",
+      "Compete mensal": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797629887047,
+          "price": 0.29,
+          "formattedPrice": "0,29 €",
+          "inAppPurchases": {
+            "Compete mensal": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797195455538,
