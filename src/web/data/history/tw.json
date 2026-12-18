@@ -87232,6 +87232,29 @@
       ]
     ]
   },
+  "949490225": {
+    "trackId": 949490225,
+    "trackName": "Print to Size",
+    "region": "tw",
+    "maxPriceInfo": {
+      "price": 90,
+      "formattedPrice": "$90.00"
+    },
+    "minPriceInfo": {
+      "price": 90,
+      "formattedPrice": "$90.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 90,
+          "formattedPrice": "$90.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "949745100": {
     "trackId": 949745100,
     "trackName": "DRAGON QUEST VI",
@@ -253354,6 +253377,25 @@
     "history": [
       [
         {
+          "timestamp": 1797552806722,
+          "price": 190,
+          "formattedPrice": "$190.00",
+          "inAppPurchases": {
+            "道法自然": "$90.00",
+            "自創武將": "$90.00",
+            "戰國七雄": "$190.00",
+            "斜谷殘陽": "$190.00",
+            "群雄爭霸": "$90.00",
+            "楚漢爭霸": "$190.00",
+            "巾幗綻芳華": "$120.00",
+            "自創地圖": "$120.00",
+            "鎮海神威": "$90.00",
+            "冠絕天下": "$190.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797464801014,
           "price": 190,
           "formattedPrice": "$190.00",
@@ -339462,7 +339504,8 @@
       "塔樓森林精靈大廳促銷": "$120.00",
       "法術死亡裁決促銷": "$90.00",
       "混合 禮包 13": "$390.00",
-      "英雄達莉雅促銷": "$90.00"
+      "英雄達莉雅促銷": "$90.00",
+      "塔樓貓頭鷹騎士促銷": "$90.00"
     },
     "minPriceInfo": {
       "price": 150,
@@ -339510,9 +339553,29 @@
       "塔樓森林精靈大廳促銷": "$120.00",
       "法術死亡裁決促銷": "$90.00",
       "混合 禮包 13": "$390.00",
-      "英雄達莉雅促銷": "$90.00"
+      "英雄達莉雅促銷": "$90.00",
+      "塔樓貓頭鷹騎士促銷": "$90.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {
+            "英雄浮士德促銷": "$190.00",
+            "塔樓森林精靈大廳促銷": "$120.00",
+            "法術死亡裁決促銷": "$90.00",
+            "全法術禮包": "$390.00",
+            "全英雄禮包": "$790.00",
+            "全塔禮包": "$690.00",
+            "混合 禮包 13": "$390.00",
+            "塔樓貓頭鷹騎士促銷": "$90.00",
+            "英雄達莉雅促銷": "$90.00",
+            "英雄 德拉坎": "$220.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797510411626,
@@ -346003,14 +346066,22 @@
     "trackName": "回到民國50年做老闆",
     "region": "tw",
     "maxPriceInfo": {
-      "price": 30,
-      "formattedPrice": "$30.00"
+      "price": 50,
+      "formattedPrice": "$50.00"
     },
     "minPriceInfo": {
       "price": 30,
       "formattedPrice": "$30.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 50,
+          "formattedPrice": "$50.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797510411626,
@@ -346039,6 +346110,29 @@
           "timestamp": 1797510411626,
           "price": 235,
           "formattedPrice": "$235.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6846028603": {
+    "trackId": 6846028603,
+    "trackName": "這座小鎮有點強",
+    "region": "tw",
+    "maxPriceInfo": {
+      "price": 190,
+      "formattedPrice": "$190.00"
+    },
+    "minPriceInfo": {
+      "price": 190,
+      "formattedPrice": "$190.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 190,
+          "formattedPrice": "$190.00",
           "inAppPurchases": {}
         }
       ]

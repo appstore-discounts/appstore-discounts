@@ -49689,6 +49689,14 @@
     "history": [
       [
         {
+          "timestamp": 1797552806722,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -58058,14 +58066,22 @@
   "555347055": {
     "name": "Wise Pilgrim Camino Primitivo",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 129.99,
       "formattedPrice": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -91756,6 +91772,27 @@
       ]
     ]
   },
+  "949490225": {
+    "name": "Print to Size",
+    "maxPriceInfo": {
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
+    },
+    "minPriceInfo": {
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "949745100": {
     "name": "DRAGON QUEST VI",
     "maxPriceInfo": {
@@ -102360,10 +102397,18 @@
       "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -106644,6 +106689,14 @@
       "formattedPrice": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -124572,6 +124625,14 @@
     "history": [
       [
         {
+          "timestamp": 1797552806722,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 199.99,
           "formattedPrice": "₺199,99",
@@ -125177,6 +125238,14 @@
       "formattedPrice": "₺79,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -141356,7 +141425,7 @@
       "SF2SEPack38": "₺2.299,99",
       "SF2SEPack23": "₺1.499,99",
       "SF2SEPack9": "₺599,99",
-      "SF2SEPack5": "₺249,99"
+      "SF2SEPack5": "₺299,99"
     },
     "minPriceInfo": {
       "price": 229.99,
@@ -141397,6 +141466,24 @@
       "SF2SEPack5": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Pile of Coins": "₺59,99",
+            "SF2SEPack3": "₺199,99",
+            "SF2SEPack6": "₺399,99",
+            "Pile of Gems": "₺199,99",
+            "SF2SEPack2": "₺119,99",
+            "Casket of Gems": "₺599,99",
+            "Bag of Coins": "₺299,99",
+            "SF2SEPack15": "₺999,99",
+            "SF2SEPack5": "₺299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797510411626,
@@ -143818,14 +143905,16 @@
       "Battle CHAOS 2019": "₺249,99",
       "maimai DX+": "₺249,99",
       "Featured Article Vol. 1": "₺249,99",
-      "Aroma": "₺199,99",
+      "Aroma": "₺599,99",
       "PuNK EP 01": "₺99,99",
       "Sagar": "₺199,99",
-      "Neko": "₺499,99",
+      "Neko": "₺599,99",
       "Game Disc vol.2": "₺249,99",
       "Special Pack 02": "₺249,99",
       "Characters & Song Packs Bundle": "₺1.499,99",
-      "Box C 05": "₺799,99"
+      "Box C 05": "₺799,99",
+      "Game Disc vol.1": "₺299,99",
+      "Marvelous Mix vol. 1": "₺299,99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -143883,9 +143972,30 @@
       "Game Disc vol.2": "₺99,99",
       "Special Pack 02": "₺249,99",
       "Characters & Song Packs Bundle": "₺1.499,99",
-      "Box C 05": "₺799,99"
+      "Box C 05": "₺799,99",
+      "Game Disc vol.1": "₺299,99",
+      "Marvelous Mix vol. 1": "₺299,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "ConneR": "₺599,99",
+            "Xenon": "₺599,99",
+            "Cherry": "₺599,99",
+            "Game Disc vol.1": "₺299,99",
+            "Memory Unit [A1]": "₺299,99",
+            "JOE": "₺599,99",
+            "Marvelous Mix vol. 1": "₺299,99",
+            "Aroma": "₺599,99",
+            "Nora": "₺599,99",
+            "Neko": "₺599,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -147913,6 +148023,24 @@
       "Large Tip": "₺179,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Power Builder (weekly)": "₺6,99",
+            "Power Builder (monthly)": "₺20,99",
+            "Micro Tip": "₺59,99",
+            "Power Builder (yearly)": "₺169,99",
+            "Medium Tip": "₺119,99",
+            "The Ultimate Tip": "₺3.499,99",
+            "Super Mega Smashing Tip": "₺1.999,99",
+            "Super Smashing Tip": "₺999,99",
+            "Super Mega Tip": "₺599,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797535874667,
@@ -162641,9 +162769,23 @@
       "A stack of gold coins": "₺29,99",
       "A large number of gold coins": "₺149,99",
       "A gold coin": "₺4,99",
-      "Purchase the current game": "₺79,99"
+      "Purchase the current game": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Purchase the current game": "₺59,99",
+            "A bundle of gold coins": "₺119,99",
+            "A stack of gold coins": "₺59,99",
+            "A gold coin": "₺9,99",
+            "A large number of gold coins": "₺249,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -171843,6 +171985,14 @@
       "formattedPrice": "₺79,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -204686,6 +204836,14 @@
     "history": [
       [
         {
+          "timestamp": 1797552806722,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796846435300,
           "price": 599.99,
           "formattedPrice": "₺599,99",
@@ -205262,6 +205420,14 @@
       "formattedPrice": "Free"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -205855,6 +206021,14 @@
       "formattedPrice": "₺19,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 19.99,
+          "formattedPrice": "₺19,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797140977354,
@@ -227827,6 +228001,14 @@
     "history": [
       [
         {
+          "timestamp": 1797552806722,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797140977354,
           "price": 199.99,
           "formattedPrice": "₺199,99",
@@ -239684,6 +239866,14 @@
     "history": [
       [
         {
+          "timestamp": 1797552806722,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 299.99,
           "formattedPrice": "₺299,99",
@@ -246780,6 +246970,14 @@
     "history": [
       [
         {
+          "timestamp": 1797552806722,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 199.99,
           "formattedPrice": "₺199,99",
@@ -251050,6 +251248,14 @@
     "history": [
       [
         {
+          "timestamp": 1797552806722,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 199.99,
           "formattedPrice": "₺199,99",
@@ -251966,8 +252172,8 @@
   "6459738231": {
     "name": "Lies of P",
     "maxPriceInfo": {
-      "price": 1499.99,
-      "formattedPrice": "₺1.499,99",
+      "price": 1999.99,
+      "formattedPrice": "₺1.999,99",
       "Lies of P: Overture": "₺500,00"
     },
     "minPriceInfo": {
@@ -251976,6 +252182,16 @@
       "Lies of P: Overture": "₺500,00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 1999.99,
+          "formattedPrice": "₺1.999,99",
+          "inAppPurchases": {
+            "Lies of P: Overture": "₺500,00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793578623309,
@@ -260017,16 +260233,16 @@
       "夏色クリームソーダ": "₺29,99",
       "オーロラプール": "₺29,99",
       "フルーツパーラー": "₺29,99",
-      "Moonlight and Lanterns": "₺19,99",
-      "Crimson Walk": "₺39,99",
-      "Wagashi Whispers": "₺19,99",
-      "Fireworks display": "₺39,99",
-      "Halloween Party": "₺39,99",
-      "Summer holiday": "₺19,99",
-      "Sunset beach": "₺19,99",
-      "Sunflower farm": "₺19,99",
-      "Melodies of Fall": "₺19,99",
-      "New Year's Sunrise": "₺39,99",
+      "Moonlight and Lanterns": "₺29,99",
+      "Crimson Walk": "₺59,99",
+      "Wagashi Whispers": "₺29,99",
+      "Fireworks display": "₺59,99",
+      "Halloween Party": "₺59,99",
+      "Summer holiday": "₺29,99",
+      "Sunset beach": "₺29,99",
+      "Sunflower farm": "₺29,99",
+      "Melodies of Fall": "₺29,99",
+      "New Year's Sunrise": "₺59,99",
       "Secret Church": "₺59,99",
       "Wizard's Room": "₺29,99",
       "Starry Night": "₺59,99",
@@ -260070,6 +260286,25 @@
       "Pixel Hero's Journey": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Moonlight and Lanterns": "₺29,99",
+            "Crimson Walk": "₺59,99",
+            "Wagashi Whispers": "₺29,99",
+            "Fireworks display": "₺59,99",
+            "Halloween Party": "₺59,99",
+            "Summer holiday": "₺29,99",
+            "Sunset beach": "₺29,99",
+            "Sunflower farm": "₺29,99",
+            "Melodies of Fall": "₺29,99",
+            "New Year's Sunrise": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796966530740,
@@ -271870,7 +272105,7 @@
       "Airbus A321": "₺119,99",
       "The Aircraft Bundle": "₺1.499,99",
       "UH-60": "₺59,99",
-      "Boeing 787-10": "₺99,99",
+      "Boeing 787-10": "₺119,99",
       "EC135": "₺59,99",
       "Boeing 737": "₺49,99",
       "Concorde": "₺119,99",
@@ -271889,7 +272124,8 @@
       "Airbus A320neo": "₺199,99",
       "Boeing 787-9": "₺199,99",
       "F/A-18": "₺99,99",
-      "Airbus A321 XLR": "₺199,99"
+      "Airbus A321 XLR": "₺199,99",
+      "Airbus A330-300": "₺249,99"
     },
     "minPriceInfo": {
       "price": 49.99,
@@ -271925,9 +272161,29 @@
       "Airbus A320neo": "₺199,99",
       "Boeing 787-9": "₺199,99",
       "F/A-18": "₺99,99",
-      "Airbus A321 XLR": "₺199,99"
+      "Airbus A321 XLR": "₺199,99",
+      "Airbus A330-300": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "₺249,99",
+            "Airbus A330-300": "₺249,99",
+            "Boeing 737 MAX 9": "₺119,99",
+            "Boeing 777-300ER": "₺119,99",
+            "Airbus A380": "₺119,99",
+            "UH-60": "₺59,99",
+            "Global scenery - 12 months": "₺999,99",
+            "Boeing 737-900": "₺119,99",
+            "Boeing 787-10": "₺119,99",
+            "Airbus A350-1000": "₺249,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797510411626,
@@ -297411,10 +297667,18 @@
       "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
-      "price": 179.99,
-      "formattedPrice": "₺179,99"
+      "price": 129.99,
+      "formattedPrice": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 129.99,
+          "formattedPrice": "₺129,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -301492,6 +301756,14 @@
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1782770887097,
@@ -323816,8 +324088,8 @@
       "The Legendary Fist": "₺99,99"
     },
     "minPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99",
+      "price": 99.99,
+      "formattedPrice": "₺99,99",
       "Green Abyss": "₺249,99",
       "Patron Character": "₺29,99",
       "Power Suit": "₺49,99",
@@ -323831,6 +324103,25 @@
       "The Legendary Fist": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 99.99,
+          "formattedPrice": "₺99,99",
+          "inAppPurchases": {
+            "Green Abyss": "₺299,99",
+            "Patron Character": "₺29,99",
+            "Power Suit": "₺59,99",
+            "Patron Season Pass": "₺29,99",
+            "Patron Skill & Equipment": "₺29,99",
+            "Berserker": "₺59,99",
+            "Saint of Sanmagica": "₺199,99",
+            "Honor of the Knights": "₺119,99",
+            "Altruist": "₺199,99",
+            "The Arena": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -324031,6 +324322,14 @@
     "maxPriceInfo": {},
     "minPriceInfo": {},
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -324948,6 +325247,18 @@
     "history": [
       [
         {
+          "timestamp": 1797552806722,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Koro Unlocked!": "₺119,99",
+            "Akane Unlocked!": "₺119,99",
+            "Unlocked! “Akane” & “Koro”": "₺199,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796966530740,
           "price": 599.99,
           "formattedPrice": "₺599,99",
@@ -325300,6 +325611,14 @@
       "formattedPrice": "Free"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797327159394,
@@ -334274,6 +334593,27 @@
           "timestamp": 1797510411626,
           "price": 114.99,
           "formattedPrice": "₺114,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6846028603": {
+    "name": "這座小鎮有點強",
+    "maxPriceInfo": {
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
+    },
+    "minPriceInfo": {
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
           "inAppPurchases": {}
         }
       ]

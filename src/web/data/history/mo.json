@@ -67738,6 +67738,29 @@
       ]
     ]
   },
+  "949490225": {
+    "trackId": 949490225,
+    "trackName": "Print to Size",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "USD 2.99"
+    },
+    "minPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "USD 2.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "949745100": {
     "trackId": 949745100,
     "trackName": "DRAGON QUEST VI",
@@ -96406,6 +96429,25 @@
       "Open Wheel HD Textures": "USD 0.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 9.99,
+          "formattedPrice": "USD 9.99",
+          "inAppPurchases": {
+            "Road & Track Pack": "USD 0.00",
+            "Drag Pack": "USD 0.00",
+            "Touring Legends Pack": "USD 0.00",
+            "Sprint Pack": "USD 0.00",
+            "Coupé Style Pack": "USD 0.00",
+            "Best of British Pack": "USD 0.00",
+            "Black Edition Pack": "USD 0.00",
+            "Touring HD Textures": "USD 0.00",
+            "Endurance HD Textures": "USD 0.00",
+            "Open Wheel HD Textures": "USD 0.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1788781262725,
@@ -235912,14 +235954,22 @@
     "trackName": "回到民國50年做老闆",
     "region": "mo",
     "maxPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "USD 0.99"
+      "price": 1.99,
+      "formattedPrice": "USD 1.99"
     },
     "minPriceInfo": {
       "price": 0.99,
       "formattedPrice": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797510411626,
@@ -235948,6 +235998,29 @@
           "timestamp": 1797510411626,
           "price": 6.99,
           "formattedPrice": "USD 6.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6846028603": {
+    "trackId": 6846028603,
+    "trackName": "這座小鎮有點強",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "USD 5.99"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "USD 5.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 5.99,
+          "formattedPrice": "USD 5.99",
           "inAppPurchases": {}
         }
       ]

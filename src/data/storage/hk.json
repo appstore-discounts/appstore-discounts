@@ -43458,6 +43458,22 @@
     "history": [
       [
         {
+          "timestamp": 1797552806722,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "Necroa病毒擴展包": "HK$ 18.00",
+            "解鎖全部基因": "HK$ 58.00",
+            "瘟疫配套": "HK$ 88.00",
+            "解鎖七個基礎病原體": "HK$ 22.00",
+            "Neurax蠕蟲擴展包": "HK$ 18.00",
+            "解開作弊模式": "HK$ 88.00",
+            "紅魔瘟疫擴展包": "HK$ 18.00",
+            "場景包": "HK$ 22.00",
+            "猿猴流感擴充包": "HK$ 18.00"
+          }
+        },
+        {
           "timestamp": 1797535874667,
           "price": 8,
           "formattedPrice": "HK$ 8.00",
@@ -84088,6 +84104,27 @@
           "timestamp": 1745328692670,
           "price": 3,
           "formattedPrice": "HK$ 3.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "949490225": {
+    "name": "Print to Size",
+    "maxPriceInfo": {
+      "price": 22,
+      "formattedPrice": "HK$ 22.00"
+    },
+    "minPriceInfo": {
+      "price": 22,
+      "formattedPrice": "HK$ 22.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
           "inAppPurchases": {}
         }
       ]
@@ -327624,14 +327661,22 @@
   "6846733943": {
     "name": "回到民國50年做老闆",
     "maxPriceInfo": {
-      "price": 8,
-      "formattedPrice": "HK$ 8.00"
+      "price": 18,
+      "formattedPrice": "HK$ 18.00"
     },
     "minPriceInfo": {
       "price": 8,
       "formattedPrice": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 18,
+          "formattedPrice": "HK$ 18.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797510411626,
@@ -327658,6 +327703,27 @@
           "timestamp": 1797510411626,
           "price": 56,
           "formattedPrice": "HK$ 56.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6846028603": {
+    "name": "這座小鎮有點強",
+    "maxPriceInfo": {
+      "price": 48,
+      "formattedPrice": "HK$ 48.00"
+    },
+    "minPriceInfo": {
+      "price": 48,
+      "formattedPrice": "HK$ 48.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797552806722,
+          "price": 48,
+          "formattedPrice": "HK$ 48.00",
           "inAppPurchases": {}
         }
       ]

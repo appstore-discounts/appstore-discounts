@@ -1,12 +1,15 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2529` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2532` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2532|949490225|Automatic|Print to Size – 匹配打印|Print to Size|Print to Size|Print to Size|Print to Size|Print to Size|Print to Size|
+|2531|6756336898|Automatic|三国英雄传奇-开局千抽自选SSR|❌|❌|❌|❌|❌|❌|
+|2530|6846028603|Automatic|❌|這座小鎮有點強|這座小鎮有點強|這座小鎮有點強|這座小鎮有點強|這座小鎮有點強|這座小鎮有點強|
 |2529|1631986299|Automatic|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|
 |2528|346896838|Automatic|SiteSucker|SiteSucker|SiteSucker|SiteSucker|SiteSucker|SiteSucker|SiteSucker|
 |2527|6846733943|Automatic|❌|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|
