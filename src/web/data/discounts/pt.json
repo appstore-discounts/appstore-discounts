@@ -2,7 +2,7 @@
   {
     "trackId": 633600716,
     "region": "pt",
-    "timestamp": 1797679913044,
+    "timestamp": 1797698076574,
     "discounts": [
       {
         "type": "price",
@@ -10,13 +10,6 @@
         "from": "6,99 €",
         "to": "Gratuito",
         "range": "[Gratuito ~ 6,99 €]"
-      },
-      {
-        "type": "inAppPurchase",
-        "name": "Lifetime Membership",
-        "from": "99,99 €",
-        "to": "69,99 €",
-        "range": "[69,99 € ~ 99,99 €]"
       }
     ],
     "price": 0,
@@ -24,6 +17,86 @@
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id633600716",
     "trackName": "432 Player: Music in 432 Hz",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 924438909,
+    "region": "pt",
+    "timestamp": 1797698076574,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Donation",
+        "from": "5,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 5,99 €]"
+      }
+    ],
+    "price": 9.99,
+    "formattedPrice": "9,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id924438909",
+    "trackName": "ProShot",
+    "firstRecordedAt": 1777050395660
+  },
+  {
+    "trackId": 1524418421,
+    "region": "pt",
+    "timestamp": 1797698076574,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "9,99 €",
+        "to": "3,99 €",
+        "range": "[2,99 € ~ 9,99 €]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "3,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1524418421",
+    "trackName": "SessionBand Jazz Fusion",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 1534488108,
+    "region": "pt",
+    "timestamp": 1797698076574,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "6,99 €",
+        "to": "3,99 €",
+        "range": "[2,99 € ~ 6,99 €]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "3,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1534488108",
+    "trackName": "SessionBand Jazz 4",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 1561849298,
+    "region": "pt",
+    "timestamp": 1797698076574,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "6,99 €",
+        "to": "3,99 €",
+        "range": "[2,99 € ~ 6,99 €]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "3,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1561849298",
+    "trackName": "SessionBand Soul Jazz Funk 3",
     "firstRecordedAt": 1761797674362
   },
   {

@@ -34597,6 +34597,16 @@
     "history": [
       [
         {
+          "timestamp": 1797698076574,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Lifetime Membership": "99,99 €",
+            "Yearly Membership": "34,99 €",
+            "Monthly Membership": "4,99 €"
+          }
+        },
+        {
           "timestamp": 1797679913044,
           "price": 0,
           "formattedPrice": "Gratuito",
@@ -43507,9 +43517,19 @@
     "minPriceInfo": {
       "price": 8.99,
       "formattedPrice": "8,99 €",
-      "Donation": "5,99 €"
+      "Donation": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797698076574,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {
+            "Donation": "0,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1792873079489,
@@ -66588,7 +66608,17 @@
       "6元礼包四": "0,99 €",
       "328元礼包三": "59,99 €",
       "168元礼包三": "29,99 €",
-      "648元礼包三": "99,99 €"
+      "648元礼包三": "99,99 €",
+      "一袋元宝": "0,99 €",
+      "一盒元宝": "2,99 €",
+      "鳌拜的私房钱": "9,99 €",
+      "秦王的宝藏": "29,99 €",
+      "江湖名士": "3,99 €",
+      "韦爵爷的饭钱": "3,99 €",
+      "汉帝的宝箱": "59,99 €",
+      "传世珍宝": "99,99 €",
+      "18元礼包": "2,99 €",
+      "6元礼包": "0,99 €"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -66602,9 +66632,38 @@
       "6元礼包四": "0,99 €",
       "328元礼包三": "59,99 €",
       "168元礼包三": "29,99 €",
-      "648元礼包三": "99,99 €"
+      "648元礼包三": "99,99 €",
+      "一袋元宝": "0,99 €",
+      "一盒元宝": "2,99 €",
+      "鳌拜的私房钱": "9,99 €",
+      "秦王的宝藏": "29,99 €",
+      "江湖名士": "3,99 €",
+      "韦爵爷的饭钱": "3,99 €",
+      "汉帝的宝箱": "59,99 €",
+      "传世珍宝": "99,99 €",
+      "18元礼包": "2,99 €",
+      "6元礼包": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797698076574,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "一袋元宝": "0,99 €",
+            "一盒元宝": "2,99 €",
+            "鳌拜的私房钱": "9,99 €",
+            "秦王的宝藏": "29,99 €",
+            "江湖名士": "3,99 €",
+            "韦爵爷的饭钱": "3,99 €",
+            "汉帝的宝箱": "59,99 €",
+            "传世珍宝": "99,99 €",
+            "18元礼包": "2,99 €",
+            "6元礼包": "0,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1788088833295,
@@ -97019,6 +97078,14 @@
     "history": [
       [
         {
+          "timestamp": 1797698076574,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796470288106,
           "price": 9.99,
           "formattedPrice": "9,99 €",
@@ -98370,6 +98437,14 @@
       "formattedPrice": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797698076574,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796470288106,
@@ -102945,6 +103020,14 @@
       "formattedPrice": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797698076574,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796470288106,
@@ -144389,7 +144472,9 @@
       "Weapon Upgrade Ticket x1 (C)": "2,99 €",
       "Amuleto:\"Munição para Pistola\"": "0,99 €",
       "Amuleto: \"Erva Verde\"": "0,99 €",
-      "Weapon Upgrade Ticket x3 (B)": "6,99 €"
+      "Weapon Upgrade Ticket x3 (B)": "6,99 €",
+      "Maleta: \"Clássica\"": "0,99 €",
+      "Weapon Upgrade Ticket x1 (D)": "2,99 €"
     },
     "minPriceInfo": {
       "price": 0,
@@ -144409,9 +144494,30 @@
       "Weapon Upgrade Ticket x1 (C)": "2,99 €",
       "Amuleto:\"Munição para Pistola\"": "0,99 €",
       "Amuleto: \"Erva Verde\"": "0,99 €",
-      "Weapon Upgrade Ticket x3 (B)": "6,99 €"
+      "Weapon Upgrade Ticket x3 (B)": "6,99 €",
+      "Maleta: \"Clássica\"": "0,99 €",
+      "Weapon Upgrade Ticket x1 (D)": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797698076574,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Caminhos Distintos": "9,99 €",
+            "Maleta: \"Ouro\"": "0,99 €",
+            "Maleta: \"Clássica\"": "0,99 €",
+            "Amuleto:\"Munição para Pistola\"": "0,99 €",
+            "Weapon Upgrade Ticket x1 (B)": "2,99 €",
+            "Amuleto: \"Erva Verde\"": "0,99 €",
+            "Weapon Upgrade Ticket x1 (D)": "2,99 €",
+            "Weapon Upgrade Ticket x3 (B)": "6,99 €",
+            "Weapon Upgrade Ticket x1 (C)": "2,99 €",
+            "Weapon Upgrade Ticket x1 (A)": "2,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794703649883,
@@ -167292,7 +167398,8 @@
       "Tinta: 100": "9,99 €",
       "Tinta: 15": "1,99 €",
       "Maleta do agente": "2,99 €",
-      "Tinta: 40": "5,99 €"
+      "Tinta: 40": "5,99 €",
+      "Plantão noturno para sempre": "9,99 €"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -167301,10 +167408,24 @@
       "Tinta: 100": "9,99 €",
       "Tinta: 15": "1,99 €",
       "Maleta do agente": "2,99 €",
-      "Tinta: 40": "5,99 €"
+      "Tinta: 40": "5,99 €",
+      "Plantão noturno para sempre": "9,99 €"
     },
     "history": [
       [
+        {
+          "timestamp": 1797698076574,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
+          "inAppPurchases": {
+            "Plantão noturno para sempre": "9,99 €",
+            "Oficial sênior": "1,99 €",
+            "Tinta: 100": "9,99 €",
+            "Tinta: 15": "1,99 €",
+            "Maleta do agente": "2,99 €",
+            "Tinta: 40": "5,99 €"
+          }
+        },
         {
           "timestamp": 1797679913044,
           "price": 2.99,
