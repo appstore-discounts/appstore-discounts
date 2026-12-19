@@ -24986,6 +24986,15 @@
     "history": [
       [
         {
+          "timestamp": 1797652771009,
+          "price": 120,
+          "formattedPrice": "$120.00",
+          "inAppPurchases": {
+            "Premium": "$1,260.00",
+            "Fitness Buddy Premium": "$890.00"
+          }
+        },
+        {
           "timestamp": 1797629887047,
           "price": 120,
           "formattedPrice": "$120.00",
@@ -48290,6 +48299,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797652771009,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {
+            "10000 Coin Pack": "$60.00",
+            "60DiamondPack": "$30.00",
+            "50000 Coin Pack": "$290.00",
+            "110000 Coin Pack": "$590.00",
+            "350DiamondPack": "$150.00",
+            "26700 Coin Pack": "$150.00",
+            "750DiamondPack": "$290.00",
+            "4500 Coin Pack": "$30.00",
+            "135DiamondPack": "$60.00",
+            "78000 Coin Pack": "$390.00"
+          }
+        },
         {
           "timestamp": 1797629887047,
           "price": 30,
@@ -177900,6 +177926,25 @@
     "history": [
       [
         {
+          "timestamp": 1797652771009,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {
+            "Dynasty Hero Set": "$690.00",
+            "Dynasty Pet": "$490.00",
+            "Ultimate Amulet": "$190.00",
+            "Ultimate Ring": "$190.00",
+            "Ultimate Pet": "$190.00",
+            "Ultimate Ancient": "$390.00",
+            "Royal Rune": "$90.00",
+            "Norths Warden Pet Pack": "$490.00",
+            "Norths Warden Set": "$690.00",
+            "Black Friday Combo Items": "$990.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797399393801,
           "price": 30,
           "formattedPrice": "$30.00",
@@ -287708,6 +287753,25 @@
     "history": [
       [
         {
+          "timestamp": 1797652771009,
+          "price": 120,
+          "formattedPrice": "$120.00",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "$150.00",
+            "Airbus A330-300": "$120.00",
+            "Global scenery - 12 months": "$690.00",
+            "Boeing 787-10": "$60.00",
+            "Boeing 777-300ER": "$60.00",
+            "The Aircraft Bundle": "$790.00",
+            "Airbus A350-1000": "$120.00",
+            "Airbus A380": "$60.00",
+            "UH-60": "$30.00",
+            "Global scenery - 3 months": "$290.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797510411626,
           "price": 120,
           "formattedPrice": "$120.00",
@@ -344015,13 +344079,25 @@
     "region": "tw",
     "maxPriceInfo": {
       "price": 90,
-      "formattedPrice": "$90.00"
+      "formattedPrice": "$90.00",
+      "Compete monthly": "$60.00"
     },
     "minPriceInfo": {
       "price": 10,
-      "formattedPrice": "$10.00"
+      "formattedPrice": "$10.00",
+      "Compete monthly": "$60.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 10,
+          "formattedPrice": "$10.00",
+          "inAppPurchases": {
+            "Compete monthly": "$60.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797195455538,
@@ -344590,7 +344666,7 @@
   },
   "6832405958": {
     "trackId": 6832405958,
-    "trackName": "指尖乐器－腕上演奏",
+    "trackName": "Fingertip Instruments",
     "region": "tw",
     "maxPriceInfo": {
       "price": 30,
@@ -346493,6 +346569,14 @@
       "formattedPrice": "$30.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 40,
+          "formattedPrice": "$40.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797585099531,

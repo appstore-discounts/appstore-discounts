@@ -24631,6 +24631,23 @@
     "history": [
       [
         {
+          "timestamp": 1797652771009,
+          "price": 6.99,
+          "formattedPrice": "USD 6.99",
+          "inAppPurchases": {
+            "Realms Plus:10 Friends w/trial": "USD 7.99",
+            "Minecraft Store Item 6": "USD 5.99",
+            "Minecraft Store Item 2": "USD 1.99",
+            "Realms Monthly Subscription: You + 2 Friends": "USD 3.99",
+            "Minecraft Store Item 10": "USD 9.99",
+            "Minecraft Store Item 4": "USD 3.99",
+            "Minecraft Store Item 5": "USD 4.99",
+            "Minecraft Store Item 3": "USD 2.99",
+            "Realms Plus: You + 10 Friends": "USD 7.99",
+            "Minecraft Store Item 20": "USD 19.99"
+          }
+        },
+        {
           "timestamp": 1797629887047,
           "price": 6.99,
           "formattedPrice": "USD 6.99",
@@ -233888,13 +233905,25 @@
     "region": "mo",
     "maxPriceInfo": {
       "price": 2.99,
-      "formattedPrice": "USD 2.99"
+      "formattedPrice": "USD 2.99",
+      "Compete monthly": "USD 1.99"
     },
     "minPriceInfo": {
       "price": 0.29,
-      "formattedPrice": "USD 0.29"
+      "formattedPrice": "USD 0.29",
+      "Compete monthly": "USD 1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 0.29,
+          "formattedPrice": "USD 0.29",
+          "inAppPurchases": {
+            "Compete monthly": "USD 1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797195455538,
@@ -234455,7 +234484,7 @@
   },
   "6832405958": {
     "trackId": 6832405958,
-    "trackName": "指尖乐器－腕上演奏",
+    "trackName": "Fingertip Instruments",
     "region": "mo",
     "maxPriceInfo": {
       "price": 0.99,

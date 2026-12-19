@@ -1,5 +1,92 @@
 [
   {
+    "trackId": 495937600,
+    "region": "tr",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺299,99",
+        "to": "₺49,99",
+        "range": "[₺49,99 ~ ₺299,99]"
+      }
+    ],
+    "price": 49.99,
+    "formattedPrice": "₺49,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id495937600",
+    "trackName": "The Tiny Bang Story",
+    "firstRecordedAt": 1759327934089
+  },
+  {
+    "trackId": 966489322,
+    "region": "tr",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "生辰-季度会员",
+        "from": "₺599,99",
+        "to": "₺129,99",
+        "range": "[₺129,99 ~ ₺599,99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "永久会员",
+        "from": "₺999,99",
+        "to": "₺799,99",
+        "range": "[₺599,99 ~ ₺999,99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id966489322",
+    "trackName": "生辰 — 桌面时间小组件",
+    "firstRecordedAt": 1730693617795
+  },
+  {
+    "trackId": 1437211990,
+    "region": "tr",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺399,99",
+        "to": "₺59,99",
+        "range": "[₺59,99 ~ ₺399,99]"
+      }
+    ],
+    "price": 59.99,
+    "formattedPrice": "₺59,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1437211990",
+    "trackName": "Raid Manager",
+    "firstRecordedAt": 1751072431721
+  },
+  {
+    "trackId": 6504841512,
+    "region": "tr",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺299,99",
+        "to": "₺149,99",
+        "range": "[₺129,99 ~ ₺299,99]"
+      }
+    ],
+    "price": 149.99,
+    "formattedPrice": "₺149,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6504841512",
+    "trackName": "Halls of Torment: Premium",
+    "firstRecordedAt": 1745334141417
+  },
+  {
     "trackId": 6742457882,
     "region": "tr",
     "timestamp": 1797614772528,
@@ -10547,7 +10634,7 @@
         "name": "Price",
         "from": "₺9,99",
         "to": "₺2,99",
-        "range": "[₺2,99 ~ ₺9,99]"
+        "range": "[₺2,99 ~ ₺19,90]"
       }
     ],
     "price": 2.99,
@@ -11236,7 +11323,7 @@
         "name": "Price",
         "from": "₺299,99",
         "to": "₺149,99",
-        "range": "[₺99,99 ~ ₺399,99]"
+        "range": "[₺59,99 ~ ₺399,99]"
       }
     ],
     "price": 149.99,
@@ -11283,7 +11370,7 @@
         "name": "Price",
         "from": "₺4,99",
         "to": "₺2,99",
-        "range": "[₺2,99 ~ ₺9,99]"
+        "range": "[₺2,99 ~ ₺19,90]"
       }
     ],
     "price": 2.99,
@@ -11498,7 +11585,7 @@
         "name": "Price",
         "from": "₺9,99",
         "to": "₺2,99",
-        "range": "[₺2,99 ~ ₺9,99]"
+        "range": "[₺2,99 ~ ₺19,90]"
       }
     ],
     "price": 2.99,
@@ -12314,7 +12401,7 @@
         "name": "Price",
         "from": "₺9,99",
         "to": "₺2,99",
-        "range": "[₺2,99 ~ ₺9,99]"
+        "range": "[₺2,99 ~ ₺19,90]"
       }
     ],
     "price": 2.99,
@@ -14888,7 +14975,7 @@
         "name": "Price",
         "from": "₺9,99",
         "to": "₺2,99",
-        "range": "[₺2,99 ~ ₺9,99]"
+        "range": "[₺2,99 ~ ₺19,90]"
       }
     ],
     "price": 2.99,
@@ -16799,7 +16886,7 @@
         "name": "Price",
         "from": "₺9,99",
         "to": "₺2,99",
-        "range": "[₺2,99 ~ ₺9,99]"
+        "range": "[₺2,99 ~ ₺19,90]"
       }
     ],
     "price": 2.99,
@@ -47349,7 +47436,7 @@
         "name": "Price",
         "from": "₺9,99",
         "to": "₺4,99",
-        "range": "[₺4,99 ~ ₺9,99]"
+        "range": "[₺4,99 ~ ₺19,90]"
       }
     ],
     "price": 4.99,

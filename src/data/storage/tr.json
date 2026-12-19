@@ -42277,7 +42277,10 @@
       "Pack 10 credits": "₺59,99",
       "Pack 5 credits": "₺119,99",
       "Pack 25 credits": "₺399,99",
-      "Pack 50 credits": "₺599,99"
+      "Pack 50 credits": "₺599,99",
+      "80,000 Geniz (35,000 FREE)": "₺249,99",
+      "Pack 65 credits": "₺199,99",
+      "Pack 40 credits": "₺119,99"
     },
     "minPriceInfo": {
       "price": 199.99,
@@ -42290,9 +42293,29 @@
       "Pack 10 credits": "₺49,99",
       "Pack 5 credits": "₺59,99",
       "Pack 25 credits": "₺399,99",
-      "Pack 50 credits": "₺599,99"
+      "Pack 50 credits": "₺599,99",
+      "80,000 Geniz (35,000 FREE)": "₺249,99",
+      "Pack 65 credits": "₺199,99",
+      "Pack 40 credits": "₺119,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "115,000 Geniz (58,750 FREE)": "₺299,99",
+            "80,000 Geniz (35,000 FREE)": "₺249,99",
+            "50,000 Geniz (16,250 FREE)": "₺199,99",
+            "30,000 Geniz (7,500 FREE)": "₺119,99",
+            "11,250 Geniz": "₺59,99",
+            "Pack 65 credits": "₺199,99",
+            "Pack 40 credits": "₺119,99",
+            "Pack 15 credits": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796647436903,
@@ -46702,6 +46725,14 @@
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 49.99,
+          "formattedPrice": "₺49,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -92088,6 +92119,18 @@
     "history": [
       [
         {
+          "timestamp": 1797652771009,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Photomyne account": "₺2.999,99",
+            "Photomyne membership": "₺899,99",
+            "Video account": "₺299,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796500511222,
           "price": 119.99,
           "formattedPrice": "₺119,99",
@@ -96690,6 +96733,20 @@
       "永久会员": "₺599,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "生辰-季度会员": "₺129,99",
+            "月度会员": "₺99,99",
+            "生辰年度会员": "₺449,99",
+            "生辰-年度会员": "₺599,99",
+            "永久会员": "₺799,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -115604,6 +115661,17 @@
     "history": [
       [
         {
+          "timestamp": 1797652771009,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "All Access Weekly": "₺249,99",
+            "Early Access Weekly": "₺99,99",
+            "Early Weeks Annual Offer": "₺799,99",
+            "All Access Yearly": "₺1.499,99"
+          }
+        },
+        {
           "timestamp": 1797629887047,
           "price": 0,
           "formattedPrice": "Free",
@@ -133215,6 +133283,19 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797652771009,
+          "price": 799.99,
+          "formattedPrice": "₺799,99",
+          "inAppPurchases": {
+            "Promotion Discount": "₺599,99",
+            "Welcome Pack": "₺599,99",
+            "Gem Pack": "₺599,99",
+            "US$99.9 Chips": "₺5.999,99",
+            "US$29.99 Chips": "₺1.999,99",
+            "US$49.9 Chips": "₺2.999,99"
+          }
+        },
         {
           "timestamp": 1797629887047,
           "price": 799.99,
@@ -161160,6 +161241,14 @@
     "history": [
       [
         {
+          "timestamp": 1797652771009,
+          "price": 139,
+          "formattedPrice": "₺139,00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796438769522,
           "price": 20.99,
           "formattedPrice": "₺20,99",
@@ -163245,13 +163334,25 @@
       "30,000 diamonds": "₺1.499,99"
     },
     "minPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99",
+      "price": 59.99,
+      "formattedPrice": "₺59,99",
       "5,000 diamonds": "₺229,99",
       "15,000 diamonds": "₺499,99",
       "30,000 diamonds": "₺999,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "5,000 diamonds": "₺299,99",
+            "15,000 diamonds": "₺799,99",
+            "30,000 diamonds": "₺1.499,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797585099531,
@@ -181288,6 +181389,25 @@
       "Ultimate Edition Seasonal Sale": "₺1.499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Explorer Pack": "₺699,99",
+            "Orient Express": "₺249,99",
+            "New York 2121 Board": "₺399,99",
+            "The Complete Collection": "₺1.999,99",
+            "Golden Dice": "₺299,99",
+            "Victorian London Board": "₺399,99",
+            "The Ultimate Edition Welcome Offer": "₺1.499,99",
+            "Welcome Offer": "₺1.299,99",
+            "The Unicorn": "₺199,99",
+            "Speed Die": "₺999,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797585099531,
@@ -200374,14 +200494,22 @@
   "1485875855": {
     "name": "Başkanlar",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "₺9,99"
+      "price": 19.9,
+      "formattedPrice": "₺19,90"
     },
     "minPriceInfo": {
       "price": 4.99,
       "formattedPrice": "₺4,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 19.9,
+          "formattedPrice": "₺19,90",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1794072509143,
@@ -200440,14 +200568,22 @@
   "1490100895": {
     "name": "Happy Game :)",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1769480796092,
@@ -252091,14 +252227,22 @@
   "1670762759": {
     "name": "Necrometer",
     "maxPriceInfo": {
-      "price": 499.99,
-      "formattedPrice": "₺499,99"
+      "price": 599.99,
+      "formattedPrice": "₺599,99"
     },
     "minPriceInfo": {
       "price": 499.99,
       "formattedPrice": "₺499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1764966665270,
@@ -271016,6 +271160,17 @@
       "The Boglands DLC": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 149.99,
+          "formattedPrice": "₺149,99",
+          "inAppPurchases": {
+            "The Boglands DLC": "₺199,99",
+            "Supporter Pack": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -292788,6 +292943,17 @@
       "The Weaver": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {
+            "The Weaver": "₺199,99",
+            "Developer Supporter Pack": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797140977354,
@@ -319977,6 +320143,19 @@
     "history": [
       [
         {
+          "timestamp": 1797652771009,
+          "price": 69.99,
+          "formattedPrice": "₺69,99",
+          "inAppPurchases": {
+            "Blessing of Experience": "₺69,99",
+            "Skin Ticket x1": "₺14,99",
+            "Skin Ticket x3": "₺39,99",
+            "Skin Ticket x8": "₺99,00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796438769522,
           "price": 22.99,
           "formattedPrice": "₺22,99",
@@ -321118,14 +321297,22 @@
   "6772053026": {
     "name": "Halı Saha Patronu",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "₺9,99"
+      "price": 19.9,
+      "formattedPrice": "₺19,90"
     },
     "minPriceInfo": {
       "price": 2.99,
       "formattedPrice": "₺2,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 19.9,
+          "formattedPrice": "₺19,90",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1786626497675,
@@ -323547,14 +323734,22 @@
   "6789630173": {
     "name": "Gece Taksisi",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "₺9,99"
+      "price": 19.9,
+      "formattedPrice": "₺19,90"
     },
     "minPriceInfo": {
       "price": 9.99,
       "formattedPrice": "₺9,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 19.9,
+          "formattedPrice": "₺19,90",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1784687733040,
@@ -325158,14 +325353,22 @@
   "6795388510": {
     "name": "90s Internet Cafe",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "₺9,99"
+      "price": 19.9,
+      "formattedPrice": "₺19,90"
     },
     "minPriceInfo": {
       "price": 2.99,
       "formattedPrice": "₺2,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 19.9,
+          "formattedPrice": "₺19,90",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1788628272448,
@@ -326811,14 +327014,22 @@
   "6808669044": {
     "name": "Oto Ekspertiz Simülatör",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "₺9,99"
+      "price": 19.9,
+      "formattedPrice": "₺19,90"
     },
     "minPriceInfo": {
       "price": 2.99,
       "formattedPrice": "₺2,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 19.9,
+          "formattedPrice": "₺19,90",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1791987672821,
@@ -326872,14 +327083,22 @@
   "6807873317": {
     "name": "Belediye Başkanı",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "₺9,99"
+      "price": 19.9,
+      "formattedPrice": "₺19,90"
     },
     "minPriceInfo": {
       "price": 2.99,
       "formattedPrice": "₺2,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797652771009,
+          "price": 19.9,
+          "formattedPrice": "₺19,90",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1791966321053,

@@ -1,5 +1,125 @@
 [
   {
+    "trackId": 495937600,
+    "region": "us",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $4.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id495937600",
+    "trackName": "The Tiny Bang Story",
+    "firstRecordedAt": 1759327934089
+  },
+  {
+    "trackId": 1044950341,
+    "region": "us",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Bell Ringer",
+        "from": "$4.99",
+        "to": "$3.99",
+        "range": "[$3.99 ~ $4.99]"
+      }
+    ],
+    "price": 4.99,
+    "formattedPrice": "$4.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1044950341",
+    "trackName": "Streaks Workout",
+    "firstRecordedAt": 1797327159394
+  },
+  {
+    "trackId": 1437211990,
+    "region": "us",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $6.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1437211990",
+    "trackName": "Raid Manager",
+    "firstRecordedAt": 1751072431721
+  },
+  {
+    "trackId": 1490100895,
+    "region": "us",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$6.99",
+        "to": "$1.99",
+        "range": "[$1.99 ~ $6.99]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "$1.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1490100895",
+    "trackName": "Happy Game :)",
+    "firstRecordedAt": 1769480796092
+  },
+  {
+    "trackId": 6504841512,
+    "region": "us",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "$2.49",
+        "range": "[$2.49 ~ $4.99]"
+      }
+    ],
+    "price": 2.49,
+    "formattedPrice": "$2.49",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6504841512",
+    "trackName": "Halls of Torment: Premium",
+    "firstRecordedAt": 1745334141417
+  },
+  {
+    "trackId": 6828960722,
+    "region": "us",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$1.99",
+        "to": "$0.29",
+        "range": "[$0.29 ~ $2.99]"
+      }
+    ],
+    "price": 0.29,
+    "formattedPrice": "$0.29",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6828960722",
+    "trackName": "Grounds Up: Business Tycoon",
+    "firstRecordedAt": 1794044344582
+  },
+  {
     "trackId": 6760838876,
     "region": "us",
     "timestamp": 1797614772528,
@@ -7502,7 +7622,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$2.99",
-        "range": "[$2.99 ~ $4.99]"
+        "range": "[$2.49 ~ $4.99]"
       }
     ],
     "price": 2.99,
@@ -9926,7 +10046,7 @@
         "name": "Price",
         "from": "$5.99",
         "to": "$2.99",
-        "range": "[$1.99 ~ $6.99]"
+        "range": "[$0.99 ~ $6.99]"
       }
     ],
     "price": 2.99,
@@ -13762,7 +13882,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$3.49",
-        "range": "[$2.99 ~ $4.99]"
+        "range": "[$2.49 ~ $4.99]"
       }
     ],
     "price": 3.49,
@@ -18361,7 +18481,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$2.99",
-        "range": "[$2.99 ~ $4.99]"
+        "range": "[$2.49 ~ $4.99]"
       }
     ],
     "price": 2.99,
@@ -23428,7 +23548,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$2.99",
-        "range": "[$2.99 ~ $4.99]"
+        "range": "[$2.49 ~ $4.99]"
       }
     ],
     "price": 2.99,
@@ -27331,7 +27451,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$2.99",
-        "range": "[$2.99 ~ $4.99]"
+        "range": "[$2.49 ~ $4.99]"
       }
     ],
     "price": 2.99,
@@ -30996,7 +31116,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$2.99",
-        "range": "[$2.99 ~ $4.99]"
+        "range": "[$2.49 ~ $4.99]"
       }
     ],
     "price": 2.99,
@@ -35386,7 +35506,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$2.99",
-        "range": "[$2.99 ~ $4.99]"
+        "range": "[$2.49 ~ $4.99]"
       }
     ],
     "price": 2.99,
@@ -40057,7 +40177,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$2.99",
-        "range": "[$2.99 ~ $4.99]"
+        "range": "[$2.49 ~ $4.99]"
       }
     ],
     "price": 2.99,
@@ -47891,7 +48011,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$3.99",
-        "range": "[$2.99 ~ $4.99]"
+        "range": "[$2.49 ~ $4.99]"
       }
     ],
     "price": 3.99,

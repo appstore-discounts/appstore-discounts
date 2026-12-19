@@ -1,5 +1,85 @@
 [
   {
+    "trackId": 495937600,
+    "region": "pt",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "5,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 5,99 €]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "0,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id495937600",
+    "trackName": "The Tiny Bang Story",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 1437211990,
+    "region": "pt",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "7,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 7,99 €]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "0,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1437211990",
+    "trackName": "Raid Manager",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 1490100895,
+    "region": "pt",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "6,99 €",
+        "to": "1,99 €",
+        "range": "[1,99 € ~ 6,99 €]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "1,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1490100895",
+    "trackName": "Happy Game :)",
+    "firstRecordedAt": 1769480796092
+  },
+  {
+    "trackId": 6504841512,
+    "region": "pt",
+    "timestamp": 1797652771009,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "5,99 €",
+        "to": "2,99 €",
+        "range": "[2,99 € ~ 5,99 €]"
+      }
+    ],
+    "price": 2.99,
+    "formattedPrice": "2,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6504841512",
+    "trackName": "Halls of Torment: Premium",
+    "firstRecordedAt": 1761797674362
+  },
+  {
     "trackId": 6760838876,
     "region": "pt",
     "timestamp": 1797614772528,
@@ -9908,7 +9988,7 @@
         "name": "Price",
         "from": "6,99 €",
         "to": "2,99 €",
-        "range": "[1,99 € ~ 7,99 €]"
+        "range": "[0,99 € ~ 7,99 €]"
       }
     ],
     "price": 2.99,
