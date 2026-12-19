@@ -43522,6 +43522,14 @@
     "history": [
       [
         {
+          "timestamp": 1797713671183,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {
+            "Donation": "5,99 €"
+          }
+        },
+        {
           "timestamp": 1797698076574,
           "price": 9.99,
           "formattedPrice": "9,99 €",
@@ -66646,6 +66654,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797713671183,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "648元礼包四": "99,99 €",
+            "328元礼包四": "59,99 €",
+            "168元礼包四": "29,99 €",
+            "30元礼包四": "3,99 €",
+            "60元礼包四": "9,99 €",
+            "18元礼包四": "2,99 €",
+            "6元礼包四": "0,99 €",
+            "328元礼包三": "59,99 €",
+            "168元礼包三": "29,99 €",
+            "648元礼包三": "99,99 €"
+          }
+        },
         {
           "timestamp": 1797698076574,
           "price": 0.99,
@@ -144501,6 +144526,23 @@
     "history": [
       [
         {
+          "timestamp": 1797713671183,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Jogo base": "69,99 €",
+            "Caminhos Distintos": "9,99 €",
+            "Maleta: \"Ouro\"": "0,99 €",
+            "Pacote de DLC Extra": "19,99 €",
+            "Weapon Upgrade Ticket x1 (A)": "2,99 €",
+            "Weapon Upgrade Ticket x5 (A)": "9,99 €",
+            "Amuleto:\"Munição para Pistola\"": "0,99 €",
+            "Weapon Upgrade Ticket x1 (B)": "2,99 €",
+            "Weapon Upgrade Ticket x3 (A)": "6,99 €",
+            "Amuleto: \"Erva Verde\"": "0,99 €"
+          }
+        },
+        {
           "timestamp": 1797698076574,
           "price": 0,
           "formattedPrice": "Gratuito",
@@ -160400,14 +160442,22 @@
   "6793951574": {
     "name": "Büyük Göç: Köy Hayatı",
     "maxPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "0,99 €"
+      "price": 1.99,
+      "formattedPrice": "1,99 €"
     },
     "minPriceInfo": {
       "price": 0.99,
       "formattedPrice": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797713671183,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1786388186899,

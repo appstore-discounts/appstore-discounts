@@ -332883,14 +332883,22 @@
   "6793951574": {
     "name": "Büyük Göç: Köy Hayatı",
     "maxPriceInfo": {
-      "price": 30,
-      "formattedPrice": "$30.00"
+      "price": 60,
+      "formattedPrice": "$60.00"
     },
     "minPriceInfo": {
       "price": 30,
       "formattedPrice": "$30.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797713671183,
+          "price": 60,
+          "formattedPrice": "$60.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1786388186899,
@@ -340780,7 +340788,7 @@
     ]
   },
   "6828326158": {
-    "name": "Diamond YEARS",
+    "name": "Diamond YEARS: 棒球員模擬器",
     "maxPriceInfo": {
       "price": 120,
       "formattedPrice": "$120.00"

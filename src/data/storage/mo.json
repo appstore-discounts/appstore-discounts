@@ -27744,6 +27744,23 @@
     "history": [
       [
         {
+          "timestamp": 1797713671183,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {
+            "Pack of 3 Super Cops": "USD 0.99",
+            "Unlock All Vehicles": "USD 9.99",
+            "Unlock All": "USD 14.99",
+            "Hot Chrome paint job for all vehicles": "USD 2.99",
+            "The Met paint job for all vehicles": "USD 0.99",
+            "East Side paint job for all vehicles": "USD 0.99",
+            "Seoul Rider paint job for all vehicles": "USD 0.99",
+            "Autobahn paint job for all vehicles": "USD 0.99",
+            "Donut Finder": "USD 2.99",
+            "Pack of 50 Super Cops": "USD 12.99"
+          }
+        },
+        {
           "timestamp": 1797698076574,
           "price": 4.99,
           "formattedPrice": "USD 4.99",
@@ -224446,14 +224463,22 @@
   "6793951574": {
     "name": "Büyük Göç: Köy Hayatı",
     "maxPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "USD 0.99"
+      "price": 1.99,
+      "formattedPrice": "USD 1.99"
     },
     "minPriceInfo": {
       "price": 0.99,
       "formattedPrice": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797713671183,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1786388186899,
@@ -230635,7 +230660,7 @@
     ]
   },
   "6828326158": {
-    "name": "Diamond YEARS",
+    "name": "Diamond YEARS: 棒球員模擬器",
     "maxPriceInfo": {
       "price": 2.99,
       "formattedPrice": "USD 2.99"

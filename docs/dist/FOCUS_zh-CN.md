@@ -83,7 +83,7 @@
 |2465|1420356569|自动|APlayer - Alook 播放器|APlayer - Alook 播放器|APlayer - Alook 播放器|APlayer - Alook 播放器|APlayer - Alook Media Player|APlayer - Alook Media Player|APlayer - Reprodutor Alook|
 |2464|6830056796|自动|❌|詛咒武器庫 CURSED ARSENAL：割草肉鴿|詛咒武器庫 CURSED ARSENAL：割草肉鴿|詛咒武器庫 CURSED ARSENAL：割草肉鴿|CURSED ARSENAL: Pixel Survivor|CURSED ARSENAL: Pixel Survivor|CURSED ARSENAL: Pixel Survivor|
 |2463|6757590970|自动|比比怪 - 截图识别，换平台比价|比比怪 - 截图识别，换平台比价|比比怪 - 截图识别，换平台比价|比比怪 - 截图识别，换平台比价|比比怪 - 截图识别，换平台比价|比比怪 - 截图识别，换平台比价|比比怪 - 截图识别，换平台比价|
-|2462|6828326158|自动|❌|Diamond YEARS|Diamond YEARS|Diamond YEARS|Diamond YEARS|Diamond YEARS|다이아몬드 이어스: 야구선수 시뮬레이터|
+|2462|6828326158|自动|❌|Diamond YEARS: 棒球員模擬器|Diamond YEARS: 棒球員模擬器|Diamond YEARS: 棒球員模擬器|Diamond YEARS: Baseball Career|Diamond YEARS: Baseball Career|다이아몬드 이어스: 야구선수 시뮬레이터|
 |2461|6805318319|自动|柔粒胶片相机 - 复古胶卷·韩系自拍|柔粒底片相機 - 復古菲林·韓系自拍|柔粒底片相機 - 復古菲林·韓系自拍|柔粒底片相機 - 復古菲林·韓系自拍|ROLLIE'S: 35mm Film Camera|ROLLIE'S: 35mm Film Camera|ROLLIE'S: Câmara Analógica|
 |2460|6787626708|自动|❌|Car Dealership Tycoon Sim|Car Dealership Tycoon Sim|Car Dealership Tycoon Sim|Car Dealership Tycoon Sim|Car Dealership Tycoon Sim|Car Dealership Tycoon Sim|
 |2459|1563852783|自动|❌|Resolutioner|Resolutioner|Resolutioner|Resolutioner|Resolutioner|Resolutioner|

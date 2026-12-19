@@ -31657,6 +31657,25 @@
     "history": [
       [
         {
+          "timestamp": 1797713671183,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "Superpower 10": "$1.99",
+            "Superpower 20": "$3.99",
+            "Superpower 50": "$7.99",
+            "Superpower 500": "$17.99",
+            "Unlock all level packs including future updates": "$3.99",
+            "Superpower Unlimited": "$24.99",
+            "Unlock \"Sticky Steps\" level pack": "$1.99",
+            "Unlock \"Shooting the candy\" level pack": "$1.99",
+            "Unlock \"Rocket Science\" level pack": "$1.99",
+            "Unlock \"Handy сandy\" level pack": "$1.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796135398116,
           "price": 0.99,
           "formattedPrice": "$0.99",
@@ -306714,7 +306733,8 @@
       "Old West Map": "$9.99",
       "The Spooktacular Halloween Bundle": "$7.99",
       "Pennsylvania Map": "$9.99",
-      "The Welcome Offer": "$34.99"
+      "The Welcome Offer": "$34.99",
+      "The Ultimate Bundle": "$34.99"
     },
     "minPriceInfo": {
       "price": 2.99,
@@ -306773,10 +306793,27 @@
       "Old West Map": "$9.99",
       "The Spooktacular Halloween Bundle": "$7.99",
       "Pennsylvania Map": "$9.99",
-      "The Welcome Offer": "$34.99"
+      "The Welcome Offer": "$34.99",
+      "The Ultimate Bundle": "$34.99"
     },
     "history": [
       [
+        {
+          "timestamp": 1797713671183,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "Round the World Ticket": "$49.99",
+            "Ultimate Bundle": "$39.99",
+            "1910 Ticket Pack": "$3.99",
+            "Europe Expansion": "$14.99",
+            "Ticket to Ride ChristmasBundle": "$9.99",
+            "Europe Map": "$12.99",
+            "Pennsylvania Map": "$9.99",
+            "The Welcome Offer": "$34.99",
+            "The Ultimate Bundle": "$34.99"
+          }
+        },
         {
           "timestamp": 1797679913044,
           "price": 4.99,
@@ -330831,6 +330868,25 @@
       "Jingle": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797713671183,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Bella": "$1.99",
+            "Gizmo": "$1.99",
+            "Toby": "$1.99",
+            "Simba": "$1.99",
+            "Lucky": "$1.99",
+            "Coco": "$1.99",
+            "Loki": "$1.99",
+            "Forest": "$2.99",
+            "Sky": "$2.99",
+            "Moonnight": "$2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1772614252379,
@@ -375634,14 +375690,22 @@
   "6793951574": {
     "name": "Great Migration: Farm Life",
     "maxPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "$0.99"
+      "price": 1.99,
+      "formattedPrice": "$1.99"
     },
     "minPriceInfo": {
       "price": 0.99,
       "formattedPrice": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797713671183,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1786388186899,
@@ -382896,7 +382960,7 @@
     ]
   },
   "6828326158": {
-    "name": "Diamond YEARS",
+    "name": "Diamond YEARS: Baseball Career",
     "maxPriceInfo": {
       "price": 3.99,
       "formattedPrice": "$3.99"
