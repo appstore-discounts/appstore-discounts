@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 484090401,
+    "region": "tr",
+    "timestamp": 1797679913044,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Pack 15 credits",
+        "from": "₺119,99",
+        "to": "₺59,99",
+        "range": "[₺49,99 ~ ₺119,99]"
+      }
+    ],
+    "price": 249.99,
+    "formattedPrice": "₺249,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id484090401",
+    "trackName": "Akinator VIP",
+    "firstRecordedAt": 1787838577561
+  },
+  {
     "trackId": 495937600,
     "region": "tr",
     "timestamp": 1797652771009,
@@ -18,33 +38,6 @@
     "trackViewUrl": "https://apps.apple.com/tr/app/id495937600",
     "trackName": "The Tiny Bang Story",
     "firstRecordedAt": 1759327934089
-  },
-  {
-    "trackId": 966489322,
-    "region": "tr",
-    "timestamp": 1797652771009,
-    "discounts": [
-      {
-        "type": "inAppPurchase",
-        "name": "生辰-季度会员",
-        "from": "₺599,99",
-        "to": "₺129,99",
-        "range": "[₺129,99 ~ ₺599,99]"
-      },
-      {
-        "type": "inAppPurchase",
-        "name": "永久会员",
-        "from": "₺999,99",
-        "to": "₺799,99",
-        "range": "[₺599,99 ~ ₺999,99]"
-      }
-    ],
-    "price": 0,
-    "formattedPrice": "Free",
-    "currency": "TRY",
-    "trackViewUrl": "https://apps.apple.com/tr/app/id966489322",
-    "trackName": "生辰 — 桌面时间小组件",
-    "firstRecordedAt": 1730693617795
   },
   {
     "trackId": 1437211990,

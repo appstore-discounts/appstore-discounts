@@ -42301,6 +42301,20 @@
     "history": [
       [
         {
+          "timestamp": 1797679913044,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "11,250 Geniz": "₺59,99",
+            "115,000 Geniz (58,750 FREE)": "₺299,99",
+            "30,000 Geniz (7,500 FREE)": "₺119,99",
+            "50,000 Geniz (16,250 FREE)": "₺199,99",
+            "Pack 15 credits": "₺59,99",
+            "Pack 10 credits": "₺59,99",
+            "Pack 5 credits": "₺119,99"
+          }
+        },
+        {
           "timestamp": 1797652771009,
           "price": 249.99,
           "formattedPrice": "₺249,99",
@@ -96734,6 +96748,18 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797679913044,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "永久会员": "₺999,99",
+            "生辰-年度会员": "₺599,99",
+            "生辰-季度会员": "₺599,99",
+            "生辰年度会员": "₺449,99",
+            "月度会员": "₺99,99"
+          }
+        },
         {
           "timestamp": 1797652771009,
           "price": 0,
@@ -203988,6 +204014,27 @@
       ]
     ]
   },
+  "1500745829": {
+    "name": "Titan Glory",
+    "maxPriceInfo": {
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
+    },
+    "minPriceInfo": {
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797679913044,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "1502232038": {
     "name": "Danganronpa: Trigger Happy Hav",
     "maxPriceInfo": {
@@ -266874,6 +266921,23 @@
     "history": [
       [
         {
+          "timestamp": 1797679913044,
+          "price": 229,
+          "formattedPrice": "₺229,00",
+          "inAppPurchases": {
+            "200'000 Coins": "₺59,99",
+            "1'000'000 Coins": "₺199,99",
+            "Mack Trucks Black Anthem 6x4": "₺119,99",
+            "500'000 Coins": "₺119,99",
+            "Farmet Fantom 1250 Pro": "₺59,99",
+            "JCB 541-70 AGRI PRO": "₺119,99",
+            "Krone BiG M 450": "₺119,99",
+            "John Deere 8R 410": "₺119,99",
+            "New Holland T8.435 Genesis": "₺119,99",
+            "Case IH Speed-Tiller": "₺59,99"
+          }
+        },
+        {
           "timestamp": 1797629887047,
           "price": 229,
           "formattedPrice": "₺229,00",
@@ -313144,6 +313208,25 @@
     "history": [
       [
         {
+          "timestamp": 1797679913044,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "80 Redemption Tickets": "₺59,99",
+            "1000 Redemption Tickets": "₺599,99",
+            "60 Gold": "₺59,99",
+            "300 Gold": "₺299,99",
+            "980 Gold": "₺999,99",
+            "1280 Gold": "₺1.299,99",
+            "3280 Gold": "₺2.999,99",
+            "6480 Gold": "₺5.999,99",
+            "Starter Pack": "₺119,99",
+            "Silver Supply Pack": "₺59,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797439460651,
           "price": 0,
           "formattedPrice": "Free",
@@ -314879,7 +314962,7 @@
       "Worship Drum Kit 1": "₺49,99",
       "StageLab": "₺399,99",
       "Live Loops": "₺399,99",
-      "Pad Mix Pro": "₺99,99",
+      "Pad Mix Pro": "₺119,99",
       "Pad Pulse Pro": "₺99,99",
       "Arp Pro": "₺99,99",
       "Sequencer Pro": "₺149,99",
@@ -314915,6 +314998,25 @@
       "Pad Wind EFX": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797679913044,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {
+            "PadLab Full App": "₺599,99",
+            "Pad Mix Pro": "₺119,99",
+            "StageLab": "₺399,99",
+            "Live Loops": "₺399,99",
+            "PadLab Worship Complete": "₺399,99",
+            "Worship Drum Collection": "₺249,99",
+            "Coleção Completa de Pads": "₺299,99",
+            "Worship EFX": "₺59,99",
+            "Worship 808": "₺59,99",
+            "Worship Cinematic": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -319256,7 +319358,16 @@
       "黄金会员": "₺199,99",
       "普通": "₺149,99",
       "Gold 6-Month": "₺799,99",
-      "完整版": "₺199,99"
+      "完整版": "₺199,99",
+      "解锁报告": "₺199,99",
+      "美签指导": "₺9.999,99",
+      "专业版报告解锁": "₺249,99",
+      "基础版报告解锁": "₺199,99",
+      "DIY 美签大礼包": "₺3.999,99",
+      "VIP 人工填表服务": "₺1.999,99",
+      "面签模拟题库 + 被拒案例库": "₺59,99",
+      "美签全套资料包": "₺999,99",
+      "拒签分析报告解锁": "₺249,99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -319271,9 +319382,36 @@
       "黄金会员": "₺199,99",
       "普通": "₺149,99",
       "Gold 6-Month": "₺799,99",
-      "完整版": "₺149,99"
+      "完整版": "₺149,99",
+      "解锁报告": "₺199,99",
+      "美签指导": "₺9.999,99",
+      "专业版报告解锁": "₺249,99",
+      "基础版报告解锁": "₺199,99",
+      "DIY 美签大礼包": "₺3.999,99",
+      "VIP 人工填表服务": "₺1.999,99",
+      "面签模拟题库 + 被拒案例库": "₺59,99",
+      "美签全套资料包": "₺999,99",
+      "拒签分析报告解锁": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797679913044,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "解锁报告": "₺199,99",
+            "美签指导": "₺9.999,99",
+            "专业版报告解锁": "₺249,99",
+            "基础版报告解锁": "₺199,99",
+            "DIY 美签大礼包": "₺3.999,99",
+            "VIP 人工填表服务": "₺1.999,99",
+            "面签模拟题库 + 被拒案例库": "₺59,99",
+            "美签全套资料包": "₺999,99",
+            "拒签分析报告解锁": "₺249,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -324774,7 +324912,7 @@
       "Honor of the Knights": "₺119,99",
       "Altruist": "₺199,99",
       "The Arena": "₺119,99",
-      "The Legendary Fist": "₺99,99"
+      "The Legendary Fist": "₺119,99"
     },
     "minPriceInfo": {
       "price": 99.99,
@@ -324792,6 +324930,25 @@
       "The Legendary Fist": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797679913044,
+          "price": 99.99,
+          "formattedPrice": "₺99,99",
+          "inAppPurchases": {
+            "The Legendary Fist": "₺119,99",
+            "The Arena": "₺119,99",
+            "Altruist": "₺199,99",
+            "Honor of the Knights": "₺119,99",
+            "Saint of Sanmagica": "₺199,99",
+            "Berserker": "₺59,99",
+            "Patron Skill & Equipment": "₺29,99",
+            "Patron Season Pass": "₺29,99",
+            "Power Suit": "₺59,99",
+            "Patron Character": "₺29,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797552806722,
@@ -335051,12 +335208,12 @@
   "6843719347": {
     "name": "Stamped: Border Crossing",
     "maxPriceInfo": {
-      "price": 19.99,
-      "formattedPrice": "₺19,99",
+      "price": 29.99,
+      "formattedPrice": "₺29,99",
       "Senior officer": "₺29,99",
       "100 Ink": "₺179,99",
       "15 Ink": "₺39,99",
-      "Officer's Case": "₺29,99",
+      "Officer's Case": "₺49,99",
       "40 Ink": "₺89,99"
     },
     "minPriceInfo": {
@@ -335069,6 +335226,20 @@
       "40 Ink": "₺89,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797679913044,
+          "price": 29.99,
+          "formattedPrice": "₺29,99",
+          "inAppPurchases": {
+            "Senior officer": "₺29,99",
+            "Officer's Case": "₺49,99",
+            "40 Ink": "₺89,99",
+            "15 Ink": "₺39,99",
+            "100 Ink": "₺179,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797439460651,
@@ -335448,6 +335619,49 @@
           "price": 119.99,
           "formattedPrice": "₺119,99",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6818976583": {
+    "name": "隐藏真探",
+    "maxPriceInfo": {
+      "price": 9.99,
+      "formattedPrice": "₺9,99",
+      "解锁全部章节": "₺499,99",
+      "6800个踩蛋": "₺599,99",
+      "3000个踩蛋": "₺249,99",
+      "600个踩蛋": "₺59,99",
+      "6800朵赞花": "₺599,99",
+      "3000朵赞花": "₺249,99",
+      "600朵赞花": "₺59,99"
+    },
+    "minPriceInfo": {
+      "price": 9.99,
+      "formattedPrice": "₺9,99",
+      "解锁全部章节": "₺499,99",
+      "6800个踩蛋": "₺599,99",
+      "3000个踩蛋": "₺249,99",
+      "600个踩蛋": "₺59,99",
+      "6800朵赞花": "₺599,99",
+      "3000朵赞花": "₺249,99",
+      "600朵赞花": "₺59,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797679913044,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "解锁全部章节": "₺499,99",
+            "6800个踩蛋": "₺599,99",
+            "3000个踩蛋": "₺249,99",
+            "600个踩蛋": "₺59,99",
+            "6800朵赞花": "₺599,99",
+            "3000朵赞花": "₺249,99",
+            "600朵赞花": "₺59,99"
+          }
         }
       ]
     ]

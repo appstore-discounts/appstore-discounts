@@ -133870,6 +133870,24 @@
     "history": [
       [
         {
+          "timestamp": 1797679913044,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "每日外刊": "USD 8.49",
+            "《归来记上部》": "USD 5.99",
+            "《 归来记下部》": "USD 5.99",
+            "《小王子精读》": "USD 5.99",
+            "《福尔摩斯之血字的研究》": "USD 5.99",
+            "《了不起的盖茨比》": "USD 5.99",
+            "《老人与海》": "USD 5.99",
+            "《爱丽丝梦游仙境》": "USD 5.99",
+            "《欧·亨利短篇小说精选》": "USD 5.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797029732492,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -144287,6 +144305,27 @@
           "timestamp": 1763541298729,
           "price": 1.99,
           "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1500745829": {
+    "name": "Titan Glory",
+    "maxPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
+    },
+    "minPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797679913044,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
           "inAppPurchases": {}
         }
       ]
@@ -231288,8 +231327,8 @@
   "6843719347": {
     "name": "Stamped: Border Crossing",
     "maxPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "USD 1.99",
+      "price": 2.99,
+      "formattedPrice": "USD 2.99",
       "Senior officer": "USD 1.99",
       "100 Ink": "USD 9.99",
       "15 Ink": "USD 1.99",
@@ -231306,6 +231345,20 @@
       "40 Ink": "USD 4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797679913044,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {
+            "Senior officer": "USD 1.99",
+            "100 Ink": "USD 9.99",
+            "15 Ink": "USD 1.99",
+            "Officer's Case": "USD 2.99",
+            "40 Ink": "USD 4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797399393801,
@@ -231734,6 +231787,49 @@
           "price": 1.99,
           "formattedPrice": "USD 1.99",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6818976583": {
+    "name": "隐藏真探",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99",
+      "解锁全部章节": "USD 7.99",
+      "6800个踩蛋": "USD 9.99",
+      "3000个踩蛋": "USD 3.99",
+      "600个踩蛋": "USD 0.99",
+      "6800朵赞花": "USD 9.99",
+      "3000朵赞花": "USD 3.99",
+      "600朵赞花": "USD 0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99",
+      "解锁全部章节": "USD 7.99",
+      "6800个踩蛋": "USD 9.99",
+      "3000个踩蛋": "USD 3.99",
+      "600个踩蛋": "USD 0.99",
+      "6800朵赞花": "USD 9.99",
+      "3000朵赞花": "USD 3.99",
+      "600朵赞花": "USD 0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797679913044,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "解锁全部章节": "USD 7.99",
+            "6800个踩蛋": "USD 9.99",
+            "3000个踩蛋": "USD 3.99",
+            "600个踩蛋": "USD 0.99",
+            "6800朵赞花": "USD 9.99",
+            "3000朵赞花": "USD 3.99",
+            "600朵赞花": "USD 0.99"
+          }
         }
       ]
     ]

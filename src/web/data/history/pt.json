@@ -35290,11 +35290,23 @@
       "price": 0,
       "formattedPrice": "Gratuito",
       "432 Player Full Features": "8,99 €",
-      "Lifetime Membership": "99,99 €",
+      "Lifetime Membership": "69,99 €",
       "Yearly Membership": "34,99 €",
       "Monthly Membership": "4,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797679913044,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Monthly Membership": "4,99 €",
+            "Yearly Membership": "34,99 €",
+            "Lifetime Membership": "69,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1791917735754,
@@ -95458,6 +95470,23 @@
     "history": [
       [
         {
+          "timestamp": 1797679913044,
+          "price": 4.99,
+          "formattedPrice": "4,99 €",
+          "inAppPurchases": {
+            "Master Package": "10,99 €",
+            "Starter Package": "2,99 €",
+            "Zenith Islands DLC": "2,99 €",
+            "Tamer Kit": "0,99 €",
+            "Prime Dimension DLC": "3,99 €",
+            "Prime Gemma 500": "2,99 €",
+            "Hunter Package": "4,99 €",
+            "Fancy Apparel Offer Sale": "4,99 €",
+            "Prime Gemma 1200": "4,99 €",
+            "Elite Offer": "4,99 €"
+          }
+        },
+        {
           "timestamp": 1797652771009,
           "price": 4.99,
           "formattedPrice": "4,99 €",
@@ -97221,6 +97250,29 @@
           "timestamp": 1763541298729,
           "price": 1.99,
           "formattedPrice": "1,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1500745829": {
+    "trackId": 1500745829,
+    "trackName": "Titan Glory",
+    "region": "pt",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "5,99 €"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "5,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797679913044,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
           "inAppPurchases": {}
         }
       ]
@@ -171626,8 +171678,8 @@
     "trackName": "Carimbo: Posto de Fronteira",
     "region": "pt",
     "maxPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "1,99 €",
+      "price": 2.99,
+      "formattedPrice": "2,99 €",
       "Oficial sênior": "1,99 €",
       "Tinta: 100": "9,99 €",
       "Tinta: 15": "1,99 €",
@@ -171644,6 +171696,20 @@
       "Tinta: 40": "5,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797679913044,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
+          "inAppPurchases": {
+            "Oficial sênior": "1,99 €",
+            "Tinta: 100": "9,99 €",
+            "Tinta: 15": "1,99 €",
+            "Maleta do agente": "2,99 €",
+            "Tinta: 40": "5,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797399393801,
@@ -172044,6 +172110,51 @@
           "price": 1.99,
           "formattedPrice": "1,99 €",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6818976583": {
+    "trackId": 6818976583,
+    "trackName": "隐藏真探",
+    "region": "pt",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €",
+      "解锁全部章节": "8,99 €",
+      "6800个踩蛋": "9,99 €",
+      "3000个踩蛋": "3,99 €",
+      "600个踩蛋": "0,99 €",
+      "6800朵赞花": "9,99 €",
+      "3000朵赞花": "3,99 €",
+      "600朵赞花": "0,99 €"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €",
+      "解锁全部章节": "8,99 €",
+      "6800个踩蛋": "9,99 €",
+      "3000个踩蛋": "3,99 €",
+      "600个踩蛋": "0,99 €",
+      "6800朵赞花": "9,99 €",
+      "3000朵赞花": "3,99 €",
+      "600朵赞花": "0,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797679913044,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "解锁全部章节": "8,99 €",
+            "6800个踩蛋": "9,99 €",
+            "3000个踩蛋": "3,99 €",
+            "600个踩蛋": "0,99 €",
+            "6800朵赞花": "9,99 €",
+            "3000朵赞花": "3,99 €",
+            "600朵赞花": "0,99 €"
+          }
         }
       ]
     ]
