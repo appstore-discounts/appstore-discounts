@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 1111420122,
+    "region": "tr",
+    "timestamp": 1797766888213,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "All Access Yearly",
+        "from": "₺799,99",
+        "to": "₺1.499,99",
+        "range": "[₺799,99 ~ ₺1.499,99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1111420122",
+    "trackName": "Hear My Baby Heartbeat App",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 1422480068,
+    "region": "tr",
+    "timestamp": 1797766888213,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺390,00",
+        "to": "Free",
+        "range": "[Free ~ ₺390,00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1422480068",
+    "trackName": "Nautilus: Web, Word, Annotate",
+    "firstRecordedAt": 1730693617795
+  },
+  {
     "trackId": 528181527,
     "region": "tr",
     "timestamp": 1797738499880,

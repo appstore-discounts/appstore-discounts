@@ -44216,6 +44216,23 @@
     "history": [
       [
         {
+          "timestamp": 1797766888213,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "Free Checkpoints": "0,99 €",
+            "Unlock all stages": "0,99 €",
+            "Large Coin Pack": "2,99 €",
+            "Medium Coin Pack": "1,99 €",
+            "Small Coin Pack": "0,99 €",
+            "Pig": "0,99 €",
+            "Dog": "0,99 €",
+            "Rooster": "0,99 €",
+            "Monkey": "0,99 €",
+            "Goat": "0,99 €"
+          }
+        },
+        {
           "timestamp": 1797738499880,
           "price": 0.99,
           "formattedPrice": "0,99 €",
@@ -60790,6 +60807,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797766888213,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "Open the box to get the rocket": "0,99 €",
+            "Get tips about this mysterious stone": "0,99 €",
+            "Get tips about the diamond pyramid": "0,99 €",
+            "Props Tip: Temple corner": "0,99 €",
+            "Props Tip: Pyramid": "0,99 €",
+            "Props Tip: flower": "0,99 €",
+            "Get tips on holographic camera": "0,99 €",
+            "Get tips about two weeks mesh box factory eye": "0,99 €",
+            "Get tips about the triangle blocks (1-6)": "0,99 €",
+            "Get tips on the bucket": "0,99 €"
+          }
+        },
         {
           "timestamp": 1797738499880,
           "price": 0.99,
@@ -96707,7 +96741,10 @@
       "Pro Annual": "99,99 €",
       "Pro Monthly": "9,99 €",
       "Plus Annual": "69,99 €",
-      "Plus Monthly": "6,99 €"
+      "Plus Monthly": "6,99 €",
+      "Starter Monthly": "1,99 €",
+      "Micro Annual": "9,99 €",
+      "Micro Monthly": "0,99 €"
     },
     "minPriceInfo": {
       "price": 0,
@@ -96722,9 +96759,31 @@
       "Pro Annual": "99,99 €",
       "Pro Monthly": "9,99 €",
       "Plus Annual": "69,99 €",
-      "Plus Monthly": "6,99 €"
+      "Plus Monthly": "6,99 €",
+      "Starter Monthly": "1,99 €",
+      "Micro Annual": "9,99 €",
+      "Micro Monthly": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797766888213,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Luwian Pro Monthly Membership": "2,99 €",
+            "Luwian Pro Annual Membership": "17,99 €",
+            "Starter Monthly": "1,99 €",
+            "Micro Annual": "9,99 €",
+            "Micro Monthly": "0,99 €",
+            "Plus Monthly": "6,99 €",
+            "Plus Annual": "69,99 €",
+            "Pro Monthly": "9,99 €",
+            "Pro Annual": "99,99 €",
+            "Studio Annual": "229,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797464801014,
@@ -103686,6 +103745,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797766888213,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "Midnight Deck": "9,99 €",
+            "Unlock Taboo Premium": "2,99 €",
+            "Mystery Mix Pack 1": "1,99 €",
+            "Fun & Games Sports Mix Pack 1": "1,99 €",
+            "Celebrity Musicians Pack": "1,99 €",
+            "Wild World Adventure Pack": "1,99 €",
+            "Midnight Bedroom Pack": "2,99 €",
+            "Word Bonanza Bundle": "19,99 €",
+            "Lunar New Year & Diwali Bundle": "9,99 €",
+            "Office Party Bundle": "9,99 €"
+          }
+        },
         {
           "timestamp": 1797738499880,
           "price": 1.99,
@@ -168190,6 +168266,27 @@
             "3000朵赞花": "3,99 €",
             "600朵赞花": "0,99 €"
           }
+        }
+      ]
+    ]
+  },
+  "6819758319": {
+    "name": "Another Chess Game",
+    "maxPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "2,99 €"
+    },
+    "minPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "2,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797766888213,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
+          "inAppPurchases": {}
         }
       ]
     ]

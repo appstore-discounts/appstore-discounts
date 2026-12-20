@@ -31323,6 +31323,25 @@
     "history": [
       [
         {
+          "timestamp": 1797766888213,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "「日本香港組合包」": "USD 0.99",
+            "大富翁4 Fun 美國地圖": "USD 0.99",
+            "大富翁 4 fun 仙劍仙靈島組合包": "USD 0.99",
+            "很多元寶": "USD 4.99",
+            "大富翁 4 fun 軒轅劍太山組合包": "USD 0.99",
+            "大富翁 4 fun 韓國地圖組合包": "USD 0.99",
+            "大正晝夜譚組合包": "USD 0.99",
+            "大富翁 4 fun 樂園組合包": "USD 0.99",
+            "大富翁 4 Fun Paid 古文明組合包": "USD 0.99",
+            "大富翁 4 FUN  巴黎倫敦組合包": "USD 0.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797614772528,
           "price": 1.99,
           "formattedPrice": "USD 1.99",
@@ -182333,6 +182352,25 @@
     "history": [
       [
         {
+          "timestamp": 1797766888213,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "逆命殊途": "USD 9.99",
+            "金色公事包": "USD 0.99",
+            "經典公事包": "USD 0.99",
+            "手槍彈藥吊飾": "USD 0.99",
+            "武器專屬強化券 x1 (B)": "USD 2.99",
+            "綠色藥草吊飾": "USD 0.99",
+            "武器專屬強化券 x1 (D)": "USD 2.99",
+            "武器專屬強化券 x3 (B)": "USD 6.99",
+            "武器專屬強化券 x1 (C)": "USD 2.99",
+            "武器專屬強化券 x1 (A)": "USD 2.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1793960748222,
           "price": 0,
           "formattedPrice": "免費",
@@ -232081,6 +232119,27 @@
             "3000朵赞花": "USD 3.99",
             "600朵赞花": "USD 0.99"
           }
+        }
+      ]
+    ]
+  },
+  "6819758319": {
+    "name": "Another Chess Game",
+    "maxPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "USD 2.99"
+    },
+    "minPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "USD 2.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797766888213,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
         }
       ]
     ]
