@@ -35120,6 +35120,19 @@
     "history": [
       [
         {
+          "timestamp": 1797785573097,
+          "price": 32,
+          "formattedPrice": "HK$ 32.00",
+          "inAppPurchases": {
+            "礼包5币": "HK$ 8.00",
+            "礼包15币": "HK$ 18.00",
+            "礼包25币": "HK$ 48.00",
+            "礼包50币": "HK$ 88.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795804914527,
           "price": 32,
           "formattedPrice": "HK$ 32.00",
@@ -42712,6 +42725,14 @@
       "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797535874667,
@@ -102025,6 +102046,14 @@
     "history": [
       [
         {
+          "timestamp": 1797785573097,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1793465552889,
           "price": 88,
           "formattedPrice": "HK$ 88.00",
@@ -159782,6 +159811,14 @@
     "history": [
       [
         {
+          "timestamp": 1797785573097,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1793820298773,
           "price": 38,
           "formattedPrice": "HK$ 38.00",
@@ -160627,13 +160664,28 @@
       "price": 22,
       "formattedPrice": "HK$ 22.00",
       "The Riverfolk Expansion": "HK$ 58.00",
-      "Exiles & Partisans & Vagabonds": "HK$ 48.00",
+      "Exiles & Partisans & Vagabonds": "HK$ 38.00",
       "The Clockwork Expansion": "HK$ 32.00",
-      "Root: The Underworld Expansion": "HK$ 58.00",
+      "Root: The Underworld Expansion": "HK$ 48.00",
       "Root: The Marauder Expansion": "HK$ 58.00",
-      "Hirelings & Landmarks": "HK$ 88.00"
+      "Hirelings & Landmarks": "HK$ 68.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
+          "inAppPurchases": {
+            "The Riverfolk Expansion": "HK$ 58.00",
+            "Root: The Underworld Expansion": "HK$ 48.00",
+            "Exiles & Partisans & Vagabonds": "HK$ 38.00",
+            "The Clockwork Expansion": "HK$ 32.00",
+            "Root: The Marauder Expansion": "HK$ 58.00",
+            "Hirelings & Landmarks": "HK$ 68.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795118369176,
@@ -185223,7 +185275,8 @@
       "Crystal Shoe": "HK$ 28.00",
       "Crystal Werewolf": "HK$ 28.00",
       "Shiny Ruby Dice": "HK$ 38.00",
-      "Shiny Ruby Trireme": "HK$ 28.00"
+      "Shiny Ruby Trireme": "HK$ 28.00",
+      "Ultimate Edition Welcome Offer": "HK$ 188.00"
     },
     "minPriceInfo": {
       "price": 38,
@@ -185461,9 +185514,29 @@
       "Crystal Shoe": "HK$ 28.00",
       "Crystal Werewolf": "HK$ 28.00",
       "Shiny Ruby Dice": "HK$ 38.00",
-      "Shiny Ruby Trireme": "HK$ 28.00"
+      "Shiny Ruby Trireme": "HK$ 28.00",
+      "Ultimate Edition Welcome Offer": "HK$ 188.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {
+            "The Ultimate Edition Welcome Offer": "HK$ 188.00",
+            "City Break": "HK$ 22.00",
+            "Ultimate Edition Welcome Offer": "HK$ 188.00",
+            "New York 2121 Board": "HK$ 58.00",
+            "Welcome Offer": "HK$ 148.00",
+            "Diamondhoof Token": "HK$ 88.00",
+            "Orange Steampunk Dragon Token": "HK$ 88.00",
+            "The Ultimate Edition Sale": "HK$ 188.00",
+            "Speed Die": "HK$ 118.00",
+            "Diamond Bundle": "HK$ 98.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797738499880,
@@ -195150,6 +195223,25 @@
       "Master Offer Sale": "HK$ 55.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "Prime Gemma 2500": "HK$ 20.00",
+            "Prime Gemma 5000": "HK$ 220.00",
+            "Prime gemma 100": "HK$ 5.00",
+            "Master Package": "HK$ 20.00",
+            "Starter Package": "HK$ 28.00",
+            "Tamer Kit": "HK$ 5.00",
+            "Prime Dimension DLC": "HK$ 39.00",
+            "Evoker Package": "HK$ 55.00",
+            "Hunter Package": "HK$ 55.00",
+            "Evoker Kit": "HK$ 5.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -216392,11 +216484,23 @@
     "minPriceInfo": {
       "price": 58,
       "formattedPrice": "HK$ 58.00",
-      "Dune: Imperium - Immortality": "HK$ 68.00",
+      "Dune: Imperium - Immortality": "HK$ 58.00",
       "Dune: Imperium - Rise of Ix": "HK$ 58.00",
       "Dune: Imperium - Uprising": "HK$ 88.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 58,
+          "formattedPrice": "HK$ 58.00",
+          "inAppPurchases": {
+            "Dune: Imperium - Rise of Ix": "HK$ 58.00",
+            "Dune: Imperium - Uprising": "HK$ 88.00",
+            "Dune: Imperium - Immortality": "HK$ 58.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795118369176,
@@ -218315,9 +218419,20 @@
       "price": 58,
       "formattedPrice": "HK$ 58.00",
       "Sunken Treasures": "HK$ 58.00",
-      "Mummy's Curse": "HK$ 68.00"
+      "Mummy's Curse": "HK$ 58.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 58,
+          "formattedPrice": "HK$ 58.00",
+          "inAppPurchases": {
+            "Mummy's Curse": "HK$ 58.00",
+            "Sunken Treasures": "HK$ 58.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795118369176,
@@ -292392,6 +292507,14 @@
     "history": [
       [
         {
+          "timestamp": 1797785573097,
+          "price": 58,
+          "formattedPrice": "HK$ 58.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795964879867,
           "price": 88,
           "formattedPrice": "HK$ 88.00",
@@ -293502,6 +293625,14 @@
       "formattedPrice": "HK$ 58.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 58,
+          "formattedPrice": "HK$ 58.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795118369176,
@@ -297483,6 +297614,16 @@
       "art of rally: australia dlc": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 18,
+          "formattedPrice": "HK$ 18.00",
+          "inAppPurchases": {
+            "art of rally: australia dlc": "HK$ 18.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793297052912,
@@ -303786,10 +303927,22 @@
       "formattedPrice": "免費",
       "Lifetime (Unlocked)": "HK$ 0.00",
       "Monthly (Rent to Own)": "HK$ 22.00",
-      "Lifetime": "HK$ 188.00",
+      "Lifetime": "HK$ 148.00",
       "Rent-to-Own Reward": "HK$ 0.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Monthly (Rent to Own)": "HK$ 22.00",
+            "Lifetime": "HK$ 148.00",
+            "Rent-to-Own Reward": "HK$ 0.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795226323946,
@@ -304999,6 +305152,14 @@
       "formattedPrice": "HK$ 38.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1791316756993,
@@ -309705,6 +309866,25 @@
     "history": [
       [
         {
+          "timestamp": 1797785573097,
+          "price": 28,
+          "formattedPrice": "HK$ 28.00",
+          "inAppPurchases": {
+            "YELLOW GOLD RYUKIN": "HK$ 18.00",
+            "BLACK RYUKIN": "HK$ 18.00",
+            "RED-WHITE RYUKIN": "HK$ 18.00",
+            "ORANGE/WHITE": "HK$ 18.00",
+            "RED RYUKIN": "HK$ 18.00",
+            "PANDA TELESCOPE": "HK$ 18.00",
+            "CALICO RED/WHITE/BLACK": "HK$ 18.00",
+            "ROBO FISH 02": "HK$ 18.00",
+            "HOLOGRAPHIC GHOST": "HK$ 18.00",
+            "WIREFRAME RAINBOW": "HK$ 8.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797766888213,
           "price": 28,
           "formattedPrice": "HK$ 28.00",
@@ -310870,11 +311050,21 @@
       "Supporter Edition: Golden Gear": "HK$ 18.00"
     },
     "minPriceInfo": {
-      "price": 28,
-      "formattedPrice": "HK$ 28.00",
+      "price": 25,
+      "formattedPrice": "HK$ 25.00",
       "Supporter Edition: Golden Gear": "HK$ 18.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 25,
+          "formattedPrice": "HK$ 25.00",
+          "inAppPurchases": {
+            "Supporter Edition: Golden Gear": "HK$ 18.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1791746494646,
@@ -318684,6 +318874,22 @@
       "珍品匣檔": "HK$ 32.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "小袋通寶": "HK$ 8.00",
+            "宗師匣檔": "HK$ 788.00",
+            "問道進階檔": "HK$ 368.00",
+            "定向匣檔": "HK$ 228.00",
+            "輕囊通寶": "HK$ 22.00",
+            "進階材料檔": "HK$ 118.00",
+            "珍品匣檔": "HK$ 32.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795964879867,
@@ -326506,6 +326712,14 @@
     "history": [
       [
         {
+          "timestamp": 1797785573097,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796966530740,
           "price": 8,
           "formattedPrice": "HK$ 8.00",
@@ -326701,6 +326915,16 @@
       "支持者禮包": "HK$ 18.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {
+            "支持者禮包": "HK$ 18.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795550250676,
@@ -328381,8 +328605,8 @@
   "6843719347": {
     "name": "Stamped: Border Crossing",
     "maxPriceInfo": {
-      "price": 22,
-      "formattedPrice": "HK$ 22.00",
+      "price": 32,
+      "formattedPrice": "HK$ 32.00",
       "Senior officer": "HK$ 18.00",
       "100 Ink": "HK$ 88.00",
       "15 Ink": "HK$ 18.00",
@@ -328401,6 +328625,21 @@
       "Night Watch Forever": "HK$ 88.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797785573097,
+          "price": 32,
+          "formattedPrice": "HK$ 32.00",
+          "inAppPurchases": {
+            "Night Watch Forever": "HK$ 88.00",
+            "Senior officer": "HK$ 18.00",
+            "100 Ink": "HK$ 88.00",
+            "15 Ink": "HK$ 18.00",
+            "Officer's Case": "HK$ 22.00",
+            "40 Ink": "HK$ 38.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797698076574,
