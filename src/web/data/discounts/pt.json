@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 528181527,
+    "region": "pt",
+    "timestamp": 1797738499880,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "2,99 €",
+        "to": "1,99 €",
+        "range": "[1,99 € ~ 2,99 €]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "1,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id528181527",
+    "trackName": "TripREC Dashcam",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 1236657805,
+    "region": "pt",
+    "timestamp": 1797738499880,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "1,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 2,99 €]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "0,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1236657805",
+    "trackName": "Cube CFOP: F2L, OLL & PLL",
+    "firstRecordedAt": 1787251071801
+  },
+  {
     "trackId": 1450635907,
     "region": "pt",
     "timestamp": 1797723847033,
