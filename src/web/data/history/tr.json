@@ -12202,7 +12202,9 @@
       "Burgmüller: The Mutopia Collection": "₺0,00",
       "Schumann: The Mutopia Collection": "₺0,00",
       "Gottschalk: The Mutopia Collection": "₺0,00",
-      "Joplin: The Mutopia Collection": "₺49,99"
+      "Joplin: The Mutopia Collection": "₺59,99",
+      "Bach: The Mutopia Collection": "₺59,99",
+      "Chopin: The Mutopia Collection": "₺59,99"
     },
     "minPriceInfo": {
       "price": 999.99,
@@ -12229,9 +12231,30 @@
       "Burgmüller: The Mutopia Collection": "₺0,00",
       "Schumann: The Mutopia Collection": "₺0,00",
       "Gottschalk: The Mutopia Collection": "₺0,00",
-      "Joplin: The Mutopia Collection": "₺49,99"
+      "Joplin: The Mutopia Collection": "₺49,99",
+      "Bach: The Mutopia Collection": "₺59,99",
+      "Chopin: The Mutopia Collection": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 1499.99,
+          "formattedPrice": "₺1.499,99",
+          "inAppPurchases": {
+            "Bach: The Mutopia Collection": "₺59,99",
+            "Beethoven: The Mutopia Collection": "₺59,99",
+            "Brahms: The Mutopia Collection": "₺0,00",
+            "Burgmüller: The Mutopia Collection": "₺0,00",
+            "Chopin: The Mutopia Collection": "₺59,99",
+            "Gottschalk: The Mutopia Collection": "₺0,00",
+            "Haydn: The Mutopia Collection": "₺0,00",
+            "Händel: The Mutopia Collection": "₺0,00",
+            "Joplin: The Mutopia Collection": "₺59,99",
+            "Liszt: The Mutopia Collection": "₺0,00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797585099531,
@@ -42424,7 +42447,7 @@
       "East Side paint job for all vehicles": "₺59,99",
       "Pack of 50 Super Cops": "₺799,99",
       "Seoul Rider paint job for all vehicles": "₺59,99",
-      "Autobahn paint job for all vehicles": "₺49,99"
+      "Autobahn paint job for all vehicles": "₺59,99"
     },
     "minPriceInfo": {
       "price": 249.99,
@@ -42442,6 +42465,25 @@
       "Autobahn paint job for all vehicles": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Unlock All": "₺999,99",
+            "Unlock All Vehicles": "₺599,99",
+            "Pack of 3 Super Cops": "₺59,99",
+            "Pack of 10 Super Cops": "₺199,99",
+            "Pack of 50 Super Cops": "₺799,99",
+            "Donut Finder": "₺199,99",
+            "East Side paint job for all vehicles": "₺59,99",
+            "The Met paint job for all vehicles": "₺59,99",
+            "Autobahn paint job for all vehicles": "₺59,99",
+            "Seoul Rider paint job for all vehicles": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -50473,6 +50515,14 @@
       "formattedPrice": "Free"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797552806722,
@@ -105528,7 +105578,8 @@
       "Cardio Bundle": "₺599,99",
       "Strength Bundle": "₺599,99",
       "Jump Street": "₺249,99",
-      "Bell Ringer": "₺249,99"
+      "Bell Ringer": "₺249,99",
+      "Heart Pounder": "₺249,99"
     },
     "minPriceInfo": {
       "price": 299.99,
@@ -105541,9 +105592,28 @@
       "Cardio Bundle": "₺599,99",
       "Strength Bundle": "₺599,99",
       "Jump Street": "₺249,99",
-      "Bell Ringer": "₺249,99"
+      "Bell Ringer": "₺249,99",
+      "Heart Pounder": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Iron Core": "₺249,99",
+            "Next Level": "₺249,99",
+            "Mobility Bundle": "₺599,99",
+            "Core Bundle": "₺599,99",
+            "Cardio Bundle": "₺599,99",
+            "Strength Bundle": "₺599,99",
+            "Jump Street": "₺249,99",
+            "Bell Ringer": "₺249,99",
+            "Heart Pounder": "₺249,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797327159394,
@@ -109301,6 +109371,14 @@
       "formattedPrice": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -143829,6 +143907,24 @@
     "history": [
       [
         {
+          "timestamp": 1797826142463,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Pile of Coins": "₺59,99",
+            "SF2SEPack3": "₺199,99",
+            "Pile of Gems": "₺199,99",
+            "SF2SEPack6": "₺399,99",
+            "SF2SEPack2": "₺119,99",
+            "Casket of Gems": "₺599,99",
+            "Bag of Coins": "₺299,99",
+            "SF2SEPack5": "₺299,99",
+            "Bag of Gems": "₺1.299,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797552806722,
           "price": 299.99,
           "formattedPrice": "₺299,99",
@@ -165864,6 +165960,14 @@
     "history": [
       [
         {
+          "timestamp": 1797826142463,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 299.99,
           "formattedPrice": "₺299,99",
@@ -167131,6 +167235,21 @@
       "Hirelings & Landmarks": "₺449,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {
+            "The Riverfolk Expansion": "₺399,99",
+            "Root: The Marauder Expansion": "₺399,99",
+            "Root: The Underworld Expansion": "₺399,99",
+            "The Clockwork Expansion": "₺249,99",
+            "Exiles & Partisans & Vagabonds": "₺299,99",
+            "Hirelings & Landmarks": "₺599,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796966530740,
@@ -203463,6 +203582,14 @@
     "history": [
       [
         {
+          "timestamp": 1797826142463,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 599.99,
           "formattedPrice": "₺599,99",
@@ -205047,6 +205174,25 @@
       "Elite Offer": "₺109,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Prime gemma 100": "₺15,99",
+            "Tamer Kit": "₺15,99",
+            "Starter Package": "₺80,99",
+            "Master Package": "₺319,99",
+            "Prime Gemma 500": "₺80,99",
+            "Master Offer Sale": "₺159,99",
+            "Elite Offer": "₺159,99",
+            "Evoker Kit": "₺15,99",
+            "Hunter Package": "₺159,99",
+            "Spray kit": "₺80,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -230201,6 +230347,18 @@
     "history": [
       [
         {
+          "timestamp": 1797826142463,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {
+            "Dune: Imperium - Rise of Ix": "₺399,99",
+            "Dune: Imperium - Uprising": "₺599,99",
+            "Dune: Imperium - Immortality": "₺499,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 699.99,
           "formattedPrice": "₺699,99",
@@ -232256,6 +232414,17 @@
       "Mummy's Curse": "₺499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {
+            "Mummy's Curse": "₺499,99",
+            "Sunken Treasures": "₺399,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -267573,7 +267742,7 @@
       "Spooktacular Vampire Character": "₺99,99",
       "Spooktacular Orange Player Colour": "₺249,99",
       "The Spooktacular Halloween Bundle": "₺399,99",
-      "Ultimate Bundle": "₺3.499,99",
+      "Ultimate Bundle": "₺1.999,99",
       "New York Map": "₺499,99",
       "France Map": "₺499,99",
       "Nederlands Map": "₺499,99",
@@ -267581,6 +267750,25 @@
       "Old West Map": "₺499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Ultimate Bundle": "₺1.999,99",
+            "Round the World Ticket": "₺2.999,99",
+            "Europe Expansion": "₺999,99",
+            "Europe Map": "₺799,99",
+            "1910 Ticket Pack": "₺249,99",
+            "Welcome Offer": "₺1.999,99",
+            "Japan Expansion": "₺799,99",
+            "Legendary Asia Map": "₺599,99",
+            "Ticket to Ride ChristmasBundle": "₺599,99",
+            "Germany Expansion": "₺799,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797195455538,
@@ -275322,6 +275510,14 @@
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1787737196607,
@@ -299947,6 +300143,14 @@
     "history": [
       [
         {
+          "timestamp": 1797826142463,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797399393801,
           "price": 599.99,
           "formattedPrice": "₺599,99",
@@ -301353,6 +301557,14 @@
       "formattedPrice": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -306002,6 +306214,16 @@
       "art of rally: australia dlc": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 99.99,
+          "formattedPrice": "₺99,99",
+          "inAppPurchases": {
+            "art of rally: australia dlc": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -311375,6 +311597,18 @@
     "history": [
       [
         {
+          "timestamp": 1797826142463,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Monthly (Rent to Own)": "₺149,99",
+            "Lifetime": "₺1.299,99",
+            "Rent-to-Own Reward": "₺0,00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 0,
           "formattedPrice": "Free",
@@ -312692,6 +312926,14 @@
     "history": [
       [
         {
+          "timestamp": 1797826142463,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1794790008854,
           "price": 249.99,
           "formattedPrice": "₺249,99",
@@ -312879,6 +313121,14 @@
       "formattedPrice": "₺209,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -320890,6 +321140,16 @@
       "Supporter Edition: Golden Gear": "₺79,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 105,
+          "formattedPrice": "₺105,00",
+          "inAppPurchases": {
+            "Supporter Edition: Golden Gear": "₺79,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1791764075164,
@@ -329168,6 +329428,22 @@
       "珍品匣檔": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "宗師匣檔": "₺5.999,99",
+            "問道進階檔": "₺2.999,99",
+            "定向匣檔": "₺1.999,99",
+            "輕囊通寶": "₺199,99",
+            "進階材料檔": "₺999,99",
+            "小袋通寶": "₺59,99",
+            "珍品匣檔": "₺249,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -338892,6 +339168,16 @@
     "history": [
       [
         {
+          "timestamp": 1797826142463,
+          "price": 250,
+          "formattedPrice": "₺250,00",
+          "inAppPurchases": {
+            "Supporter Pack": "₺72,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795579033340,
           "price": 359.9,
           "formattedPrice": "₺359,90",
@@ -341256,6 +341542,29 @@
           "timestamp": 1797766888213,
           "price": 199.99,
           "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6738851170": {
+    "trackId": 6738851170,
+    "trackName": "English Grammar Drills",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 599.99,
+      "formattedPrice": "₺599,99"
+    },
+    "minPriceInfo": {
+      "price": 599.99,
+      "formattedPrice": "₺599,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797826142463,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
           "inAppPurchases": {}
         }
       ]
