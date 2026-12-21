@@ -1,5 +1,85 @@
 [
   {
+    "trackId": 983143183,
+    "region": "tw",
+    "timestamp": 1797862865201,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$30.00",
+        "to": "免費",
+        "range": "[免費 ~ $30.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id983143183",
+    "trackName": "夢幻怪獸",
+    "firstRecordedAt": 1746847016133
+  },
+  {
+    "trackId": 1561442623,
+    "region": "tw",
+    "timestamp": 1797862865201,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$120.00",
+        "to": "$60.00",
+        "range": "[$30.00 ~ $120.00]"
+      }
+    ],
+    "price": 60,
+    "formattedPrice": "$60.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1561442623",
+    "trackName": "Access Code Zero",
+    "firstRecordedAt": 1760882985218
+  },
+  {
+    "trackId": 1586126746,
+    "region": "tw",
+    "timestamp": 1797862865201,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$150.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $150.00]"
+      }
+    ],
+    "price": 30,
+    "formattedPrice": "$30.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1586126746",
+    "trackName": "Labyrinth City",
+    "firstRecordedAt": 1772535071513
+  },
+  {
+    "trackId": 1630887189,
+    "region": "tw",
+    "timestamp": 1797862865201,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$150.00",
+        "to": "$90.00",
+        "range": "[$60.00 ~ $150.00]"
+      }
+    ],
+    "price": 90,
+    "formattedPrice": "$90.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1630887189",
+    "trackName": "20 Minutes Till Dawn",
+    "firstRecordedAt": 1773607101601
+  },
+  {
     "trackId": 6738636631,
     "region": "tw",
     "timestamp": 1797826142463,
@@ -14073,7 +14153,7 @@
         "name": "Price",
         "from": "$150.00",
         "to": "$90.00",
-        "range": "[$90.00 ~ $150.00]"
+        "range": "[$30.00 ~ $150.00]"
       }
     ],
     "price": 90,
@@ -18286,7 +18366,7 @@
         "name": "Price",
         "from": "$150.00",
         "to": "$90.00",
-        "range": "[$90.00 ~ $150.00]"
+        "range": "[$30.00 ~ $150.00]"
       }
     ],
     "price": 90,
@@ -25496,7 +25576,7 @@
         "name": "Price",
         "from": "$150.00",
         "to": "$120.00",
-        "range": "[$90.00 ~ $150.00]"
+        "range": "[$30.00 ~ $150.00]"
       }
     ],
     "price": 120,
@@ -29981,7 +30061,7 @@
         "name": "Price",
         "from": "$150.00",
         "to": "$90.00",
-        "range": "[$90.00 ~ $150.00]"
+        "range": "[$30.00 ~ $150.00]"
       }
     ],
     "price": 90,

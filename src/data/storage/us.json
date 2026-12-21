@@ -67741,6 +67741,31 @@
       ]
     ]
   },
+  "648104417": {
+    "name": "Downhill Supreme",
+    "maxPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "$1.99",
+      "Unlock All Tracks & Parts": "$1.99"
+    },
+    "minPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "$1.99",
+      "Unlock All Tracks & Parts": "$1.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Unlock All Tracks & Parts": "$1.99"
+          }
+        }
+      ]
+    ]
+  },
   "650684932": {
     "name": "OBD Fusion",
     "maxPriceInfo": {
@@ -344075,6 +344100,25 @@
     "history": [
       [
         {
+          "timestamp": 1797862865201,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "Explosive Expansions Pass": "$9.99",
+            "Sun and Spice Bundle": "$7.99",
+            "Mystic Mayhem Pack": "$5.99",
+            "Santa Claws Pack": "$4.99",
+            "Beach Day Pack": "$5.99",
+            "Kitchen Chaos Pack": "$5.99",
+            "MysticMayhem Cauldron Creature": "$1.99",
+            "Mystic Mayhem Card Back": "$0.99",
+            "Slice of Heaven Outfit": "$1.99",
+            "Kitchen Chaos Card Back": "$0.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797652771009,
           "price": 4.99,
           "formattedPrice": "$4.99",
@@ -351811,14 +351855,42 @@
     "maxPriceInfo": {
       "price": 15.99,
       "formattedPrice": "$15.99",
-      "LYNQ+ Monthly": "$2.49"
+      "LYNQ+ Monthly": "$2.49",
+      "Lysoniq Premium Lifetime": "$49.99",
+      "Lysoniq Premium Lifetime (Intro)": "$29.99",
+      "LYNQ+ Yearly": "$19.99",
+      "Lysoniq Premium Yearly": "$24.99",
+      "30 Days of Premium & LYNQ+": "$7.99",
+      "Lysoniq Premium Monthly": "$5.99"
     },
     "minPriceInfo": {
       "price": 6.99,
       "formattedPrice": "$6.99",
-      "LYNQ+ Monthly": "$1.99"
+      "LYNQ+ Monthly": "$1.99",
+      "Lysoniq Premium Lifetime": "$49.99",
+      "Lysoniq Premium Lifetime (Intro)": "$29.99",
+      "LYNQ+ Yearly": "$19.99",
+      "Lysoniq Premium Yearly": "$24.99",
+      "30 Days of Premium & LYNQ+": "$7.99",
+      "Lysoniq Premium Monthly": "$5.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 15.99,
+          "formattedPrice": "$15.99",
+          "inAppPurchases": {
+            "LYNQ+ Monthly": "$1.99",
+            "Lysoniq Premium Lifetime": "$49.99",
+            "Lysoniq Premium Lifetime (Intro)": "$29.99",
+            "LYNQ+ Yearly": "$19.99",
+            "Lysoniq Premium Yearly": "$24.99",
+            "30 Days of Premium & LYNQ+": "$7.99",
+            "Lysoniq Premium Monthly": "$5.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795226323946,
@@ -383925,7 +383997,8 @@
       "5M In-Game Cash": "$24.99",
       "Ultimate Deluxe": "$39.49",
       "Upgrade to Ultimate": "$11.49",
-      "Insider Eye": "$6.49"
+      "Insider Eye": "$6.49",
+      "Booster Pack": "$19.49"
     },
     "minPriceInfo": {
       "price": 0,
@@ -383942,9 +384015,29 @@
       "5M In-Game Cash": "$24.99",
       "Ultimate Deluxe": "$39.49",
       "Upgrade to Ultimate": "$11.49",
-      "Insider Eye": "$6.49"
+      "Insider Eye": "$6.49",
+      "Booster Pack": "$19.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {
+            "Cash Boost 100k": "$3.49",
+            "Starter Set (48h Deal)": "$13.49",
+            "Ultimate Pack": "$24.99",
+            "1M In-Game Cash": "$9.99",
+            "Booster Pack": "$19.49",
+            "Ultimate Deluxe": "$39.49",
+            "Gas Station Add-on": "$8.49",
+            "Remove Ads": "$8.49",
+            "Real Estate Add-on": "$8.49",
+            "5M In-Game Cash": "$24.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797826142463,
@@ -384886,7 +384979,8 @@
       "15 Ink": "$1.99",
       "Officer's Case": "$2.99",
       "40 Ink": "$4.99",
-      "Night Watch Forever": "$9.99"
+      "Night Watch Forever": "$9.99",
+      "Senior officer, monthly": "$4.99"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -384896,9 +384990,26 @@
       "15 Ink": "$1.99",
       "Officer's Case": "$2.99",
       "40 Ink": "$4.99",
-      "Night Watch Forever": "$9.99"
+      "Night Watch Forever": "$9.99",
+      "Senior officer, monthly": "$4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 3.99,
+          "formattedPrice": "$3.99",
+          "inAppPurchases": {
+            "Senior officer, monthly": "$4.99",
+            "Night Watch Forever": "$9.99",
+            "Senior officer": "$1.99",
+            "100 Ink": "$9.99",
+            "15 Ink": "$1.99",
+            "Officer's Case": "$2.99",
+            "40 Ink": "$4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797785573097,
@@ -385279,13 +385390,25 @@
     "name": "這座小鎮有點強",
     "maxPriceInfo": {
       "price": 5.99,
-      "formattedPrice": "$5.99"
+      "formattedPrice": "$5.99",
+      "月港冒險禮包": "$5.99"
     },
     "minPriceInfo": {
       "price": 5.99,
-      "formattedPrice": "$5.99"
+      "formattedPrice": "$5.99",
+      "月港冒險禮包": "$5.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 5.99,
+          "formattedPrice": "$5.99",
+          "inAppPurchases": {
+            "月港冒險禮包": "$5.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797552806722,
@@ -385416,6 +385539,27 @@
       [
         {
           "timestamp": 1797826142463,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6757385306": {
+    "name": "DrawVibe",
+    "maxPriceInfo": {
+      "price": 9.99,
+      "formattedPrice": "$9.99"
+    },
+    "minPriceInfo": {
+      "price": 9.99,
+      "formattedPrice": "$9.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797862865201,
           "price": 9.99,
           "formattedPrice": "$9.99",
           "inAppPurchases": {}

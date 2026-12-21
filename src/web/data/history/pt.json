@@ -35862,6 +35862,33 @@
       ]
     ]
   },
+  "648104417": {
+    "trackId": 648104417,
+    "trackName": "Downhill Supreme",
+    "region": "pt",
+    "maxPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "1,99 €",
+      "Unlock All Tracks & Parts": "1,99 €"
+    },
+    "minPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "1,99 €",
+      "Unlock All Tracks & Parts": "1,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "Unlock All Tracks & Parts": "1,99 €"
+          }
+        }
+      ]
+    ]
+  },
   "650684932": {
     "trackId": 650684932,
     "trackName": "OBD Fusion",
@@ -125546,14 +125573,42 @@
     "maxPriceInfo": {
       "price": 17.99,
       "formattedPrice": "17,99 €",
-      "LYNQ+ Monthly": "2,99 €"
+      "LYNQ+ Monthly": "2,99 €",
+      "Lysoniq Premium Lifetime": "59,99 €",
+      "Lysoniq Premium Lifetime (Intro)": "34,99 €",
+      "LYNQ+ Yearly": "22,99 €",
+      "Lysoniq Premium Yearly": "29,99 €",
+      "30 Days of Premium & LYNQ+": "8,99 €",
+      "Lysoniq Premium Monthly": "6,99 €"
     },
     "minPriceInfo": {
       "price": 7.99,
       "formattedPrice": "7,99 €",
-      "LYNQ+ Monthly": "1,99 €"
+      "LYNQ+ Monthly": "1,99 €",
+      "Lysoniq Premium Lifetime": "59,99 €",
+      "Lysoniq Premium Lifetime (Intro)": "34,99 €",
+      "LYNQ+ Yearly": "22,99 €",
+      "Lysoniq Premium Yearly": "29,99 €",
+      "30 Days of Premium & LYNQ+": "8,99 €",
+      "Lysoniq Premium Monthly": "6,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 17.99,
+          "formattedPrice": "17,99 €",
+          "inAppPurchases": {
+            "LYNQ+ Monthly": "1,99 €",
+            "Lysoniq Premium Lifetime": "59,99 €",
+            "Lysoniq Premium Lifetime (Intro)": "34,99 €",
+            "LYNQ+ Yearly": "22,99 €",
+            "Lysoniq Premium Yearly": "29,99 €",
+            "30 Days of Premium & LYNQ+": "8,99 €",
+            "Lysoniq Premium Monthly": "6,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1785572401820,
@@ -128173,7 +128228,10 @@
       "60元礼包": "9,99 €",
       "30元礼包": "3,99 €",
       "18元礼包": "2,99 €",
-      "6元礼包": "0,99 €"
+      "6元礼包": "0,99 €",
+      "1元礼包": "0,99 €",
+      "12元礼包": "1,99 €",
+      "3元礼包": "0,99 €"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -128187,9 +128245,31 @@
       "60元礼包": "9,99 €",
       "30元礼包": "3,99 €",
       "18元礼包": "2,99 €",
-      "6元礼包": "0,99 €"
+      "6元礼包": "0,99 €",
+      "1元礼包": "0,99 €",
+      "12元礼包": "1,99 €",
+      "3元礼包": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "1元礼包": "0,99 €",
+            "12元礼包": "1,99 €",
+            "3元礼包": "0,99 €",
+            "6元礼包": "0,99 €",
+            "18元礼包": "2,99 €",
+            "30元礼包": "3,99 €",
+            "60元礼包": "9,99 €",
+            "68元礼包": "9,99 €",
+            "198元礼包": "34,99 €",
+            "98元礼包": "17,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1761797674362,
@@ -172514,7 +172594,8 @@
       "Tinta: 15": "1,99 €",
       "Maleta do agente": "2,99 €",
       "Tinta: 40": "5,99 €",
-      "Plantão noturno para sempre": "9,99 €"
+      "Plantão noturno para sempre": "9,99 €",
+      "Oficial sênior, mensal": "5,99 €"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -172524,9 +172605,26 @@
       "Tinta: 15": "1,99 €",
       "Maleta do agente": "2,99 €",
       "Tinta: 40": "5,99 €",
-      "Plantão noturno para sempre": "9,99 €"
+      "Plantão noturno para sempre": "9,99 €",
+      "Oficial sênior, mensal": "5,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {
+            "Oficial sênior, mensal": "5,99 €",
+            "Plantão noturno para sempre": "9,99 €",
+            "Oficial sênior": "1,99 €",
+            "Tinta: 100": "9,99 €",
+            "Tinta: 15": "1,99 €",
+            "Maleta do agente": "2,99 €",
+            "Tinta: 40": "5,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797785573097,
@@ -172910,13 +173008,25 @@
     "region": "pt",
     "maxPriceInfo": {
       "price": 6.99,
-      "formattedPrice": "6,99 €"
+      "formattedPrice": "6,99 €",
+      "月港冒險禮包": "6,99 €"
     },
     "minPriceInfo": {
       "price": 6.99,
-      "formattedPrice": "6,99 €"
+      "formattedPrice": "6,99 €",
+      "月港冒險禮包": "6,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 6.99,
+          "formattedPrice": "6,99 €",
+          "inAppPurchases": {
+            "月港冒險禮包": "6,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797552806722,
@@ -173057,6 +173167,29 @@
       [
         {
           "timestamp": 1797826142463,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6757385306": {
+    "trackId": 6757385306,
+    "trackName": "DrawVibe",
+    "region": "pt",
+    "maxPriceInfo": {
+      "price": 9.99,
+      "formattedPrice": "9,99 €"
+    },
+    "minPriceInfo": {
+      "price": 9.99,
+      "formattedPrice": "9,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797862865201,
           "price": 9.99,
           "formattedPrice": "9,99 €",
           "inAppPurchases": {}

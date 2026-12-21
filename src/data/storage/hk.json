@@ -2755,6 +2755,23 @@
     "history": [
       [
         {
+          "timestamp": 1797862865201,
+          "price": 88,
+          "formattedPrice": "HK$ 88.00",
+          "inAppPurchases": {
+            "Guitar & Bass Sweeteners": "HK$ 48.00",
+            "Harp Sweeteners": "HK$ 48.00",
+            "Tuning Tools": "HK$ 88.00",
+            "Harmonic Tuning": "HK$ 148.00",
+            "Full Discounted Upgrade Pack": "HK$ 488.00",
+            "Extended Frequency Modes": "HK$ 38.00",
+            "Orchestral Sweeteners": "HK$ 48.00",
+            "Buzz Feiten Pack": "HK$ 48.00",
+            "Harmonica Sweeteners": "HK$ 88.00",
+            "World Sweetener Pack": "HK$ 88.00"
+          }
+        },
+        {
           "timestamp": 1797826142463,
           "price": 88,
           "formattedPrice": "HK$ 88.00",
@@ -62185,6 +62202,31 @@
           "price": 18,
           "formattedPrice": "HK$ 18.00",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "648104417": {
+    "name": "Downhill Supreme",
+    "maxPriceInfo": {
+      "price": 18,
+      "formattedPrice": "HK$ 18.00",
+      "Unlock All Tracks & Parts": "HK$ 18.00"
+    },
+    "minPriceInfo": {
+      "price": 18,
+      "formattedPrice": "HK$ 18.00",
+      "Unlock All Tracks & Parts": "HK$ 18.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 18,
+          "formattedPrice": "HK$ 18.00",
+          "inAppPurchases": {
+            "Unlock All Tracks & Parts": "HK$ 18.00"
+          }
         }
       ]
     ]
@@ -322750,7 +322792,8 @@
       "法術死亡裁決促銷": "HK$ 22.00",
       "塔樓森林精靈大廳": "HK$ 38.00",
       "混合 禮包 13": "HK$ 88.00",
-      "法術 放電工程師 特惠": "HK$ 8.00"
+      "法術 放電工程師 特惠": "HK$ 8.00",
+      "英雄 鬼侍 特惠": "HK$ 22.00"
     },
     "minPriceInfo": {
       "price": 38,
@@ -322800,9 +322843,29 @@
       "法術死亡裁決促銷": "HK$ 22.00",
       "塔樓森林精靈大廳": "HK$ 38.00",
       "混合 禮包 13": "HK$ 88.00",
-      "法術 放電工程師 特惠": "HK$ 8.00"
+      "法術 放電工程師 特惠": "HK$ 8.00",
+      "英雄 鬼侍 特惠": "HK$ 22.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {
+            "全塔禮包": "HK$ 148.00",
+            "英雄浮士德促銷": "HK$ 48.00",
+            "全英雄禮包": "HK$ 188.00",
+            "全法術禮包": "HK$ 98.00",
+            "混合 禮包 13": "HK$ 88.00",
+            "法術死亡裁決促銷": "HK$ 22.00",
+            "塔樓森林精靈大廳促銷": "HK$ 32.00",
+            "英雄 德拉坎": "HK$ 58.00",
+            "英雄 阿什彼特": "HK$ 58.00",
+            "英雄 鬼侍 特惠": "HK$ 22.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797652771009,
@@ -328253,16 +328316,27 @@
     "maxPriceInfo": {
       "price": 8,
       "formattedPrice": "HK$ 8.00",
-      "Take My Money · Monthly": "HK$ 8.00",
+      "Take My Money · Monthly": "HK$ 1,188.00",
       "Take My Money · Once": "HK$ 118.00"
     },
     "minPriceInfo": {
       "price": 8,
       "formattedPrice": "HK$ 8.00",
       "Take My Money · Monthly": "HK$ 8.00",
-      "Take My Money · Once": "HK$ 118.00"
+      "Take My Money · Once": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "Take My Money · Once": "HK$ 8.00",
+            "Take My Money · Monthly": "HK$ 1,188.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -328817,7 +328891,8 @@
       "15 Ink": "HK$ 18.00",
       "Officer's Case": "HK$ 22.00",
       "40 Ink": "HK$ 38.00",
-      "Night Watch Forever": "HK$ 88.00"
+      "Night Watch Forever": "HK$ 88.00",
+      "Senior officer, monthly": "HK$ 38.00"
     },
     "minPriceInfo": {
       "price": 8,
@@ -328827,10 +328902,25 @@
       "15 Ink": "HK$ 18.00",
       "Officer's Case": "HK$ 22.00",
       "40 Ink": "HK$ 38.00",
-      "Night Watch Forever": "HK$ 88.00"
+      "Night Watch Forever": "HK$ 88.00",
+      "Senior officer, monthly": "HK$ 38.00"
     },
     "history": [
       [
+        {
+          "timestamp": 1797862865201,
+          "price": 32,
+          "formattedPrice": "HK$ 32.00",
+          "inAppPurchases": {
+            "Senior officer, monthly": "HK$ 38.00",
+            "Night Watch Forever": "HK$ 88.00",
+            "Senior officer": "HK$ 18.00",
+            "100 Ink": "HK$ 88.00",
+            "15 Ink": "HK$ 18.00",
+            "Officer's Case": "HK$ 22.00",
+            "40 Ink": "HK$ 38.00"
+          }
+        },
         {
           "timestamp": 1797785573097,
           "price": 32,
@@ -329247,13 +329337,25 @@
     "name": "這座小鎮有點強",
     "maxPriceInfo": {
       "price": 48,
-      "formattedPrice": "HK$ 48.00"
+      "formattedPrice": "HK$ 48.00",
+      "月港冒險禮包": "HK$ 48.00"
     },
     "minPriceInfo": {
       "price": 48,
-      "formattedPrice": "HK$ 48.00"
+      "formattedPrice": "HK$ 48.00",
+      "月港冒險禮包": "HK$ 48.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797862865201,
+          "price": 48,
+          "formattedPrice": "HK$ 48.00",
+          "inAppPurchases": {
+            "月港冒險禮包": "HK$ 48.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797552806722,
@@ -329384,6 +329486,27 @@
       [
         {
           "timestamp": 1797826142463,
+          "price": 88,
+          "formattedPrice": "HK$ 88.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6757385306": {
+    "name": "DrawVibe",
+    "maxPriceInfo": {
+      "price": 88,
+      "formattedPrice": "HK$ 88.00"
+    },
+    "minPriceInfo": {
+      "price": 88,
+      "formattedPrice": "HK$ 88.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797862865201,
           "price": 88,
           "formattedPrice": "HK$ 88.00",
           "inAppPurchases": {}
