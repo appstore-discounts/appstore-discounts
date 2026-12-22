@@ -125201,6 +125201,23 @@
     "history": [
       [
         {
+          "timestamp": 1797891808149,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "328元礼包": "59,99 €",
+            "648元礼包": "99,99 €",
+            "128元礼包": "22,99 €",
+            "98元礼包": "17,99 €",
+            "198元礼包": "34,99 €",
+            "68元礼包": "9,99 €",
+            "60元礼包": "9,99 €",
+            "30元礼包": "3,99 €",
+            "18元礼包": "2,99 €",
+            "6元礼包": "0,99 €"
+          }
+        },
+        {
           "timestamp": 1797862865201,
           "price": 0.99,
           "formattedPrice": "0,99 €",
@@ -156282,6 +156299,14 @@
     "history": [
       [
         {
+          "timestamp": 1797891808149,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1792034629201,
           "price": 0,
           "formattedPrice": "Gratuito",
@@ -168412,7 +168437,8 @@
       "Tactly Use Sua Própria API": "7,99 €",
       "Tactly Pro Anual": "44,99 €",
       "Tactly Pro Trimestral": "14,99 €",
-      "Tactly Pro Mensal": "5,99 €"
+      "Tactly Pro Mensal": "5,99 €",
+      "Unlock All Looks": "19,99 €"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -168423,9 +168449,27 @@
       "Tactly Use Sua Própria API": "7,99 €",
       "Tactly Pro Anual": "44,99 €",
       "Tactly Pro Trimestral": "14,99 €",
-      "Tactly Pro Mensal": "5,99 €"
+      "Tactly Pro Mensal": "5,99 €",
+      "Unlock All Looks": "19,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797891808149,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "36 Cat Cans": "9,99 €",
+            "Unlock All Looks": "19,99 €",
+            "12 Cat Cans": "2,99 €",
+            "3 Cat Cans": "0,99 €",
+            "Tactly Use Sua Própria API": "7,99 €",
+            "Tactly Pro Anual": "44,99 €",
+            "Tactly Pro Trimestral": "14,99 €",
+            "Tactly Pro Mensal": "5,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797399393801,
