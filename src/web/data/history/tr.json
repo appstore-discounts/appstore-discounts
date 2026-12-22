@@ -9193,6 +9193,23 @@
     "history": [
       [
         {
+          "timestamp": 1797972085622,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Portland HipstaPak": "₺59,99",
+            "Williamsburg Starter HipstaPak": "₺59,99",
+            "Mission Hipstapak": "₺59,99",
+            "Shibuya HipstaPak": "₺59,99",
+            "Camden HipstaPak": "₺59,99",
+            "Soho HipstaPak": "₺59,99",
+            "RetroPak One": "₺119,99",
+            "Bondi HipstaPak": "₺59,99",
+            "Tintype SnapPak": "₺59,99",
+            "Wicker Park HipstaPak": "₺59,99"
+          }
+        },
+        {
           "timestamp": 1797946360003,
           "price": 299.99,
           "formattedPrice": "₺299,99",
@@ -48769,14 +48786,22 @@
     "trackName": "Earthquakes Pro",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797972085622,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1745431369334,
@@ -72826,8 +72851,8 @@
     "trackName": "Hong Kong Taxi Cards",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99",
+      "price": 119.99,
+      "formattedPrice": "₺119,99",
       "Backup bookmarks feature": "₺119,99"
     },
     "minPriceInfo": {
@@ -72836,6 +72861,16 @@
       "Backup bookmarks feature": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797972085622,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Backup bookmarks feature": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -84834,7 +84869,7 @@
   },
   "892347083": {
     "trackId": 892347083,
-    "trackName": "FORScan Lite - for Ford, Mazda",
+    "trackName": "FORScan Lite",
     "region": "tr",
     "maxPriceInfo": {
       "price": 399.99,
@@ -124111,14 +124146,22 @@
     "trackName": "Jurassic GO - Dinosaur Snap Adventures",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99"
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
     },
     "minPriceInfo": {
       "price": 179.99,
       "formattedPrice": "₺179,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797972085622,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -144226,6 +144269,24 @@
       "SF2SEPack5": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797972085622,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Pile of Coins": "₺59,99",
+            "SF2SEPack3": "₺199,99",
+            "Pile of Gems": "₺199,99",
+            "SF2SEPack2": "₺119,99",
+            "SF2SEPack6": "₺399,99",
+            "Casket of Gems": "₺599,99",
+            "Bag of Coins": "₺299,99",
+            "SF2SEPack15": "₺999,99",
+            "SF2SEPack5": "₺299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797826142463,
@@ -318892,8 +318953,8 @@
     "trackName": "Border Checkpoint Officer",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "₺9,99",
+      "price": 19,
+      "formattedPrice": "₺19,00",
       "Gold Chest": "₺74,99",
       "Gold Satchel": "₺39,99",
       "Gold Suitcase": "₺49,99",
@@ -318910,6 +318971,20 @@
       "Handful of Gold": "₺4,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797972085622,
+          "price": 19,
+          "formattedPrice": "₺19,00",
+          "inAppPurchases": {
+            "Handful of Gold": "₺4,99",
+            "Gold Pouch": "₺19,99",
+            "Gold Suitcase": "₺49,99",
+            "Gold Chest": "₺74,99",
+            "Gold Satchel": "₺39,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796846435300,
@@ -328595,14 +328670,22 @@
     "trackName": "Milky Way Tonight",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 399.99,
-      "formattedPrice": "₺399,99"
+      "price": 499.99,
+      "formattedPrice": "₺499,99"
     },
     "minPriceInfo": {
       "price": 399.99,
       "formattedPrice": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797972085622,
+          "price": 499.99,
+          "formattedPrice": "₺499,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1782311362500,
@@ -331135,14 +331218,22 @@
     "trackName": "Daphnia: Ecosystem Simulator",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99"
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
     },
     "minPriceInfo": {
       "price": 199.99,
       "formattedPrice": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797972085622,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1786550320034,
@@ -332846,14 +332937,22 @@
     "trackName": "12 Hour Health - Energy Widget",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 19.99,
-      "formattedPrice": "₺19,99"
+      "price": 29.99,
+      "formattedPrice": "₺29,99"
     },
     "minPriceInfo": {
       "price": 19.99,
       "formattedPrice": "₺19,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797972085622,
+          "price": 29.99,
+          "formattedPrice": "₺29,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1789036952061,
@@ -332973,6 +333072,20 @@
       "Gold Vault": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797972085622,
+          "price": 4.99,
+          "formattedPrice": "₺4,99",
+          "inAppPurchases": {
+            "Handful of Gold": "₺4,99",
+            "Gold Hoard": "₺74,99",
+            "Gold Pouch": "₺19,99",
+            "Gold Chest": "₺49,99",
+            "Gold Vault": "₺39,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795804914527,
@@ -339455,6 +339568,16 @@
       "Compete monthly": "₺119,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797972085622,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Compete monthly": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797629887047,

@@ -46823,6 +46823,25 @@
     "history": [
       [
         {
+          "timestamp": 1797972085622,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {
+            "AH-64 Apache": "$2.99",
+            "Bell 222 Airwolf": "$2.99",
+            "TRex 500": "$2.99",
+            "TRex 700 N": "$2.99",
+            "Fremont RC Club": "$2.99",
+            "Livermore RC Club": "$2.99",
+            "Vaca Valley RC Club": "$2.99",
+            "Bell 47": "$2.99",
+            "Bell 222": "$2.99",
+            "Hughes 500": "$2.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1794086945540,
           "price": 2.99,
           "formattedPrice": "$2.99",
@@ -51649,7 +51668,15 @@
       "Mission 34 Skip": "$1.99",
       "Mission 34 Gold": "$2.99",
       "10 Quick Launches": "$0.99",
-      "50 Quick Launches": "$1.99"
+      "50 Quick Launches": "$1.99",
+      "Mission 01 Demo": "$0.99",
+      "Mission 02 Demo": "$0.99",
+      "Mission 01 Skip": "$0.99",
+      "Mission 01 Gold": "$1.99",
+      "Mission 03 Gold": "$1.99",
+      "Mission 02 Gold": "$1.99",
+      "Mission 03 Skip": "$0.99",
+      "Mission 03 Demo": "$0.99"
     },
     "minPriceInfo": {
       "price": 1.99,
@@ -51675,9 +51702,36 @@
       "Mission 34 Skip": "$1.99",
       "Mission 34 Gold": "$2.99",
       "10 Quick Launches": "$0.99",
-      "50 Quick Launches": "$1.99"
+      "50 Quick Launches": "$1.99",
+      "Mission 01 Demo": "$0.99",
+      "Mission 02 Demo": "$0.99",
+      "Mission 01 Skip": "$0.99",
+      "Mission 01 Gold": "$1.99",
+      "Mission 03 Gold": "$1.99",
+      "Mission 02 Gold": "$1.99",
+      "Mission 03 Skip": "$0.99",
+      "Mission 03 Demo": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797972085622,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Mission 01 Demo": "$0.99",
+            "Mission 02 Demo": "$0.99",
+            "Mission 01 Skip": "$0.99",
+            "Mission 02 Skip": "$0.99",
+            "Mission 01 Gold": "$1.99",
+            "Mission 03 Gold": "$1.99",
+            "Mission Free Unlock-All": "$4.99",
+            "Mission 02 Gold": "$1.99",
+            "Mission 03 Skip": "$0.99",
+            "Mission 03 Demo": "$0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797629887047,
@@ -88135,7 +88189,7 @@
   },
   "892347083": {
     "trackId": 892347083,
-    "trackName": "FORScan Lite - for Ford, Mazda",
+    "trackName": "FORScan Lite",
     "region": "us",
     "maxPriceInfo": {
       "price": 6.99,
@@ -162863,6 +162917,25 @@
     "history": [
       [
         {
+          "timestamp": 1797972085622,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "Remove the Ad": "$0.99",
+            "Crop": "$0.00",
+            "Dub and Audio": "$0.99",
+            "Pixelate": "$0.99",
+            "Filter": "$0.99",
+            "Add Text": "$0.99",
+            "Convert into Gif": "$0.99",
+            "Splice": "$0.00",
+            "Border": "$0.99",
+            "Sticker": "$0.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1792985127398,
           "price": 0.99,
           "formattedPrice": "$0.99",
@@ -177742,7 +177815,7 @@
       "formattedPrice": "$14.99",
       "Notes Writer Pro AI Assistant": "$4.99",
       "Nautilus Unlock All and AI": "$14.99",
-      "Nautilus Pro Lifetime": "$14.99"
+      "Nautilus Pro Lifetime": "$19.99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -177752,6 +177825,17 @@
       "Nautilus Pro Lifetime": "$14.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797972085622,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Nautilus Unlock All and AI": "$14.99",
+            "Nautilus Pro Lifetime": "$19.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795694171051,
@@ -389550,6 +389634,15 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797972085622,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "Take My Money · Monthly": "$14.99",
+            "Take My Money · Once": "$14.99"
+          }
+        },
         {
           "timestamp": 1797946360003,
           "price": 0.99,

@@ -135,7 +135,7 @@ So far, we've covered `7` `Countries or Regions` and  `2546` `Apps` <br />Push n
 |2421|6801113954|Automatic|❌|Booster Pack Heroes|Booster Pack Heroes|Booster Pack Heroes|Booster Pack Heroes|Booster Pack Heroes|Booster Pack Heroes|
 |2420|1359584622|Automatic|小學初階數學|小學初階數學|小學初階數學|小學初階數學|小學初階數學|小學初階數學|小學初階數學|
 |2419|6752607219|Automatic|❌|Warhammer Survivors|Warhammer Survivors|Warhammer Survivors|Warhammer Survivors|Warhammer Survivors|Warhammer Survivors|
-|2418|892347083|Automatic|FORScan Lite - for Ford, Mazda|FORScan Lite - for Ford, Mazda|FORScan Lite - for Ford, Mazda|FORScan Lite - for Ford, Mazda|FORScan Lite - for Ford, Mazda|FORScan Lite - for Ford, Mazda|FORScan Lite - for Ford, Mazda|
+|2418|892347083|Automatic|FORScan Lite|FORScan Lite|FORScan Lite|FORScan Lite|FORScan Lite|FORScan Lite|FORScan Lite|
 |2417|6828383349|Automatic|DuoFridge|DuoFridge|DuoFridge|DuoFridge|DuoFridge|DuoFridge|DuoFridge|
 |2416|6829459666|Automatic|❌|Telefoncu Simülatörü|Telefoncu Simülatörü|Telefoncu Simülatörü|Phone Shop Simulator|Phone Shop Simulator|Telefoncu Simülatörü|
 |2415|6827445474|Automatic|FoldTick: Fold Counter|FoldTick: Fold Counter|FoldTick: Fold Counter|FoldTick: Fold Counter|FoldTick: Fold Counter|FoldTick: Fold Counter|FoldTick: Fold Counter|

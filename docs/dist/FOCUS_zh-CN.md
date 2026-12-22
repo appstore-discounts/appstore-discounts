@@ -135,7 +135,7 @@
 |2421|6801113954|自动|❌|Booster Pack Heroes|Booster Pack Heroes|Booster Pack Heroes|Booster Pack Heroes|Booster Pack Heroes|Booster Pack Heroes|
 |2420|1359584622|自动|小學初階數學|小學初階數學|小學初階數學|小學初階數學|小學初階數學|小學初階數學|小學初階數學|
 |2419|6752607219|自动|❌|Warhammer Survivors|Warhammer Survivors|Warhammer Survivors|Warhammer Survivors|Warhammer Survivors|Warhammer Survivors|
-|2418|892347083|自动|FORScan Lite - for Ford, Mazda|FORScan Lite - for Ford, Mazda|FORScan Lite - for Ford, Mazda|FORScan Lite - for Ford, Mazda|FORScan Lite - for Ford, Mazda|FORScan Lite - for Ford, Mazda|FORScan Lite - for Ford, Mazda|
+|2418|892347083|自动|FORScan Lite|FORScan Lite|FORScan Lite|FORScan Lite|FORScan Lite|FORScan Lite|FORScan Lite|
 |2417|6828383349|自动|DuoFridge|DuoFridge|DuoFridge|DuoFridge|DuoFridge|DuoFridge|DuoFridge|
 |2416|6829459666|自动|❌|Telefoncu Simülatörü|Telefoncu Simülatörü|Telefoncu Simülatörü|Phone Shop Simulator|Phone Shop Simulator|Telefoncu Simülatörü|
 |2415|6827445474|自动|FoldTick: Fold Counter|FoldTick: Fold Counter|FoldTick: Fold Counter|FoldTick: Fold Counter|FoldTick: Fold Counter|FoldTick: Fold Counter|FoldTick: Fold Counter|
