@@ -1,12 +1,15 @@
 
 # 关注焦点
-当前已收录 `7` 个 `国家或地区` 和 `2542` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
+当前已收录 `7` 个 `国家或地区` 和 `2545` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
 > 特别说明：下表中 `❌` 表示在当前 `国家或地区` 的 `App Store` 不存在该应用<br/>
 >         如果列表中的某些应用频繁的在打折，吸引你安装使用，你也成功被吸引安装使用了，但最终使用体验却很差卸载了应用。对于类似情况欢迎反馈到 `Issue` ，同一个应用反馈的次数超过 `10` 次，该应用的折扣信息推送极有可能会被禁止<br/>
 >         目前被 ~~删除线~~ 标记的应用表示已被禁止推送通知<br/>
 
 |序号|App ID|添加方式|中国大陆（cn）|中国香港（hk）|中国澳门（mo）|中国台湾（tw）|美国（us）|土耳其（tr）|葡萄牙（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2545|575119311|自动|❌|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|
+|2544|6825059363|自动|❌|HDD Drilling Simulator|HDD Drilling Simulator|HDD Drilling Simulator|HDD Drilling Simulator|HDD Drilling Simulator|HDD Drilling Simulator|
+|2543|6831212598|自动|❌|ReStory: Chill Repair Shop™|ReStory: Chill Repair Shop™|ReStory: Chill Repair Shop™|ReStory: Chill Repair Shop™|ReStory: Chill Repair Shop™|ReStory: Chill Repair Shop™|
 |2542|648104417|自动|❌|Downhill Supreme|Downhill Supreme|Downhill Supreme|Downhill Supreme|Downhill Supreme|Downhill Supreme|
 |2541|6757385306|自动|DrawVibe|DrawVibe|DrawVibe|DrawVibe|DrawVibe|DrawVibe|DrawVibe|
 |2540|6738851170|自动|English Grammar Drills|English Grammar Drills|English Grammar Drills|English Grammar Drills|English Grammar Drills|English Grammar Drills|English Grammar Drills|
@@ -173,7 +176,7 @@
 |2379|6821872148|自动|Duopaper: 折叠屏全景壁纸，展开发现画中隐藏的小惊喜|Duopaper: 摺疊螢幕全景桌布，展開發現畫裡隱藏的驚喜|Duopaper: 摺疊螢幕全景桌布，展開發現畫裡隱藏的驚喜|Duopaper: 摺疊螢幕全景桌布，展開發現畫裡隱藏的驚喜|Duopaper: Panoramic Wallpapers|Duopaper: Panoramic Wallpapers|Duopaper: Fundos HD para ecrãs|
 |2378|6755391836|自动|KidoQuiz: 动物百科（完整版）|KidoQuiz: Animals (Full)|KidoQuiz: Animals (Full)|KidoQuiz: Animals (Full)|KidoQuiz: Animals (Full)|KidoQuiz: Animal (Full)|KidoQuiz Animais (Completo)|
 |2377|6804997193|自动|❌|星球災變實驗室|星球災變實驗室|星球災變實驗室|Planet Cataclysm Lab|Planet Cataclysm Lab|Laboratório de Cataclismos|
-|2376|6810002638|自动|❌|漁樂無窮|漁樂無窮|漁樂無窮|Rich Fish|Rich Fish|❌|
+|2376|6810002638|自动|❌|漁樂無窮|漁樂無窮|漁樂無窮|Rich Fish|Rich Fish|Rich Fish|
 |2375|6820324856|自动|Take01：提词器与视频工作室|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleponto e Estúdio|
 |2374|1658365944|自动|DS Download Manager|DS Download Manager|DS Download Manager|DS Download Manager|DS Download Manager|DS Download Manager|DS Download Manager|
 |2373|6761418873|自动|Kolluk|Kolluk|Kolluk|Kolluk|Kolluk|Kolluk|Kolluk|

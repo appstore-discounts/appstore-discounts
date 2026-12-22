@@ -1,5 +1,85 @@
 [
   {
+    "trackId": 983143183,
+    "region": "us",
+    "timestamp": 1797918109915,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$0.99",
+        "to": "Free",
+        "range": "[Free ~ $0.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id983143183",
+    "trackName": "Neo Monsters",
+    "firstRecordedAt": 1746847016133
+  },
+  {
+    "trackId": 1561442623,
+    "region": "us",
+    "timestamp": 1797918109915,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$3.99",
+        "to": "$1.99",
+        "range": "[$0.99 ~ $3.99]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "$1.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1561442623",
+    "trackName": "Access Code Zero",
+    "firstRecordedAt": 1760882985218
+  },
+  {
+    "trackId": 1586126746,
+    "region": "us",
+    "timestamp": 1797918109915,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $4.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "$0.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1586126746",
+    "trackName": "Labyrinth City",
+    "firstRecordedAt": 1772535071513
+  },
+  {
+    "trackId": 1630887189,
+    "region": "us",
+    "timestamp": 1797918109915,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "$2.99",
+        "range": "[$1.99 ~ $4.99]"
+      }
+    ],
+    "price": 2.99,
+    "formattedPrice": "$2.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1630887189",
+    "trackName": "20 Minutes Till Dawn:Premium",
+    "firstRecordedAt": 1773607101601
+  },
+  {
     "trackId": 1065599938,
     "region": "us",
     "timestamp": 1797826142463,
@@ -13831,7 +13911,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$2.99",
-        "range": "[$2.99 ~ $4.99]"
+        "range": "[$0.99 ~ $4.99]"
       }
     ],
     "price": 2.99,
@@ -18112,7 +18192,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$2.99",
-        "range": "[$2.99 ~ $4.99]"
+        "range": "[$0.99 ~ $4.99]"
       }
     ],
     "price": 2.99,
@@ -25307,7 +25387,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$3.59",
-        "range": "[$2.99 ~ $4.99]"
+        "range": "[$0.99 ~ $4.99]"
       }
     ],
     "price": 3.59,
@@ -29679,7 +29759,7 @@
         "name": "Price",
         "from": "$4.99",
         "to": "$2.99",
-        "range": "[$2.99 ~ $4.99]"
+        "range": "[$0.99 ~ $4.99]"
       }
     ],
     "price": 2.99,

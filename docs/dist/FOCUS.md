@@ -1,12 +1,15 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2542` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2545` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2545|575119311|Automatic|❌|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|
+|2544|6825059363|Automatic|❌|HDD Drilling Simulator|HDD Drilling Simulator|HDD Drilling Simulator|HDD Drilling Simulator|HDD Drilling Simulator|HDD Drilling Simulator|
+|2543|6831212598|Automatic|❌|ReStory: Chill Repair Shop™|ReStory: Chill Repair Shop™|ReStory: Chill Repair Shop™|ReStory: Chill Repair Shop™|ReStory: Chill Repair Shop™|ReStory: Chill Repair Shop™|
 |2542|648104417|Automatic|❌|Downhill Supreme|Downhill Supreme|Downhill Supreme|Downhill Supreme|Downhill Supreme|Downhill Supreme|
 |2541|6757385306|Automatic|DrawVibe|DrawVibe|DrawVibe|DrawVibe|DrawVibe|DrawVibe|DrawVibe|
 |2540|6738851170|Automatic|English Grammar Drills|English Grammar Drills|English Grammar Drills|English Grammar Drills|English Grammar Drills|English Grammar Drills|English Grammar Drills|
@@ -173,7 +176,7 @@ So far, we've covered `7` `Countries or Regions` and  `2542` `Apps` <br />Push n
 |2379|6821872148|Automatic|Duopaper: 折叠屏全景壁纸，展开发现画中隐藏的小惊喜|Duopaper: 摺疊螢幕全景桌布，展開發現畫裡隱藏的驚喜|Duopaper: 摺疊螢幕全景桌布，展開發現畫裡隱藏的驚喜|Duopaper: 摺疊螢幕全景桌布，展開發現畫裡隱藏的驚喜|Duopaper: Panoramic Wallpapers|Duopaper: Panoramic Wallpapers|Duopaper: Fundos HD para ecrãs|
 |2378|6755391836|Automatic|KidoQuiz: 动物百科（完整版）|KidoQuiz: Animals (Full)|KidoQuiz: Animals (Full)|KidoQuiz: Animals (Full)|KidoQuiz: Animals (Full)|KidoQuiz: Animal (Full)|KidoQuiz Animais (Completo)|
 |2377|6804997193|Automatic|❌|星球災變實驗室|星球災變實驗室|星球災變實驗室|Planet Cataclysm Lab|Planet Cataclysm Lab|Laboratório de Cataclismos|
-|2376|6810002638|Automatic|❌|漁樂無窮|漁樂無窮|漁樂無窮|Rich Fish|Rich Fish|❌|
+|2376|6810002638|Automatic|❌|漁樂無窮|漁樂無窮|漁樂無窮|Rich Fish|Rich Fish|Rich Fish|
 |2375|6820324856|Automatic|Take01：提词器与视频工作室|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleprompter Studio|Take01: Teleponto e Estúdio|
 |2374|1658365944|Automatic|DS Download Manager|DS Download Manager|DS Download Manager|DS Download Manager|DS Download Manager|DS Download Manager|DS Download Manager|
 |2373|6761418873|Automatic|Kolluk|Kolluk|Kolluk|Kolluk|Kolluk|Kolluk|Kolluk|

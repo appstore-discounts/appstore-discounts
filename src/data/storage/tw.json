@@ -31109,6 +31109,25 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 235,
+          "formattedPrice": "$235.00",
+          "inAppPurchases": {
+            "Minecraft Store Item 2": "$70.00",
+            "Realms Plus:10 Friends w/trial": "$240.00",
+            "Minecraft Store Item 6": "$205.00",
+            "Realms Monthly Subscription: You + 2 Friends": "$120.00",
+            "Minecraft Store Item 3": "$105.00",
+            "Realms Plus: You + 10 Friends": "$240.00",
+            "Minecraft Store Item 10": "$335.00",
+            "Minecraft Store Item 4": "$135.00",
+            "Minecraft Store Item 5": "$170.00",
+            "Minecraft Store Item 1": "$35.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797195455538,
           "price": 235,
           "formattedPrice": "$235.00",
@@ -34718,6 +34737,25 @@
       "NASDAQ 100 Company Calendars": "$90.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 320,
+          "formattedPrice": "$320.00",
+          "inAppPurchases": {
+            "+800 Emoji Stickers": "$30.00",
+            "AEX Company Calendars": "$90.00",
+            "DAX Company Calendars": "$90.00",
+            "FTSE 100 Company Calendars": "$90.00",
+            "DJ 30 Company Calendars": "$90.00",
+            "Religious holidays": "$30.00",
+            "AMX Company Calendars": "$90.00",
+            "BEL 20 Company Calendars": "$90.00",
+            "CAC 40 Company Calendars": "$90.00",
+            "NASDAQ 100 Company Calendars": "$90.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797464801014,
@@ -56794,6 +56832,27 @@
           "timestamp": 1784487921300,
           "price": 90,
           "formattedPrice": "$90.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "575119311": {
+    "name": "FINAL FANTASY IV (3D REMAKE)",
+    "maxPriceInfo": {
+      "price": 220,
+      "formattedPrice": "$220.00"
+    },
+    "minPriceInfo": {
+      "price": 220,
+      "formattedPrice": "$220.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 220,
+          "formattedPrice": "$220.00",
           "inAppPurchases": {}
         }
       ]
@@ -183302,14 +183361,27 @@
     "maxPriceInfo": {
       "price": 320,
       "formattedPrice": "$320.00",
-      "ATOM RPG - Supporter Pack": "$90.00"
+      "ATOM RPG - Supporter Pack": "$90.00",
+      "Plague Island": "$150.00"
     },
     "minPriceInfo": {
       "price": 90,
       "formattedPrice": "$90.00",
-      "ATOM RPG - Supporter Pack": "$90.00"
+      "ATOM RPG - Supporter Pack": "$90.00",
+      "Plague Island": "$150.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 320,
+          "formattedPrice": "$320.00",
+          "inAppPurchases": {
+            "ATOM RPG - Supporter Pack": "$90.00",
+            "Plague Island": "$150.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797439460651,
@@ -328969,6 +329041,12 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        },
+        {
           "timestamp": 1797891808149,
           "price": 0,
           "formattedPrice": "免費",
@@ -336536,6 +336614,23 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {
+            "英雄浮士德促銷": "$190.00",
+            "塔樓森林精靈大廳促銷": "$120.00",
+            "法術死亡裁決促銷": "$90.00",
+            "全法術禮包": "$390.00",
+            "全塔禮包": "$690.00",
+            "塔樓貓頭鷹騎士促銷": "$90.00",
+            "英雄達莉雅促銷": "$90.00",
+            "塔 奧術鍛造匠 特惠": "$90.00",
+            "全英雄禮包": "$790.00",
+            "英雄 德拉坎 特惠": "$150.00"
+          }
+        },
+        {
           "timestamp": 1797891808149,
           "price": 150,
           "formattedPrice": "$150.00",
@@ -343220,6 +343315,48 @@
           "timestamp": 1797862865201,
           "price": 320,
           "formattedPrice": "$320.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6825059363": {
+    "name": "HDD Drilling Simulator",
+    "maxPriceInfo": {
+      "price": 90,
+      "formattedPrice": "$90.00"
+    },
+    "minPriceInfo": {
+      "price": 90,
+      "formattedPrice": "$90.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 90,
+          "formattedPrice": "$90.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6831212598": {
+    "name": "ReStory: Chill Repair Shop™",
+    "maxPriceInfo": {
+      "price": 149,
+      "formattedPrice": "$149.00"
+    },
+    "minPriceInfo": {
+      "price": 149,
+      "formattedPrice": "$149.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 149,
+          "formattedPrice": "$149.00",
           "inAppPurchases": {}
         }
       ]

@@ -12410,6 +12410,25 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "Williamsburg Starter HipstaPak": "$0.99",
+            "Portland HipstaPak": "$0.99",
+            "Shibuya HipstaPak": "$0.99",
+            "Camden HipstaPak": "$0.99",
+            "Mission Hipstapak": "$0.99",
+            "Soho HipstaPak": "$0.99",
+            "Bondi HipstaPak": "$0.99",
+            "Wicker Park HipstaPak": "$0.99",
+            "RetroPak One": "$1.99",
+            "Dali GoodPak": "$0.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797891808149,
           "price": 4.99,
           "formattedPrice": "$4.99",
@@ -49071,7 +49090,9 @@
       "Lattice Shedding": "$0.99",
       "Crystal Overclock": "$0.99",
       "Magnetic Siphon": "$0.99",
-      "Harmonic Vibrations": "$0.99"
+      "Harmonic Vibrations": "$0.99",
+      "Unlock Zombies vs Earth": "$0.99",
+      "Unlock Anti-Vax": "$0.99"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -49111,9 +49132,30 @@
       "Lattice Shedding": "$0.99",
       "Crystal Overclock": "$0.99",
       "Magnetic Siphon": "$0.99",
-      "Harmonic Vibrations": "$0.99"
+      "Harmonic Vibrations": "$0.99",
+      "Unlock Zombies vs Earth": "$0.99",
+      "Unlock Anti-Vax": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "Unlock Zombies vs Earth": "$0.99",
+            "Unlock Anti-Vax": "$0.99",
+            "Alien Chemistry": "$0.99",
+            "Atmospheric Interference": "$0.99",
+            "Void Signal": "$0.99",
+            "Brittle Lattice": "$0.99",
+            "Quantum Obfuscation": "$0.99",
+            "Synaptic Pulse": "$0.99",
+            "Lattice Shedding": "$0.99",
+            "Crystal Overclock": "$0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1792837292615,
@@ -58891,6 +58933,29 @@
           "timestamp": 1784487921300,
           "price": 2.99,
           "formattedPrice": "$2.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "575119311": {
+    "trackId": 575119311,
+    "trackName": "FINAL FANTASY IV (3D REMAKE)",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 6.99,
+      "formattedPrice": "$6.99"
+    },
+    "minPriceInfo": {
+      "price": 6.99,
+      "formattedPrice": "$6.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 6.99,
+          "formattedPrice": "$6.99",
           "inAppPurchases": {}
         }
       ]
@@ -98697,6 +98762,18 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Restore photo credits": "$3.99",
+            "Legacy Transfer": "$9.99",
+            "Magic motion credits": "$1.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797698076574,
           "price": 1.99,
           "formattedPrice": "$1.99",
@@ -105655,6 +105732,22 @@
       "119 Gems": "$59.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "13 Gems": "$7.99",
+            "6 Gems": "$3.99",
+            "1 Gem": "$0.99",
+            "48 Gems": "$28.99",
+            "150 Gems": "$79.99",
+            "74 Gems": "$40.99",
+            "28 Gems": "$14.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795835123378,
@@ -202772,14 +202865,27 @@
     "maxPriceInfo": {
       "price": 9.99,
       "formattedPrice": "$9.99",
-      "ATOM RPG - Supporter Pack": "$2.99"
+      "ATOM RPG - Supporter Pack": "$2.99",
+      "Plague Island": "$4.99"
     },
     "minPriceInfo": {
       "price": 2.99,
       "formattedPrice": "$2.99",
-      "ATOM RPG - Supporter Pack": "$2.99"
+      "ATOM RPG - Supporter Pack": "$2.99",
+      "Plague Island": "$4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {
+            "ATOM RPG - Supporter Pack": "$2.99",
+            "Plague Island": "$4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797482829953,
@@ -237878,6 +237984,14 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797399393801,
           "price": 3.99,
           "formattedPrice": "$3.99",
@@ -248149,6 +248263,25 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Founders Pack": "$0.99",
+            "Marco character": "$0.99",
+            "Manuel character": "$0.99",
+            "Stephan character": "$0.99",
+            "Jack character": "$0.99",
+            "Elsa character": "$0.99",
+            "Lisa character": "$0.00",
+            "James character": "$0.99",
+            "Yellow menu color": "$0.99",
+            "Red menu color": "$1.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796376619844,
           "price": 1.99,
           "formattedPrice": "$1.99",
@@ -253304,10 +253437,18 @@
       "formattedPrice": "$4.99"
     },
     "minPriceInfo": {
-      "price": 2.99,
-      "formattedPrice": "$2.99"
+      "price": 0.99,
+      "formattedPrice": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1790047846706,
@@ -271569,6 +271710,14 @@
       "formattedPrice": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1794044344582,
@@ -318754,6 +318903,19 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Elite Pack": "$2.99",
+            "Standard Pack": "$0.49",
+            "Premium Pack": "$1.99",
+            "Advanced Pack": "$0.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796702378510,
           "price": 0.99,
           "formattedPrice": "$0.99",
@@ -346884,6 +347046,25 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "6元礼包": "$0.99",
+            "30元礼包": "$3.99",
+            "98元礼包": "$14.99",
+            "128元礼包": "$19.99",
+            "68元礼包": "$9.99",
+            "12元礼包": "$1.99",
+            "328元礼包": "$49.99",
+            "648元礼包": "$99.99",
+            "198元礼包": "$29.99",
+            "60元礼包": "$8.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797891808149,
           "price": 0.99,
           "formattedPrice": "$0.99",
@@ -374447,6 +374628,14 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797891808149,
           "price": 0,
           "formattedPrice": "Free",
@@ -383546,6 +383735,25 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "Hero Faustus Sale": "$5.99",
+            "Tower Hall Sale": "$3.99",
+            "Spell Regson Sale": "$2.99",
+            "Tower Owl Sale": "$2.99",
+            "ALL TOWERS BUNDLE": "$19.99",
+            "Tower Sniper Sale": "$3.99",
+            "ALL HEROES BUNDLE": "$24.99",
+            "ALL SPELLS BUNDLE": "$12.99",
+            "Hero Ashbite Sale": "$4.99",
+            "Hero Drakkan Sale": "$4.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797826142463,
           "price": 4.99,
           "formattedPrice": "$4.99",
@@ -390402,6 +390610,52 @@
       [
         {
           "timestamp": 1797862865201,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6825059363": {
+    "trackId": 6825059363,
+    "trackName": "HDD Drilling Simulator",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "$2.99"
+    },
+    "minPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "$2.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6831212598": {
+    "trackId": 6831212598,
+    "trackName": "ReStory: Chill Repair Shop™",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 9.99,
+      "formattedPrice": "$9.99"
+    },
+    "minPriceInfo": {
+      "price": 9.99,
+      "formattedPrice": "$9.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797918109915,
           "price": 9.99,
           "formattedPrice": "$9.99",
           "inAppPurchases": {}

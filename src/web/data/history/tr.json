@@ -3617,6 +3617,25 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {
+            "World Sweetener Pack": "₺599,99",
+            "Steel Guitar Sweeteners": "₺999,99",
+            "Orchestral Sweeteners": "₺399,99",
+            "Misc Stringed Sweeteners": "₺249,99",
+            "Keyboard Sweeteners": "₺1.299,99",
+            "Harp Sweeteners": "₺399,99",
+            "Harmonica Sweeteners": "₺599,99",
+            "Guitar & Bass Sweeteners": "₺399,99",
+            "Buzz Feiten Pack": "₺399,99",
+            "Extended Frequency Modes": "₺299,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797140977354,
           "price": 599.99,
           "formattedPrice": "₺599,99",
@@ -16323,14 +16342,22 @@
     "trackName": "OrganiDoc",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99"
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
     },
     "minPriceInfo": {
       "price": 199.99,
       "formattedPrice": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1767213013285,
@@ -24996,7 +25023,7 @@
       "Synth Plucks": "₺119,99",
       "Drumaxx": "₺119,99",
       "Groove Machine Synth": "₺0,00",
-      "Brazil Bass": "₺99,99",
+      "Brazil Bass": "₺119,99",
       "Essential Strings": "₺99,99",
       "PsyTrance": "₺199,99",
       "Chill-Lo-Fi Mobile": "₺99,99",
@@ -25040,6 +25067,25 @@
       "FL Cloud Mobile": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {
+            "Tuned 808 Bass": "₺59,99",
+            "FL Cloud Mobile": "₺799,99",
+            "Varazdin Orchestral Mobile": "₺249,99",
+            "Voices": "₺59,99",
+            "Sliced Beats": "₺59,99",
+            "Amped Guitar & Bass": "₺199,99",
+            "Synth Lead": "₺119,99",
+            "Brazil Bass": "₺119,99",
+            "Acoustic Guitars": "₺59,99",
+            "Synth Plucks": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797800893115,
@@ -42132,6 +42178,14 @@
       "formattedPrice": "₺449,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1794977944693,
@@ -62352,6 +62406,29 @@
           "timestamp": 1784487921300,
           "price": 149.99,
           "formattedPrice": "₺149,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "575119311": {
+    "trackId": 575119311,
+    "trackName": "FINAL FANTASY IV (3D REMAKE)",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
+    },
+    "minPriceInfo": {
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
           "inAppPurchases": {}
         }
       ]
@@ -89706,8 +89783,8 @@
     "trackName": "Give It Up! - Jump to the Beat",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99",
+      "price": 59.99,
+      "formattedPrice": "₺59,99",
       "Free Checkpoints": "₺59,99",
       "Small Coin Pack": "₺59,99",
       "Atom": "₺59,99",
@@ -89766,6 +89843,25 @@
       "Daddy": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Free Checkpoints": "₺59,99",
+            "Small Coin Pack": "₺59,99",
+            "Atom": "₺59,99",
+            "Unlock all stages": "₺59,99",
+            "Snake": "₺59,99",
+            "Chloe": "₺59,99",
+            "Pig": "₺59,99",
+            "Rabbit": "₺59,99",
+            "Ox": "₺59,99",
+            "B.I.G.": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -99606,6 +99702,22 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "13 Gems": "₺499,99",
+            "1 Gem": "₺59,99",
+            "6 Gems": "₺249,99",
+            "48 Gems": "₺1.999,99",
+            "74 Gems": "₺2.499,99",
+            "150 Gems": "₺4.999,99",
+            "28 Gems": "₺999,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -104537,8 +104649,8 @@
     "trackName": "Papa's Cupcakeria To Go!",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99",
+      "price": 119.99,
+      "formattedPrice": "₺119,99",
       "2500 Tips": "₺299,99",
       "100 Mini-Game Tickets": "₺299,99",
       "500 Tips": "₺119,99",
@@ -104557,6 +104669,21 @@
       "10 Mini-Game Tickets": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "2500 Tips": "₺299,99",
+            "500 Tips": "₺119,99",
+            "100 Mini-Game Tickets": "₺299,99",
+            "200 Tips": "₺59,99",
+            "30 Mini-Game Tickets": "₺119,99",
+            "10 Mini-Game Tickets": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -113226,14 +113353,22 @@
     "trackName": "Incredibox",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 29.99,
       "formattedPrice": "₺29,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1782080091315,
@@ -135193,8 +135328,8 @@
     "trackName": "Papa's Taco Mia To Go!",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99",
+      "price": 119.99,
+      "formattedPrice": "₺119,99",
       "2500 Tips": "₺299,99",
       "200 Tips": "₺59,99",
       "100 Mini-Game Tickets": "₺299,99",
@@ -135213,6 +135348,21 @@
       "10 Mini-Game Tickets": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "2500 Tips": "₺299,99",
+            "200 Tips": "₺59,99",
+            "100 Mini-Game Tickets": "₺299,99",
+            "500 Tips": "₺119,99",
+            "30 Mini-Game Tickets": "₺119,99",
+            "10 Mini-Game Tickets": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -151912,14 +152062,22 @@
     "trackName": "GPS Altitude Pro-海拔仪",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1778674204465,
@@ -176718,8 +176876,8 @@
     "trackName": "Graveyard Keeper",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 499.99,
-      "formattedPrice": "₺499,99",
+      "price": 599.99,
+      "formattedPrice": "₺599,99",
       "Breaking Dead DLC": "₺199,99"
     },
     "minPriceInfo": {
@@ -176728,6 +176886,16 @@
       "Breaking Dead DLC": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {
+            "Breaking Dead DLC": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -179873,14 +180041,27 @@
     "maxPriceInfo": {
       "price": 599.99,
       "formattedPrice": "₺599,99",
-      "ATOM RPG - Supporter Pack": "₺199,99"
+      "ATOM RPG - Supporter Pack": "₺199,99",
+      "Plague Island": "₺299,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99",
-      "ATOM RPG - Supporter Pack": "₺149,99"
+      "ATOM RPG - Supporter Pack": "₺149,99",
+      "Plague Island": "₺299,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {
+            "ATOM RPG - Supporter Pack": "₺199,99",
+            "Plague Island": "₺299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797464801014,
@@ -211725,14 +211906,22 @@
     "trackName": "Jetting for IAME X30 Karting",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 399.99,
-      "formattedPrice": "₺399,99"
+      "price": 499.99,
+      "formattedPrice": "₺499,99"
     },
     "minPriceInfo": {
       "price": 399.99,
       "formattedPrice": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 499.99,
+          "formattedPrice": "₺499,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1774082541675,
@@ -214998,14 +215187,22 @@
     "trackName": "GPSPlus - Location Editor Pro",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 299.99,
-      "formattedPrice": "₺299,99"
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
     },
     "minPriceInfo": {
       "price": 249.99,
       "formattedPrice": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -220776,6 +220973,14 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797399393801,
           "price": 249.99,
           "formattedPrice": "₺249,99",
@@ -221260,8 +221465,8 @@
     "trackName": "Resolutioner",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99",
+      "price": 59.99,
+      "formattedPrice": "₺59,99",
       "Tip Jar - $0.99": "₺59,99",
       "Tip Jar - $9.99": "₺599,99",
       "Tip Jar - $4.99": "₺299,99",
@@ -221278,6 +221483,20 @@
       "Tip Jar - $1.99": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Tip Jar - $0.99": "₺59,99",
+            "Tip Jar - $9.99": "₺599,99",
+            "Tip Jar - $4.99": "₺299,99",
+            "Tip Jar - $2.99": "₺199,99",
+            "Tip Jar - $1.99": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -221514,6 +221733,25 @@
       "Generations 90s Mix Pack 2": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 19.99,
+          "formattedPrice": "₺19,99",
+          "inAppPurchases": {
+            "Midnight Deck": "₺599,99",
+            "Midnight Night Out Pack": "₺199,99",
+            "Fun & Games Sports Mix Pack 1": "₺119,99",
+            "Holiday Christmas Pack": "₺119,99",
+            "Word Bonanza Bundle": "₺1.299,99",
+            "Midnight Bedroom Pack": "₺199,99",
+            "Mystery Mix Pack 1": "₺119,99",
+            "Midnight Mix Pack 1": "₺199,99",
+            "Celebrity Musicians Pack": "₺119,99",
+            "Midnight Mix Pack 2": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797723847033,
@@ -232961,10 +233199,18 @@
       "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -247437,6 +247683,14 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 299.99,
           "formattedPrice": "₺299,99",
@@ -247758,6 +248012,22 @@
       "Season 2 Pass": "₺499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Ultimate Pack": "₺799,99",
+            "Season 1 Pack": "₺399,99",
+            "Critical Mass": "₺399,99",
+            "Beyond the Bunkers": "₺399,99",
+            "Cheats & Punishment": "₺299,99",
+            "New Leaders": "₺299,99",
+            "Survival Guide": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797738499880,
@@ -270713,8 +270983,8 @@
     "trackName": "Overwinter Survival",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "₺9,99",
+      "price": 19.9,
+      "formattedPrice": "₺19,90",
       "Standard Pack": "₺99,99",
       "Elite Pack": "₺299,99",
       "Advanced Pack": "₺149,99",
@@ -270729,6 +270999,19 @@
       "Premium Pack": "₺34,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 19.9,
+          "formattedPrice": "₺19,90",
+          "inAppPurchases": {
+            "Standard Pack": "₺29,99",
+            "Elite Pack": "₺199,99",
+            "Advanced Pack": "₺59,99",
+            "Premium Pack": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797862865201,
@@ -324984,6 +325267,12 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {}
+        },
+        {
           "timestamp": 1797891808149,
           "price": 0,
           "formattedPrice": "Free",
@@ -332019,6 +332308,14 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797552806722,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -336174,8 +336471,8 @@
     "trackName": "Askerlik Kariyeri",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "₺9,99",
+      "price": 19.9,
+      "formattedPrice": "₺19,90",
       "100 Elmas": "₺29,99",
       "50 Elmas": "₺19,99",
       "10 Elmas": "₺14,99",
@@ -336190,6 +336487,19 @@
       "5 Elmas": "₺2,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 19.9,
+          "formattedPrice": "₺19,90",
+          "inAppPurchases": {
+            "100 Elmas": "₺14,99",
+            "50 Elmas": "₺9,99",
+            "10 Elmas": "₺4,99",
+            "5 Elmas": "₺2,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796846435300,
@@ -341855,6 +342165,52 @@
           "timestamp": 1797862865201,
           "price": 599.99,
           "formattedPrice": "₺599,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6825059363": {
+    "trackId": 6825059363,
+    "trackName": "HDD Drilling Simulator",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
+    },
+    "minPriceInfo": {
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6831212598": {
+    "trackId": 6831212598,
+    "trackName": "ReStory: Chill Repair Shop™",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 249.9,
+      "formattedPrice": "₺249,90"
+    },
+    "minPriceInfo": {
+      "price": 249.9,
+      "formattedPrice": "₺249,90"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 249.9,
+          "formattedPrice": "₺249,90",
           "inAppPurchases": {}
         }
       ]

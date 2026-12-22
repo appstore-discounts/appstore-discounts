@@ -44960,6 +44960,29 @@
       ]
     ]
   },
+  "575119311": {
+    "trackId": 575119311,
+    "trackName": "FINAL FANTASY IV (3D REMAKE)",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 6.99,
+      "formattedPrice": "USD 6.99"
+    },
+    "minPriceInfo": {
+      "price": 6.99,
+      "formattedPrice": "USD 6.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 6.99,
+          "formattedPrice": "USD 6.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "575154654": {
     "trackId": 575154654,
     "trackName": "Pou",
@@ -138379,14 +138402,27 @@
     "maxPriceInfo": {
       "price": 9.99,
       "formattedPrice": "USD 9.99",
-      "ATOM RPG - Supporter Pack": "USD 2.99"
+      "ATOM RPG - Supporter Pack": "USD 2.99",
+      "Plague Island": "USD 4.99"
     },
     "minPriceInfo": {
       "price": 2.99,
       "formattedPrice": "USD 2.99",
-      "ATOM RPG - Supporter Pack": "USD 2.99"
+      "ATOM RPG - Supporter Pack": "USD 2.99",
+      "Plague Island": "USD 4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 9.99,
+          "formattedPrice": "USD 9.99",
+          "inAppPurchases": {
+            "ATOM RPG - Supporter Pack": "USD 2.99",
+            "Plague Island": "USD 4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797439460651,
@@ -195595,6 +195631,19 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {
+            "Welcome Offer": "USD 29.99",
+            "Ultimate Bundle": "USD 64.99",
+            "New York Map": "USD 9.99",
+            "France Map": "USD 9.99",
+            "Nederlands Map": "USD 9.99",
+            "Iberia Map": "USD 9.99"
+          }
+        },
+        {
           "timestamp": 1797891808149,
           "price": 4.99,
           "formattedPrice": "USD 4.99",
@@ -196420,6 +196469,19 @@
       "Standard Pack": "USD 0.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "Elite Pack": "USD 2.99",
+            "Premium Pack": "USD 1.99",
+            "Advanced Pack": "USD 0.99",
+            "Standard Pack": "USD 0.49"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796702378510,
@@ -224241,6 +224303,12 @@
     "history": [
       [
         {
+          "timestamp": 1797918109915,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        },
+        {
           "timestamp": 1797891808149,
           "price": 0,
           "formattedPrice": "免費",
@@ -237516,6 +237584,52 @@
       [
         {
           "timestamp": 1797862865201,
+          "price": 9.99,
+          "formattedPrice": "USD 9.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6825059363": {
+    "trackId": 6825059363,
+    "trackName": "HDD Drilling Simulator",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "USD 2.99"
+    },
+    "minPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "USD 2.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797918109915,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6831212598": {
+    "trackId": 6831212598,
+    "trackName": "ReStory: Chill Repair Shop™",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 9.99,
+      "formattedPrice": "USD 9.99"
+    },
+    "minPriceInfo": {
+      "price": 9.99,
+      "formattedPrice": "USD 9.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797918109915,
           "price": 9.99,
           "formattedPrice": "USD 9.99",
           "inAppPurchases": {}

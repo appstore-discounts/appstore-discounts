@@ -1,5 +1,105 @@
 [
   {
+    "trackId": 983143183,
+    "region": "tr",
+    "timestamp": 1797918109915,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺59,99",
+        "to": "Free",
+        "range": "[Free ~ ₺59,99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id983143183",
+    "trackName": "Neo Monsters",
+    "firstRecordedAt": 1746847016133
+  },
+  {
+    "trackId": 1561442623,
+    "region": "tr",
+    "timestamp": 1797918109915,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺249,99",
+        "to": "₺119,99",
+        "range": "[₺39,99 ~ ₺249,99]"
+      }
+    ],
+    "price": 119.99,
+    "formattedPrice": "₺119,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1561442623",
+    "trackName": "Access Code Zero",
+    "firstRecordedAt": 1760882985218
+  },
+  {
+    "trackId": 1586126746,
+    "region": "tr",
+    "timestamp": 1797918109915,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺299,99",
+        "to": "₺59,99",
+        "range": "[₺59,99 ~ ₺299,99]"
+      }
+    ],
+    "price": 59.99,
+    "formattedPrice": "₺59,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1586126746",
+    "trackName": "Labyrinth City",
+    "firstRecordedAt": 1772535071513
+  },
+  {
+    "trackId": 1630887189,
+    "region": "tr",
+    "timestamp": 1797918109915,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺299,99",
+        "to": "₺199,99",
+        "range": "[₺99,99 ~ ₺299,99]"
+      }
+    ],
+    "price": 199.99,
+    "formattedPrice": "₺199,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1630887189",
+    "trackName": "20 Minutes Till Dawn:Premium",
+    "firstRecordedAt": 1773607101601
+  },
+  {
+    "trackId": 6752662508,
+    "region": "tr",
+    "timestamp": 1797918109915,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺59,99",
+        "to": "₺9,99",
+        "range": "[Free ~ ₺59,99]"
+      }
+    ],
+    "price": 9.99,
+    "formattedPrice": "₺9,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6752662508",
+    "trackName": "TimeTrails: GPS Route Tracker",
+    "firstRecordedAt": 1788345787844
+  },
+  {
     "trackId": 6469419567,
     "region": "tr",
     "timestamp": 1797862865201,
@@ -9,7 +109,7 @@
         "name": "Price",
         "from": "₺9,99",
         "to": "₺9,90",
-        "range": "[₺2,99 ~ ₺9,99]"
+        "range": "[₺2,99 ~ ₺19,90]"
       }
     ],
     "price": 9.9,
@@ -15511,7 +15611,7 @@
         "name": "Price",
         "from": "₺249,99",
         "to": "₺149,99",
-        "range": "[₺149,99 ~ ₺299,99]"
+        "range": "[₺59,99 ~ ₺299,99]"
       }
     ],
     "price": 149.99,
@@ -19659,7 +19759,7 @@
         "name": "Price",
         "from": "₺249,99",
         "to": "₺149,99",
-        "range": "[₺149,99 ~ ₺299,99]"
+        "range": "[₺59,99 ~ ₺299,99]"
       }
     ],
     "price": 149.99,
@@ -23070,7 +23170,7 @@
         "name": "Price",
         "from": "₺249,99",
         "to": "₺29,99",
-        "range": "[₺29,99 ~ ₺249,99]"
+        "range": "[₺29,99 ~ ₺299,99]"
       }
     ],
     "price": 29.99,
@@ -26961,7 +27061,7 @@
         "name": "Price",
         "from": "₺249,99",
         "to": "₺199,99",
-        "range": "[₺149,99 ~ ₺299,99]"
+        "range": "[₺59,99 ~ ₺299,99]"
       }
     ],
     "price": 199.99,
@@ -31578,7 +31678,7 @@
         "name": "Price",
         "from": "₺249,99",
         "to": "₺149,99",
-        "range": "[₺149,99 ~ ₺299,99]"
+        "range": "[₺59,99 ~ ₺299,99]"
       }
     ],
     "price": 149.99,
@@ -35738,7 +35838,7 @@
         "name": "Price",
         "from": "₺249,99",
         "to": "₺39,99",
-        "range": "[₺29,99 ~ ₺249,99]"
+        "range": "[₺29,99 ~ ₺299,99]"
       }
     ],
     "price": 39.99,
@@ -39618,7 +39718,7 @@
         "name": "Price",
         "from": "₺249,99",
         "to": "₺99,99",
-        "range": "[₺29,99 ~ ₺249,99]"
+        "range": "[₺29,99 ~ ₺299,99]"
       }
     ],
     "price": 99.99,
@@ -42866,7 +42966,7 @@
         "name": "Price",
         "from": "₺229,99",
         "to": "₺39,99",
-        "range": "[₺29,99 ~ ₺249,99]"
+        "range": "[₺29,99 ~ ₺299,99]"
       }
     ],
     "price": 39.99,
@@ -45371,7 +45471,7 @@
         "name": "Price",
         "from": "₺229,99",
         "to": "₺129,99",
-        "range": "[₺29,99 ~ ₺249,99]"
+        "range": "[₺29,99 ~ ₺299,99]"
       }
     ],
     "price": 129.99,
@@ -48099,7 +48199,7 @@
         "name": "Price",
         "from": "₺229,99",
         "to": "₺39,99",
-        "range": "[₺29,99 ~ ₺249,99]"
+        "range": "[₺29,99 ~ ₺299,99]"
       }
     ],
     "price": 39.99,
@@ -48199,7 +48299,7 @@
         "name": "Price",
         "from": "₺9,99",
         "to": "₺2,99",
-        "range": "[₺2,99 ~ ₺9,99]"
+        "range": "[₺2,99 ~ ₺19,90]"
       }
     ],
     "price": 2.99,
@@ -50859,7 +50959,7 @@
         "name": "Price",
         "from": "₺229,99",
         "to": "₺129,99",
-        "range": "[₺29,99 ~ ₺249,99]"
+        "range": "[₺29,99 ~ ₺299,99]"
       }
     ],
     "price": 129.99,
