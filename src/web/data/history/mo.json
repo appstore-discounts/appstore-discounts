@@ -183382,6 +183382,14 @@
     "history": [
       [
         {
+          "timestamp": 1797946360003,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795726836879,
           "price": 4.99,
           "formattedPrice": "USD 4.99",
@@ -196470,6 +196478,17 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797946360003,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "Elite Pack": "USD 2.99",
+            "Premium Pack": "USD 1.99",
+            "Advanced Pack": "USD 0.99",
+            "Standard Pack": "USD 0.49"
+          }
+        },
         {
           "timestamp": 1797918109915,
           "price": 1.99,
@@ -237632,6 +237651,29 @@
           "timestamp": 1797918109915,
           "price": 9.99,
           "formattedPrice": "USD 9.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6783645792": {
+    "trackId": 6783645792,
+    "trackName": "快打注音",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 3.99,
+      "formattedPrice": "USD 3.99"
+    },
+    "minPriceInfo": {
+      "price": 3.99,
+      "formattedPrice": "USD 3.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
           "inAppPurchases": {}
         }
       ]

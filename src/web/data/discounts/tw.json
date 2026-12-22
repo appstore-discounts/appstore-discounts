@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 1631859420,
+    "region": "tw",
+    "timestamp": 1797946360003,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "終極組合包",
+        "from": "$390.00",
+        "to": "$150.00",
+        "range": "[$150.00 ~ $390.00]"
+      }
+    ],
+    "price": 60,
+    "formattedPrice": "$60.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1631859420",
+    "trackName": "劫後公司",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 1664728315,
+    "region": "tw",
+    "timestamp": 1797946360003,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$150.00",
+        "to": "$120.00",
+        "range": "[$120.00 ~ $150.00]"
+      }
+    ],
+    "price": 120,
+    "formattedPrice": "$120.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1664728315",
+    "trackName": "Mutropolis mobile",
+    "firstRecordedAt": 1754269969797
+  },
+  {
     "trackId": 983143183,
     "region": "tw",
     "timestamp": 1797862865201,

@@ -316,8 +316,8 @@
   "294631159": {
     "name": "WeatherPro",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99",
+      "price": 59.99,
+      "formattedPrice": "₺59,99",
       "Premium Monthly": "₺29,99",
       "Premium 12 Month": "₺599,99",
       "Premium 3 Month": "₺119,99"
@@ -330,6 +330,18 @@
       "Premium 3 Month": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Premium Monthly": "₺29,99",
+            "Premium 12 Month": "₺599,99",
+            "Premium 3 Month": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -3555,6 +3567,23 @@
     "history": [
       [
         {
+          "timestamp": 1797946360003,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {
+            "Tuning Tools": "₺599,99",
+            "Extended Frequency Modes": "₺299,99",
+            "Harmonic Tuning": "₺1.299,99",
+            "Guitar & Bass Sweeteners": "₺399,99",
+            "Keyboard Sweeteners": "₺1.299,99",
+            "Full Discounted Upgrade Pack": "₺3.999,99",
+            "Harp Sweeteners": "₺399,99",
+            "World Sweetener Pack": "₺599,99",
+            "Steel Guitar Sweeteners": "₺999,99",
+            "Orchestral Sweeteners": "₺399,99"
+          }
+        },
+        {
           "timestamp": 1797918109915,
           "price": 599.99,
           "formattedPrice": "₺599,99",
@@ -5523,8 +5552,8 @@
   "321369231": {
     "name": "WORMS",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99",
+      "price": 119.99,
+      "formattedPrice": "₺119,99",
       "Forts Mode": "₺59,99",
       "Golden Donkey": "₺59,99"
     },
@@ -5535,6 +5564,17 @@
       "Golden Donkey": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Forts Mode": "₺59,99",
+            "Golden Donkey": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -8951,8 +8991,8 @@
       "Tiong Bahru HipstaPak": "₺49,99",
       "Impressionist SnapPak": "₺39,99",
       "Fitzroy HipstaPak": "₺39,99",
-      "Dali GoodPak": "₺49,99",
-      "Levi's Photo Workshop Holiday GoodPak": "₺39,99",
+      "Dali GoodPak": "₺59,99",
+      "Levi's Photo Workshop Holiday GoodPak": "₺59,99",
       "Príncipe Real HipstaPak": "₺99,99",
       "HipstaBoy SnapPak": "₺99,99",
       "Mers Sultan HipstaPak": "₺99,99",
@@ -9005,6 +9045,25 @@
       "Saint-Germain HipstaPak": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Williamsburg Starter HipstaPak": "₺59,99",
+            "Portland HipstaPak": "₺59,99",
+            "Shibuya HipstaPak": "₺59,99",
+            "Camden HipstaPak": "₺59,99",
+            "Mission Hipstapak": "₺59,99",
+            "Dali GoodPak": "₺59,99",
+            "Levi's Photo Workshop Holiday GoodPak": "₺59,99",
+            "Soho HipstaPak": "₺59,99",
+            "Bondi HipstaPak": "₺59,99",
+            "RetroPak One": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -31233,7 +31292,7 @@
       "Magnetic Stars Grand Pack Sale": "₺399,99",
       "Magnetic Stars Grand Pack": "₺799,99",
       "Magnetic Stars Large Pack": "₺399,99",
-      "Superpower Unlimited": "₺1.299,99",
+      "Superpower Unlimited": "₺1.499,99",
       "Unlock \"Sticky Steps\" level pack": "₺99,99",
       "Unlock \"Shooting the candy\" level pack": "₺99,99",
       "Unlock \"Handy сandy\" level pack": "₺99,99"
@@ -31262,6 +31321,25 @@
       "Unlock \"Handy сandy\" level pack": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Superpower 10": "₺119,99",
+            "Unlock all level packs including future updates": "₺249,99",
+            "Superpower 20": "₺249,99",
+            "Superpower 500": "₺999,99",
+            "Unlock \"Bamboo Chutes\" level pack": "₺119,99",
+            "Superpower Unlimited": "₺1.499,99",
+            "Superpower 50": "₺499,99",
+            "Unlock \"Bath Time\" level pack": "₺119,99",
+            "Unlock \"Rocket Science\" level pack": "₺119,99",
+            "Unlock \"Ant Hill\" level pack": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -54072,6 +54150,14 @@
     "history": [
       [
         {
+          "timestamp": 1797946360003,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1770794001854,
           "price": 49.99,
           "formattedPrice": "₺49,99",
@@ -70932,14 +71018,22 @@
   "666508823": {
     "name": "Battleheart Legacy",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 229.99,
       "formattedPrice": "₺229,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -104508,14 +104602,22 @@
   "1048509287": {
     "name": "龙纪冒险棋",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 39.99,
       "formattedPrice": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -134930,14 +135032,22 @@
   "1232097854": {
     "name": "Home Run High",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1783824196340,
@@ -151521,14 +151631,22 @@
   "1313164055": {
     "name": "EE35 Film Camera",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1745643740114,
@@ -172480,14 +172598,22 @@
   "1451969138": {
     "name": "Jetting Rotax Max EVO Kart",
     "maxPriceInfo": {
-      "price": 399.99,
-      "formattedPrice": "₺399,99"
+      "price": 499.99,
+      "formattedPrice": "₺499,99"
     },
     "minPriceInfo": {
       "price": 399.99,
       "formattedPrice": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 499.99,
+          "formattedPrice": "₺499,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1769229611218,
@@ -209493,14 +209619,22 @@
   "1530716139": {
     "name": "Jetting IAME SWIFT & GAZELLE",
     "maxPriceInfo": {
-      "price": 399.99,
-      "formattedPrice": "₺399,99"
+      "price": 499.99,
+      "formattedPrice": "₺499,99"
     },
     "minPriceInfo": {
       "price": 399.99,
       "formattedPrice": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 499.99,
+          "formattedPrice": "₺499,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1774098314433,
@@ -212563,14 +212697,22 @@
   "1540482954": {
     "name": "Jetting Vortex ROK GP Kart",
     "maxPriceInfo": {
-      "price": 399.99,
-      "formattedPrice": "₺399,99"
+      "price": 499.99,
+      "formattedPrice": "₺499,99"
     },
     "minPriceInfo": {
       "price": 349.99,
       "formattedPrice": "₺349,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 499.99,
+          "formattedPrice": "₺499,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -213760,14 +213902,22 @@
   "1551480486": {
     "name": "IFR Trainer",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1792882483701,
@@ -240690,14 +240840,22 @@
   "1616652599": {
     "name": "Kingdom Eighties",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1780282278195,
@@ -252572,6 +252730,14 @@
       "formattedPrice": "₺179,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -267716,6 +267882,17 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1797946360003,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "Standard Pack": "₺29,99",
+            "Elite Pack": "₺199,99",
+            "Advanced Pack": "₺59,99",
+            "Premium Pack": "₺119,99"
+          }
+        },
         {
           "timestamp": 1797918109915,
           "price": 19.9,
@@ -294039,14 +294216,22 @@
   "6450058135": {
     "name": "Unpacking",
     "maxPriceInfo": {
-      "price": 499.99,
-      "formattedPrice": "₺499,99"
+      "price": 599.99,
+      "formattedPrice": "₺599,99"
     },
     "minPriceInfo": {
       "price": 449.99,
       "formattedPrice": "₺449,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -314828,14 +315013,22 @@
   "6749563951": {
     "name": "酒馆AI-一款专门为AI 角色扮演爱好者定制的学习工具",
     "maxPriceInfo": {
-      "price": 19.99,
-      "formattedPrice": "₺19,99"
+      "price": 29.99,
+      "formattedPrice": "₺29,99"
     },
     "minPriceInfo": {
       "price": 19.99,
       "formattedPrice": "₺19,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 29.99,
+          "formattedPrice": "₺29,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1769799335923,
@@ -316163,14 +316356,22 @@
   "6759113217": {
     "name": "ER Doctor",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "₺9,99"
+      "price": 19.9,
+      "formattedPrice": "₺19,90"
     },
     "minPriceInfo": {
       "price": 5.99,
       "formattedPrice": "₺5,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 19.9,
+          "formattedPrice": "₺19,90",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1783192345520,
@@ -320186,14 +320387,22 @@
   "6760950124": {
     "name": "Duty Court",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "₺9,99"
+      "price": 19.9,
+      "formattedPrice": "₺19,90"
     },
     "minPriceInfo": {
       "price": 8.99,
       "formattedPrice": "₺8,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 19.9,
+          "formattedPrice": "₺19,90",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1783192345520,
@@ -324902,14 +325111,22 @@
   "6760324367": {
     "name": "Hearth AI - On-Device AI",
     "maxPriceInfo": {
-      "price": 499.99,
-      "formattedPrice": "₺499,99"
+      "price": 599.99,
+      "formattedPrice": "₺599,99"
     },
     "minPriceInfo": {
       "price": 499.99,
       "formattedPrice": "₺499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1784275747862,
@@ -327901,14 +328118,22 @@
   "6804442508": {
     "name": "Muhtar: Neighbourhood Voice",
     "maxPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "₺9,99"
+      "price": 19.9,
+      "formattedPrice": "₺19,90"
     },
     "minPriceInfo": {
       "price": 4.99,
       "formattedPrice": "₺4,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 19.9,
+          "formattedPrice": "₺19,90",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796702378510,
@@ -337479,6 +337704,27 @@
           "timestamp": 1797918109915,
           "price": 249.9,
           "formattedPrice": "₺249,90",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6783645792": {
+    "name": "快打注音",
+    "maxPriceInfo": {
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
+    },
+    "minPriceInfo": {
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1797946360003,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
           "inAppPurchases": {}
         }
       ]
