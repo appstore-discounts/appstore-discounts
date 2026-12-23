@@ -15916,6 +15916,18 @@
     "history": [
       [
         {
+          "timestamp": 1798051348812,
+          "price": 15,
+          "formattedPrice": "$15.00",
+          "inAppPurchases": {
+            "Dakota Map Pack": "$30.00",
+            "Alaska Map Pack": "$30.00",
+            "Unlock Everything": "$270.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795550250676,
           "price": 90,
           "formattedPrice": "$90.00",
@@ -17046,8 +17058,8 @@
       "2000 coins": "$60.00"
     },
     "minPriceInfo": {
-      "price": 60,
-      "formattedPrice": "$60.00",
+      "price": 0,
+      "formattedPrice": "免費",
       "50000 coins": "$990.00",
       "12000 coins": "$290.00",
       "4000 coins": "$90.00",
@@ -17058,6 +17070,23 @@
       "2000 coins": "$60.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "50000 coins": "$990.00",
+            "12000 coins": "$290.00",
+            "4000 coins": "$90.00",
+            "1000 coins": "$30.00",
+            "80000 coins": "$1,490.00",
+            "14000 coins": "$320.00",
+            "6000 coins": "$150.00",
+            "2000 coins": "$60.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1775070838694,
@@ -69563,8 +69592,8 @@
       "Racing Prodigy X30 Kart Miami": "$490.00"
     },
     "minPriceInfo": {
-      "price": 90,
-      "formattedPrice": "$90.00",
+      "price": 60,
+      "formattedPrice": "$60.00",
       "Race Pass": "$160.00",
       "700 Aces": "$320.00",
       "300 Aces": "$190.00",
@@ -69589,6 +69618,25 @@
       "Racing Prodigy X30 Kart Miami": "$490.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 60,
+          "formattedPrice": "$60.00",
+          "inAppPurchases": {
+            "Race Pass": "$160.00",
+            "700 Aces": "$320.00",
+            "300 Aces": "$190.00",
+            "5000 Aces": "$1,290.00",
+            "15000 Aces": "$2,990.00",
+            "700 Aces Limited Time Offer": "$150.00",
+            "Racing Prodigy X30 La Conca L4": "$490.00",
+            "10 Pack Qualifying Tyres": "$30.00",
+            "Racing Prodigy X30 Kart Miami": "$490.00",
+            "RP Value Tyre Pack - Mediums": "$150.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794112817031,
@@ -95831,6 +95879,14 @@
       "formattedPrice": "$90.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 90,
+          "formattedPrice": "$90.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795964879867,
@@ -132340,10 +132396,18 @@
       "formattedPrice": "$120.00"
     },
     "minPriceInfo": {
-      "price": 120,
-      "formattedPrice": "$120.00"
+      "price": 0,
+      "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1745328692670,
@@ -138554,6 +138618,14 @@
       "formattedPrice": "$30.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -204592,6 +204664,14 @@
     "history": [
       [
         {
+          "timestamp": 1798051348812,
+          "price": 55,
+          "formattedPrice": "$55.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1794977944693,
           "price": 330,
           "formattedPrice": "$330.00",
@@ -213320,6 +213400,17 @@
     "history": [
       [
         {
+          "timestamp": 1798051348812,
+          "price": 60,
+          "formattedPrice": "$60.00",
+          "inAppPurchases": {
+            "內容包1": "$90.00",
+            "Rallycross Circuits": "$90.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1786807169008,
           "price": 150,
           "formattedPrice": "$150.00",
@@ -216292,6 +216383,14 @@
       "formattedPrice": "$60.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 60,
+          "formattedPrice": "$60.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795964879867,
@@ -322557,6 +322656,17 @@
     "history": [
       [
         {
+          "timestamp": 1798051348812,
+          "price": 230,
+          "formattedPrice": "$230.00",
+          "inAppPurchases": {
+            "Steyr Arms Pack": "$90.00",
+            "Hunter's Pack": "$55.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795550250676,
           "price": 330,
           "formattedPrice": "$330.00",
@@ -336206,6 +336316,14 @@
     "history": [
       [
         {
+          "timestamp": 1798051348812,
+          "price": 75,
+          "formattedPrice": "$75.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796846435300,
           "price": 45,
           "formattedPrice": "$45.00",
@@ -337122,10 +337240,18 @@
       "formattedPrice": "$150.00"
     },
     "minPriceInfo": {
-      "price": 150,
-      "formattedPrice": "$150.00"
+      "price": 120,
+      "formattedPrice": "$120.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 120,
+          "formattedPrice": "$120.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1784228967127,
@@ -339798,7 +339924,7 @@
   },
   "6755822636": {
     "trackId": 6755822636,
-    "trackName": "GIKA - 老舊手機復古質感相機",
+    "trackName": "GIKA - 老手機相機",
     "region": "tw",
     "maxPriceInfo": {
       "price": 50,
@@ -341456,6 +341582,25 @@
       "法術變羊術促銷": "$90.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {
+            "英雄浮士德促銷": "$190.00",
+            "塔樓森林精靈大廳促銷": "$120.00",
+            "法術死亡裁決促銷": "$90.00",
+            "塔樓貓頭鷹騎士促銷": "$90.00",
+            "全法術禮包": "$390.00",
+            "全塔禮包": "$690.00",
+            "英雄達莉雅促銷": "$90.00",
+            "塔 奧術鍛造匠 特惠": "$90.00",
+            "法術變羊術促銷": "$90.00",
+            "塔 鍊金術師小屋 特惠": "$60.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797987784146,
@@ -344636,10 +344781,18 @@
       "formattedPrice": "$60.00"
     },
     "minPriceInfo": {
-      "price": 60,
-      "formattedPrice": "$60.00"
+      "price": 30,
+      "formattedPrice": "$30.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1792726402577,
@@ -345273,14 +345426,22 @@
     "trackName": "SUMEE!",
     "region": "tw",
     "maxPriceInfo": {
-      "price": 60,
-      "formattedPrice": "$60.00"
+      "price": 90,
+      "formattedPrice": "$90.00"
     },
     "minPriceInfo": {
       "price": 60,
       "formattedPrice": "$60.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 90,
+          "formattedPrice": "$90.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1793265912561,
@@ -348739,6 +348900,52 @@
             "Kind Tip": "$150.00",
             "Small Tip": "$60.00"
           }
+        }
+      ]
+    ]
+  },
+  "6843454779": {
+    "trackId": 6843454779,
+    "trackName": "Batalha de Sangue",
+    "region": "tw",
+    "maxPriceInfo": {
+      "price": 150,
+      "formattedPrice": "$150.00"
+    },
+    "minPriceInfo": {
+      "price": 150,
+      "formattedPrice": "$150.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6828347986": {
+    "trackId": 6828347986,
+    "trackName": "Ripple Player",
+    "region": "tw",
+    "maxPriceInfo": {
+      "price": 150,
+      "formattedPrice": "$150.00"
+    },
+    "minPriceInfo": {
+      "price": 150,
+      "formattedPrice": "$150.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {}
         }
       ]
     ]

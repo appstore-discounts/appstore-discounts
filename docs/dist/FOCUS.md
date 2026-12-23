@@ -1,12 +1,14 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2547` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2549` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2549|6843454779|Automatic|❌|Batalha de Sangue|Batalha de Sangue|Batalha de Sangue|Batalha de Sangue: Rap Battle|Batalha de Sangue: Rap Battle|Batalha de Sangue|
+|2548|6828347986|Automatic|Ripple Player|Ripple Player|Ripple Player|Ripple Player|Ripple Player|Ripple Player|Ripple Player|
 |2547|6828269621|Automatic|❌|Enlevel Dungeon|Enlevel Dungeon|Enlevel Dungeon|Enlevel Dungeon|Enlevel Dungeon|Enlevel Dungeon|
 |2546|6783645792|Automatic|快打注音|快打注音|快打注音|快打注音|快打注音|快打注音|快打注音|
 |2545|575119311|Automatic|❌|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|FINAL FANTASY IV (3D REMAKE)|
@@ -299,7 +301,7 @@ So far, we've covered `7` `Countries or Regions` and  `2547` `Apps` <br />Push n
 |2258|525956148|Automatic|航班追踪专业版航班雷达飞行器|航班追蹤專業版航班雷達飛行器|航班追蹤專業版航班雷達飛行器|航班追蹤專業版航班雷達飛行器|Flight Tracker Pro Plane Radar|Flight Tracker Pro Plane Radar|Flight Tracker Pro - Radar 24|
 |2257|6778029370|Automatic|❌|九格生死战|九格生死战|九格生死战|Order Automatica|Order Automatica|Order Automatica|
 |2256|882362024|Automatic|❌|Ace Attorney: Dual Destinies|Ace Attorney: Dual Destinies|Ace Attorney: Dual Destinies|Ace Attorney: Dual Destinies|Ace Attorney: Dual Destinies|Ace Attorney: Dual Destinies|
-|2255|6755822636|Automatic|GIKA - 老旧手机复古相机|GIKA - 老舊手機復古質感相機|GIKA - 老舊手機復古質感相機|GIKA - 老舊手機復古質感相機|GIKA - Vintage Phone Cam|GIKA - Vintage Phone Cam|GIKA - Vintage Phone Cam|
+|2255|6755822636|Automatic|GIKA - 老手机相机|GIKA - 老手機相機|GIKA - 老手機相機|GIKA - 老手機相機|GIKA - Vintage Phone Cam|GIKA - Vintage Phone Cam|GIKA - Vintage Phone Cam|
 |2254|6790439017|Automatic|❌|Galerici|Galerici|Galerici|Galerici|Galerici|Galerici|
 |2253|773532397|Automatic|乘法表 12x12|乘法表 12x12|乘法表 12x12|乘法表 12x12|Multiplication Tables 12x12|Multiplication Tables 12x12|Tabelas de Multiplicação 12x12|
 |2252|6748895212|Automatic|蓝牙调试工具箱 - 蓝牙调试助手、蓝牙助手、蓝牙调试、BLE|藍牙調試工具箱 - 藍牙調試助手、藍牙快連助手|藍牙調試工具箱 - 藍牙調試助手、藍牙快連助手|藍牙調試工具箱 - 藍牙調試助手、藍牙快連助手|Bluetooth Toolbox-BLE Debugger|Bluetooth Toolbox-BLE Debugger|Caixa Bluetooth-Depurador BLE|

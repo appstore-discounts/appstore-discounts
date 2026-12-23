@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 1241383990,
+    "region": "cn",
+    "timestamp": 1798051348812,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥28.00",
+        "to": "免费",
+        "range": "[免费 ~ ¥28.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免费",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id1241383990",
+    "trackName": "Baby Sensory Signbook",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 1344655035,
+    "region": "cn",
+    "timestamp": 1798051348812,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "蜡烛人完整版",
+        "from": "¥30.00",
+        "to": "¥18.00",
+        "range": "[¥16.80 ~ ¥30.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免费",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id1344655035",
+    "trackName": "蜡烛人",
+    "firstRecordedAt": 1721960142187
+  },
+  {
     "trackId": 440666387,
     "region": "cn",
     "timestamp": 1798018598376,

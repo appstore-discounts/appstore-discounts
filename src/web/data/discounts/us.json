@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 396101698,
+    "region": "us",
+    "timestamp": 1798051348812,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$1.99",
+        "to": "Free",
+        "range": "[Free ~ $1.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id396101698",
+    "trackName": "Dino Rush",
+    "firstRecordedAt": 1775070838694
+  },
+  {
+    "trackId": 6811795155,
+    "region": "us",
+    "timestamp": 1798051348812,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Keeps Pro",
+        "from": "$39.99",
+        "to": "$29.99",
+        "range": "[$1.99 ~ $39.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6811795155",
+    "trackName": "Keeps: Cost Per Use Tracker",
+    "firstRecordedAt": 1790094096914
+  },
+  {
     "trackId": 440666387,
     "region": "us",
     "timestamp": 1798018598376,

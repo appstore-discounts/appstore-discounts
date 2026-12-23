@@ -8850,8 +8850,8 @@
       "2000 coins": "1,99 €"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "1,99 €",
+      "price": 0,
+      "formattedPrice": "Gratuito",
       "6000 coins": "5,99 €",
       "50000 coins": "34,99 €",
       "12000 coins": "8,99 €",
@@ -8862,6 +8862,23 @@
       "2000 coins": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "6000 coins": "5,99 €",
+            "50000 coins": "34,99 €",
+            "12000 coins": "8,99 €",
+            "4000 coins": "2,99 €",
+            "1000 coins": "0,99 €",
+            "80000 coins": "59,99 €",
+            "14000 coins": "9,99 €",
+            "2000 coins": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1775070838694,
@@ -10131,6 +10148,25 @@
       "Pack of 1500 Tokens": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "Shooting Stars - Bubble Bust World 2": "0,99 €",
+            "Struck by Lightning - Bubble Bust World 3": "1,99 €",
+            "Pack of 500 Tokens": "0,99 €",
+            "Pack of 1500 Tokens": "1,99 €",
+            "Pack of 10 Fireballs": "0,99 €",
+            "Pack of 30 Fireballs": "1,99 €",
+            "Pack of 5 Bumpers": "0,99 €",
+            "Pack of 15 Bumpers": "1,99 €",
+            "Bubble Popper Pack": "3,99 €",
+            "MEGA Bubble Popper Pack": "8,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797029732492,
@@ -169501,6 +169537,48 @@
             "Kind Tip": "5,99 €",
             "Small Tip": "1,99 €"
           }
+        }
+      ]
+    ]
+  },
+  "6843454779": {
+    "name": "Batalha de Sangue",
+    "maxPriceInfo": {
+      "price": 9.99,
+      "formattedPrice": "9,99 €"
+    },
+    "minPriceInfo": {
+      "price": 9.99,
+      "formattedPrice": "9,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6828347986": {
+    "name": "Ripple Player",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "5,99 €"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "5,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {}
         }
       ]
     ]

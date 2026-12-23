@@ -91304,10 +91304,18 @@
       "formattedPrice": "¥28.00"
     },
     "minPriceInfo": {
-      "price": 28,
-      "formattedPrice": "¥28.00"
+      "price": 0,
+      "formattedPrice": "免费"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1745328692670,
@@ -110618,6 +110626,16 @@
       "蜡烛人完整版": "¥16.80"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "蜡烛人完整版": "¥18.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795625467723,
@@ -196147,6 +196165,25 @@
     "history": [
       [
         {
+          "timestamp": 1798051348812,
+          "price": 48,
+          "formattedPrice": "¥48.00",
+          "inAppPurchases": {
+            "自创武将": "¥18.00",
+            "战国七雄": "¥36.00",
+            "群雄争霸": "¥18.00",
+            "楚汉争霸": "¥36.00",
+            "自创地图": "¥24.00",
+            "无双战神": "¥36.00",
+            "冠绝天下": "¥36.00",
+            "镇海神威": "¥18.00",
+            "自创武将朝代特色兵种补丁": "¥48.00",
+            "重振汉室": "¥18.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1798018598376,
           "price": 48,
           "formattedPrice": "¥48.00",
@@ -250254,7 +250291,7 @@
   },
   "6755822636": {
     "trackId": 6755822636,
-    "trackName": "GIKA - 老旧手机复古相机",
+    "trackName": "GIKA - 老手机相机",
     "region": "cn",
     "maxPriceInfo": {
       "price": 12,
@@ -253525,6 +253562,29 @@
           "timestamp": 1797946360003,
           "price": 28,
           "formattedPrice": "¥28.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6828347986": {
+    "trackId": 6828347986,
+    "trackName": "Ripple Player",
+    "region": "cn",
+    "maxPriceInfo": {
+      "price": 38,
+      "formattedPrice": "¥38.00"
+    },
+    "minPriceInfo": {
+      "price": 38,
+      "formattedPrice": "¥38.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 38,
+          "formattedPrice": "¥38.00",
           "inAppPurchases": {}
         }
       ]

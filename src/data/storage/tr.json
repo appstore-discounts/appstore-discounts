@@ -16824,8 +16824,8 @@
       "2000 coins": "₺119,99"
     },
     "minPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99",
+      "price": 0,
+      "formattedPrice": "Free",
       "50000 coins": "₺1.499,99",
       "12000 coins": "₺399,99",
       "4000 coins": "₺149,99",
@@ -16836,6 +16836,23 @@
       "2000 coins": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "50000 coins": "₺1.999,99",
+            "12000 coins": "₺499,99",
+            "4000 coins": "₺199,99",
+            "1000 coins": "₺59,99",
+            "80000 coins": "₺2.999,99",
+            "14000 coins": "₺599,99",
+            "6000 coins": "₺299,99",
+            "2000 coins": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -18902,8 +18919,8 @@
   "407998895": {
     "name": "Bubble Bust! - Bubble Shooter",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99",
+      "price": 59.99,
+      "formattedPrice": "₺59,99",
       "Shooting Stars - Bubble Bust World 2": "₺59,99",
       "Struck by Lightning - Bubble Bust World 3": "₺119,99",
       "World 2 - Level Pack 2": "₺59,99",
@@ -18936,6 +18953,25 @@
       "Pack of 1500 Tokens": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Shooting Stars - Bubble Bust World 2": "₺59,99",
+            "Struck by Lightning - Bubble Bust World 3": "₺119,99",
+            "World 2 - Level Pack 2": "₺59,99",
+            "Pack of 30 Fireballs": "₺119,99",
+            "Pack of 500 Tokens": "₺59,99",
+            "MEGA Bubble Popper Pack": "₺499,99",
+            "Pack of 10 Fireballs": "₺59,99",
+            "World 3 - Level Pack 2": "₺59,99",
+            "Pack of 15 Bumpers": "₺119,99",
+            "Pack of 5 Bumpers": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -42259,6 +42295,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798051348812,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Pack of 3 Super Cops": "₺59,99",
+            "Unlock All Vehicles": "₺599,99",
+            "Unlock All": "₺999,99",
+            "Hot Chrome paint job for all vehicles": "₺199,99",
+            "Pack of 10 Super Cops": "₺199,99",
+            "The Met paint job for all vehicles": "₺59,99",
+            "Donut Finder": "₺199,99",
+            "East Side paint job for all vehicles": "₺59,99",
+            "Pack of 50 Super Cops": "₺799,99",
+            "Seoul Rider paint job for all vehicles": "₺59,99"
+          }
+        },
         {
           "timestamp": 1798018598376,
           "price": 299.99,
@@ -338691,6 +338744,48 @@
             "Kind Tip": "₺299,99",
             "Small Tip": "₺119,99"
           }
+        }
+      ]
+    ]
+  },
+  "6843454779": {
+    "name": "Batalha de Sangue: Rap Battle",
+    "maxPriceInfo": {
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
+    },
+    "minPriceInfo": {
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6828347986": {
+    "name": "Ripple Player",
+    "maxPriceInfo": {
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
+    },
+    "minPriceInfo": {
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
         }
       ]
     ]

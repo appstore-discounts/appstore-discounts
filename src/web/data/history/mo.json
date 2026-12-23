@@ -8940,6 +8940,25 @@
     "history": [
       [
         {
+          "timestamp": 1798051348812,
+          "price": 24.99,
+          "formattedPrice": "USD 24.99",
+          "inAppPurchases": {
+            "forScore Pro": "USD 14.99",
+            "Brahms: The Mutopia Collection": "USD 0.00",
+            "Liszt: The Mutopia Collection": "USD 0.00",
+            "Tchaikovsky: The Mutopia Collection": "USD 0.00",
+            "Satie: The Mutopia Collection": "USD 0.00",
+            "Haydn: The Mutopia Collection": "USD 0.00",
+            "Schumann: The Mutopia Collection": "USD 0.00",
+            "Burgmüller: The Mutopia Collection": "USD 0.00",
+            "forScore Pro 30-Day Pass": "USD 2.99",
+            "Sousa: The Mutopia Collection": "USD 0.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1798018598376,
           "price": 24.99,
           "formattedPrice": "USD 24.99",
@@ -12365,6 +12384,18 @@
     "history": [
       [
         {
+          "timestamp": 1798051348812,
+          "price": 0.39,
+          "formattedPrice": "USD 0.39",
+          "inAppPurchases": {
+            "Dakota Map Pack": "USD 0.99",
+            "Unlock Everything": "USD 7.49",
+            "Alaska Map Pack": "USD 0.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795550250676,
           "price": 2.49,
           "formattedPrice": "USD 2.49",
@@ -13427,8 +13458,8 @@
       "2000 coins": "USD 1.99"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "USD 1.99",
+      "price": 0,
+      "formattedPrice": "免費",
       "6000 coins": "USD 4.99",
       "50000 coins": "USD 29.99",
       "12000 coins": "USD 7.99",
@@ -13439,6 +13470,23 @@
       "2000 coins": "USD 1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "6000 coins": "USD 4.99",
+            "50000 coins": "USD 29.99",
+            "12000 coins": "USD 7.99",
+            "4000 coins": "USD 2.99",
+            "1000 coins": "USD 0.99",
+            "80000 coins": "USD 49.99",
+            "14000 coins": "USD 9.99",
+            "2000 coins": "USD 1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1775070838694,
@@ -42895,6 +42943,25 @@
     "history": [
       [
         {
+          "timestamp": 1798051348812,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "2.000 coins": "USD 0.99",
+            "6.000 coins": "USD 2.99",
+            "10.000 coins": "USD 4.99",
+            "22.000 coins": "USD 9.99",
+            "45.000 coins": "USD 19.99",
+            "120.000 coins": "USD 49.99",
+            "5,000 Coins": "USD 0.99",
+            "10,000 Coins": "USD 1.99",
+            "15,000 Coins": "USD 2.99",
+            "25,000 Coins": "USD 4.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1765824087672,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -54668,8 +54735,8 @@
       "5000 Aces Limited Time Offer": "USD 30.99"
     },
     "minPriceInfo": {
-      "price": 2.99,
-      "formattedPrice": "USD 2.99",
+      "price": 1.99,
+      "formattedPrice": "USD 1.99",
       "Race Pass": "USD 4.99",
       "Racing Prodigy X30 La Conca L4": "USD 14.99",
       "Racing Prodigy X30 Atlanta": "USD 14.99",
@@ -54692,6 +54759,25 @@
       "5000 Aces Limited Time Offer": "USD 30.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "Race Pass": "USD 4.99",
+            "Racing Prodigy X30 La Conca L4": "USD 14.99",
+            "Racing Prodigy X30 Atlanta": "USD 14.99",
+            "Racing Prodigy X30 Kart Dubai": "USD 14.99",
+            "Racing Prodigy X30 B. Vegas": "USD 14.99",
+            "Racing Prodigy 50 Quali Tyres": "USD 4.99",
+            "10 Pack Qualifying Tyres": "USD 0.99",
+            "Figo 100 Octane Fuel Pack - 20": "USD 3.99",
+            "Le Cont Hards - 40 Tyre Pack": "USD 3.99",
+            "Le Cont Mediums - 40 Tyre Pack": "USD 3.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795964879867,
@@ -76342,6 +76428,14 @@
       "formattedPrice": "USD 2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795964879867,
@@ -102041,10 +102135,18 @@
       "formattedPrice": "USD 3.99"
     },
     "minPriceInfo": {
-      "price": 3.99,
-      "formattedPrice": "USD 3.99"
+      "price": 0,
+      "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1745328692670,
@@ -106285,6 +106387,14 @@
       "formattedPrice": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -150568,6 +150678,14 @@
     "history": [
       [
         {
+          "timestamp": 1798051348812,
+          "price": 1.59,
+          "formattedPrice": "USD 1.59",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1794977944693,
           "price": 8.99,
           "formattedPrice": "USD 8.99",
@@ -158014,6 +158132,17 @@
     "history": [
       [
         {
+          "timestamp": 1798051348812,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "Rallycross Circuits": "USD 2.99",
+            "內容包1": "USD 2.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1786807169008,
           "price": 4.99,
           "formattedPrice": "USD 4.99",
@@ -160327,6 +160456,14 @@
       "formattedPrice": "USD 1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1795964879867,
@@ -215614,6 +215751,17 @@
     "history": [
       [
         {
+          "timestamp": 1798051348812,
+          "price": 5.99,
+          "formattedPrice": "USD 5.99",
+          "inAppPurchases": {
+            "Hunter's Pack": "USD 1.59",
+            "Steyr Arms Pack": "USD 2.49"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795550250676,
           "price": 8.99,
           "formattedPrice": "USD 8.99",
@@ -227171,6 +227319,14 @@
     "history": [
       [
         {
+          "timestamp": 1798051348812,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796846435300,
           "price": 1.29,
           "formattedPrice": "USD 1.29",
@@ -228048,10 +228204,18 @@
       "formattedPrice": "USD 4.99"
     },
     "minPriceInfo": {
-      "price": 4.99,
-      "formattedPrice": "USD 4.99"
+      "price": 3.99,
+      "formattedPrice": "USD 3.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1784228967127,
@@ -231010,7 +231174,7 @@
   },
   "6755822636": {
     "trackId": 6755822636,
-    "trackName": "GIKA - 老舊手機復古質感相機",
+    "trackName": "GIKA - 老手機相機",
     "region": "mo",
     "maxPriceInfo": {
       "price": 1.99,
@@ -233962,10 +234126,18 @@
       "formattedPrice": "USD 1.99"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "USD 1.99"
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1792726402577,
@@ -234591,14 +234763,22 @@
     "trackName": "SUMEE!",
     "region": "mo",
     "maxPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "USD 1.99"
+      "price": 2.99,
+      "formattedPrice": "USD 2.99"
     },
     "minPriceInfo": {
       "price": 1.99,
       "formattedPrice": "USD 1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1793265912561,
@@ -237952,6 +238132,52 @@
             "Kind Tip": "USD 4.99",
             "Small Tip": "USD 1.99"
           }
+        }
+      ]
+    ]
+  },
+  "6843454779": {
+    "trackId": 6843454779,
+    "trackName": "Batalha de Sangue",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
+    },
+    "minPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6828347986": {
+    "trackId": 6828347986,
+    "trackName": "Ripple Player",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
+    },
+    "minPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798051348812,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {}
         }
       ]
     ]
