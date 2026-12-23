@@ -233,7 +233,7 @@
 |2323|6775430354|自动|❌|Preserve: Complete Edition|Preserve: Complete Edition|Preserve: Complete Edition|Preserve: Complete Edition|Preserve: Complete Edition|Preserve: Complete Edition|
 |2322|6780967766|自动|❌|❌|❌|❌|❌|❌|Comprato|
 |2321|396351547|自动|Where's my MBTA Bus?|Where's my MBTA Bus?|Where's my MBTA Bus?|Where's my MBTA Bus?|Where's my MBTA Bus?|Where's my MBTA Bus?|❌|
-|2320|6737783441|手动|(Not Boring) Camera|(Not Boring) Camera|(Not Boring) Camera|(Not Boring) Camera|(Not Boring) Camera|(Not Boring) Camera|(Not Boring) Camera|
+|2320|6737783441|手动|(Not Boring) 相机|(Not Boring) 相機|(Not Boring) 相機|(Not Boring) 相機|(Not Boring) Camera|(Not Boring) Camera|(Not Boring) Camera|
 |2319|1549615527|手动|咪莫-打破次元壁密室解谜|❌|❌|❌|❌|❌|❌|
 |2318|6757261839|手动|CapWorld 单词相机|CapWorld 单词相机|CapWorld 单词相机|CapWorld 单词相机|CapWorld 单词相机|CapWorld 单词相机|CapWorld 单词相机|
 |2317|664972496|自动|❌|Tilt to Live 2: Redonkulous|Tilt to Live 2: Redonkulous|Tilt to Live 2: Redonkulous|Tilt to Live 2: Redonkulous|Tilt to Live 2: Redonkulous|Tilt to Live 2: Redonkulous|

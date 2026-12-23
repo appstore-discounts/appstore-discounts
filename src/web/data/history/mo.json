@@ -18711,6 +18711,14 @@
     "history": [
       [
         {
+          "timestamp": 1797987784146,
+          "price": 9.99,
+          "formattedPrice": "USD 9.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1795804914527,
           "price": 16.99,
           "formattedPrice": "USD 16.99",
@@ -89159,6 +89167,25 @@
       "Insta Monkey Bucket 1.5": "USD 1.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1797987784146,
+          "price": 6.99,
+          "formattedPrice": "USD 6.99",
+          "inAppPurchases": {
+            "Heroes and Skins Pack 2026": "USD 14.99",
+            "Bloonscrapper Unlock Pack": "USD 7.99",
+            "Sauda Hero Bundle Sale": "USD 3.99",
+            "Sauda Hero Bundle": "USD 6.99",
+            "Insta Monkey Bucket 7": "USD 6.99",
+            "Insta Monkey Bucket 5": "USD 4.99",
+            "Insta Monkey Bucket 4": "USD 3.99",
+            "Insta Monkey Bucket 3": "USD 2.99",
+            "Insta Monkey Bucket 2": "USD 1.99",
+            "Insta Monkey Bucket 1.5": "USD 1.49"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796966530740,
@@ -232912,7 +232939,7 @@
   },
   "6737783441": {
     "trackId": 6737783441,
-    "trackName": "(Not Boring) Camera",
+    "trackName": "(Not Boring) 相機",
     "region": "mo",
     "maxPriceInfo": {
       "price": 0,
