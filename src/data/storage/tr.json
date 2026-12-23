@@ -625,14 +625,22 @@
   "299029654": {
     "name": "大辞林",
     "maxPriceInfo": {
-      "price": 999.99,
-      "formattedPrice": "₺999,99"
+      "price": 1199.99,
+      "formattedPrice": "₺1.199,99"
     },
     "minPriceInfo": {
       "price": 999.99,
       "formattedPrice": "₺999,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 1199.99,
+          "formattedPrice": "₺1.199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1785465944906,
@@ -11183,8 +11191,8 @@
   "344784375": {
     "name": "OPlayer - video player",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99",
+      "price": 199.99,
+      "formattedPrice": "₺199,99",
       "Photo Viewer": "₺59,99",
       "Decompress file": "₺59,99",
       "Unlock all features": "₺299,99",
@@ -11201,6 +11209,20 @@
       "DivX Video Decoder": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {
+            "Photo Viewer": "₺59,99",
+            "Decompress file": "₺59,99",
+            "Unlock all features": "₺299,99",
+            "DTS Audio Decoder": "₺119,99",
+            "DivX Video Decoder": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -14640,14 +14662,22 @@
   "373620982": {
     "name": "Audio Spectrum Analyzer",
     "maxPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99"
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
     },
     "minPriceInfo": {
       "price": 199.99,
       "formattedPrice": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1773088930305,
@@ -24671,14 +24701,22 @@
   "431463423": {
     "name": "康熙字典（文字版）",
     "maxPriceInfo": {
-      "price": 499.99,
-      "formattedPrice": "₺499,99"
+      "price": 599.99,
+      "formattedPrice": "₺599,99"
     },
     "minPriceInfo": {
       "price": 499.99,
       "formattedPrice": "₺499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763973455253,
@@ -29861,14 +29899,22 @@
   "434343055": {
     "name": "Special Symbols: Keyboards",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1773658914055,
@@ -29919,14 +29965,22 @@
   "438401655": {
     "name": "Hong Kong Taxi Translator",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1772397357120,
@@ -29981,10 +30035,18 @@
       "formattedPrice": "₺599,99"
     },
     "minPriceInfo": {
-      "price": 399.99,
-      "formattedPrice": "₺399,99"
+      "price": 0,
+      "formattedPrice": "Free"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797083320949,
@@ -31346,6 +31408,25 @@
       "Unlock \"Handy сandy\" level pack": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Superpower 10": "₺119,99",
+            "Unlock all level packs including future updates": "₺249,99",
+            "Superpower 20": "₺249,99",
+            "Superpower 500": "₺999,99",
+            "Unlock \"Bamboo Chutes\" level pack": "₺119,99",
+            "Superpower 50": "₺499,99",
+            "Unlock \"Bath Time\" level pack": "₺119,99",
+            "Unlock \"Rocket Science\" level pack": "₺119,99",
+            "Unlock \"Ant Hill\" level pack": "₺119,99",
+            "Magnetic Stars Tiny Pack": "₺249,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797946360003,
@@ -36054,14 +36135,22 @@
   "468368751": {
     "name": "LightSpectrum Pro",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1764354983834,
@@ -42171,6 +42260,25 @@
     "history": [
       [
         {
+          "timestamp": 1798018598376,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Hot Chrome paint job for all vehicles": "₺199,99",
+            "Seoul Rider paint job for all vehicles": "₺59,99",
+            "Autobahn paint job for all vehicles": "₺59,99",
+            "The Met paint job for all vehicles": "₺59,99",
+            "East Side paint job for all vehicles": "₺59,99",
+            "Donut Finder": "₺199,99",
+            "Pack of 50 Super Cops": "₺799,99",
+            "Pack of 10 Super Cops": "₺199,99",
+            "Pack of 3 Super Cops": "₺59,99",
+            "Unlock All Vehicles": "₺599,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797862865201,
           "price": 299.99,
           "formattedPrice": "₺299,99",
@@ -46981,14 +47089,22 @@
   "493207167": {
     "name": "易经导航 - iChing Navigator",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1773824369736,
@@ -50096,14 +50212,22 @@
   "509969070": {
     "name": "人教版初中7~9年级文言文翻译|背诵|练习大全",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 129.99,
       "formattedPrice": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -54350,14 +54474,22 @@
   "536158103": {
     "name": "Orientation: Compass & Map",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1784556269920,
@@ -54653,8 +54785,8 @@
   "542397575": {
     "name": "Space Agency",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99",
+      "price": 119.99,
+      "formattedPrice": "₺119,99",
       "Sandbox Unlock Standard Parts": "₺499,99",
       "Sandbox Unlock All Parts": "₺499,99",
       "10 Quick Launches": "₺39,99",
@@ -54705,6 +54837,25 @@
       "Mission 04 Skip": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Sandbox Unlock Standard Parts": "₺499,99",
+            "Sandbox Unlock All Parts": "₺499,99",
+            "Nooleus X Parts Pack": "₺249,99",
+            "Mission 12 Skip": "₺59,99",
+            "Mission Free Unlock-All": "₺299,99",
+            "Mission 15 Skip": "₺59,99",
+            "1000 Quick Launches": "₺249,99",
+            "50 Quick Launches": "₺119,99",
+            "Mission 16 Skip": "₺59,99",
+            "Mission 06 Skip": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797195455538,
@@ -65975,14 +66126,22 @@
   "601831815": {
     "name": "Ridiculous Fishing - A Tale of Redemption",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 129.99,
       "formattedPrice": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -74593,14 +74752,22 @@
   "700740791": {
     "name": "Squeezy",
     "maxPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99"
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
     },
     "minPriceInfo": {
       "price": 199.99,
       "formattedPrice": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1775656195976,
@@ -75123,6 +75290,25 @@
       "5000 Aces Limited Time Offer": "₺1.999,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Race Pass": "₺112,99",
+            "300 Aces": "₺199,99",
+            "700 Aces": "₺599,99",
+            "300 Aces Limited Time Offer": "₺59,99",
+            "Racing Prodigy X30 Kart Miami": "₺999,99",
+            "Racing Prodigy Small Tyre Pack": "₺199,99",
+            "Racing Prodigy X30 La Conca L4": "₺999,99",
+            "Racing Prodigy 50 Quali Tyres": "₺299,99",
+            "700 Aces Limited Time Offer": "₺299,99",
+            "5000 Aces": "₺2.499,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797738499880,
@@ -78505,14 +78691,22 @@
   "768379887": {
     "name": "Eye Meter",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1745384546601,
@@ -79719,14 +79913,22 @@
   "828392046": {
     "name": "Teach Your Monster to Read",
     "maxPriceInfo": {
-      "price": 499.99,
-      "formattedPrice": "₺499,99"
+      "price": 599.99,
+      "formattedPrice": "₺599,99"
     },
     "minPriceInfo": {
       "price": 399.99,
       "formattedPrice": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -79943,14 +80145,22 @@
   "834315918": {
     "name": "Space Marshals",
     "maxPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99"
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1787447765759,
@@ -83171,8 +83381,8 @@
   "882453590": {
     "name": "Reckless Racing 3",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99",
+      "price": 199.99,
+      "formattedPrice": "₺199,99",
       "Big Pack": "₺249,99",
       "Kickstarter Pack": "₺59,99",
       "Massive Pack": "₺599,99",
@@ -83189,6 +83399,20 @@
       "Rock'n Roller Pack": "₺999,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {
+            "Big Pack": "₺249,99",
+            "Kickstarter Pack": "₺59,99",
+            "Massive Pack": "₺599,99",
+            "Small Pack": "₺119,99",
+            "Rock'n Roller Pack": "₺1.299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -96148,8 +96372,8 @@
   "961227503": {
     "name": "BEAKER by THIX",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99",
+      "price": 59.99,
+      "formattedPrice": "₺59,99",
       "All Tools": "₺0,00"
     },
     "minPriceInfo": {
@@ -96158,6 +96382,16 @@
       "All Tools": "₺0,00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "All Tools": "₺0,00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -96360,14 +96594,22 @@
   "964294239": {
     "name": "Blind Drive",
     "maxPriceInfo": {
-      "price": 199.99,
-      "formattedPrice": "₺199,99"
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
     },
     "minPriceInfo": {
       "price": 199.99,
       "formattedPrice": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797140977354,
@@ -104244,10 +104486,18 @@
       "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
-      "price": 229.99,
-      "formattedPrice": "₺229,99"
+      "price": 0,
+      "formattedPrice": "Free"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -108122,14 +108372,22 @@
   "1064060287": {
     "name": "XP3Player",
     "maxPriceInfo": {
-      "price": 399.99,
-      "formattedPrice": "₺399,99"
+      "price": 499.99,
+      "formattedPrice": "₺499,99"
     },
     "minPriceInfo": {
       "price": 349.99,
       "formattedPrice": "₺349,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 499.99,
+          "formattedPrice": "₺499,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -116634,14 +116892,22 @@
   "1112850631": {
     "name": "VideoShow PRO - Video Editor",
     "maxPriceInfo": {
-      "price": 2999.99,
-      "formattedPrice": "₺2.999,99"
+      "price": 3999.99,
+      "formattedPrice": "₺3.999,99"
     },
     "minPriceInfo": {
       "price": 2499.99,
       "formattedPrice": "₺2.499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 3999.99,
+          "formattedPrice": "₺3.999,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -127156,14 +127422,22 @@
   "1163338854": {
     "name": "Calories to kilojoules and kJ to Cal converter",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1767877273523,
@@ -134973,14 +135247,22 @@
   "1226489119": {
     "name": "老友记学英语-全十季英语阅读练习英语口语",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763072743115,
@@ -151944,14 +152226,22 @@
   "1320681231": {
     "name": "Bring You Home",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1765377040600,
@@ -159394,14 +159684,22 @@
   "1371965583": {
     "name": "The Gardens Between",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1791157842787,
@@ -160580,14 +160878,22 @@
   "1387167006": {
     "name": "Алфавит: азбука для детей 2+",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1777200777356,
@@ -173850,14 +174156,22 @@
   "1453838527": {
     "name": "Age of History II",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 229.99,
       "formattedPrice": "₺229,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -174253,14 +174567,22 @@
   "1456212639": {
     "name": "Detention",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 229.99,
       "formattedPrice": "₺229,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -175980,6 +176302,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798018598376,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "VIP连续包季": "₺53,99",
+            "每日外刊": "₺57,99",
+            "《人类简史》英文原版精读课": "₺4.999,99",
+            "大学英语_外刊精读 | 2025年度TOP100精选": "₺1.999,99",
+            "VIP连续包月": "₺199,99",
+            "肖维青英文原著精读课-纳尼亚传奇篇": "₺1.999,99",
+            "大学英语_外刊精读 | 2021年度TOP100精选": "₺1.999,99",
+            "大学英语_外刊精读 | 2022年度TOP100精选": "₺1.999,99",
+            "大学英语_外刊精读 | 2024年度TOP100精选": "₺1.999,99",
+            "林小鹿英语精读（1-7季合集升级版）": "₺3.999,99"
+          }
+        },
         {
           "timestamp": 1797987784146,
           "price": 9.99,
@@ -182404,6 +182743,25 @@
       "Ultimate Edition Seasonal Sale": "₺1.499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Orient Express": "₺249,99",
+            "Explorer Pack": "₺699,99",
+            "New York 2121 Board": "₺399,99",
+            "The Complete Collection": "₺1.999,99",
+            "Speed Die": "₺999,99",
+            "The Sports Car": "₺199,99",
+            "Victorian London Board": "₺399,99",
+            "Golden Dice": "₺299,99",
+            "The Ultimate Edition Welcome Offer": "₺1.499,99",
+            "Welcome Offer": "₺1.299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797738499880,
@@ -199779,14 +200137,22 @@
   "1477993614": {
     "name": "Clapperboard Pro",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1778754411837,
@@ -213184,6 +213550,16 @@
       "Sokoban Level Solution": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Sokoban Level Solution": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -229001,6 +229377,14 @@
     "history": [
       [
         {
+          "timestamp": 1798018598376,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797482829953,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -239322,14 +239706,22 @@
   "1609059358": {
     "name": "eVario2  - Variometer Pro",
     "maxPriceInfo": {
-      "price": 699.99,
-      "formattedPrice": "₺699,99"
+      "price": 799.99,
+      "formattedPrice": "₺799,99"
     },
     "minPriceInfo": {
       "price": 599.99,
       "formattedPrice": "₺599,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 799.99,
+          "formattedPrice": "₺799,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -272378,6 +272770,14 @@
     "history": [
       [
         {
+          "timestamp": 1798018598376,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1794290710109,
           "price": 249.99,
           "formattedPrice": "₺249,99",
@@ -297629,14 +298029,22 @@
   "6745711999": {
     "name": "青签助手",
     "maxPriceInfo": {
-      "price": 19.99,
-      "formattedPrice": "₺19,99"
+      "price": 29.99,
+      "formattedPrice": "₺29,99"
     },
     "minPriceInfo": {
       "price": 19.99,
       "formattedPrice": "₺19,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 29.99,
+          "formattedPrice": "₺29,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1747062149443,
@@ -298764,14 +299172,22 @@
   "6667107639": {
     "name": "HTML WYSIWYG",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 229.99,
       "formattedPrice": "₺229,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -298830,14 +299246,22 @@
   "6449096759": {
     "name": "Necro-Smith",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 129.99,
       "formattedPrice": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1765435427066,
@@ -299180,14 +299604,22 @@
   "6742321646": {
     "name": "WSET 3 Trainer Pro",
     "maxPriceInfo": {
-      "price": 299.99,
-      "formattedPrice": "₺299,99"
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
     },
     "minPriceInfo": {
       "price": 249.99,
       "formattedPrice": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -304108,8 +304540,8 @@
       "Lysoniq Premium Monthly": "₺399,99"
     },
     "minPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99",
+      "price": 0,
+      "formattedPrice": "Free",
       "LYNQ+ Monthly": "₺99,99",
       "Lysoniq Premium Lifetime": "₺2.999,99",
       "Lysoniq Premium Lifetime (Intro)": "₺1.999,99",
@@ -304119,6 +304551,22 @@
       "Lysoniq Premium Monthly": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "LYNQ+ Monthly": "₺99,99",
+            "Lysoniq Premium Lifetime": "₺2.999,99",
+            "Lysoniq Premium Lifetime (Intro)": "₺1.999,99",
+            "LYNQ+ Yearly": "₺999,99",
+            "Lysoniq Premium Yearly": "₺1.499,99",
+            "30 Days of Premium & LYNQ+": "₺499,99",
+            "Lysoniq Premium Monthly": "₺399,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797862865201,
@@ -305067,14 +305515,22 @@
   "6748683190": {
     "name": "Eco Power Towns",
     "maxPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1777503718910,
@@ -305104,8 +305560,8 @@
   "6748947135": {
     "name": "共鸣之心",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99",
+      "price": 199.99,
+      "formattedPrice": "₺199,99",
       "Unlock full game content": "₺129,99"
     },
     "minPriceInfo": {
@@ -305114,6 +305570,14 @@
       "Unlock full game content": "₺129,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1764469234125,
@@ -305745,14 +306209,22 @@
   "6751425710": {
     "name": "A Course of Love",
     "maxPriceInfo": {
-      "price": 999.99,
-      "formattedPrice": "₺999,99"
+      "price": 1299.99,
+      "formattedPrice": "₺1.299,99"
     },
     "minPriceInfo": {
       "price": 899.99,
       "formattedPrice": "₺899,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 1299.99,
+          "formattedPrice": "₺1.299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -307360,14 +307832,22 @@
   "6751436807": {
     "name": "Crime Life Simulator: Premium",
     "maxPriceInfo": {
-      "price": 249.99,
-      "formattedPrice": "₺249,99"
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
     },
     "minPriceInfo": {
       "price": 229.99,
       "formattedPrice": "₺229,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -314608,14 +315088,22 @@
   "6747817415": {
     "name": "CantoKeys",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1768659950332,
@@ -316412,14 +316900,22 @@
   "6758402927": {
     "name": "Ramadan Planner: Track & Pray",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1771260935883,
@@ -317896,14 +318392,22 @@
   "6757776439": {
     "name": "简单繁体字",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1773226277110,
@@ -318033,14 +318537,22 @@
   "6759131919": {
     "name": "公開資訊接收站 - 公開資訊觀測站重大訊息快篩",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1773592885123,
@@ -319593,14 +320105,22 @@
   "6761034567": {
     "name": "FrameForge Go",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1776261306798,
@@ -319920,14 +320440,22 @@
   "6761575159": {
     "name": "退休倒數",
     "maxPriceInfo": {
-      "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1776791484635,
@@ -323588,14 +324116,22 @@
   "6760776478": {
     "name": "CW Runner QT",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1780417495421,
@@ -326698,14 +327234,22 @@
   "6773620703": {
     "name": "安尼姆的无尽旅途",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 99.99,
       "formattedPrice": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1792192561757,
@@ -328349,14 +328893,22 @@
   "6747186679": {
     "name": "女巫的毒药",
     "maxPriceInfo": {
-      "price": 19.99,
-      "formattedPrice": "₺19,99"
+      "price": 29.99,
+      "formattedPrice": "₺29,99"
     },
     "minPriceInfo": {
       "price": 19.99,
       "formattedPrice": "₺19,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 29.99,
+          "formattedPrice": "₺29,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1788006103133,
@@ -329045,14 +329597,22 @@
   "6799335271": {
     "name": "Funny Doctor - Kids Tummy Scan",
     "maxPriceInfo": {
-      "price": 19.99,
-      "formattedPrice": "₺19,99"
+      "price": 29.99,
+      "formattedPrice": "₺29,99"
     },
     "minPriceInfo": {
       "price": 19.99,
       "formattedPrice": "₺19,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 29.99,
+          "formattedPrice": "₺29,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1789225426600,
@@ -337756,13 +338316,52 @@
     "name": "Chord Lab: Chord Synth",
     "maxPriceInfo": {
       "price": 299.99,
-      "formattedPrice": "₺299,99"
+      "formattedPrice": "₺299,99",
+      "Studio Collection": "₺299,99",
+      "Chord Lab Complete": "₺999,99",
+      "FX Collection": "₺399,99",
+      "Instruments Collection": "₺599,99",
+      "Freeze": "₺119,99",
+      "Space Echo": "₺119,99",
+      "Cassette Deck": "₺119,99",
+      "Vinyl Deck": "₺119,99",
+      "Amp Room": "₺119,99",
+      "Tape Machine": "₺119,99"
     },
     "minPriceInfo": {
       "price": 299.99,
-      "formattedPrice": "₺299,99"
+      "formattedPrice": "₺299,99",
+      "Studio Collection": "₺299,99",
+      "Chord Lab Complete": "₺999,99",
+      "FX Collection": "₺399,99",
+      "Instruments Collection": "₺599,99",
+      "Freeze": "₺119,99",
+      "Space Echo": "₺119,99",
+      "Cassette Deck": "₺119,99",
+      "Vinyl Deck": "₺119,99",
+      "Amp Room": "₺119,99",
+      "Tape Machine": "₺119,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Studio Collection": "₺299,99",
+            "Chord Lab Complete": "₺999,99",
+            "FX Collection": "₺399,99",
+            "Instruments Collection": "₺599,99",
+            "Freeze": "₺119,99",
+            "Space Echo": "₺119,99",
+            "Cassette Deck": "₺119,99",
+            "Vinyl Deck": "₺119,99",
+            "Amp Room": "₺119,99",
+            "Tape Machine": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797482829953,
@@ -338055,6 +338654,43 @@
           "price": 249.99,
           "formattedPrice": "₺249,99",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6828269621": {
+    "name": "Enlevel Dungeon",
+    "maxPriceInfo": {
+      "price": 119.99,
+      "formattedPrice": "₺119,99",
+      "Costume Ticket ×10": "₺159,99",
+      "Costume Ticket ×1": "₺19,99",
+      "Big Tip": "₺599,99",
+      "Kind Tip": "₺299,99",
+      "Small Tip": "₺119,99"
+    },
+    "minPriceInfo": {
+      "price": 119.99,
+      "formattedPrice": "₺119,99",
+      "Costume Ticket ×10": "₺159,99",
+      "Costume Ticket ×1": "₺19,99",
+      "Big Tip": "₺599,99",
+      "Kind Tip": "₺299,99",
+      "Small Tip": "₺119,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Costume Ticket ×10": "₺159,99",
+            "Costume Ticket ×1": "₺19,99",
+            "Big Tip": "₺599,99",
+            "Kind Tip": "₺299,99",
+            "Small Tip": "₺119,99"
+          }
         }
       ]
     ]

@@ -14297,10 +14297,18 @@
       "formattedPrice": "9,99 €"
     },
     "minPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "9,99 €"
+      "price": 0,
+      "formattedPrice": "Gratuito"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1761797674362,
@@ -37235,8 +37243,8 @@
       "Le Cont Softs - 40 Tyres Pack": "3,99 €"
     },
     "minPriceInfo": {
-      "price": 5.99,
-      "formattedPrice": "5,99 €",
+      "price": 1.99,
+      "formattedPrice": "1,99 €",
       "700 Aces": "9,99 €",
       "Race Pass": "5,99 €",
       "300 Aces": "5,99 €",
@@ -37258,6 +37266,25 @@
       "Le Cont Softs - 40 Tyres Pack": "3,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "Race Pass": "5,99 €",
+            "700 Aces": "9,99 €",
+            "300 Aces": "5,99 €",
+            "5000 Aces": "44,99 €",
+            "15000 Aces": "99,99 €",
+            "300 Aces Limited Time Offer": "0,99 €",
+            "700 Aces Limited Time Offer": "5,99 €",
+            "Racing Prodigy Kart TKM TR (T)": "6,99 €",
+            "Racing Prodigy Small Tyre Pack": "2,99 €",
+            "Racing Prodigy X30 La Conca L4": "17,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793754208144,
@@ -50923,10 +50950,18 @@
       "formattedPrice": "5,99 €"
     },
     "minPriceInfo": {
-      "price": 5.99,
-      "formattedPrice": "5,99 €"
+      "price": 0,
+      "formattedPrice": "Gratuito"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1761797674362,
@@ -57492,6 +57527,25 @@
       "Insta Monkey Bucket 1": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 7.99,
+          "formattedPrice": "7,99 €",
+          "inAppPurchases": {
+            "Oferta de Pilha de Dinheiro": "3,49 €",
+            "Dinheiro de Macaco": "2,49 €",
+            "Liberar Torre Totalmente": "5,99 €",
+            "XP de Torre": "1,19 €",
+            "Pilha de Dinheiro de Macaco": "5,99 €",
+            "Dinheiro de Macaco Extra": "1,99 €",
+            "Oferta de Cofre de Dinheiro": "14,99 €",
+            "Liberar Excelência": "5,99 €",
+            "Ponto de Conhecimento": "1,19 €",
+            "Modo Dinheiro Dobrado": "21,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797652771009,
@@ -86899,6 +86953,25 @@
     "history": [
       [
         {
+          "timestamp": 1798018598376,
+          "price": 4.99,
+          "formattedPrice": "4,99 €",
+          "inAppPurchases": {
+            "Explorer Pack": "11,99 €",
+            "The Complete Collection": "39,99 €",
+            "Euro Trip": "3,99 €",
+            "New York 2121 Board": "6,99 €",
+            "New York 2121": "14,99 €",
+            "Welcome Offer": "19,99 €",
+            "Promotion": "19,99 €",
+            "The Dragon": "3,49 €",
+            "Golden Dice": "4,99 €",
+            "Paris, La Belle Epoque Board": "6,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797585099531,
           "price": 4.99,
           "formattedPrice": "4,99 €",
@@ -107469,6 +107542,14 @@
     "history": [
       [
         {
+          "timestamp": 1798018598376,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797482829953,
           "price": 0.99,
           "formattedPrice": "0,99 €",
@@ -122901,8 +122982,8 @@
       "Lysoniq Premium Monthly": "6,99 €"
     },
     "minPriceInfo": {
-      "price": 7.99,
-      "formattedPrice": "7,99 €",
+      "price": 0,
+      "formattedPrice": "Gratuito",
       "LYNQ+ Monthly": "1,99 €",
       "Lysoniq Premium Lifetime": "59,99 €",
       "Lysoniq Premium Lifetime (Intro)": "34,99 €",
@@ -122912,6 +122993,22 @@
       "Lysoniq Premium Monthly": "6,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "LYNQ+ Monthly": "1,99 €",
+            "Lysoniq Premium Lifetime": "59,99 €",
+            "Lysoniq Premium Lifetime (Intro)": "34,99 €",
+            "LYNQ+ Yearly": "22,99 €",
+            "Lysoniq Premium Yearly": "29,99 €",
+            "30 Days of Premium & LYNQ+": "8,99 €",
+            "Lysoniq Premium Monthly": "6,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797862865201,
@@ -130038,6 +130135,25 @@
       "Kodiak 100": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "4,99 €",
+            "Airbus A330-300": "3,99 €",
+            "Boeing 737 MAX 9": "1,99 €",
+            "Boeing 747-400": "1,99 €",
+            "Kodiak 100": "2,99 €",
+            "Global scenery - 3 months": "8,99 €",
+            "Airbus A321 XLR": "3,99 €",
+            "Airbus A380": "1,99 €",
+            "Boeing 777-300ER": "1,99 €",
+            "Boeing 787-10": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797972085622,
@@ -168989,13 +169105,52 @@
     "name": "Chord Lab",
     "maxPriceInfo": {
       "price": 5.99,
-      "formattedPrice": "5,99 €"
+      "formattedPrice": "5,99 €",
+      "Coleção de Estúdio": "5,99 €",
+      "Chord Lab Complete": "19,99 €",
+      "Coleção de Efeitos": "6,99 €",
+      "Coleção de Instrumentos": "9,99 €",
+      "Freeze": "1,99 €",
+      "Space Echo": "1,99 €",
+      "Cassette Deck": "1,99 €",
+      "Vinyl Deck": "1,99 €",
+      "Amp Room": "1,99 €",
+      "Tape Machine": "1,99 €"
     },
     "minPriceInfo": {
       "price": 5.99,
-      "formattedPrice": "5,99 €"
+      "formattedPrice": "5,99 €",
+      "Coleção de Estúdio": "5,99 €",
+      "Chord Lab Complete": "19,99 €",
+      "Coleção de Efeitos": "6,99 €",
+      "Coleção de Instrumentos": "9,99 €",
+      "Freeze": "1,99 €",
+      "Space Echo": "1,99 €",
+      "Cassette Deck": "1,99 €",
+      "Vinyl Deck": "1,99 €",
+      "Amp Room": "1,99 €",
+      "Tape Machine": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {
+            "Coleção de Estúdio": "5,99 €",
+            "Chord Lab Complete": "19,99 €",
+            "Coleção de Efeitos": "6,99 €",
+            "Coleção de Instrumentos": "9,99 €",
+            "Freeze": "1,99 €",
+            "Space Echo": "1,99 €",
+            "Cassette Deck": "1,99 €",
+            "Vinyl Deck": "1,99 €",
+            "Amp Room": "1,99 €",
+            "Tape Machine": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797482829953,
@@ -169309,6 +169464,43 @@
           "price": 3.99,
           "formattedPrice": "3,99 €",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6828269621": {
+    "name": "Enlevel Dungeon",
+    "maxPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "1,99 €",
+      "Costume Ticket ×10": "2,99 €",
+      "Costume Ticket ×1": "0,49 €",
+      "Big Tip": "9,99 €",
+      "Kind Tip": "5,99 €",
+      "Small Tip": "1,99 €"
+    },
+    "minPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "1,99 €",
+      "Costume Ticket ×10": "2,99 €",
+      "Costume Ticket ×1": "0,49 €",
+      "Big Tip": "9,99 €",
+      "Kind Tip": "5,99 €",
+      "Small Tip": "1,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "Costume Ticket ×10": "2,99 €",
+            "Costume Ticket ×1": "0,49 €",
+            "Big Tip": "9,99 €",
+            "Kind Tip": "5,99 €",
+            "Small Tip": "1,99 €"
+          }
         }
       ]
     ]

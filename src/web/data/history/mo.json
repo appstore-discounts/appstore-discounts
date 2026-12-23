@@ -8940,6 +8940,25 @@
     "history": [
       [
         {
+          "timestamp": 1798018598376,
+          "price": 24.99,
+          "formattedPrice": "USD 24.99",
+          "inAppPurchases": {
+            "forScore Pro + 家人共享": "USD 24.99",
+            "forScore Pro 30-Day Pass": "USD 2.99",
+            "Haydn: String Quartets": "USD 1.99",
+            "Christmas Carol Collection": "USD 1.99",
+            "Bach: Cello Suites": "USD 1.99",
+            "Vivaldi: The Four Seasons": "USD 1.99",
+            "Mozart: Twelve Duets": "USD 1.99",
+            "The Mutopia Piano Collection": "USD 4.99",
+            "forScore Pro": "USD 14.99",
+            "Voluntary Upgrade": "USD 7.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1794519898441,
           "price": 24.99,
           "formattedPrice": "USD 24.99",
@@ -18682,10 +18701,18 @@
       "formattedPrice": "USD 8.99"
     },
     "minPriceInfo": {
-      "price": 8.99,
-      "formattedPrice": "USD 8.99"
+      "price": 0,
+      "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1747083730281,
@@ -31883,6 +31910,25 @@
       "大正晝夜譚組合包": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "「日本香港組合包」": "USD 0.99",
+            "大富翁4 Fun 美國地圖": "USD 0.99",
+            "大富翁 4 fun 仙劍仙靈島組合包": "USD 0.99",
+            "大富翁 4 fun 軒轅劍太山組合包": "USD 0.99",
+            "大富翁 4 fun 韓國地圖組合包": "USD 0.99",
+            "大富翁 4 fun 樂園組合包": "USD 0.99",
+            "很多元寶": "USD 4.99",
+            "仙五地圖包": "USD 0.99",
+            "大富翁 4 FUN  巴黎倫敦組合包": "USD 0.99",
+            "大富翁4 Fun夏日組合包": "USD 0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797826142463,
@@ -77822,10 +77868,18 @@
       "formattedPrice": "USD 4.99"
     },
     "minPriceInfo": {
-      "price": 4.99,
-      "formattedPrice": "USD 4.99"
+      "price": 0,
+      "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1750367489006,
@@ -89168,6 +89222,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798018598376,
+          "price": 6.99,
+          "formattedPrice": "USD 6.99",
+          "inAppPurchases": {
+            "一堆猴幣促銷": "USD 2.99",
+            "全塔解鎖": "USD 4.99",
+            "塔XP": "USD 0.99",
+            "猴幣": "USD 1.99",
+            "解鎖典範": "USD 4.99",
+            "一保險庫的猴幣": "USD 19.99",
+            "一堆猴幣": "USD 4.99",
+            "猴幣山": "USD 49.99",
+            "10個知識點": "USD 7.99",
+            "完全解鎖防禦塔和典範": "USD 9.99"
+          }
+        },
         {
           "timestamp": 1797987784146,
           "price": 6.99,
@@ -162190,6 +162261,14 @@
     "history": [
       [
         {
+          "timestamp": 1798018598376,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797482829953,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -210012,8 +210091,8 @@
       "Lysoniq Premium Monthly": "USD 5.99"
     },
     "minPriceInfo": {
-      "price": 5.99,
-      "formattedPrice": "USD 5.99",
+      "price": 0,
+      "formattedPrice": "免費",
       "LYNQ+ Monthly": "USD 1.99",
       "Lysoniq Premium Lifetime": "USD 49.99",
       "Lysoniq Premium Lifetime (Intro)": "USD 29.99",
@@ -210023,6 +210102,22 @@
       "Lysoniq Premium Monthly": "USD 5.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Lysoniq Premium Lifetime": "USD 49.99",
+            "Lysoniq Premium Lifetime (Intro)": "USD 29.99",
+            "LYNQ+ Yearly": "USD 19.99",
+            "Lysoniq Premium Yearly": "USD 24.99",
+            "30 Days of Premium & LYNQ+": "USD 7.99",
+            "Lysoniq Premium Monthly": "USD 5.99",
+            "LYNQ+ Monthly": "USD 1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797891808149,
@@ -237442,13 +237537,52 @@
     "region": "mo",
     "maxPriceInfo": {
       "price": 4.99,
-      "formattedPrice": "USD 4.99"
+      "formattedPrice": "USD 4.99",
+      "Studio Collection": "USD 4.99",
+      "Chord Lab Complete": "USD 17.99",
+      "FX Collection": "USD 5.99",
+      "Instruments Collection": "USD 8.99",
+      "Freeze": "USD 1.99",
+      "Space Echo": "USD 1.99",
+      "Cassette Deck": "USD 1.99",
+      "Vinyl Deck": "USD 1.99",
+      "Amp Room": "USD 1.99",
+      "Tape Machine": "USD 1.99"
     },
     "minPriceInfo": {
       "price": 4.99,
-      "formattedPrice": "USD 4.99"
+      "formattedPrice": "USD 4.99",
+      "Studio Collection": "USD 4.99",
+      "Chord Lab Complete": "USD 17.99",
+      "FX Collection": "USD 5.99",
+      "Instruments Collection": "USD 8.99",
+      "Freeze": "USD 1.99",
+      "Space Echo": "USD 1.99",
+      "Cassette Deck": "USD 1.99",
+      "Vinyl Deck": "USD 1.99",
+      "Amp Room": "USD 1.99",
+      "Tape Machine": "USD 1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {
+            "Studio Collection": "USD 4.99",
+            "Chord Lab Complete": "USD 17.99",
+            "FX Collection": "USD 5.99",
+            "Instruments Collection": "USD 8.99",
+            "Freeze": "USD 1.99",
+            "Space Echo": "USD 1.99",
+            "Cassette Deck": "USD 1.99",
+            "Vinyl Deck": "USD 1.99",
+            "Amp Room": "USD 1.99",
+            "Tape Machine": "USD 1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797482829953,
@@ -237779,6 +237913,45 @@
           "price": 3.99,
           "formattedPrice": "USD 3.99",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6828269621": {
+    "trackId": 6828269621,
+    "trackName": "Enlevel Dungeon",
+    "region": "mo",
+    "maxPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "USD 1.99",
+      "時裝抽取券 10張": "USD 2.99",
+      "時裝抽取券 1張": "USD 0.39",
+      "Big Tip": "USD 9.99",
+      "Kind Tip": "USD 4.99",
+      "Small Tip": "USD 1.99"
+    },
+    "minPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "USD 1.99",
+      "時裝抽取券 10張": "USD 2.99",
+      "時裝抽取券 1張": "USD 0.39",
+      "Big Tip": "USD 9.99",
+      "Kind Tip": "USD 4.99",
+      "Small Tip": "USD 1.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "時裝抽取券 10張": "USD 2.99",
+            "時裝抽取券 1張": "USD 0.39",
+            "Big Tip": "USD 9.99",
+            "Kind Tip": "USD 4.99",
+            "Small Tip": "USD 1.99"
+          }
         }
       ]
     ]

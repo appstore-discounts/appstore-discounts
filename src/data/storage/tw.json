@@ -24314,10 +24314,18 @@
       "formattedPrice": "$290.00"
     },
     "minPriceInfo": {
-      "price": 290,
-      "formattedPrice": "$290.00"
+      "price": 0,
+      "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1747083730281,
@@ -70951,6 +70959,23 @@
     "history": [
       [
         {
+          "timestamp": 1798018598376,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {
+            "1210 Diamonds": "$320.00",
+            "5000 Coins": "$60.00",
+            "14000 Coins": "$150.00",
+            "580 Diamonds": "$150.00",
+            "220 Diamonds": "$60.00",
+            "15500 Diamonds": "$2,990.00",
+            "3200 Diamonds": "$790.00",
+            "450000 Coins": "$2,990.00",
+            "82000 Coins": "$790.00",
+            "30000 Coins": "$320.00"
+          }
+        },
+        {
           "timestamp": 1797987784146,
           "price": 30,
           "formattedPrice": "$30.00",
@@ -96570,10 +96595,18 @@
       "formattedPrice": "$150.00"
     },
     "minPriceInfo": {
-      "price": 150,
-      "formattedPrice": "$150.00"
+      "price": 0,
+      "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1750367489006,
@@ -216511,6 +216544,14 @@
     "history": [
       [
         {
+          "timestamp": 1798018598376,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797482829953,
           "price": 30,
           "formattedPrice": "$30.00",
@@ -251285,6 +251326,25 @@
     "history": [
       [
         {
+          "timestamp": 1798018598376,
+          "price": 290,
+          "formattedPrice": "$290.00",
+          "inAppPurchases": {
+            "自創武將": "$90.00",
+            "戰國七雄": "$190.00",
+            "群雄爭霸": "$90.00",
+            "楚漢爭霸": "$190.00",
+            "道法自然": "$90.00",
+            "五子良將": "$190.00",
+            "巾幗綻芳華": "$120.00",
+            "自創武將朝代特色兵種補丁": "$290.00",
+            "自創地圖": "$120.00",
+            "鎮海神威": "$90.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797826142463,
           "price": 290,
           "formattedPrice": "$290.00",
@@ -285298,6 +285358,25 @@
     "history": [
       [
         {
+          "timestamp": 1798018598376,
+          "price": 120,
+          "formattedPrice": "$120.00",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "$150.00",
+            "Airbus A330-300": "$120.00",
+            "Global scenery - 12 months": "$690.00",
+            "Boeing 787-10": "$60.00",
+            "The Aircraft Bundle": "$790.00",
+            "Boeing 777-300ER": "$60.00",
+            "Airbus A380": "$60.00",
+            "Airbus A350-1000": "$120.00",
+            "UH-60": "$30.00",
+            "Boeing 747-400": "$60.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797946360003,
           "price": 120,
           "formattedPrice": "$120.00",
@@ -296104,6 +296183,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798018598376,
+          "price": 10,
+          "formattedPrice": "$10.00",
+          "inAppPurchases": {
+            "每月": "$60.00",
+            "森林": "$90.00",
+            "可可": "$60.00",
+            "月夜": "$90.00",
+            "招財": "$60.00",
+            "天空": "$90.00",
+            "小灰": "$60.00",
+            "Jingle": "$90.00",
+            "每年": "$390.00",
+            "點點": "$60.00"
+          }
+        },
         {
           "timestamp": 1797987784146,
           "price": 10,
@@ -311898,8 +311994,8 @@
       "Lysoniq Premium Monthly": "$190.00"
     },
     "minPriceInfo": {
-      "price": 190,
-      "formattedPrice": "$190.00",
+      "price": 0,
+      "formattedPrice": "免費",
       "LYNQ+ Monthly": "$60.00",
       "Lysoniq Premium Lifetime": "$1,490.00",
       "Lysoniq Premium Lifetime (Intro)": "$990.00",
@@ -311909,6 +312005,22 @@
       "Lysoniq Premium Monthly": "$190.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "LYNQ+ Monthly": "$60.00",
+            "Lysoniq Premium Lifetime": "$1,490.00",
+            "Lysoniq Premium Lifetime (Intro)": "$990.00",
+            "LYNQ+ Yearly": "$690.00",
+            "Lysoniq Premium Yearly": "$790.00",
+            "30 Days of Premium & LYNQ+": "$290.00",
+            "Lysoniq Premium Monthly": "$190.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797862865201,
@@ -343416,13 +343528,52 @@
     "name": "Chord Lab",
     "maxPriceInfo": {
       "price": 150,
-      "formattedPrice": "$150.00"
+      "formattedPrice": "$150.00",
+      "Studio Collection": "$150.00",
+      "Chord Lab Complete": "$590.00",
+      "FX Collection": "$190.00",
+      "Instruments Collection": "$290.00",
+      "Freeze": "$60.00",
+      "Space Echo": "$60.00",
+      "Cassette Deck": "$60.00",
+      "Vinyl Deck": "$60.00",
+      "Amp Room": "$60.00",
+      "Tape Machine": "$60.00"
     },
     "minPriceInfo": {
       "price": 150,
-      "formattedPrice": "$150.00"
+      "formattedPrice": "$150.00",
+      "Studio Collection": "$150.00",
+      "Chord Lab Complete": "$590.00",
+      "FX Collection": "$190.00",
+      "Instruments Collection": "$290.00",
+      "Freeze": "$60.00",
+      "Space Echo": "$60.00",
+      "Cassette Deck": "$60.00",
+      "Vinyl Deck": "$60.00",
+      "Amp Room": "$60.00",
+      "Tape Machine": "$60.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {
+            "Studio Collection": "$150.00",
+            "Chord Lab Complete": "$590.00",
+            "FX Collection": "$190.00",
+            "Instruments Collection": "$290.00",
+            "Freeze": "$60.00",
+            "Space Echo": "$60.00",
+            "Cassette Deck": "$60.00",
+            "Vinyl Deck": "$60.00",
+            "Amp Room": "$60.00",
+            "Tape Machine": "$60.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797482829953,
@@ -343745,6 +343896,43 @@
           "price": 120,
           "formattedPrice": "$120.00",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6828269621": {
+    "name": "Enlevel Dungeon",
+    "maxPriceInfo": {
+      "price": 60,
+      "formattedPrice": "$60.00",
+      "時裝抽取券 10張": "$90.00",
+      "時裝抽取券 1張": "$10.00",
+      "Big Tip": "$320.00",
+      "Kind Tip": "$150.00",
+      "Small Tip": "$60.00"
+    },
+    "minPriceInfo": {
+      "price": 60,
+      "formattedPrice": "$60.00",
+      "時裝抽取券 10張": "$90.00",
+      "時裝抽取券 1張": "$10.00",
+      "Big Tip": "$320.00",
+      "Kind Tip": "$150.00",
+      "Small Tip": "$60.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798018598376,
+          "price": 60,
+          "formattedPrice": "$60.00",
+          "inAppPurchases": {
+            "時裝抽取券 10張": "$90.00",
+            "時裝抽取券 1張": "$10.00",
+            "Big Tip": "$320.00",
+            "Kind Tip": "$150.00",
+            "Small Tip": "$60.00"
+          }
         }
       ]
     ]
