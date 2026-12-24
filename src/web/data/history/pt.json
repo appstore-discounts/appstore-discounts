@@ -12579,6 +12579,25 @@
     "history": [
       [
         {
+          "timestamp": 1798105986081,
+          "price": 17.99,
+          "formattedPrice": "17,99 €",
+          "inAppPurchases": {
+            "FL Cloud Mobile": "34,99 €",
+            "PsyTrance": "2,99 €",
+            "Tuned 808 Bass": "0,99 €",
+            "Voices": "0,99 €",
+            "Varazdin Orchestral Mobile": "3,99 €",
+            "Amped Guitar & Bass": "2,99 €",
+            "Brazil Bass": "1,99 €",
+            "Technocraft": "1,99 €",
+            "Acoustic Guitars": "0,99 €",
+            "Sliced Beats": "0,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797972085622,
           "price": 17.99,
           "formattedPrice": "17,99 €",
@@ -57412,7 +57431,12 @@
       "1,500,000 points": "29,99 €",
       "850,000 points": "17,99 €",
       "10,000,000 points": "99,99 €",
-      "3,750,000 points": "59,99 €"
+      "3,750,000 points": "59,99 €",
+      "50 kilometers": "1,99 €",
+      "600,000 points": "29,99 €",
+      "1,000,000 points": "44,99 €",
+      "1,300,000 points": "59,99 €",
+      "2,160,000 points": "89,99 €"
     },
     "minPriceInfo": {
       "price": 0.49,
@@ -57431,9 +57455,33 @@
       "1,500,000 points": "29,99 €",
       "850,000 points": "17,99 €",
       "10,000,000 points": "99,99 €",
-      "3,750,000 points": "59,99 €"
+      "3,750,000 points": "59,99 €",
+      "50 kilometers": "1,99 €",
+      "600,000 points": "29,99 €",
+      "1,000,000 points": "44,99 €",
+      "1,300,000 points": "59,99 €",
+      "2,160,000 points": "89,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0.49,
+          "formattedPrice": "0,49 €",
+          "inAppPurchases": {
+            "20,000 points": "0,99 €",
+            "50 kilometers": "1,99 €",
+            "63,000 points": "2,99 €",
+            "176,000 points": "8,99 €",
+            "225,000 points": "9,99 €",
+            "345,000 points": "17,99 €",
+            "600,000 points": "29,99 €",
+            "1,000,000 points": "44,99 €",
+            "1,300,000 points": "59,99 €",
+            "2,160,000 points": "89,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1783764848776,
@@ -94862,7 +94910,7 @@
   },
   "1486110292": {
     "trackId": 1486110292,
-    "trackName": "Minitube for Youtube",
+    "trackName": "MiniTube – Listas de vídeos",
     "region": "pt",
     "maxPriceInfo": {
       "price": 1.99,
@@ -130420,7 +130468,7 @@
   },
   "6742526717": {
     "trackId": 6742526717,
-    "trackName": "WatchTube for YouTube",
+    "trackName": "WatchTube Play",
     "region": "pt",
     "maxPriceInfo": {
       "price": 2.99,
@@ -133507,6 +133555,25 @@
       "Kodiak 100": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "4,99 €",
+            "Airbus A330-300": "3,99 €",
+            "Kodiak 100": "2,99 €",
+            "Concorde": "1,99 €",
+            "Boeing 737 MAX 9": "1,99 €",
+            "Boeing 747-400": "1,99 €",
+            "Global scenery - 3 months": "8,99 €",
+            "Airbus A380": "1,99 €",
+            "Boeing 777-300ER": "1,99 €",
+            "Airbus A321 XLR": "3,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798018598376,
@@ -140151,7 +140218,7 @@
   },
   "6739179322": {
     "trackId": 6739179322,
-    "trackName": "WristShorts for YouTube",
+    "trackName": "WristSwipe Video Player",
     "region": "pt",
     "maxPriceInfo": {
       "price": 1.99,
@@ -164384,14 +164451,22 @@
     "trackName": "The Company: Gestão Roguelike",
     "region": "pt",
     "maxPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "0,99 €"
+      "price": 2.99,
+      "formattedPrice": "2,99 €"
     },
     "minPriceInfo": {
       "price": 0.99,
       "formattedPrice": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1783796560187,
@@ -171826,8 +171901,8 @@
     "trackName": "Grounds Up: Jogo de Gestão",
     "region": "pt",
     "maxPriceInfo": {
-      "price": 2.99,
-      "formattedPrice": "2,99 €",
+      "price": 3.99,
+      "formattedPrice": "3,99 €",
       "Compete mensal": "1,99 €"
     },
     "minPriceInfo": {
@@ -171836,6 +171911,16 @@
       "Compete mensal": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {
+            "Compete mensal": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797972085622,
@@ -172435,14 +172520,27 @@
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "Gratuito",
-      "Spaceclear Pro Vitalício": "7,99 €"
+      "Spaceclear Pro Vitalício": "7,99 €",
+      "Gorjeta de agradecimento": "19,99 €"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Gratuito",
-      "Spaceclear Pro Vitalício": "5,99 €"
+      "Spaceclear Pro Vitalício": "5,99 €",
+      "Gorjeta de agradecimento": "19,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Gorjeta de agradecimento": "19,99 €",
+            "Spaceclear Pro Vitalício": "7,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796135398116,
@@ -174196,6 +174294,29 @@
           "timestamp": 1798051348812,
           "price": 5.99,
           "formattedPrice": "5,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6850168516": {
+    "trackId": 6850168516,
+    "trackName": "The Last Elevator!",
+    "region": "pt",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
           "inAppPurchases": {}
         }
       ]

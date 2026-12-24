@@ -14459,6 +14459,25 @@
     "history": [
       [
         {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "World 3 - Level Pack 2": "USD 0.99",
+            "World 2 - Level Pack 2": "USD 0.99",
+            "Unlock all Levels": "USD 0.99",
+            "MEGA Bubble Popper Pack": "USD 7.99",
+            "Bubble Popper Pack": "USD 3.99",
+            "Pack of 15 Bumpers": "USD 1.99",
+            "Pack of 5 Bumpers": "USD 0.99",
+            "Pack of 30 Fireballs": "USD 1.99",
+            "Pack of 10 Fireballs": "USD 0.99",
+            "Pack of 1500 Tokens": "USD 1.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1794086945540,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -87210,12 +87229,25 @@
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免費",
-      "All Access Yearly": "USD 29.99",
+      "All Access Yearly": "USD 14.99",
       "Early Access Weekly": "USD 1.99",
       "All Access Weekly": "USD 4.99",
       "Early Weeks Annual Offer": "USD 14.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "All Access Yearly": "USD 14.99",
+            "All Access Weekly": "USD 4.99",
+            "Early Access Weekly": "USD 1.99",
+            "Early Weeks Annual Offer": "USD 14.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1790828594798,
@@ -93132,6 +93164,18 @@
       "Month": "USD 1.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "Year": "USD 11.99",
+            "6 Months": "USD 8.99",
+            "Month": "USD 2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797585099531,
@@ -108435,6 +108479,25 @@
       "Large Tip": "USD 3.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "Micro Tip": "USD 0.99",
+            "Small Tip": "USD 0.99",
+            "Medium Tip": "USD 1.99",
+            "Large Tip": "USD 3.99",
+            "Super Tip": "USD 4.99",
+            "Mega Tip": "USD 5.99",
+            "Super Mega Tip": "USD 9.99",
+            "Super Smashing Tip": "USD 16.99",
+            "Super Mega Smashing Tip": "USD 30.99",
+            "The Ultimate Tip": "USD 54.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1765824087672,
@@ -142463,7 +142526,7 @@
     ]
   },
   "1486110292": {
-    "name": "Minitube for Youtube",
+    "name": "MiniTube – 影片清單",
     "maxPriceInfo": {
       "price": 1.99,
       "formattedPrice": "USD 1.99"
@@ -201419,7 +201482,7 @@
     ]
   },
   "6742526717": {
-    "name": "WatchTube for YouTube",
+    "name": "WatchTube Play",
     "maxPriceInfo": {
       "price": 2.99,
       "formattedPrice": "USD 2.99"
@@ -223944,14 +224007,22 @@
   "6756307024": {
     "name": "The Company: 公司經營模擬",
     "maxPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "USD 0.99"
+      "price": 2.99,
+      "formattedPrice": "USD 2.99"
     },
     "minPriceInfo": {
       "price": 0.99,
       "formattedPrice": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1783796560187,
@@ -230612,8 +230683,8 @@
   "6828960722": {
     "name": "Grounds Up: Business Tycoon",
     "maxPriceInfo": {
-      "price": 2.99,
-      "formattedPrice": "USD 2.99",
+      "price": 3.99,
+      "formattedPrice": "USD 3.99",
       "Compete monthly": "USD 1.99"
     },
     "minPriceInfo": {
@@ -230622,6 +230693,16 @@
       "Compete monthly": "USD 1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
+          "inAppPurchases": {
+            "Compete monthly": "USD 1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797972085622,
@@ -231634,14 +231715,27 @@
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "免費",
-      "Spaceclear Pro 終身": "USD 7.99"
+      "Spaceclear Pro 終身": "USD 7.99",
+      "打賞開發者": "USD 19.99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免費",
-      "Spaceclear Pro 終身": "USD 5.99"
+      "Spaceclear Pro 終身": "USD 5.99",
+      "打賞開發者": "USD 19.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "打賞開發者": "USD 19.99",
+            "Spaceclear Pro 終身": "USD 7.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796075969051,
@@ -232149,6 +232243,17 @@
       "Take My Money · Once": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "Take My Money · Once": "USD 0.99",
+            "Take My Money · Monthly": "USD 149.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796966530740,
@@ -233453,6 +233558,27 @@
           "timestamp": 1798051348812,
           "price": 4.99,
           "formattedPrice": "USD 4.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6850168516": {
+    "name": "The Last Elevator!",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
           "inAppPurchases": {}
         }
       ]

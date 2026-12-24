@@ -1,12 +1,13 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2549` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2550` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2550|6850168516|Automatic|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|
 |2549|6843454779|Automatic|❌|Batalha de Sangue|Batalha de Sangue|Batalha de Sangue|Batalha de Sangue: Rap Battle|Batalha de Sangue: Rap Battle|Batalha de Sangue|
 |2548|6828347986|Automatic|Ripple Player|Ripple Player|Ripple Player|Ripple Player|Ripple Player|Ripple Player|Ripple Player|
 |2547|6828269621|Automatic|❌|Enlevel Dungeon|Enlevel Dungeon|Enlevel Dungeon|Enlevel Dungeon|Enlevel Dungeon|Enlevel Dungeon|
@@ -58,7 +59,7 @@ So far, we've covered `7` `Countries or Regions` and  `2549` `Apps` <br />Push n
 |2501|6737513240|Automatic|❌|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|
 |2500|6761716531|Automatic|Peak Panorama：一眼认出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama|Peak Panorama|Peak Panorama: Reconheça cumes|
 |2499|6840534447|Automatic|❌|棒球人生：傳奇之路|棒球人生：傳奇之路|棒球人生：傳奇之路|Baseball Legacy: Road to Fame|Baseball Legacy: Road to Fame|棒球人生：傳奇之路|
-|2498|6840534798|Automatic|❌|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|
+|2498|6840534798|Automatic|❌|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|Immortal Ascension: Sword Path|Immortal Ascension: Sword Path|我要渡劫 一劍登仙|
 |2497|6810914372|Automatic|❌|來地下城入口露營吧。|❌|來地下城入口露營吧。|Dungeon Camp: Campfire RPG|❌|❌|
 |2496|6804233207|Automatic|学纪|学纪|学纪|学纪|学纪|学纪|学纪|
 |2495|6830704697|Automatic|❌|TERRIGEAR|TERRIGEAR|TERRIGEAR|TERRIGEAR: Mech Squad RTS|❌|❌|
@@ -120,7 +121,7 @@ So far, we've covered `7` `Countries or Regions` and  `2549` `Apps` <br />Push n
 |2439|6816097524|Manual|Comic Weather: 搞笑天气预报|Comic Weather: 搞笑天氣預報|Comic Weather: 搞笑天氣預報|Comic Weather: 搞笑天氣預報|Comic Weather: Cute Widgets|Comic Weather: Cute Widgets|Comic Weather: Clima engraçado|
 |2438|6792524904|Manual|ScreenCommand：大屏浏览器|ScreenCommand：大螢幕上網|ScreenCommand：大螢幕上網|ScreenCommand：大螢幕上網|ScreenCommand: TV Web Browser|ScreenCommand: TV Web Browser|ScreenCommand: Navegador na TV|
 |2437|6822285409|Manual|❌|Skywall：多螢幕直播電視|Skywall：多螢幕直播電視|Skywall：多螢幕直播電視|Skywall: Multiview Live TV|Skywall: Multiview Live TV|Skywall: Multiview em direto|
-|2436|6834179800|Manual|Spaceclear：手机存储空间清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear: Phone Cleaner|Spaceclear: Phone Cleaner|Spaceclear: Limpeza de Memória|
+|2436|6834179800|Manual|Spaceclear：手机存储空间清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear: Similar Photos|Spaceclear: Similar Photos|Spaceclear: Limpeza de Memória|
 |2435|550067264|Automatic|❌|客滿餐廳物語|客滿餐廳物語|客滿餐廳物語|Cafeteria Nipponica|Cafeteria Nipponica|Cafeteria Nipponica|
 |2434|6832405958|Automatic|指尖乐器－腕上演奏|Fingertip Instruments|Fingertip Instruments|Fingertip Instruments|Fingertip Instruments|Fingertip Instruments|❌|
 |2433|1490656387|Automatic|Incognito — 私密浏览器|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|
@@ -1568,7 +1569,7 @@ So far, we've covered `7` `Countries or Regions` and  `2549` `Apps` <br />Push n
 |991|1116905928|Automatic|nPlayer|nPlayer|nPlayer|nPlayer|nPlayer|nPlayer|nPlayer|
 |990|1292311498|Automatic|International One Night|International One Night|International One Night|International One Night|❌|❌|❌|
 |989|6473332700|Automatic|逐鹿 - 历史沙盘战棋|❌|❌|❌|❌|❌|❌|
-|988|6742526717|Automatic|WatchTube for YouTube|WatchTube for YouTube|WatchTube for YouTube|WatchTube for YouTube|WatchTube for YouTube|WatchTube for YouTube|WatchTube for YouTube|
+|988|6742526717|Automatic|WatchTube Play|WatchTube Play|WatchTube Play|WatchTube Play|WatchTube Play|WatchTube Play|WatchTube Play|
 |987|6478398981|Automatic|直播 - IPTV Smart Pro|直播 - IPTV Smart Pro|直播 - IPTV Smart Pro|直播 - IPTV Smart Pro|IPTV Smart Pro - Live TV|IPTV Smart Pro - 4K Live TV|IPTV Smart Pro - TV AO VIVO|
 |986|528181527|Automatic|TripREC行车记录仪|行車記錄儀「TripREC」|行車記錄儀「TripREC」|行車記錄儀「TripREC」|TripREC Dash Cam|TripREC Dash Cam|TripREC Dashcam|
 |985|545625741|Automatic|❌|數學之王：學校版|數學之王：學校版|數學之王：學校版|King of Math: School Ed|King of Maths: School Ed|Rei da Matemática: Escolar|
@@ -1717,7 +1718,7 @@ So far, we've covered `7` `Countries or Regions` and  `2549` `Apps` <br />Push n
 |842|1184336299|Automatic|NAS Detector|NAS Detector|NAS Detector|NAS Detector|NAS Detector|NAS Detector|NAS Detector|
 |841|1270659758|Automatic|如果可以回家早一点|如果可以回家早一點|如果可以回家早一點|如果可以回家早一點|If only I could go home early|If only I could go home early|If only I could go home early|
 |840|1308038634|Automatic|❌|修真风云录|修真风云录|修真风云录|修真风云录|修真风云录|修真风云录|
-|839|1486110292|Automatic|Minitube for Youtube|Minitube for Youtube|Minitube for Youtube|Minitube for Youtube|Minitube for Youtube|Minitube for Youtube|Minitube for Youtube|
+|839|1486110292|Automatic|MiniTube – 视频列表|MiniTube – 影片清單|MiniTube – 影片清單|MiniTube – 影片清單|MiniTube – Video watchlist|MiniTube – Video watchlist|MiniTube – Listas de vídeos|
 |838|1531068181|Automatic|TimeGlance - 并发症|TimeGlance - 複雜功能|TimeGlance - 複雜功能|TimeGlance - 複雜功能|TimeGlance - Complication|TimeGlance - Complication|TimeGlance - Compilação|
 |837|1551539091|Automatic|NFC Business Card - Read Write|NFC Business Card - Read Write|NFC Business Card - Read Write|NFC Business Card - Read Write|NFC Business Card - Read Write|NFC Business Card - Read Write|NFC Business Card - Read Write|
 |836|1552157188|Automatic|Ace Subtitle Converter：字幕转换器|轉換字幕格式|轉換字幕格式|轉換字幕格式|Ace Subtitle Converter|Ace Subtitle Converter|Converter formato de legenda|
@@ -1965,7 +1966,7 @@ So far, we've covered `7` `Countries or Regions` and  `2549` `Apps` <br />Push n
 |594|6740943002|Automatic|BaMai|BaMai|BaMai|BaMai|BaMai|BaMai|BaMai|
 |593|6743459503|Automatic|❌|逐鹿|逐鹿|逐鹿|逐鹿|逐鹿|逐鹿|
 |592|6480251529|Automatic|体育集换卡制作专业版|體育集換卡製作專業版|體育集換卡製作專業版|體育集換卡製作專業版|Ultimate Card Creator|Ultimate Card Creator|Criador de cartões esportivos|
-|591|6739179322|Automatic|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|
+|591|6739179322|Automatic|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristSwipe Video Player|
 |590|6744837914|Automatic|块块爱消除-手表游戏经典快乐休闲益智|塊塊愛消除-手錶遊戲經典快樂休閒益智|塊塊愛消除-手錶遊戲經典快樂休閒益智|塊塊愛消除-手錶遊戲經典快樂休閒益智|Block Jam Blast For Watch|Block Jam Blast For Watch|Block Jam Blast For Watch|
 |589|6502623166|Automatic|❌|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|
 |588|6468033830|Automatic|❌|憶我: 一個性格測試遊戲|憶我: 一個性格測試遊戲|憶我: 一個性格測試遊戲|Refind Self|Refind Self|Refind Self|

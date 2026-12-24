@@ -1,12 +1,13 @@
 
 # 关注焦点
-当前已收录 `7` 个 `国家或地区` 和 `2549` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
+当前已收录 `7` 个 `国家或地区` 和 `2550` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
 > 特别说明：下表中 `❌` 表示在当前 `国家或地区` 的 `App Store` 不存在该应用<br/>
 >         如果列表中的某些应用频繁的在打折，吸引你安装使用，你也成功被吸引安装使用了，但最终使用体验却很差卸载了应用。对于类似情况欢迎反馈到 `Issue` ，同一个应用反馈的次数超过 `10` 次，该应用的折扣信息推送极有可能会被禁止<br/>
 >         目前被 ~~删除线~~ 标记的应用表示已被禁止推送通知<br/>
 
 |序号|App ID|添加方式|中国大陆（cn）|中国香港（hk）|中国澳门（mo）|中国台湾（tw）|美国（us）|土耳其（tr）|葡萄牙（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2550|6850168516|自动|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|
 |2549|6843454779|自动|❌|Batalha de Sangue|Batalha de Sangue|Batalha de Sangue|Batalha de Sangue: Rap Battle|Batalha de Sangue: Rap Battle|Batalha de Sangue|
 |2548|6828347986|自动|Ripple Player|Ripple Player|Ripple Player|Ripple Player|Ripple Player|Ripple Player|Ripple Player|
 |2547|6828269621|自动|❌|Enlevel Dungeon|Enlevel Dungeon|Enlevel Dungeon|Enlevel Dungeon|Enlevel Dungeon|Enlevel Dungeon|
@@ -58,7 +59,7 @@
 |2501|6737513240|自动|❌|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|Hitman: Absolution|
 |2500|6761716531|自动|Peak Panorama：一眼认出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama：一眼認出每座山|Peak Panorama|Peak Panorama|Peak Panorama: Reconheça cumes|
 |2499|6840534447|自动|❌|棒球人生：傳奇之路|棒球人生：傳奇之路|棒球人生：傳奇之路|Baseball Legacy: Road to Fame|Baseball Legacy: Road to Fame|棒球人生：傳奇之路|
-|2498|6840534798|自动|❌|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|
+|2498|6840534798|自动|❌|我要渡劫 一劍登仙|我要渡劫 一劍登仙|我要渡劫 一劍登仙|Immortal Ascension: Sword Path|Immortal Ascension: Sword Path|我要渡劫 一劍登仙|
 |2497|6810914372|自动|❌|來地下城入口露營吧。|❌|來地下城入口露營吧。|Dungeon Camp: Campfire RPG|❌|❌|
 |2496|6804233207|自动|学纪|学纪|学纪|学纪|学纪|学纪|学纪|
 |2495|6830704697|自动|❌|TERRIGEAR|TERRIGEAR|TERRIGEAR|TERRIGEAR: Mech Squad RTS|❌|❌|
@@ -120,7 +121,7 @@
 |2439|6816097524|手动|Comic Weather: 搞笑天气预报|Comic Weather: 搞笑天氣預報|Comic Weather: 搞笑天氣預報|Comic Weather: 搞笑天氣預報|Comic Weather: Cute Widgets|Comic Weather: Cute Widgets|Comic Weather: Clima engraçado|
 |2438|6792524904|手动|ScreenCommand：大屏浏览器|ScreenCommand：大螢幕上網|ScreenCommand：大螢幕上網|ScreenCommand：大螢幕上網|ScreenCommand: TV Web Browser|ScreenCommand: TV Web Browser|ScreenCommand: Navegador na TV|
 |2437|6822285409|手动|❌|Skywall：多螢幕直播電視|Skywall：多螢幕直播電視|Skywall：多螢幕直播電視|Skywall: Multiview Live TV|Skywall: Multiview Live TV|Skywall: Multiview em direto|
-|2436|6834179800|手动|Spaceclear：手机存储空间清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear: Phone Cleaner|Spaceclear: Phone Cleaner|Spaceclear: Limpeza de Memória|
+|2436|6834179800|手动|Spaceclear：手机存储空间清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear：手機儲存空間清理|Spaceclear: Similar Photos|Spaceclear: Similar Photos|Spaceclear: Limpeza de Memória|
 |2435|550067264|自动|❌|客滿餐廳物語|客滿餐廳物語|客滿餐廳物語|Cafeteria Nipponica|Cafeteria Nipponica|Cafeteria Nipponica|
 |2434|6832405958|自动|指尖乐器－腕上演奏|Fingertip Instruments|Fingertip Instruments|Fingertip Instruments|Fingertip Instruments|Fingertip Instruments|❌|
 |2433|1490656387|自动|Incognito — 私密浏览器|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|Incognito — Private Browser|
@@ -1568,7 +1569,7 @@
 |991|1116905928|自动|nPlayer|nPlayer|nPlayer|nPlayer|nPlayer|nPlayer|nPlayer|
 |990|1292311498|自动|International One Night|International One Night|International One Night|International One Night|❌|❌|❌|
 |989|6473332700|自动|逐鹿 - 历史沙盘战棋|❌|❌|❌|❌|❌|❌|
-|988|6742526717|自动|WatchTube for YouTube|WatchTube for YouTube|WatchTube for YouTube|WatchTube for YouTube|WatchTube for YouTube|WatchTube for YouTube|WatchTube for YouTube|
+|988|6742526717|自动|WatchTube Play|WatchTube Play|WatchTube Play|WatchTube Play|WatchTube Play|WatchTube Play|WatchTube Play|
 |987|6478398981|自动|直播 - IPTV Smart Pro|直播 - IPTV Smart Pro|直播 - IPTV Smart Pro|直播 - IPTV Smart Pro|IPTV Smart Pro - Live TV|IPTV Smart Pro - 4K Live TV|IPTV Smart Pro - TV AO VIVO|
 |986|528181527|自动|TripREC行车记录仪|行車記錄儀「TripREC」|行車記錄儀「TripREC」|行車記錄儀「TripREC」|TripREC Dash Cam|TripREC Dash Cam|TripREC Dashcam|
 |985|545625741|自动|❌|數學之王：學校版|數學之王：學校版|數學之王：學校版|King of Math: School Ed|King of Maths: School Ed|Rei da Matemática: Escolar|
@@ -1717,7 +1718,7 @@
 |842|1184336299|自动|NAS Detector|NAS Detector|NAS Detector|NAS Detector|NAS Detector|NAS Detector|NAS Detector|
 |841|1270659758|自动|如果可以回家早一点|如果可以回家早一點|如果可以回家早一點|如果可以回家早一點|If only I could go home early|If only I could go home early|If only I could go home early|
 |840|1308038634|自动|❌|修真风云录|修真风云录|修真风云录|修真风云录|修真风云录|修真风云录|
-|839|1486110292|自动|Minitube for Youtube|Minitube for Youtube|Minitube for Youtube|Minitube for Youtube|Minitube for Youtube|Minitube for Youtube|Minitube for Youtube|
+|839|1486110292|自动|MiniTube – 视频列表|MiniTube – 影片清單|MiniTube – 影片清單|MiniTube – 影片清單|MiniTube – Video watchlist|MiniTube – Video watchlist|MiniTube – Listas de vídeos|
 |838|1531068181|自动|TimeGlance - 并发症|TimeGlance - 複雜功能|TimeGlance - 複雜功能|TimeGlance - 複雜功能|TimeGlance - Complication|TimeGlance - Complication|TimeGlance - Compilação|
 |837|1551539091|自动|NFC Business Card - Read Write|NFC Business Card - Read Write|NFC Business Card - Read Write|NFC Business Card - Read Write|NFC Business Card - Read Write|NFC Business Card - Read Write|NFC Business Card - Read Write|
 |836|1552157188|自动|Ace Subtitle Converter：字幕转换器|轉換字幕格式|轉換字幕格式|轉換字幕格式|Ace Subtitle Converter|Ace Subtitle Converter|Converter formato de legenda|
@@ -1965,7 +1966,7 @@
 |594|6740943002|自动|BaMai|BaMai|BaMai|BaMai|BaMai|BaMai|BaMai|
 |593|6743459503|自动|❌|逐鹿|逐鹿|逐鹿|逐鹿|逐鹿|逐鹿|
 |592|6480251529|自动|体育集换卡制作专业版|體育集換卡製作專業版|體育集換卡製作專業版|體育集換卡製作專業版|Ultimate Card Creator|Ultimate Card Creator|Criador de cartões esportivos|
-|591|6739179322|自动|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|
+|591|6739179322|自动|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristSwipe Video Player|
 |590|6744837914|自动|块块爱消除-手表游戏经典快乐休闲益智|塊塊愛消除-手錶遊戲經典快樂休閒益智|塊塊愛消除-手錶遊戲經典快樂休閒益智|塊塊愛消除-手錶遊戲經典快樂休閒益智|Block Jam Blast For Watch|Block Jam Blast For Watch|Block Jam Blast For Watch|
 |589|6502623166|自动|❌|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|
 |588|6468033830|自动|❌|憶我: 一個性格測試遊戲|憶我: 一個性格測試遊戲|憶我: 一個性格測試遊戲|Refind Self|Refind Self|Refind Self|

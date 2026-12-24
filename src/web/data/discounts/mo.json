@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 1111420122,
+    "region": "mo",
+    "timestamp": 1798105986081,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "All Access Yearly",
+        "from": "USD 29.99",
+        "to": "USD 14.99",
+        "range": "[USD 14.99 ~ USD 29.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id1111420122",
+    "trackName": "Hear My Baby Heartbeat App",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 6822574853,
+    "region": "mo",
+    "timestamp": 1798105986081,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Take My Money · Once",
+        "from": "USD 14.99",
+        "to": "USD 0.99",
+        "range": "[USD 0.99 ~ USD 14.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "USD 0.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6822574853",
+    "trackName": "小耳 - Watch全天录音智能体（原饭耳App）",
+    "firstRecordedAt": 1796317308606
+  },
+  {
     "trackId": 966245474,
     "region": "mo",
     "timestamp": 1798074650863,
@@ -2934,7 +2974,7 @@
         "name": "Price",
         "from": "USD 1.99",
         "to": "USD 0.29",
-        "range": "[USD 0.29 ~ USD 2.99]"
+        "range": "[USD 0.29 ~ USD 3.99]"
       }
     ],
     "price": 0.29,
@@ -4878,7 +4918,7 @@
         "name": "Price",
         "from": "USD 2.99",
         "to": "USD 0.99",
-        "range": "[USD 0.29 ~ USD 2.99]"
+        "range": "[USD 0.29 ~ USD 3.99]"
       }
     ],
     "price": 0.99,

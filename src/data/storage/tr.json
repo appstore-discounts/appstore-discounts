@@ -90646,6 +90646,23 @@
     "history": [
       [
         {
+          "timestamp": 1798105986081,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "小酒仙节拍器": "₺59,99",
+            "Music collection 09": "₺199,99",
+            "Music collection sp01": "₺0,00",
+            "Forever friends": "₺399,99",
+            "ThemeA0B0C1": "₺0,00",
+            "ThemeA0B1C0": "₺0,00",
+            "ThemeA1B0C0": "₺0,00",
+            "ThemeA0B1C1": "₺0,00",
+            "ThemeA1B0C1": "₺0,00",
+            "ThemeA1B1C0": "₺0,00"
+          }
+        },
+        {
           "timestamp": 1798074650863,
           "price": 9.99,
           "formattedPrice": "₺9,99",
@@ -93917,6 +93934,25 @@
     "history": [
       [
         {
+          "timestamp": 1798105986081,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "问财专业版连续包月": "₺999,99",
+            "问财进阶版连续包月": "₺399,99",
+            "598花币": "₺5.999,99",
+            "299花币": "₺2.499,99",
+            "早盘选股宝连续包月": "₺1.299,99",
+            "机构探测器连续包月": "₺379,99",
+            "金牛情报连续包月": "₺219,99",
+            "分时顶底连续包季": "₺389,99",
+            "波段雷达连续包季": "₺849,99",
+            "主力密码连续包月": "₺359,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 9.99,
           "formattedPrice": "₺9,99",
@@ -96370,7 +96406,10 @@
       "购买500个宝石": "₺3.999,99",
       "购买20000金币": "₺699,99",
       "购买 60 个宝石": "₺399,99",
-      "购买 26 个宝石": "₺249,99"
+      "购买 26 个宝石": "₺249,99",
+      "购买3500金币": "₺119,99",
+      "购买8000金币": "₺199,99",
+      "购买 12 个宝石": "₺119,99"
     },
     "minPriceInfo": {
       "price": 39.99,
@@ -96383,9 +96422,31 @@
       "购买500个宝石": "₺2.999,99",
       "购买20000金币": "₺599,99",
       "购买 60 个宝石": "₺399,99",
-      "购买 26 个宝石": "₺199,99"
+      "购买 26 个宝石": "₺199,99",
+      "购买3500金币": "₺119,99",
+      "购买8000金币": "₺199,99",
+      "购买 12 个宝石": "₺119,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "购买1500金币": "₺59,99",
+            "购买3500金币": "₺119,99",
+            "购买8000金币": "₺199,99",
+            "购买 12 个宝石": "₺119,99",
+            "购买 26 个宝石": "₺249,99",
+            "购买 60 个宝石": "₺399,99",
+            "购买8个宝石": "₺119,99",
+            "购买35个宝石": "₺399,99",
+            "购买140个宝石": "₺1.299,99",
+            "购买500个宝石": "₺3.999,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -149612,6 +149673,22 @@
     "history": [
       [
         {
+          "timestamp": 1798105986081,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Power Builder (weekly)": "₺6,99",
+            "Power Builder (monthly)": "₺20,99",
+            "Micro Tip": "₺59,99",
+            "Power Builder (yearly)": "₺169,99",
+            "Medium Tip": "₺119,99",
+            "The Ultimate Tip": "₺3.499,99",
+            "Super Mega Smashing Tip": "₺1.999,99",
+            "Super Smashing Tip": "₺999,99",
+            "Super Mega Tip": "₺599,99"
+          }
+        },
+        {
           "timestamp": 1798074650863,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -176091,6 +176168,25 @@
     "history": [
       [
         {
+          "timestamp": 1798105986081,
+          "price": 499,
+          "formattedPrice": "₺499,00",
+          "inAppPurchases": {
+            "Tales of Valor - Spanish": "₺0,00",
+            "Tales of Valor - German": "₺0,00",
+            "Tales of Valor - Russian": "₺0,00",
+            "Tales of Valor - French": "₺0,00",
+            "Tales of Valor": "₺139,00",
+            "Opposing Fronts - French": "₺0,00",
+            "Opposing Fronts - German": "₺0,00",
+            "Opposing Fronts - Russian": "₺0,00",
+            "Opposing Fronts - Spanish": "₺0,00",
+            "Opposing Fronts": "₺139,00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1784576586517,
           "price": 499,
           "formattedPrice": "₺499,00",
@@ -202096,7 +202192,7 @@
     ]
   },
   "1486110292": {
-    "name": "Minitube for Youtube",
+    "name": "MiniTube – Video watchlist",
     "maxPriceInfo": {
       "price": 119.99,
       "formattedPrice": "₺119,99"
@@ -296833,7 +296929,7 @@
     ]
   },
   "6742526717": {
-    "name": "WatchTube for YouTube",
+    "name": "WatchTube Play",
     "maxPriceInfo": {
       "price": 199.99,
       "formattedPrice": "₺199,99"
@@ -326059,14 +326155,22 @@
   "6756307024": {
     "name": "The Company: Roguelike Tycoon",
     "maxPriceInfo": {
-      "price": 59.99,
-      "formattedPrice": "₺59,99"
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
     },
     "minPriceInfo": {
       "price": 49.99,
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -333393,6 +333497,19 @@
     "history": [
       [
         {
+          "timestamp": 1798105986081,
+          "price": 2.99,
+          "formattedPrice": "₺2,99",
+          "inAppPurchases": {
+            "100 Elmas": "₺14,99",
+            "50 Elmas": "₺9,99",
+            "10 Elmas": "₺4,99",
+            "5 Elmas": "₺2,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797918109915,
           "price": 19.9,
           "formattedPrice": "₺19,90",
@@ -336004,8 +336121,8 @@
   "6828960722": {
     "name": "Grounds Up: Business Tycoon",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99",
+      "price": 249.99,
+      "formattedPrice": "₺249,99",
       "Compete monthly": "₺119,99"
     },
     "minPriceInfo": {
@@ -336014,6 +336131,16 @@
       "Compete monthly": "₺119,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "Compete monthly": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797972085622,
@@ -337231,18 +337358,31 @@
     ]
   },
   "6834179800": {
-    "name": "Spaceclear: Phone Cleaner",
+    "name": "Spaceclear: Similar Photos",
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
-      "Spaceclear Pro Lifetime": "₺129,99"
+      "Spaceclear Pro Lifetime": "₺129,99",
+      "Thank-you tip": "₺329,00"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
-      "Spaceclear Pro Lifetime": "₺99,99"
+      "Spaceclear Pro Lifetime": "₺99,99",
+      "Thank-you tip": "₺329,00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Thank-you tip": "₺329,00",
+            "Spaceclear Pro Lifetime": "₺129,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796135398116,
@@ -338115,7 +338255,7 @@
     ]
   },
   "6840534798": {
-    "name": "我要渡劫 一劍登仙",
+    "name": "Immortal Ascension: Sword Path",
     "maxPriceInfo": {
       "price": 119.99,
       "formattedPrice": "₺119,99"
@@ -338982,6 +339122,27 @@
           "timestamp": 1798051348812,
           "price": 299.99,
           "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6850168516": {
+    "name": "The Last Elevator!",
+    "maxPriceInfo": {
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
+    },
+    "minPriceInfo": {
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
           "inAppPurchases": {}
         }
       ]

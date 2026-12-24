@@ -20332,7 +20332,7 @@
     "maxPriceInfo": {
       "price": 5.99,
       "formattedPrice": "$5.99",
-      "Lunar Orbit": "$14.99",
+      "Lunar Orbit": "$19.99",
       "Geostationary Orbit": "$4.99",
       "Low Earth Orbit": "$1.99"
     },
@@ -20344,6 +20344,18 @@
       "Low Earth Orbit": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 5.99,
+          "formattedPrice": "$5.99",
+          "inAppPurchases": {
+            "Lunar Orbit": "$19.99",
+            "Geostationary Orbit": "$4.99",
+            "Low Earth Orbit": "$1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1791858533377,
@@ -20632,6 +20644,18 @@
       "Unlock Everything": "$7.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0.49,
+          "formattedPrice": "$0.49",
+          "inAppPurchases": {
+            "Dakota Map Pack": "$0.99",
+            "Alaska Map Pack": "$0.99",
+            "Unlock Everything": "$8.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795579033340,
@@ -51215,6 +51239,25 @@
     "history": [
       [
         {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "4500 Coin Pack": "$0.99",
+            "10000 Coin Pack": "$1.99",
+            "50000 Coin Pack": "$8.99",
+            "78000 Coin Pack": "$12.99",
+            "110000 Coin Pack": "$16.99",
+            "26700 Coin Pack": "$4.99",
+            "186000 Coin Pack": "$26.99",
+            "60DiamondPack": "$0.99",
+            "135DiamondPack": "$1.99",
+            "350DiamondPack": "$4.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797510411626,
           "price": 0.99,
           "formattedPrice": "$0.99",
@@ -64632,7 +64675,15 @@
       "Best of 2026 Films": "$1.99",
       "Best of 2026 TV Shows": "$1.99",
       "Best of 2026": "$1.99",
-      "Best of 2026 Pop Culture": "$1.99"
+      "Best of 2026 Pop Culture": "$1.99",
+      "All The Right Moves": "$1.99",
+      "Broadway Baby": "$1.99",
+      "Favorite Fictional Characters": "$1.99",
+      "I'm With The Band": "$1.99",
+      "Movie Buff": "$1.99",
+      "Sports Legends": "$1.99",
+      "Take It Literally": "$1.99",
+      "Totally 80s": "$1.99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -64737,9 +64788,36 @@
       "Best of 2026 Films": "$1.99",
       "Best of 2026 TV Shows": "$1.99",
       "Best of 2026": "$1.99",
-      "Best of 2026 Pop Culture": "$1.99"
+      "Best of 2026 Pop Culture": "$1.99",
+      "All The Right Moves": "$1.99",
+      "Broadway Baby": "$1.99",
+      "Favorite Fictional Characters": "$1.99",
+      "I'm With The Band": "$1.99",
+      "Movie Buff": "$1.99",
+      "Sports Legends": "$1.99",
+      "Take It Literally": "$1.99",
+      "Totally 80s": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "All The Right Moves": "$1.99",
+            "Broadway Baby": "$1.99",
+            "Favorite Fictional Characters": "$1.99",
+            "I'm With The Band": "$1.99",
+            "Movie Buff": "$1.99",
+            "Sports Legends": "$1.99",
+            "Take It Literally": "$1.99",
+            "That's So 90s": "$1.99",
+            "Totally 80s": "$1.99",
+            "As Seen On TV": "$1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797679913044,
@@ -68933,6 +69011,25 @@
       "Toyota 2020 Enhanced": "$14.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 9.99,
+          "formattedPrice": "$9.99",
+          "inAppPurchases": {
+            "Ford 2026 Enhanced": "$14.99",
+            "Mazda 2026 Enhanced": "$14.99",
+            "Mazda 2025 Enhanced": "$14.99",
+            "FCA 2026": "$14.99",
+            "Ford 2025 Enhanced": "$14.99",
+            "Mitsubishi 2024": "$14.99",
+            "Mitsubishi 2023": "$14.99",
+            "FCA 2025": "$14.99",
+            "Ford 2024 Enhanced": "$14.99",
+            "Mazda 2024 Enhanced": "$14.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798074650863,
@@ -90803,6 +90900,25 @@
     "history": [
       [
         {
+          "timestamp": 1798105986081,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "DLC Sisters in Arms": "$2.99",
+            "Biomes Add-on": "$1.99",
+            "Abandoned Mines Add-on": "$0.99",
+            "Grottoes Add-on": "$0.99",
+            "Heroes Add-on": "$3.99",
+            "Bosses & Monsters Add-on": "$7.99",
+            "Temples of 4 Elements Add-on": "$3.99",
+            "Heart of Evil Add-on": "$6.99",
+            "Wonderwood Add-on": "$8.99",
+            "Invasion Add-on": "$4.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797766888213,
           "price": 4.99,
           "formattedPrice": "$4.99",
@@ -94561,6 +94677,25 @@
       "Rat": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "Unlock all stages": "$0.99",
+            "Free Checkpoints": "$0.99",
+            "Atom": "$0.99",
+            "Chloe": "$0.99",
+            "B.I.G.": "$0.99",
+            "Snake": "$0.99",
+            "Tiger": "$0.99",
+            "Large Coin Pack": "$2.99",
+            "Emo": "$0.99",
+            "Mia": "$0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798074650863,
@@ -104435,11 +104570,21 @@
       "New Leaders and Wonders": "$4.99"
     },
     "minPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "$9.99",
+      "price": 4.99,
+      "formattedPrice": "$4.99",
       "New Leaders and Wonders": "$4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "New Leaders and Wonders": "$4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795694171051,
@@ -108985,6 +109130,14 @@
       "formattedPrice": "$2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796019955009,
@@ -117987,6 +118140,16 @@
       "Krycí jména: Duet": "$4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {
+            "Krycí jména: Duet": "$4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793353134370,
@@ -134972,6 +135135,18 @@
     "history": [
       [
         {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "Month": "$2.99",
+            "Year": "$11.99",
+            "6 Months": "$8.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797585099531,
           "price": 0,
           "formattedPrice": "Free",
@@ -146483,10 +146658,18 @@
       "formattedPrice": "$3.99"
     },
     "minPriceInfo": {
-      "price": 3.99,
-      "formattedPrice": "$3.99"
+      "price": 0,
+      "formattedPrice": "Free"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1745328692670,
@@ -153189,6 +153372,14 @@
       "formattedPrice": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796376619844,
@@ -213509,7 +213700,7 @@
   },
   "1486110292": {
     "trackId": 1486110292,
-    "trackName": "Minitube for Youtube",
+    "trackName": "MiniTube – Video watchlist",
     "region": "us",
     "maxPriceInfo": {
       "price": 1.99,
@@ -215127,6 +215318,25 @@
       "Limited Time Offer (high)": "$19.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "Tamer Kit": "$0.99",
+            "Master Package": "$19.99",
+            "Prime Gemma 1200": "$9.99",
+            "Starter Package": "$4.99",
+            "Prime Gemma 2500": "$19.99",
+            "Prime Gemma 500": "$4.99",
+            "Hunter Package": "$9.99",
+            "Evoker Kit": "$0.99",
+            "Prime gemma 100": "$0.99",
+            "Evoker Package": "$9.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797826142463,
@@ -221307,6 +221517,14 @@
       "formattedPrice": "$0.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1794977944693,
@@ -237708,6 +237926,17 @@
     "history": [
       [
         {
+          "timestamp": 1798105986081,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Content Pack 1": "$2.99",
+            "Rallycross Circuits": "$2.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1786852048726,
           "price": 4.99,
           "formattedPrice": "$4.99",
@@ -247907,6 +248136,14 @@
       "formattedPrice": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796019955009,
@@ -265031,6 +265268,25 @@
       "Hero Bomett On Sale": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "All Unit Groups": "$12.99",
+            "All Heroes": "$14.99",
+            "Hero Dragon Kosmos": "$6.99",
+            "Unit Group Jaegers": "$6.99",
+            "Unit Group Rebooted Ascendii": "$2.99",
+            "Hero Red Dragon": "$5.99",
+            "Starter Pack": "$4.99",
+            "Hero Dragon Kosmos On Sale": "$4.99",
+            "Hero Red Dragon On Sale": "$3.99",
+            "Hero Zhara": "$4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798074650863,
@@ -298058,7 +298314,8 @@
       "Mysterious Underwater Land": "$1.19",
       "Wacky Halloween Set": "$2.39",
       "Waterside": "$1.79",
-      "Night Chill": "$1.79"
+      "Night Chill": "$1.79",
+      "Pixel Hero's Journey": "$2.19"
     },
     "minPriceInfo": {
       "price": 2.99,
@@ -298091,9 +298348,29 @@
       "Mysterious Underwater Land": "$1.19",
       "Wacky Halloween Set": "$2.39",
       "Waterside": "$1.79",
-      "Night Chill": "$1.79"
+      "Night Chill": "$1.79",
+      "Pixel Hero's Journey": "$2.19"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {
+            "2025春さくらスキン": "$0.49",
+            "Halloween Party": "$1.79",
+            "2025春いちごスキン": "$0.49",
+            "Pixel Hero's Journey": "$2.19",
+            "ネオンシティ": "$1.79",
+            "夏色クリームソーダ": "$1.19",
+            "Night Chill": "$1.79",
+            "Christmas night": "$1.79",
+            "Wacky Halloween Set": "$2.39",
+            "Sunset beach": "$1.19"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797826142463,
@@ -344182,7 +344459,7 @@
   },
   "6742526717": {
     "trackId": 6742526717,
-    "trackName": "WatchTube for YouTube",
+    "trackName": "WatchTube Play",
     "region": "us",
     "maxPriceInfo": {
       "price": 2.99,
@@ -348567,6 +348844,25 @@
       "Yucky Buddy Outfit": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "Explosive Expansions Pass": "$9.99",
+            "Sun and Spice Bundle": "$7.99",
+            "Mystic Mayhem Pack": "$5.99",
+            "Santa Claws Pack": "$4.99",
+            "Beach Day Pack": "$5.99",
+            "Kitchen Chaos Pack": "$5.99",
+            "Mystic Mayhem Card Back": "$0.99",
+            "MysticMayhem Cauldron Creature": "$1.99",
+            "Sea Rat Outfit": "$1.99",
+            "Beach Day Card back": "$0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798018598376,
@@ -361002,9 +361298,9 @@
     "maxPriceInfo": {
       "price": 0.99,
       "formattedPrice": "$0.99",
-      "Groic Pro Monthly": "$1.99",
-      "Groic Pro Half-Yearly": "$8.99",
-      "Groic Pro Yearly": "$14.99",
+      "Groic Pro Monthly": "$3.99",
+      "Groic Pro Half-Yearly": "$14.99",
+      "Groic Pro Yearly": "$24.99",
       "Starter Pack (50 Vibes)": "$2.99",
       "Legend Pack (500 Vibes)": "$4.99",
       "Starter Pack (220 Vibes)": "$2.99"
@@ -361020,6 +361316,21 @@
       "Starter Pack (220 Vibes)": "$2.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Groic Pro Monthly": "$3.99",
+            "Groic Pro Yearly": "$24.99",
+            "Groic Pro Half-Yearly": "$14.99",
+            "Starter Pack (50 Vibes)": "$0.99",
+            "Legend Pack (500 Vibes)": "$4.99",
+            "Starter Pack (220 Vibes)": "$2.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1780086374221,
@@ -362476,6 +362787,17 @@
       "Hunter's Pack": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 7.99,
+          "formattedPrice": "$7.99",
+          "inAppPurchases": {
+            "Steyr Arms Pack": "$2.99",
+            "Hunter's Pack": "$1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795579033340,
@@ -367846,6 +368168,25 @@
       "HOLOGRAPHIC GHOST": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 3.49,
+          "formattedPrice": "$3.49",
+          "inAppPurchases": {
+            "RED RYUKIN": "$1.99",
+            "CALICO RED/WHITE/BLACK": "$1.99",
+            "RED-WHITE RYUKIN": "$1.99",
+            "YELLOW GOLD RYUKIN": "$1.99",
+            "HOLOGRAPHIC GHOST": "$1.99",
+            "SAKURA RYUKIN": "$1.99",
+            "PANDA TELESCOPE": "$1.99",
+            "ORANGE/WHITE": "$1.99",
+            "ROBO FISH 01": "$1.99",
+            "SKELETON FISH": "$1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798074650863,
@@ -379463,6 +379804,14 @@
     "history": [
       [
         {
+          "timestamp": 1798105986081,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796893956134,
           "price": 1.79,
           "formattedPrice": "$1.79",
@@ -380288,14 +380637,22 @@
     "trackName": "The Company: Roguelike Tycoon",
     "region": "us",
     "maxPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "$0.99"
+      "price": 2.99,
+      "formattedPrice": "$2.99"
     },
     "minPriceInfo": {
       "price": 0.99,
       "formattedPrice": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1783796560187,
@@ -380338,10 +380695,18 @@
       "formattedPrice": "$4.99"
     },
     "minPriceInfo": {
-      "price": 4.99,
-      "formattedPrice": "$4.99"
+      "price": 3.99,
+      "formattedPrice": "$3.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 3.99,
+          "formattedPrice": "$3.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1784228967127,
@@ -387504,10 +387869,18 @@
       "formattedPrice": "$1.99"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "$1.99"
+      "price": 0.99,
+      "formattedPrice": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1792726402577,
@@ -388139,14 +388512,22 @@
     "trackName": "SUMEE!",
     "region": "us",
     "maxPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "$1.99"
+      "price": 2.99,
+      "formattedPrice": "$2.99"
     },
     "minPriceInfo": {
       "price": 1.99,
       "formattedPrice": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1793265912561,
@@ -388491,8 +388872,8 @@
     "trackName": "Grounds Up: Business Tycoon",
     "region": "us",
     "maxPriceInfo": {
-      "price": 2.99,
-      "formattedPrice": "$2.99",
+      "price": 3.99,
+      "formattedPrice": "$3.99",
       "Compete monthly": "$1.99"
     },
     "minPriceInfo": {
@@ -388501,6 +388882,16 @@
       "Compete monthly": "$1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 3.99,
+          "formattedPrice": "$3.99",
+          "inAppPurchases": {
+            "Compete monthly": "$1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797946360003,
@@ -389612,19 +390003,32 @@
   },
   "6834179800": {
     "trackId": 6834179800,
-    "trackName": "Spaceclear: Phone Cleaner",
+    "trackName": "Spaceclear: Similar Photos",
     "region": "us",
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
-      "Spaceclear Pro Lifetime": "$7.99"
+      "Spaceclear Pro Lifetime": "$7.99",
+      "Thank-you tip": "$19.99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
-      "Spaceclear Pro Lifetime": "$5.99"
+      "Spaceclear Pro Lifetime": "$5.99",
+      "Thank-you tip": "$19.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Thank-you tip": "$19.99",
+            "Spaceclear Pro Lifetime": "$7.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796135398116,
@@ -389824,6 +390228,25 @@
       "Booster Pack": "$19.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {
+            "Starter Set (48h Deal)": "$13.49",
+            "Cash Boost 100k": "$3.49",
+            "Remove Ads": "$8.49",
+            "Ultimate Pack": "$24.99",
+            "Gas Station Add-on": "$8.49",
+            "Real Estate Add-on": "$8.49",
+            "1M In-Game Cash": "$9.99",
+            "Booster Pack": "$19.49",
+            "Ultimate Deluxe": "$39.49",
+            "5M In-Game Cash": "$24.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798074650863,
@@ -390769,7 +391192,7 @@
   },
   "6840534798": {
     "trackId": 6840534798,
-    "trackName": "我要渡劫 一劍登仙",
+    "trackName": "Immortal Ascension: Sword Path",
     "region": "us",
     "maxPriceInfo": {
       "price": 1.99,
@@ -391724,6 +392147,29 @@
           "timestamp": 1798051348812,
           "price": 4.99,
           "formattedPrice": "$4.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6850168516": {
+    "trackId": 6850168516,
+    "trackName": "The Last Elevator!",
+    "region": "us",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "$0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "$0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798105986081,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
           "inAppPurchases": {}
         }
       ]
