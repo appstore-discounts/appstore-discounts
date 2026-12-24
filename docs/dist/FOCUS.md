@@ -27,7 +27,7 @@ So far, we've covered `7` `Countries or Regions` and  `2550` `Apps` <br />Push n
 |2533|6828562360|Automatic|CrackGate|CrackGate|CrackGate|CrackGate|CrackGate|CrackGate|CrackGate|
 |2532|949490225|Automatic|Print to Size – 匹配打印|Print to Size|Print to Size|Print to Size|Print to Size|Print to Size|Print to Size|
 |2531|6756336898|Automatic|三国英雄传奇-开局千抽自选SSR|❌|❌|❌|❌|❌|❌|
-|2530|6846028603|Automatic|❌|這座小鎮有點強|這座小鎮有點強|這座小鎮有點強|這座小鎮有點強|這座小鎮有點強|這座小鎮有點強|
+|2530|6846028603|Automatic|❌|這座小鎮有點強|這座小鎮有點強|這座小鎮有點強|Adventurer Town|Adventurer Town|這座小鎮有點強|
 |2529|1631986299|Automatic|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|漆黑的魅影-UNFATHOMABLE NIGHT|
 |2528|346896838|Automatic|SiteSucker|SiteSucker|SiteSucker|SiteSucker|SiteSucker|SiteSucker|SiteSucker|
 |2527|6846733943|Automatic|❌|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|回到民國50年做老闆|
@@ -1966,7 +1966,7 @@ So far, we've covered `7` `Countries or Regions` and  `2550` `Apps` <br />Push n
 |594|6740943002|Automatic|BaMai|BaMai|BaMai|BaMai|BaMai|BaMai|BaMai|
 |593|6743459503|Automatic|❌|逐鹿|逐鹿|逐鹿|逐鹿|逐鹿|逐鹿|
 |592|6480251529|Automatic|体育集换卡制作专业版|體育集換卡製作專業版|體育集換卡製作專業版|體育集換卡製作專業版|Ultimate Card Creator|Ultimate Card Creator|Criador de cartões esportivos|
-|591|6739179322|Automatic|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristShorts for YouTube|WristSwipe Video Player|
+|591|6739179322|Automatic|WristSwipe Video Player|WristSwipe Video Player|WristSwipe Video Player|WristSwipe Video Player|WristSwipe Video Player|WristSwipe Video Player|WristSwipe Video Player|
 |590|6744837914|Automatic|块块爱消除-手表游戏经典快乐休闲益智|塊塊愛消除-手錶遊戲經典快樂休閒益智|塊塊愛消除-手錶遊戲經典快樂休閒益智|塊塊愛消除-手錶遊戲經典快樂休閒益智|Block Jam Blast For Watch|Block Jam Blast For Watch|Block Jam Blast For Watch|
 |589|6502623166|Automatic|❌|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|金武江湖 - 單機金庸群俠傳復刻|
 |588|6468033830|Automatic|❌|憶我: 一個性格測試遊戲|憶我: 一個性格測試遊戲|憶我: 一個性格測試遊戲|Refind Self|Refind Self|Refind Self|
