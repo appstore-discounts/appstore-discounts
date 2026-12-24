@@ -42943,6 +42943,23 @@
     "history": [
       [
         {
+          "timestamp": 1798074650863,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "25,000 Coins": "USD 4.99",
+            "85,000 Coins": "USD 14.99",
+            "55,000 Coins": "USD 9.99",
+            "15,000 Coins": "USD 2.99",
+            "10,000 Coins": "USD 1.99",
+            "5,000 Coins": "USD 0.99",
+            "120.000 coins": "USD 49.99",
+            "45.000 coins": "USD 19.99",
+            "22.000 coins": "USD 9.99",
+            "10.000 coins": "USD 4.99"
+          }
+        },
+        {
           "timestamp": 1798051348812,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -71983,11 +72000,21 @@
       "New Leaders and Wonders": "USD 4.99"
     },
     "minPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "USD 9.99",
+      "price": 4.99,
+      "formattedPrice": "USD 4.99",
       "New Leaders and Wonders": "USD 4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798074650863,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {
+            "New Leaders and Wonders": "USD 4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795694171051,
@@ -80706,6 +80733,16 @@
       "Krycí jména: Duet": "USD 4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798074650863,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {
+            "Krycí jména: Duet": "USD 4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793297052912,
@@ -146245,7 +146282,8 @@
       "Spray kit": "USD 3.99",
       "Ascensio Kit": "USD 4.99",
       "Prime gemma 100": "USD 0.99",
-      "Starter Package": "USD 2.99"
+      "Starter Package": "USD 2.99",
+      "Ascensio Package": "USD 19.99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -146276,9 +146314,29 @@
       "Spray kit": "USD 2.99",
       "Ascensio Kit": "USD 2.99",
       "Prime gemma 100": "USD 0.99",
-      "Starter Package": "USD 2.99"
+      "Starter Package": "USD 2.99",
+      "Ascensio Package": "USD 19.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798074650863,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {
+            "Prime Gemma 2500": "USD 10.99",
+            "Tamer Kit": "USD 0.99",
+            "Evoker Kit": "USD 0.99",
+            "Master Package": "USD 10.99",
+            "Prime Gemma 1200": "USD 5.99",
+            "Ascensio Package": "USD 19.99",
+            "Spray kit": "USD 2.99",
+            "Ascensio Kit": "USD 2.99",
+            "Zenith Islands DLC Sale": "USD 1.99",
+            "Prime Dimension DLC Sale": "USD 1.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797785573097,
