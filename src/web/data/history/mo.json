@@ -5273,6 +5273,14 @@
     "history": [
       [
         {
+          "timestamp": 1798192527351,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796438769522,
           "price": 1.99,
           "formattedPrice": "USD 1.99",
@@ -64029,8 +64037,8 @@
     "trackName": "ProShot",
     "region": "mo",
     "maxPriceInfo": {
-      "price": 8.99,
-      "formattedPrice": "USD 8.99",
+      "price": 9.99,
+      "formattedPrice": "USD 9.99",
       "捐款": "USD 4.99"
     },
     "minPriceInfo": {
@@ -64039,6 +64047,16 @@
       "捐款": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798192527351,
+          "price": 9.99,
+          "formattedPrice": "USD 9.99",
+          "inAppPurchases": {
+            "捐款": "USD 4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1792873079489,
@@ -160722,14 +160740,22 @@
     "trackName": "Irusu VR Cinema Player Pro",
     "region": "mo",
     "maxPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "USD 1.99"
+      "price": 4.99,
+      "formattedPrice": "USD 4.99"
     },
     "minPriceInfo": {
       "price": 1.99,
       "formattedPrice": "USD 1.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798192527351,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1768401184413,

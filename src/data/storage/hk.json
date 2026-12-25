@@ -7388,6 +7388,14 @@
     "history": [
       [
         {
+          "timestamp": 1798192527351,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796438769522,
           "price": 18,
           "formattedPrice": "HK$ 18.00",
@@ -46582,6 +46590,23 @@
     "history": [
       [
         {
+          "timestamp": 1798192527351,
+          "price": 18,
+          "formattedPrice": "HK$ 18.00",
+          "inAppPurchases": {
+            "Sandbox Unlock Standard Parts": "HK$ 58.00",
+            "Sandbox Unlock All Parts": "HK$ 58.00",
+            "Nooleus X Parts Pack": "HK$ 32.00",
+            "1000 Quick Launches": "HK$ 32.00",
+            "Transponder Module": "HK$ 8.00",
+            "Mission Free Unlock-All": "HK$ 38.00",
+            "Mission 15 Skip": "HK$ 8.00",
+            "Mission 12 Skip": "HK$ 8.00",
+            "10 Quick Launches": "HK$ 8.00",
+            "Mission 22 Skip": "HK$ 18.00"
+          }
+        },
+        {
           "timestamp": 1798160707195,
           "price": 18,
           "formattedPrice": "HK$ 18.00",
@@ -79552,8 +79577,8 @@
   "924438909": {
     "name": "ProShot",
     "maxPriceInfo": {
-      "price": 68,
-      "formattedPrice": "HK$ 68.00",
+      "price": 88,
+      "formattedPrice": "HK$ 88.00",
       "捐款": "HK$ 38.00"
     },
     "minPriceInfo": {
@@ -79562,6 +79587,16 @@
       "捐款": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798192527351,
+          "price": 88,
+          "formattedPrice": "HK$ 88.00",
+          "inAppPurchases": {
+            "捐款": "HK$ 38.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795054671703,
@@ -145529,6 +145564,23 @@
     "history": [
       [
         {
+          "timestamp": 1798192527351,
+          "price": 32,
+          "formattedPrice": "HK$ 32.00",
+          "inAppPurchases": {
+            "DLC \"卡牌遊戲\"": "HK$ 32.00",
+            "原版怪獸繼承卡牌包": "HK$ 148.00",
+            "怪獸繼承": "HK$ 38.00",
+            "覺醒魔王完整卡牌包": "HK$ 228.00",
+            "原版設施卡牌包": "HK$ 68.00",
+            "原版魔王完整卡牌包": "HK$ 228.00",
+            "原版地宮卡牌包": "HK$ 148.00",
+            "原版魔王權能卡牌包": "HK$ 148.00",
+            "原版魔王加速卡牌包": "HK$ 68.00",
+            "原版怪獸卡牌包": "HK$ 68.00"
+          }
+        },
+        {
           "timestamp": 1798160707195,
           "price": 32,
           "formattedPrice": "HK$ 32.00",
@@ -166660,6 +166712,25 @@
       "Gift 3": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798192527351,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "7200 gems": "HK$ 788.00",
+            "60 gems": "HK$ 8.00",
+            "310 gems": "HK$ 38.00",
+            "2080 gems": "HK$ 228.00",
+            "Gold Decree": "HK$ 688.00",
+            "Silver Decree": "HK$ 388.00",
+            "Resource Package": "HK$ 22.00",
+            "Heroic Package#1": "HK$ 88.00",
+            "英雄礼包II": "HK$ 88.00",
+            "Role Package": "HK$ 22.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794790008854,
@@ -195991,10 +196062,10 @@
       "Evoker Kit": "HK$ 5.00",
       "Evoker Package": "HK$ 38.00",
       "Tamer Kit": "HK$ 5.00",
-      "Prime Gemma 10000": "HK$ 588.00",
-      "Prime Gemma 1200": "HK$ 88.00",
+      "Prime Gemma 10000": "HK$ 70.00",
+      "Prime Gemma 1200": "HK$ 55.00",
       "Prime Gemma 5000": "HK$ 220.00",
-      "Prime Gemma 500": "HK$ 38.00",
+      "Prime Gemma 500": "HK$ 28.00",
       "Zenith Islands DLC": "HK$ 38.00",
       "Prime Dimension DLC": "HK$ 39.00",
       "Fancy Apparel": "HK$ 118.00",
@@ -196010,6 +196081,25 @@
       "Master Offer Sale": "HK$ 55.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798192527351,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "Prime gemma 100": "HK$ 5.00",
+            "Starter Package": "HK$ 28.00",
+            "Prime Gemma 500": "HK$ 28.00",
+            "Prime Gemma 5000": "HK$ 220.00",
+            "Prime Gemma 1200": "HK$ 55.00",
+            "Master Package": "HK$ 20.00",
+            "Prime Gemma 2500": "HK$ 20.00",
+            "Prime Gemma 10000": "HK$ 70.00",
+            "Tamer Kit": "HK$ 5.00",
+            "Hunter Package": "HK$ 55.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797785573097,
@@ -214859,14 +214949,22 @@
   "1570440293": {
     "name": "Irusu VR Cinema Player Pro",
     "maxPriceInfo": {
-      "price": 18,
-      "formattedPrice": "HK$ 18.00"
+      "price": 38,
+      "formattedPrice": "HK$ 38.00"
     },
     "minPriceInfo": {
       "price": 18,
       "formattedPrice": "HK$ 18.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798192527351,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1768401184413,
@@ -251649,6 +251747,25 @@
       "五子良將": "HK$ 48.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798192527351,
+          "price": 58,
+          "formattedPrice": "HK$ 58.00",
+          "inAppPurchases": {
+            "群雄爭霸": "HK$ 22.00",
+            "自創武將": "HK$ 22.00",
+            "戰國七雄": "HK$ 48.00",
+            "巾幗綻芳華": "HK$ 32.00",
+            "自創武將朝代特色兵種補丁": "HK$ 58.00",
+            "無雙戰神": "HK$ 48.00",
+            "楚漢爭霸": "HK$ 48.00",
+            "鎮海神威": "HK$ 22.00",
+            "道法自然": "HK$ 22.00",
+            "斜谷殘陽": "HK$ 48.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798018598376,
@@ -323178,6 +323295,23 @@
     "history": [
       [
         {
+          "timestamp": 1798192527351,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "付費角色・艾洛溫": "HK$ 8.00",
+            "付費角色・艾德瑞克": "HK$ 8.00",
+            "付費角色・墨蘭": "HK$ 8.00",
+            "組合・光之騎士團": "HK$ 88.00",
+            "付費角色・伊蕾娜": "HK$ 8.00",
+            "付費角色・菲涅": "HK$ 8.00",
+            "付費角色・蘿潔爾": "HK$ 8.00",
+            "主題包・哈爾布倫": "HK$ 8.00",
+            "付費角色・薩爾古爾": "HK$ 8.00",
+            "服裝 · 萬聖節套組 2": "HK$ 22.00"
+          }
+        },
+        {
           "timestamp": 1798160707195,
           "price": 8,
           "formattedPrice": "HK$ 8.00",
@@ -323982,6 +324116,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798192527351,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {
+            "全塔禮包": "HK$ 148.00",
+            "英雄浮士德促銷": "HK$ 48.00",
+            "全英雄禮包": "HK$ 188.00",
+            "全法術禮包": "HK$ 98.00",
+            "英雄 德拉坎": "HK$ 58.00",
+            "英雄奧斯尼爾促銷": "HK$ 22.00",
+            "塔樓貓頭鷹騎士促銷": "HK$ 22.00",
+            "混合 禮包 13": "HK$ 88.00",
+            "塔樓森林精靈大廳促銷": "HK$ 32.00",
+            "塔樓貓頭鷹騎士": "HK$ 38.00"
+          }
+        },
         {
           "timestamp": 1798136449124,
           "price": 38,
