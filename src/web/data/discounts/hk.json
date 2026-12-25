@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 857607006,
+    "region": "hk",
+    "timestamp": 1798222924244,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 32.00",
+        "to": "HK$ 18.00",
+        "range": "[HK$ 18.00 ~ HK$ 32.00]"
+      }
+    ],
+    "price": 18,
+    "formattedPrice": "HK$ 18.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id857607006",
+    "trackName": "Triple A HD - Touch Visualizer",
+    "firstRecordedAt": 1772103313387
+  },
+  {
+    "trackId": 951627022,
+    "region": "hk",
+    "timestamp": 1798222924244,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Photomyne account",
+        "from": "HK$ 388.00",
+        "to": "HK$ 15.00",
+        "range": "[HK$ 15.00 ~ HK$ 388.00]"
+      }
+    ],
+    "price": 18,
+    "formattedPrice": "HK$ 18.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id951627022",
+    "trackName": "照片掃描儀加強版",
+    "firstRecordedAt": 1794977944693
+  },
+  {
     "trackId": 328992396,
     "region": "hk",
     "timestamp": 1798192527351,

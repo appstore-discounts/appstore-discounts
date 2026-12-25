@@ -109,7 +109,7 @@
 |2452|590278208|自动|SuperMetronome Groovebox Pro|SuperMetronome Groovebox Pro|SuperMetronome Groovebox Pro|SuperMetronome Groovebox Pro|SuperMetronome Groovebox Pro|SuperMetronome Groovebox Pro|SuperMetronome Groovebox Pro|
 |2451|525117691|自动|StitchSketch|StitchSketch|StitchSketch|StitchSketch|StitchSketch|StitchSketch|StitchSketch|
 |2450|6817336623|自动|LoopTake: Seamless Video Loops|LoopTake: Seamless Video Loops|LoopTake: Seamless Video Loops|LoopTake: Seamless Video Loops|LoopTake: Seamless Video Loops|LoopTake: Seamless Video Loops|LoopTake: Seamless Video Loops|
-|2449|6813760931|自动|通胜 2027|通勝 2027|通勝 2027|通勝 2027|通勝 2027|通勝 2027|通勝 2027|
+|2449|6813760931|自动|通胜 2027 - 十三行老黄历|通勝 2027|通勝 2027|通勝 2027|通勝 2027|通勝 2027|通勝 2027|
 |2448|6768040383|自动|GR Snap - 理光GR无线传图|GR Snap - Ricoh GR 無線傳圖|GR Snap - Ricoh GR 無線傳圖|GR Snap - Ricoh GR 無線傳圖|GR Snap - Ricoh GR Image Sync|GR Snap - Ricoh GR Image Sync|GR Snap - Ricoh GR Image Sync|
 |2447|6756657026|自动|高塔旅人-巴别塔圣歌|❌|❌|❌|❌|❌|❌|
 |2446|1008692660|自动|❌|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|RollerCoaster Tycoon® 3|
@@ -1078,7 +1078,7 @@
 |1483|1637377410|自动|Flying Carpet File Transfer|Flying Carpet File Transfer|Flying Carpet File Transfer|Flying Carpet File Transfer|Flying Carpet File Transfer|Flying Carpet File Transfer|Flying Carpet File Transfer|
 |1482|1449383466|自动|WristChat for Facebook|WristChat for Facebook|WristChat for Facebook|WristChat for Facebook|WristChat for Facebook|WristChat for Facebook|WristChat for Facebook|
 |1481|1517410833|自动|❌|Startup Panic|Startup Panic|Startup Panic|Startup Panic|Startup Panic|Startup Panic|
-|1480|6753707049|自动|通胜 2026|通勝 2026|通勝 2026|通勝 2026|通勝 2026|通勝 2026|通勝 2026|
+|1480|6753707049|自动|通胜 2026 - 十三行老黄历|通勝 2026|通勝 2026|通勝 2026|通勝 2026|通勝 2026|通勝 2026|
 |1479|1250601531|自动|RAW Power|RAW Power|RAW Power|RAW Power|RAW Power|RAW Power|RAW Power|
 |1478|479665601|自动|iZip专业版 - Zip Rar 压缩、解压缩工具|iZip專業版 - Zip RAR 壓縮、解壓縮工具|iZip專業版 - Zip RAR 壓縮、解壓縮工具|iZip專業版 - Zip RAR 壓縮、解壓縮工具|iZip Pro -Zip Unzip Unrar Tool|iZip Pro -Zip Unzip Unrar Tool|iZip Pro-Zip Unzip Unrar|
 |1477| ~~6754234559~~ |自动| ~~❌~~ | ~~❌~~ | ~~❌~~ | ~~❌~~ | ~~Husha - Echoheart Chat~~ | ~~Husha - Echoheart Chat~~ | ~~❌~~ |
@@ -1215,7 +1215,7 @@
 |1346|1267751860|自动|❌|Mammoth Mini Golf AR|Mammoth Mini Golf AR|Mammoth Mini Golf AR|Mammoth Mini Golf AR|Mammoth Mini Golf AR|Mammoth Mini Golf AR|
 |1345|1661526326|自动|PediaTools|PediaTools|PediaTools|PediaTools|PediaTools|PediaTools|PediaTools|
 |1344|6748683190|自动|❌|Eco Power Towns （生態小鎮電力計畫）|Eco Power Towns （生態小鎮電力計畫）|Eco Power Towns （生態小鎮電力計畫）|Eco Power Towns|Eco Power Towns|Eco Power Towns|
-|1343|351058026|自动|通胜 300年版|通勝 300年版|通勝 300年版|通勝 300年版|通勝 300年版|通勝 300年版|通勝 300年版|
+|1343|351058026|自动|通胜 300年版 - 十三行老黄历|通勝 300年版|通勝 300年版|通勝 300年版|通勝 300年版|通勝 300年版|通勝 300年版|
 |1342|1642139491|自动|❌|東京電車|東京電車|東京電車|Tokyo Train!|Tokyo Train!|Tokyo Train!|
 |1341|402405770|自动|Massive Dev Chart Timer|Massive Dev Chart Timer|Massive Dev Chart Timer|Massive Dev Chart Timer|Massive Dev Chart Timer|Massive Dev Chart Timer|Massive Dev Chart Timer|
 |1340|445270462|自动|紫微斗數排盤|紫微斗數排盤|紫微斗數排盤|紫微斗數排盤|紫微斗數排盤|紫微斗數排盤|❌|

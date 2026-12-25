@@ -169346,8 +169346,8 @@
   "6843719347": {
     "name": "Carimbo: Posto de Fronteira",
     "maxPriceInfo": {
-      "price": 3.99,
-      "formattedPrice": "3,99 €",
+      "price": 4.99,
+      "formattedPrice": "4,99 €",
       "Oficial sênior": "1,99 €",
       "Tinta: 100": "9,99 €",
       "Tinta: 15": "1,99 €",
@@ -169368,6 +169368,22 @@
       "Oficial sênior, mensal": "5,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798222924244,
+          "price": 4.99,
+          "formattedPrice": "4,99 €",
+          "inAppPurchases": {
+            "Oficial sênior, mensal": "5,99 €",
+            "Plantão noturno para sempre": "9,99 €",
+            "Oficial sênior": "1,99 €",
+            "Tinta: 100": "9,99 €",
+            "Tinta: 15": "1,99 €",
+            "Maleta do agente": "2,99 €",
+            "Tinta: 40": "5,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797862865201,
