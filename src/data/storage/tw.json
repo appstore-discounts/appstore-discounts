@@ -65165,6 +65165,23 @@
     "history": [
       [
         {
+          "timestamp": 1798160707195,
+          "price": 320,
+          "formattedPrice": "$320.00",
+          "inAppPurchases": {
+            "Toyota 2021 Enhanced": "$490.00",
+            "Mazda 2017 Enhanced": "$490.00",
+            "Mazda 2024 Enhanced": "$490.00",
+            "Nissan 2012 Enhanced": "$490.00",
+            "Ford 2017 Enhanced": "$490.00",
+            "Mazda 2016 Enhanced Diagnostics": "$490.00",
+            "Ford 2013 Enhanced Diagnostics": "$490.00",
+            "Ford 2026 Enhanced": "$490.00",
+            "Mazda 2026 Enhanced": "$490.00",
+            "Mazda 2025 Enhanced": "$490.00"
+          }
+        },
+        {
           "timestamp": 1798136449124,
           "price": 320,
           "formattedPrice": "$320.00",
@@ -65277,6 +65294,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798160707195,
+          "price": 390,
+          "formattedPrice": "$390.00",
+          "inAppPurchases": {
+            "STANDARD ROCK KIT": "$0.00",
+            "A MAJOR'S LOW BLOW": "$0.00",
+            "BEAST OF SHADOWS": "$0.00",
+            "DEEP BLUE": "$0.00",
+            "BEEPING BOBBIE": "$0.00",
+            "CAMPBELL'S CANS": "$30.00",
+            "ISAAC'S NEW TONES": "$30.00",
+            "GROOVY GUT SHAKER": "$60.00",
+            "HIGH FIVE": "$30.00",
+            "DARK DUNGEON OF DESPAIR": "$30.00"
+          }
+        },
         {
           "timestamp": 1798136449124,
           "price": 390,
@@ -97296,6 +97330,25 @@
       "秘密書房精選輯第十四部-B": "$220.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798160707195,
+          "price": 60,
+          "formattedPrice": "$60.00",
+          "inAppPurchases": {
+            "白金方案（每三個月續訂）": "$360.00",
+            "白金方案（每月續訂）": "$150.00",
+            "支線第一章": "$120.00",
+            "擴充章節 R": "$120.00",
+            "擴充章節B": "$120.00",
+            "一小瓶迴響之核": "$33.00",
+            "擴充章節 U": "$120.00",
+            "擴充章節 I": "$120.00",
+            "支線第二章": "$120.00",
+            "擴充章節H": "$120.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797464801014,
@@ -158993,9 +159046,20 @@
       "formattedPrice": "免費",
       "Notes Writer Pro AI Assistant": "$60.00",
       "Nautilus Unlock All and AI": "$100.00",
-      "Nautilus Pro Lifetime": "$400.00"
+      "Nautilus Pro Lifetime": "$290.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798160707195,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Nautilus Unlock All and AI": "$400.00",
+            "Nautilus Pro Lifetime": "$290.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797826142463,
@@ -213899,7 +213963,7 @@
     ]
   },
   "1570440293": {
-    "name": "Irusu VR Player - Movie Player",
+    "name": "Irusu VR Cinema Player Pro",
     "maxPriceInfo": {
       "price": 60,
       "formattedPrice": "$60.00"
@@ -337497,6 +337561,23 @@
     "history": [
       [
         {
+          "timestamp": 1798160707195,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {
+            "英雄浮士德促銷": "$190.00",
+            "塔樓森林精靈大廳促銷": "$120.00",
+            "法術死亡裁決促銷": "$90.00",
+            "全塔禮包": "$690.00",
+            "英雄達莉雅促銷": "$90.00",
+            "塔樓貓頭鷹騎士促銷": "$90.00",
+            "塔 鍊金術師小屋 特惠": "$60.00",
+            "全法術禮包": "$390.00",
+            "全英雄禮包": "$790.00",
+            "法術變羊術促銷": "$90.00"
+          }
+        },
+        {
           "timestamp": 1798136449124,
           "price": 150,
           "formattedPrice": "$150.00",
@@ -344649,6 +344730,27 @@
           "timestamp": 1798105986081,
           "price": 30,
           "formattedPrice": "$30.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6842945190": {
+    "name": "修仙入魔記",
+    "maxPriceInfo": {
+      "price": 50,
+      "formattedPrice": "$50.00"
+    },
+    "minPriceInfo": {
+      "price": 50,
+      "formattedPrice": "$50.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798160707195,
+          "price": 50,
+          "formattedPrice": "$50.00",
           "inAppPurchases": {}
         }
       ]

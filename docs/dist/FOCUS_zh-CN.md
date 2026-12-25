@@ -1,12 +1,13 @@
 
 # 关注焦点
-当前已收录 `7` 个 `国家或地区` 和 `2550` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
+当前已收录 `7` 个 `国家或地区` 和 `2551` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
 > 特别说明：下表中 `❌` 表示在当前 `国家或地区` 的 `App Store` 不存在该应用<br/>
 >         如果列表中的某些应用频繁的在打折，吸引你安装使用，你也成功被吸引安装使用了，但最终使用体验却很差卸载了应用。对于类似情况欢迎反馈到 `Issue` ，同一个应用反馈的次数超过 `10` 次，该应用的折扣信息推送极有可能会被禁止<br/>
 >         目前被 ~~删除线~~ 标记的应用表示已被禁止推送通知<br/>
 
 |序号|App ID|添加方式|中国大陆（cn）|中国香港（hk）|中国澳门（mo）|中国台湾（tw）|美国（us）|土耳其（tr）|葡萄牙（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2551|6842945190|自动|❌|修仙入魔記|修仙入魔記|修仙入魔記|修仙入魔記|修仙入魔記|修仙入魔記|
 |2550|6850168516|自动|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|
 |2549|6843454779|自动|❌|Batalha de Sangue|Batalha de Sangue|Batalha de Sangue|Batalha de Sangue: Rap Battle|Batalha de Sangue: Rap Battle|Batalha de Sangue|
 |2548|6828347986|自动|Ripple Player|Ripple Player|Ripple Player|Ripple Player|Ripple Player|Ripple Player|Ripple Player|
@@ -885,7 +886,7 @@
 |1675|6740698426|自动|帝国传奇：像素英雄|Empires Game|Empires Game|Empires Game|Empires Game|Empires Game|Empires Game|
 |1674|364909484|自动|GOToronto: GO Transit Sidekick|GOToronto: GO Transit Sidekick|GOToronto: GO Transit Sidekick|GOToronto: GO Transit Sidekick|GOToronto: GO Transit Sidekick|GOToronto: GO Transit Sidekick|❌|
 |1673|714855554|自动|轮盘赌数十计算器|輪盤賭數十計算器|輪盤賭數十計算器|輪盤賭數十計算器|Roulette Dozens Calculator|Roulette Dozens Calculator|Calculadora roleta dúzias|
-|1672|1570440293|自动|Irusu VR Player - Movie Player|Irusu VR Player - Movie Player|Irusu VR Player - Movie Player|Irusu VR Player - Movie Player|Irusu VR Player - Movie Player|Irusu VR Player - Movie Player|Irusu VR Player - Movie Player|
+|1672|1570440293|自动|Irusu VR Cinema Player Pro|Irusu VR Cinema Player Pro|Irusu VR Cinema Player Pro|Irusu VR Cinema Player Pro|Irusu VR Cinema Player Pro|Irusu VR Cinema Player Pro|Irusu VR Cinema Player Pro|
 |1671|6757624445|自动|Device Lab|Device Lab|Device Lab|Device Lab|Device Lab|Device Lab|Device Lab|
 |1670|376374689|自动|❌|Doodle God™|Doodle God™|Doodle God™|Doodle God™|Doodle God™|Doodle God™|
 |1669|480941540|自动|❌|都市大亨物語|都市大亨物語|都市大亨物語|Venture Towns|Venture Towns|Venture Towns|
