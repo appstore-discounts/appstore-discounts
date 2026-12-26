@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/appstore-discounts/appstore-discounts/rss/us.xml</id>
     <title>App Store Discounts（US）</title>
-    <updated>2026-12-25T11:40:16.789Z</updated>
+    <updated>2026-12-26T02:44:16.398Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Eyelly wu</name>
@@ -21,7 +21,7 @@ feedId:157008699750812672+userId:73658201673997312
         <title type="html"><![CDATA[🎉 Welcome to subscribe to App Store Discounts]]></title>
         <id>welcomeus</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-12-25T11:40:16.789Z</updated>
+        <updated>2026-12-26T02:44:16.400Z</updated>
         <summary type="html"><![CDATA[Thank you for subscribing to our RSS feed. We are a community-driven project dedicated to bringing the latest App Store discount information to users worldwide. Our goal is to ensure that every user can stay up-to-date with the promotional activities of their favorite apps, whether it's price reductions on the apps themselves or limited-time promotions for in-app purchases. We will cover them all for you!]]></summary>
         <content type="html"><![CDATA[<p>Thank you for subscribing to our RSS feed. We are a community-driven project dedicated to bringing the latest App Store discount information to users worldwide. Our goal is to ensure that every user can stay up-to-date with the promotional activities of their favorite apps, whether it's price reductions on the apps themselves or limited-time promotions for in-app purchases. We will cover them all for you!</p><h1>About our RSS feed</h1><ul>
   <li>Focused on delivering App Store app discount information</li><li>Whenever an app's price drops or in-app purchases go on sale, we will promptly send you a notification</li><li>Each app's discount information is presented in a separate feed</li><li>The RSS feed is completely open-source, allowing you to view, contribute, and add your favorite apps at any time</li>
@@ -29,9 +29,9 @@ feedId:157008699750812672+userId:73658201673997312
     </entry>
     <entry>
         <title type="html"><![CDATA[Statistical Data Report]]></title>
-        <id>rankingusFri, 25 Dec 2026 11:40:16 GMT</id>
+        <id>rankingusSat, 26 Dec 2026 02:44:16 GMT</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-12-25T11:40:16.789Z</updated>
+        <updated>2026-12-26T02:44:16.400Z</updated>
         <summary type="html"><![CDATA[Latest Statistics Data Report]]></summary>
         <content type="html"><![CDATA[<h2>Country or Region Tracked</h2><ol>
   <li>Mainland China(CN)</li><li>Hong Kong, China(HK)</li><li>Macao, China(MO)</li><li>Taiwan, China(TW)</li><li>
@@ -97,6 +97,29 @@ feedId:157008699750812672+userId:73658201673997312
         <b>1</b>
       </td>
       <td>
+        <a href="https://appstore-discounts.eyelly.me/us/6463616555?lang=en">Ticket to Ride®</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>Total Times</span>：<b>4</b>
+          </li><li>
+            <span>Price</span>：<b>0</b>
+          </li><li>
+            <span>In-App Purchases</span><ol>
+              <li>
+                <i>Ultimate Bundle</i>：<b>4</b>
+              </li>
+            </ol>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>2</b>
+      </td>
+      <td>
         <a href="https://appstore-discounts.eyelly.me/us/1044950341?lang=en">Streaks Workout</a>
       </td>
       <td>
@@ -117,7 +140,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>2</b>
+        <b>3</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1062022008?lang=en">LumaFusion</a>
@@ -150,7 +173,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>3</b>
+        <b>4</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6469419567?lang=en">Overwinter Survival</a>
@@ -179,7 +202,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>4</b>
+        <b>5</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6812927976?lang=en">Enchanted Survival: Magic RPG</a>
@@ -196,7 +219,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>5</b>
+        <b>6</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6760948683?lang=en">Digline: Cozy Mining</a>
@@ -207,29 +230,6 @@ feedId:157008699750812672+userId:73658201673997312
             <span>Total Times</span>：<b>3</b>
           </li><li>
             <span>Price</span>：<b>3</b>
-          </li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>6</b>
-      </td>
-      <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6463616555?lang=en">Ticket to Ride®</a>
-      </td>
-      <td>
-        <ul>
-          <li>
-            <span>Total Times</span>：<b>3</b>
-          </li><li>
-            <span>Price</span>：<b>0</b>
-          </li><li>
-            <span>In-App Purchases</span><ol>
-              <li>
-                <i>Ultimate Bundle</i>：<b>3</b>
-              </li>
-            </ol>
           </li>
         </ul>
       </td>
@@ -4781,6 +4781,72 @@ feedId:157008699750812672+userId:73658201673997312
 </table>]]></content>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Ticket to Ride®]]></title>
+        <id>Ticket to Ride®-us-1798246552865</id>
+        <link href="https://appstore-discounts.eyelly.me/us/6463616555?lang=en"/>
+        <updated>2026-12-26T00:55:52.865Z</updated>
+        <summary type="html"><![CDATA[Ultimate Bundle: $39.99 → $29.99]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/6463616555?lang=en">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/76/0b/fe760bf7-dc76-6cde-95da-c3f596740a40/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg" />
+</a><h2>Discount Information</h2><h3>In-App Purchases</h3><ul>
+  <li>
+    <strong>Ultimate Bundle：</strong><span>$39.99</span> → <b>
+  <strong>$29.99</strong>
+</b><span>[$29.99 ~ $64.99]</span>
+  </li>
+</ul><h2>All Price Information</h2><p>
+  Price：<b>$4.99</b>
+</p><h3>In-App Purchases</h3><ul>
+  <li>
+    Round the World Ticket：<b>$49.99</b>
+  </li><li>
+    Ultimate Bundle：<b>$29.99</b>
+  </li><li>
+    1910 Ticket Pack：<b>$3.99</b>
+  </li><li>
+    Europe Expansion：<b>$14.99</b>
+  </li><li>
+    The Welcome Offer：<b>$34.99</b>
+  </li><li>
+    Ticket to Ride ChristmasBundle：<b>$9.99</b>
+  </li><li>
+    The Ultimate Bundle：<b>$34.99</b>
+  </li><li>
+    Europe Map：<b>$12.99</b>
+  </li>
+</ul><h2>Application Description</h2><p>
+  Play the ultimate digital version of the multi-award-winning modern classic board game Ticket to Ride! 
+
+Journey across various countries, connecting their vibrant cities and exploring their unique gameplay mechanics and bonuses on the way. 
+
+Ticket to Ride offers a variety of game modes to suit you. Want to get competitive? Head online to challenge other players around the world and climb the leaderboards, or play with friends further afield in a private game. Got a packed schedule? Set up or join an asynchronous game and play across multiple days – we’ll notify you when it is your turn, so you can go at your own pace. 
+
+Test out new strategies or keep it casual in single-player mode against state-of-the-art AI opponents. You can even make a game night of it with friends and family in couch play!
+
+Get to know a cast of unforgettable characters, each bringing their own tales to the table. Add new locomotives and carriages to your fleet with every expansion, and cement your name in railway history on the leaderboard! 
+
+Become a railway legend in the iconic, fan-favourite modern classic!
+
+
+HOW TO PLAY TICKET TO RIDE®:
+
+Players are dealt a number of tickets and must pick a certain number to keep (depending on the map). 
+Players are also dealt four train cards of various colours. This number can also vary depending on the map you’re playing on, but don’t worry – the AI takes care of this!
+Each turn, players can draw two train cards from the face-up pile, draw two train cards from the face-down pile, draw another ticket to complete, or use their train cards to claim a route! A claimed route is shown by placing train pieces along the route.
+When a player has three or fewer train pieces left, the last round starts. Whoever has the most points at the end of the game is the winner! 
+
+
+FEATURES
+A TRULY SOCIAL TAKE ON MULTIPLAYER – Play online with friends or enjoy a seamless matchmaking experience when you challenge players from around the world. Alternatively, take on your friend sitting right next to you in couch play – use the free Ticket to Ride Companion App to really boost your couch gaming session!
+PLAY AROUND YOUR BUSY DAY – Set up a game in async mode and play a game across multiple days.
+SINGLE-PLAYER MODE DRIVEN BY EXPERT AIs – Powered by an innovative adaptive AI system, single-player mode offers a challenge for new and experienced players alike. 
+AN IMMERSIVE EXPERIENCE – Every moment has been brought to life with beautiful graphics that will immerse you in the adventure. 
+STRATEGIC GAMEPLAY – Every game presents fresh challenges, and it’s your mission to work out the most efficient solutions. Collect points by completing tickets, linking destinations and building the longest route.
+
+Join the Marmalade Game Studio Discord server to connect with players, organise matches, see the latest news and updates, and take part in events!
+</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/f4/73/65f473d7-b2e0-121a-c69d-b3ac4eccdf46/72d9ae5e-e92f-4b73-9d1c-825929c76a46_TTR_mobile_screenshots_Aug24_2208x1242_02_eng.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/31/fd/4f31fdc2-0c57-f51c-4a4a-854ba69958ed/8a9d12f2-c8fb-4480-8ac8-5ed43ef1f7a8_TTR_mobile_screenshots_Aug24_2208x1242_03_eng.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/cd/bb/47cdbb49-12cd-9782-4b43-597a446c97ba/1641efb6-6498-425f-acad-3c28738b61f0_TTR_mobile_screenshots_Aug24_2208x1242_04_eng.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/c5/6a/98c56a59-1a6f-2d88-ca1b-dae63e070b53/15d4c33c-3cab-4285-bfc9-f560d55940f8_TTR_mobile_screenshots_Aug24_2208x1242_05_eng.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/b0/c9/66b0c9c3-d9c7-df21-3a0b-1775f1ec1192/f15f5ca5-24ff-4fb4-ae4c-928439d39fd8_TTR_mobile_screenshots_Aug24_2208x1242_06_eng.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/55/c8/3f55c8a7-0025-c295-1e43-aa57356296e2/4b0e7d4a-ce90-4839-b984-e2a27e81ddda_TTR_mobile_screenshots_Aug24_2208x1242_07_eng.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/cd/6c/3dcd6c70-8539-ce23-7851-5bfb455c4802/cc94c7f5-859d-46ba-9a22-2301e5aed802_TTR_mobile_screenshots_Aug24_2208x1242_08_eng.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/c1/9a/20c19a97-d9b8-d2a6-9101-5639b0158234/TTR_mobile_screenshots_oct24_2208x1242_08_eng.png/406x228bb.png" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/8b/80/7a8b8012-5565-1baa-e1b8-264950745af6/0b188bc0-6ddb-4d57-a1cb-ed57739c7fcc_TTR_mobile_screenshots_MainGame_March24_2732x2048_02_eng.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/a8/26/59a82669-4e72-6015-18ca-6f0928ebf4f7/4ae17a6e-11a0-4da6-84e2-0f57827c169d_TTR_mobile_screenshots_Aug24_2732x2048_03_eng.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/dd/e2/c9dde295-34cd-74da-b17b-be43e37a5f47/337c417c-12ef-4359-b486-9c59e307688f_TTR_mobile_screenshots_Aug24_2732x2048_04_eng.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/df/5e/a6df5edf-aefc-0ae7-9fd3-0f2b2457827c/b8c44360-db2c-41b0-b17d-7253154da4c7_TTR_mobile_screenshots_MainGame_March24_2732x2048_05_eng.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/f4/bd/94f4bdbf-1b28-8d10-e8f4-8f3754b45140/2dbb4ec2-7d77-4420-9c5c-50a58d01604b_TTR_mobile_screenshots_MainGame_March24_2732x2048_06_eng.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/a3/d8/9da3d872-e83f-5dcd-886a-714955bb1282/0ec7329c-2d3c-4abc-abeb-14a78a9b2a1c_TTR_mobile_screenshots_MainGame_March24_2732x2048_07_eng.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/3d/86/c13d864d-b59b-1402-f931-c6c411c53480/1241cf6c-1ebb-41b0-9184-d1ef692102dc_TTR_mobile_screenshots_MainGame_March24_2732x2048_08_eng.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/11/d8/f811d8f7-7aaf-54c5-45ef-76f020d2671a/TTR_mobile_screenshots_out24_2732x2048_08_eng.png/552x414bb.png" />]]></content>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[SALT PILGRIM]]></title>
         <id>SALT PILGRIM-us-1798192527351</id>
         <link href="https://appstore-discounts.eyelly.me/us/6819187251?lang=en"/>
@@ -6567,278 +6633,5 @@ Visit us at thix.co
 Comments or Questions
 support@thixlab.com
 </p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/7c/9d/a27c9d2d-4f75-1c24-cfdb-0b50f67dd82a/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/d2/aa/d3d2aaa7-b60e-7278-a315-3bdc0aa640b0/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/1a/c0/261ac0e9-c742-6f48-0a01-a7dc21d8e268/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/23/59/3e2359e4-ae2b-857a-f93a-4668f2d421c2/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/0a/b4/440ab437-24f5-7931-8853-0c236eb3305d/pr_source.png/406x228bb.png" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/81/ed/2381edc6-9d2d-4d42-26c9-81a2048e60a1/mzl.kgjlacot.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/41/0e/81410ee3-09a9-c6f4-293e-d6457bdb34c2/mzl.dupffglj.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/ba/92/74ba92b8-c7dd-2258-f742-632e4159c336/mzl.uuasjqsm.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/a8/40/86a84035-6984-d689-e8b5-20c0580bd93e/mzl.ugysoihj.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/59/e7/6259e7b8-52b9-670b-e0fe-28d9e09f0fa8/mzl.azumlxxn.png/552x414bb.png" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bass Modes Symmetry School]]></title>
-        <id>Bass Modes Symmetry School-us-1797987784146</id>
-        <link href="https://appstore-discounts.eyelly.me/us/441142802?lang=en"/>
-        <updated>2026-12-23T01:03:04.146Z</updated>
-        <summary type="html"><![CDATA[Price: $16.99 → $9.99]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/441142802?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/f9/cc/99/f9cc99fd-158a-ad1a-861e-f55511bf1d94/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/60x60bb.jpg" />
-</a><h2>
-  Discount Information（Price：<span>$16.99</span> → <b>
-  <strong>$9.99</strong>
-</b><span>[$9.99 ~ $16.99]</span>）
-</h2><h2>All Price Information</h2><p>
-  Price：<b>$9.99</b>
-</p><h2>Application Description</h2><p>
-  If you love music and want to master your bass guitar in perfection like Richard Bona, Stanley Clarke, John Patitucci, Billy Sheehan, Victor Wooten, Gary Willis, or even better, then you just need to have this app!!!
-
-Demo video: http://www.youtube.com/watch?v=2LPNsS2F6bs
-
-This app is a great collection of bass guitar modes, that gives you an excellent original material for improvisations and solo on the bass! Bass Modes Symmetry School is a triple horizontal system, in which modes are played with three notes on each string. Today many progressive bass guitarists use the wide extended fingering instead of usual traditional. This school presents "horizontal-extended" fingering, that helps you to perform modes in 1-2 octaves bound. The material in this school is also irreplaceable if you want to master a shredding bass technique. The app will be useful as for beginners, so for professionals!
-
-●●●●● Bass Modes Symmetry School features: 
---------------------------------------
-- 3-notes-per-string approach works perfectly for bass
-- Easy learning of modes
-- Ability to achieve fast performance speed (●SHREDDING●)
-- Theoretical and practical usage for guitar, bass and piano players
-- Given material works best with jazz but also can be used for latin, pop, funk, rock, etc. 
-- This school will work for a beginner as well as for intermediate and advanced players. 
-
-●●●●● App Features: 
------------------- 
-● 322 + 23 (new) types of different bass modes, which can be easily transposed, resulting in about 3,800 of total modes!
-● Harmony feature: you can see and listen to the chords, over which given modes can be played. More information about these chords you can find in our "International Guitar Chords 1 & 2" apps 
-● Every mode is provided with corresponding optimal fingerings for your comfort 
-● Transpose modes to any desired key by dragging notes on the screen with your finger
-● Metrotone with adjustable tempo and time signature can be used as a trainer
-● 5 different Metrotone click sounds at your choice
-● Cursor can display note names or fingering (selectable) 
-● Notes can display note names or fingering (selectable)
-● Sharp and flat signatures correspond to the current mode's key  
-● Fast cycled playback of modes with adjustable tempo
-● Slow step-by-step playback of modes for easier learning 
-● Six selectable harmony timbres to choose from 
-● Stereo Chorus FX for harmony chords at your choice
-● Reverb effect, applied to bass guitar and harmony (adjustable)
-● designed both for iPhone and iPad
-
-● iOS 10 and up compatible
- 
-For support and full documentation on this and other our products please visit our website: 
----------------------------------- 
-http://www.fonexsis.com
----------------------------------- 
-
-With respect, 
-Fonexsis Creative Group.
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/2a/f9/b1/2af9b181-1a61-4266-a256-9cb7808eb575/2697b9a3-5107-4701-a163-3ec72ad198bd_Spart1.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/08/03/18/0803187e-b972-1a8b-b17a-491200eb218a/eac52098-d175-4313-82eb-244d56e3bb7f_Spart2.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/53/5e/af/535eaf65-dd14-1a2e-146a-e6270d28b92c/37a3e561-22c7-4758-bc2c-c8408315a8bd_Spart3.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/aa/8a/fa/aa8afa62-0d17-214f-b979-178656ad3dd0/9e7f2eb2-2df9-41c3-a11d-a40693775d62_Spart4.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/4b/e0/3c/4be03c58-b1e5-7951-7bcb-ca6aabe8e405/cd609484-41e7-419a-b752-43a3fe037647_Spart5.jpg/392x696bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/ea/8e/d2/ea8ed21e-f83e-ab28-b278-ea7727ec1d7e/245e6fad-06d0-4e11-9e23-0242da154d10_SIpad1.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/2c/96/cc/2c96ccce-4f99-21c2-e076-bb4fbcf940c1/11edcd0e-58b2-4a4c-b76d-ca37843d1a90_SIpad2.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/5a/1f/1a/5a1f1a69-f498-8241-7ce9-6b94621140d3/0e3dd55a-522f-441a-b297-195a20a83bce_SIpad3.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/e5/d9/bb/e5d9bb78-2350-8f5f-2152-53bd907fa7aa/9a47bd62-3363-4034-96c1-1004dece8188_SIpad4.jpg/552x414bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/71/e5/5c/71e55ccb-05e9-c088-5e87-92b393a4da86/d0274f02-9583-4cd8-ae93-77c7abefbf2f_SIpad5.jpg/552x414bb.jpg" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Earlet - All-Day Watch Agent]]></title>
-        <id>Earlet - All-Day Watch Agent-us-1797972085622</id>
-        <link href="https://appstore-discounts.eyelly.me/us/6822574853?lang=en"/>
-        <updated>2026-12-22T20:41:25.622Z</updated>
-        <summary type="html"><![CDATA[Take My Money · Monthly: $149.99 → $14.99]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/6822574853?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/45/ef/3445efaf-a2bd-14f5-0aa3-f2e91b807e8e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/60x60bb.jpg" />
-</a><h2>Discount Information</h2><h3>In-App Purchases</h3><ul>
-  <li>
-    <strong>Take My Money · Monthly：</strong><span>$149.99</span> → <b>
-  <strong>$14.99</strong>
-</b><span>[$0.99 ~ $149.99]</span>
-  </li>
-</ul><h2>All Price Information</h2><p>
-  Price：<b>$0.99</b>
-</p><h3>In-App Purchases</h3><ul>
-  <li>
-    Take My Money · Monthly：<b>$14.99</b>
-  </li><li>
-    Take My Money · Once：<b>$14.99</b>
-  </li>
-</ul><h2>Application Description</h2><p>
-  People rarely forget because they need more reminders.
-Stopping to pull out your phone and jot a note isn't how real life works.
-
-Earlet (formerly FanEar) didn't start as a business. I have ADHD, and things said in passing fall right out of my head. I sell Wuchang rice by day and build it at night, wanting a tool I can fix when it feels off.
-
-I ran my Oct 21–27 recordings through it, and it pulled out 118 things I'd promised to do. A lot I never remembered or wrote down.
-
-Under two months after launch, nearly 500 users helped fix the rough edges. Their names are on "Thanks to these users" in Settings. By 3.0, it's more than a voice-to-text recorder.
-
-■ Ask from your wrist, no phone needed
-Earlet used to just remember quietly. In 3.0, you speak and it gets to work.
-• While your Watch records, say "Hey Earlet", feel a tap, and ask.
-• Take notes, set reminders, reschedule ("hold off, I'm leaving at 5:15"), or ask about past chats.
-• It won't talk back. Results show up as a card on Home, and anything can be undone.
-My 61 hours of real recordings in November had 0 false wakes.
-
-■ It handles the follow-up after you talk
-• To-dos: Promises you make or get become tasks with the exact words attached. Tap to play.
-• Reminders: By time, after you wake, arriving or leaving, or talking to someone. "Time to leave" checks movement and stays quiet once you're moving.
-• Meetings: When one ends, you get a summary, mind map, and each person's views. Quotes show who spoke and when (tap to play). Long-press a point for its source, or hold and speak to rewrite.
-• Look-ups: Say "I'll look that up" and a sourced answer waits on Home, ready to share as an image.
-
-■ Record all day, even when interrupted
-Open Earlet on your Watch to record. If a call or alarm cuts in, it picks back up. On Oct 28, I recorded 13.5 hours from 60% battery through 3 interruptions, resuming within 6 seconds each time.
-No speakerphone for calls: hold your iPhone to your ear with your Watch hand, and the other side gets transcribed too.
-
-■ See the people around you, and yourself
-• Look back › People: A map at the top shows who spends time together across family, coworkers, and clients. Tap for your history.
-• "Replay this day": See where you went and what you said on a timeline, saved as a subtitled voice video.
-• "How Earlet sees you": No quiz. Everyday words build a profile of your traits, contrasting sides, and MBTI.
-
-■ What you pay and how AI accounts work
-• Buy once and keep every feature. In-app tips are voluntary and add no features.
-• Summaries, to-dos, and calling Earlet use your own AI account, paid to the provider. If setup trips you up, email or join Discord for help.
-• Record and transcribe without AI. On-device transcription costs nothing extra and tells speakers apart since 3.0. For better accuracy, go with cloud transcription.
-
-■ Your recordings don't come to me
-I don't want your recordings or transcripts.
-• Audio and text stay on your iPhone and in your iCloud.
-• Transcription and AI requests go right to your chosen providers, not my servers.
-• No accounts, no ad tracking.
-• App usage (which screens you open) and crash logs go to the developer for analytics and fixes. Turn this off anytime in Settings.
-
-■ Before you start
-• Needs iPhone (iOS 17+). Apple Watch recommended for all-day use.
-• "Hey Earlet" needs Watch Series 6, SE (2nd gen), Ultra, or later, recording with Earlet in the foreground.
-• Always tell others and get consent before recording them.
-
-Privacy Policy: https://fanear.fandao.dev/privacy/
-Terms of Use: https://fanear.fandao.dev/terms/
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/d0/4f/5bd04f5a-580c-f5c0-d243-05c8d4a68617/01.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/af/b9/a1afb9f4-3c8a-a04a-a30d-834c25611065/02.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/75/3c/ac753ce2-6f6b-d009-3695-6efdf5108121/03.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/62/0d/ed620ddd-e51c-1620-05a8-e771382ae845/04.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/0f/08/a00f087b-538b-fea1-8015-b9e7af16ba90/05.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/78/7e/c7787e88-c12f-aa65-df7d-acc36ba50190/06.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/25/1f/41251f10-1d55-152d-76d6-eeb0b72c37d2/07.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/c0/9f/6dc09f41-50f8-1118-6b5c-770c0ee4cb57/08.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/da/61/65da61a7-8cdf-e548-e84f-39053b351fca/09.png/320x480bb.jpg" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Earlet - All-Day Watch Agent]]></title>
-        <id>Earlet - All-Day Watch Agent-us-1797946360003</id>
-        <link href="https://appstore-discounts.eyelly.me/us/6822574853?lang=en"/>
-        <updated>2026-12-22T13:32:40.003Z</updated>
-        <summary type="html"><![CDATA[Take My Money · Once: $14.99 → $0.99]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/6822574853?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/45/ef/3445efaf-a2bd-14f5-0aa3-f2e91b807e8e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/60x60bb.jpg" />
-</a><h2>Discount Information</h2><h3>In-App Purchases</h3><ul>
-  <li>
-    <strong>Take My Money · Once：</strong><span>$14.99</span> → <b>
-  <strong>$0.99</strong>
-</b><span>[$0.99 ~ $14.99]</span>
-  </li>
-</ul><h2>All Price Information</h2><p>
-  Price：<b>$0.99</b>
-</p><h3>In-App Purchases</h3><ul>
-  <li>
-    Take My Money · Once：<b>$0.99</b>
-  </li><li>
-    Take My Money · Monthly：<b>$149.99</b>
-  </li>
-</ul><h2>Application Description</h2><p>
-  People rarely forget because they need more reminders.
-Stopping to pull out your phone and jot a note isn't how real life works.
-
-Earlet (formerly FanEar) didn't start as a business. I have ADHD, and things said in passing fall right out of my head. I sell Wuchang rice by day and build it at night, wanting a tool I can fix when it feels off.
-
-I ran my Oct 21–27 recordings through it, and it pulled out 118 things I'd promised to do. A lot I never remembered or wrote down.
-
-Under two months after launch, nearly 500 users helped fix the rough edges. Their names are on "Thanks to these users" in Settings. By 3.0, it's more than a voice-to-text recorder.
-
-■ Ask from your wrist, no phone needed
-Earlet used to just remember quietly. In 3.0, you speak and it gets to work.
-• While your Watch records, say "Hey Earlet", feel a tap, and ask.
-• Take notes, set reminders, reschedule ("hold off, I'm leaving at 5:15"), or ask about past chats.
-• It won't talk back. Results show up as a card on Home, and anything can be undone.
-My 61 hours of real recordings in November had 0 false wakes.
-
-■ It handles the follow-up after you talk
-• To-dos: Promises you make or get become tasks with the exact words attached. Tap to play.
-• Reminders: By time, after you wake, arriving or leaving, or talking to someone. "Time to leave" checks movement and stays quiet once you're moving.
-• Meetings: When one ends, you get a summary, mind map, and each person's views. Quotes show who spoke and when (tap to play). Long-press a point for its source, or hold and speak to rewrite.
-• Look-ups: Say "I'll look that up" and a sourced answer waits on Home, ready to share as an image.
-
-■ Record all day, even when interrupted
-Open Earlet on your Watch to record. If a call or alarm cuts in, it picks back up. On Oct 28, I recorded 13.5 hours from 60% battery through 3 interruptions, resuming within 6 seconds each time.
-No speakerphone for calls: hold your iPhone to your ear with your Watch hand, and the other side gets transcribed too.
-
-■ See the people around you, and yourself
-• Look back › People: A map at the top shows who spends time together across family, coworkers, and clients. Tap for your history.
-• "Replay this day": See where you went and what you said on a timeline, saved as a subtitled voice video.
-• "How Earlet sees you": No quiz. Everyday words build a profile of your traits, contrasting sides, and MBTI.
-
-■ What you pay and how AI accounts work
-• Buy once and keep every feature. In-app tips are voluntary and add no features.
-• Summaries, to-dos, and calling Earlet use your own AI account, paid to the provider. If setup trips you up, email or join Discord for help.
-• Record and transcribe without AI. On-device transcription costs nothing extra and tells speakers apart since 3.0. For better accuracy, go with cloud transcription.
-
-■ Your recordings don't come to me
-I don't want your recordings or transcripts.
-• Audio and text stay on your iPhone and in your iCloud.
-• Transcription and AI requests go right to your chosen providers, not my servers.
-• No accounts, no ad tracking.
-• App usage (which screens you open) and crash logs go to the developer for analytics and fixes. Turn this off anytime in Settings.
-
-■ Before you start
-• Needs iPhone (iOS 17+). Apple Watch recommended for all-day use.
-• "Hey Earlet" needs Watch Series 6, SE (2nd gen), Ultra, or later, recording with Earlet in the foreground.
-• Always tell others and get consent before recording them.
-
-Privacy Policy: https://fanear.fandao.dev/privacy/
-Terms of Use: https://fanear.fandao.dev/terms/
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/d0/4f/5bd04f5a-580c-f5c0-d243-05c8d4a68617/01.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/af/b9/a1afb9f4-3c8a-a04a-a30d-834c25611065/02.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/75/3c/ac753ce2-6f6b-d009-3695-6efdf5108121/03.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/62/0d/ed620ddd-e51c-1620-05a8-e771382ae845/04.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/0f/08/a00f087b-538b-fea1-8015-b9e7af16ba90/05.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/78/7e/c7787e88-c12f-aa65-df7d-acc36ba50190/06.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/25/1f/41251f10-1d55-152d-76d6-eeb0b72c37d2/07.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/c0/9f/6dc09f41-50f8-1118-6b5c-770c0ee4cb57/08.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/da/61/65da61a7-8cdf-e548-e84f-39053b351fca/09.png/320x480bb.jpg" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mutropolis mobile]]></title>
-        <id>Mutropolis mobile-us-1797946360003</id>
-        <link href="https://appstore-discounts.eyelly.me/us/1664728315?lang=en"/>
-        <updated>2026-12-22T13:32:40.003Z</updated>
-        <summary type="html"><![CDATA[Price: $4.99 → $3.99]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/1664728315?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/3d/e5/813de5e1-f201-54e8-3f0f-e7d66bcfe00b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg" />
-</a><h2>
-  Discount Information（Price：<span>$4.99</span> → <b>
-  <strong>$3.99</strong>
-</b><span>[$3.99 ~ $4.99]</span>）
-</h2><h2>All Price Information</h2><p>
-  Price：<b>$3.99</b>
-</p><h2>Application Description</h2><p>
-  MUTROPOLIS is a lovely sci-fi adventure set on the abandoned Planet Earth. Play as Henry Dijon (hero, nerd, detective) in search of a legendary lost city. Begin a gorgeous, hand-drawn quest. Uncover weird ancient artifacts. And PLEASE don’t get obliterated by an ageless evil. You’ve been warned.
-It is the year 5000, and the greatest achievements in human history are forgotten. The pyramids, the Mona Lisa, The Fresh Prince of Bel Air – forgotten.
-Forgotten by everyone except Henry Dijon and his ragtag team of archaeologists. They left Mars to dig up lost treasures on the wild and inhospitable Planet Earth. Life is sweet, until Henry’s professor is kidnapped, and thing start to get... weird.
-Join Henry on a freewheeling adventure through the ruins of our civilization. Ask questions like, “Who was this Sony Walkman? And where did he walk?” Unearth extraordinary relics, rescue Professor Totel, and be the first to enter the legendary city of Mutropolis.
-One more thing - the gods of ancient Egypt are real and they’re trying to destroy humanity. - Have fun!
-
-Features
-• 50+ hand-drawn scenes, crammed with cute, weird characters.
-• Full voice over in English, text localizations in Spanish, German, French, Italian, Portuguese, Russian and Korean.
-• Archaeological puzzles with a sci-fi twist.
-• TONS OF LOVE!
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/24/bd/3824bd87-e723-1143-d79d-ba674f9a0978/daf87557-8d03-499c-8c1a-7f8b33e18e22_IMG_1858.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/04/78/1e047866-1b15-4b14-3719-7dcfbb5e9437/e97881b2-a1c8-41e0-90e6-53a039693a0a_IMG_1864.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/1e/bf/a11ebfba-5e61-c8ab-578e-ce88e3185889/7715ab6b-9cdd-4787-b780-3f002e132743_IMG_1865.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/c0/0a/6dc00af3-5861-d7fd-8a58-801e4d7c0749/e7a44565-af4c-44c5-bdbd-ef544ae3f34e_IMG_1861.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/cf/61/08cf6107-8b42-4e2e-c745-8de6aa2da873/cfbb5347-bf19-4055-a8b3-3a8cee4d4f02_IMG_1862.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/6b/ef/e46bef14-ac88-44ff-291b-b2ae5b8250f3/387d667d-8884-46ce-bf78-da38e3fc1de8_IMG_1860.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/db/55/addb5585-c058-e304-9e35-650e4631f2fc/c8ce533a-ea3e-4cac-929c-4dced7059007_IMG_1859.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/96/a2/35/96a23550-a78f-6e82-7bc9-a950a612b310/043a9f9d-a239-4513-bf30-0f76789af615_IMG_1867.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/5a/6e/d75a6e97-b659-0de6-bfd7-222f481b7f07/e3e4c12a-19af-49bc-9cfa-2c0f4118e9e4_IMG_1855.jpg/406x228bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/96/6a/a8966a7a-163b-4bed-a6db-d7b7551c7b17/cb6648b1-4b95-4c24-9e3d-0452aa3442bc_IMG_1863.jpg/406x228bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/fa/9a/10fa9a93-7f5c-2ef5-1dce-d42ac433bcc2/644b1d46-6fa2-4d18-862f-03b0cbc7f865_IMG_1858.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/7a/54/ac7a547d-d8dd-4dfd-96cc-2f9928032eff/9b16f150-6f95-481f-b045-602d31b389d1_IMG_1861.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/e0/a8/23e0a85b-8faf-995d-cb78-55cee8b4e7c9/a46c8648-44d3-478f-9935-e8d629db5922_IMG_1855.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/8a/b3/ca8ab320-0480-e696-095e-a2299b76f018/a7530173-de15-4a22-bbda-716ce0b6de2a_IMG_1865.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/5a/d7/a75ad7c1-230b-b798-94f4-22a8c88ff012/1ab71509-7580-486e-9723-1013a46ffb0c_IMG_1860.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/1f/02/871f0221-ba77-964c-a53f-55923346b9b9/c3411717-1e5c-4de1-bf81-18bb75c4a0fd_IMG_1864.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/5e/a1/a65ea1c3-ec6a-2111-b9b3-7c63daf859b1/85a4609e-57b0-449c-aef1-58da84ea3377_IMG_1862.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/c1/e1/6bc1e14a-2280-dcbf-bfcf-6cf46519207c/4632978d-7119-4880-911a-9a49df4b123b_IMG_1863.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/88/35/4b883554-45dc-4cf3-aaf4-5b93dafbb9d6/d9967780-405c-4ec3-a6d4-984c696f92de_IMG_1867.jpg/360x480bb.jpg" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Overwinter Survival]]></title>
-        <id>Overwinter Survival-us-1797946360003</id>
-        <link href="https://appstore-discounts.eyelly.me/us/6469419567?lang=en"/>
-        <updated>2026-12-22T13:32:40.003Z</updated>
-        <summary type="html"><![CDATA[Price: $1.99 → $0.99]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/6469419567?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/b9/52/e0b952b9-dd03-89a6-1d23-ced125ddbba4/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/60x60bb.jpg" />
-</a><h2>
-  Discount Information（Price：<span>$1.99</span> → <b>
-  <strong>$0.99</strong>
-</b><span>[$0.99 ~ $1.99]</span>）
-</h2><h2>All Price Information</h2><p>
-  Price：<b>$0.99</b>
-</p><h3>In-App Purchases</h3><ul>
-  <li>
-    Elite Pack：<b>$2.99</b>
-  </li><li>
-    Standard Pack：<b>$0.49</b>
-  </li><li>
-    Premium Pack：<b>$1.99</b>
-  </li><li>
-    Advanced Pack：<b>$0.99</b>
-  </li>
-</ul><h2>Application Description</h2><p>
-  Overwinter Survival is a card-based survival game in which you are stranded on the glaciers of Greenland.
-
-The cold and loneliness ensnare you after your plane breaks down for an unknown reason, leaving you crashed on Greenland's glaciers and seeking shelter at a nearby cabin. Now you must hunt, craft tools and items, and keep your stove fueled to survive in the cold.
-
-In Overwinter Survival, you must use the cards you're dealt to stay alive. You can only use one card per round. With Lady Luck at the helm, no two journeys will be the same.
-
-Fish in the glaciers, hunt with your spear and craft an axe at your workshop to become a lumberjack. To get out of this frozen hell and see your family once again, you must stay alive and repair your plane. 
-
-Experience a unique journey each time you play with randomly generated card decks and test your survival skills while pushing your luck amidst the frozen glaciers.
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/42/91/ea42917a-87ff-9414-320c-602dde9a5de9/daafa34f-4ae8-45f7-9a74-0d2d92708f0d_111.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/e0/93/23e09331-6768-4425-f12b-45378fd5b888/5afa3020-620c-47c9-bdfa-e2f537b35b1e_222.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/96/17/9f9617ca-2068-3661-9a8f-8f8e6d5a82c1/62567886-a9d4-4d5a-b16a-1b689d1f12e8_333.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/cf/3c/9ecf3ccb-b32b-f2b1-9904-18688273f342/3d78518e-8059-473f-8e7f-0a0c7f7dfd1d_444.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/bb/67/93bb67c7-2fe0-b947-3bea-e4467a6fdcf0/32a50892-2052-40a8-8acd-995989240587_555.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/ad/76/bfad76cb-a2c7-35b8-b6e3-e77d30f655bf/062ff617-573c-4b4c-9300-bbe1dd60b199_666.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/54/49/4c544973-9ff2-32b5-b073-1bd8533a9d09/cdbb0737-aec4-45af-a57e-e7cd7dba201d_888.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/e8/4d/35e84db8-003c-b184-e826-802d2cc87c3f/a5aa16d3-849b-458f-bb97-0043f91e531e_777.png/392x696bb.png" />]]></content>
     </entry>
 </feed>

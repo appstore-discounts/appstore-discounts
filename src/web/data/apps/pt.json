@@ -4843,7 +4843,7 @@
   {
     "trackId": 727544019,
     "region": "pt",
-    "timestamp": 1798160707195,
+    "timestamp": 1798246552865,
     "discounts": [],
     "price": 5.99,
     "formattedPrice": "5,99 €",
@@ -5480,10 +5480,10 @@
   {
     "trackId": 857607006,
     "region": "pt",
-    "timestamp": 1792192561757,
+    "timestamp": 1798246552865,
     "discounts": [],
-    "price": 3.99,
-    "formattedPrice": "3,99 €",
+    "price": 1.99,
+    "formattedPrice": "1,99 €",
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id857607006",
     "trackName": "Triple A HD - Touch Visualizer",
@@ -18446,14 +18446,15 @@
   {
     "trackId": 6463616555,
     "region": "pt",
-    "timestamp": 1797946360003,
+    "timestamp": 1798246552865,
     "discounts": [],
     "price": 4.99,
     "formattedPrice": "4,99 €",
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id6463616555",
     "trackName": "Ticket to Ride®",
-    "firstRecordedAt": 1761797674362
+    "firstRecordedAt": 1761797674362,
+    "notificationDisabled": true
   },
   {
     "trackId": 6463710522,
