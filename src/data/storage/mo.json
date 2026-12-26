@@ -5169,6 +5169,14 @@
     "history": [
       [
         {
+          "timestamp": 1798277284083,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1798192527351,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -16199,6 +16207,37 @@
           "formattedPrice": "USD 5.99",
           "inAppPurchases": {
             "Tip": "USD 0.99"
+          }
+        }
+      ]
+    ]
+  },
+  "430807521": {
+    "name": "SprintTimer - Photo Finish",
+    "maxPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99",
+      "SprintTimer Pro": "USD 4.99",
+      "SprintTimer Pro (unlimited)": "USD 19.99",
+      "SprintTimerPro (upgrade)": "USD 4.99"
+    },
+    "minPriceInfo": {
+      "price": 4.99,
+      "formattedPrice": "USD 4.99",
+      "SprintTimer Pro": "USD 4.99",
+      "SprintTimer Pro (unlimited)": "USD 19.99",
+      "SprintTimerPro (upgrade)": "USD 4.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798277284083,
+          "price": 4.99,
+          "formattedPrice": "USD 4.99",
+          "inAppPurchases": {
+            "SprintTimer Pro": "USD 4.99",
+            "SprintTimer Pro (unlimited)": "USD 19.99",
+            "SprintTimerPro (upgrade)": "USD 4.99"
           }
         }
       ]
@@ -105158,6 +105197,23 @@
     "history": [
       [
         {
+          "timestamp": 1798277284083,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "Miku": "USD 9.99",
+            "ConneR": "USD 9.99",
+            "Xenon": "USD 9.99",
+            "9 Characters": "USD 34.99",
+            "CAPSO": "USD 9.99",
+            "Cherry": "USD 9.99",
+            "Nora": "USD 9.99",
+            "Emotion Samples 01": "USD 4.99",
+            "Game Disc vol.1": "USD 4.99",
+            "JOE": "USD 9.99"
+          }
+        },
+        {
           "timestamp": 1798246552865,
           "price": 1.99,
           "formattedPrice": "USD 1.99",
@@ -112813,6 +112869,14 @@
       "formattedPrice": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798277284083,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1778125750014,
@@ -198214,7 +198278,7 @@
     ]
   },
   "6698876690": {
-    "name": "WristTube+ Player for YouTube",
+    "name": "WristTube+ Smart Video Player",
     "maxPriceInfo": {
       "price": 2.99,
       "formattedPrice": "USD 2.99"
@@ -233975,6 +234039,27 @@
           "timestamp": 1798160707195,
           "price": 1.99,
           "formattedPrice": "USD 1.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6850436377": {
+    "name": "方程式練習",
+    "maxPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "USD 2.99"
+    },
+    "minPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "USD 2.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798277284083,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
           "inAppPurchases": {}
         }
       ]

@@ -1,12 +1,14 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2551` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2553` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2553|430807521|Automatic|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|
+|2552|6850436377|Automatic|方程练习|方程式練習|方程式練習|方程式練習|Equations: Balance & Solve|Equations: Balance & Solve|Equações com balança|
 |2551|6842945190|Automatic|❌|修仙入魔記|修仙入魔記|修仙入魔記|修仙入魔記|修仙入魔記|修仙入魔記|
 |2550|6850168516|Automatic|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|The Last Elevator!|
 |2549|6843454779|Automatic|❌|Batalha de Sangue|Batalha de Sangue|Batalha de Sangue|Batalha de Sangue: Rap Battle|Batalha de Sangue: Rap Battle|Batalha de Sangue|
@@ -1854,7 +1856,7 @@ So far, we've covered `7` `Countries or Regions` and  `2551` `Apps` <br />Push n
 |707|1616391834|Automatic|合成游戏合集：含合成大西瓜、2048和合成神龙经典游戏|合成游戏合集：含合成大西瓜、2048和合成神龙经典游戏|合成游戏合集：含合成大西瓜、2048和合成神龙经典游戏|合成游戏合集：含合成大西瓜、2048和合成神龙经典游戏|❌|❌|❌|
 |706|1668418644|Automatic|大事記帳 - 阻止你花過多的錢|大事記帳 - 阻止你花過多的錢|大事記帳 - 阻止你花過多的錢|大事記帳 - 阻止你花過多的錢|大事記帳 - 阻止你花過多的錢|大事記帳 - 阻止你花過多的錢|❌|
 |705|6477756843|Automatic|❌|Final Girl Companion|Final Girl Companion|Final Girl Companion|Final Girl Companion|Final Girl Companion|Final Girl Companion|
-|704|6698876690|Automatic|WristTube+ Player for YouTube|WristTube+ Player for YouTube|WristTube+ Player for YouTube|WristTube+ Player for YouTube|WristTube+ Player for YouTube|WristTube+ Player for YouTube|WristTube+ Player for YouTube|
+|704|6698876690|Automatic|WristTube+ Smart Video Player|WristTube+ Smart Video Player|WristTube+ Smart Video Player|WristTube+ Smart Video Player|WristTube+ Smart Video Player|WristTube+ Smart Video Player|WristTube+ Smart Video Player|
 |703|6742457882|Automatic|Deco: Wallpaper & Stickers|Deco: Wallpaper & Stickers|Deco: Wallpaper & Stickers|Deco: Wallpaper & Stickers|Deco: Wallpaper & Stickers|Deco: Wallpaper & Stickers|Deco: Wallpaper & Stickers|
 |702|6471914901|Automatic|Lux: AdBlock + PiP for YouTube|Lux: AdBlock + PiP for YouTube|Lux: AdBlock + PiP for YouTube|Lux: AdBlock + PiP for YouTube|Lux: AdBlock + PiP for YouTube|Lux: AdBlock + PiP for YouTube|Lux: AdBlock + PiP for YouTube|
 |701|300132735|Automatic|专业万年历经典版 - 十三行作品|專業萬年曆經典版 - 十三行作品|專業萬年曆經典版 - 十三行作品|專業萬年曆經典版 - 十三行作品|專業萬年曆經典版 - 十三行作品|專業萬年曆經典版 - 十三行作品|專業萬年曆經典版 - 十三行作品|

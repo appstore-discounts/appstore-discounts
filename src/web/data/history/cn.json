@@ -21218,6 +21218,39 @@
       ]
     ]
   },
+  "430807521": {
+    "trackId": 430807521,
+    "trackName": "SprintTimer - Photo Finish",
+    "region": "cn",
+    "maxPriceInfo": {
+      "price": 38,
+      "formattedPrice": "¥38.00",
+      "SprintTimer Pro": "¥35.00",
+      "SprintTimer Pro (unlimited)": "¥148.00",
+      "SprintTimerPro (upgrade)": "¥35.00"
+    },
+    "minPriceInfo": {
+      "price": 38,
+      "formattedPrice": "¥38.00",
+      "SprintTimer Pro": "¥35.00",
+      "SprintTimer Pro (unlimited)": "¥148.00",
+      "SprintTimerPro (upgrade)": "¥35.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798277284083,
+          "price": 38,
+          "formattedPrice": "¥38.00",
+          "inAppPurchases": {
+            "SprintTimer Pro": "¥35.00",
+            "SprintTimer Pro (unlimited)": "¥148.00",
+            "SprintTimerPro (upgrade)": "¥35.00"
+          }
+        }
+      ]
+    ]
+  },
   "431033044": {
     "trackId": 431033044,
     "trackName": "Phone Drive - 云储存管理和文件共享",
@@ -21750,6 +21783,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798277284083,
+          "price": 88,
+          "formattedPrice": "¥88.00",
+          "inAppPurchases": {
+            "Tuned 808 Bass": "¥8.00",
+            "Acoustic Guitars": "¥8.00",
+            "Voices": "¥8.00",
+            "Amped Guitar & Bass": "¥22.00",
+            "Varazdin Orchestral Mobile": "¥28.00",
+            "Synth Lead": "¥15.00",
+            "Groove Machine Synth": "¥0.00",
+            "Sliced Beats": "¥8.00",
+            "Synth Plucks": "¥15.00",
+            "Chill-Lo-Fi Mobile": "¥15.00"
+          }
+        },
         {
           "timestamp": 1798246552865,
           "price": 88,
@@ -194234,7 +194284,7 @@
   },
   "6698876690": {
     "trackId": 6698876690,
-    "trackName": "WristTube+ Player for YouTube",
+    "trackName": "WristTube+ Smart Video Player",
     "region": "cn",
     "maxPriceInfo": {
       "price": 22,
@@ -243099,6 +243149,25 @@
     "history": [
       [
         {
+          "timestamp": 1798277284083,
+          "price": 22,
+          "formattedPrice": "¥22.00",
+          "inAppPurchases": {
+            "RED-WHITE RYUKIN": "¥15.00",
+            "RED RYUKIN": "¥15.00",
+            "ORANGE & WHITE KITTY FISH": "¥15.00",
+            "CALICO RED/WHITE/BLACK": "¥15.00",
+            "ORANGE/WHITE": "¥15.00",
+            "BLACK KITTY FISH": "¥15.00",
+            "PANDA TELESCOPE": "¥15.00",
+            "ROBO FISH 02": "¥15.00",
+            "CALICO KITTY FISH": "¥15.00",
+            "YELLOW GOLD RYUKIN": "¥15.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797083320949,
           "price": 22,
           "formattedPrice": "¥22.00",
@@ -245436,6 +245505,14 @@
       "formattedPrice": "¥8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798277284083,
+          "price": 48,
+          "formattedPrice": "¥48.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1791540411692,
@@ -252981,6 +253058,18 @@
     "history": [
       [
         {
+          "timestamp": 1798277284083,
+          "price": 28,
+          "formattedPrice": "¥28.00",
+          "inAppPurchases": {
+            "一张明信片": "¥6.00",
+            "一张车票": "¥68.00",
+            "一杯咖啡": "¥18.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796215950620,
           "price": 6,
           "formattedPrice": "¥6.00",
@@ -254141,6 +254230,29 @@
           "timestamp": 1798105986081,
           "price": 8,
           "formattedPrice": "¥8.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6850436377": {
+    "trackId": 6850436377,
+    "trackName": "方程练习",
+    "region": "cn",
+    "maxPriceInfo": {
+      "price": 22,
+      "formattedPrice": "¥22.00"
+    },
+    "minPriceInfo": {
+      "price": 22,
+      "formattedPrice": "¥22.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798277284083,
+          "price": 22,
+          "formattedPrice": "¥22.00",
           "inAppPurchases": {}
         }
       ]

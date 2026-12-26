@@ -4063,6 +4063,14 @@
     "history": [
       [
         {
+          "timestamp": 1798277284083,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1798192527351,
           "price": 0.99,
           "formattedPrice": "0,99 €",
@@ -12139,6 +12147,37 @@
           "formattedPrice": "6,99 €",
           "inAppPurchases": {
             "Tip": "0,99 €"
+          }
+        }
+      ]
+    ]
+  },
+  "430807521": {
+    "name": "SprintTimer - Photo Finish",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "5,99 €",
+      "SprintTimer Pro": "5,49 €",
+      "SprintTimerPro (upgrade)": "5,49 €",
+      "SprintTimer Pro (unlimited)": "22,99 €"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "5,99 €",
+      "SprintTimer Pro": "5,49 €",
+      "SprintTimerPro (upgrade)": "5,49 €",
+      "SprintTimer Pro (unlimited)": "22,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798277284083,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {
+            "SprintTimer Pro": "5,49 €",
+            "SprintTimerPro (upgrade)": "5,49 €",
+            "SprintTimer Pro (unlimited)": "22,99 €"
           }
         }
       ]
@@ -28020,6 +28059,25 @@
       "Handful of Bolts": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798277284083,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "Slow Motion Mode": "0,99 €",
+            "Unlock Missions": "0,99 €",
+            "Unlimited Custom Images": "5,99 €",
+            "Skatepark: Inbound": "0,99 €",
+            "Skatepark: Schoolyard": "0,99 €",
+            "Skatepark: The Warehouse": "0,99 €",
+            "Skatepark: Double Infinity": "0,99 €",
+            "Skatepark: The Factory": "0,99 €",
+            "SLS 2013: Kansas City": "0,99 €",
+            "Wheel Color Pack": "0,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797439460651,
@@ -75613,6 +75671,14 @@
       "formattedPrice": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798277284083,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1778125750014,
@@ -130260,7 +130326,7 @@
     ]
   },
   "6698876690": {
-    "name": "WristTube+ Player for YouTube",
+    "name": "WristTube+ Smart Video Player",
     "maxPriceInfo": {
       "price": 2.99,
       "formattedPrice": "2,99 €"
@@ -130562,6 +130628,25 @@
       "Kodiak 100": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798277284083,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "4,99 €",
+            "Airbus A330-300": "3,99 €",
+            "Concorde": "1,99 €",
+            "Kodiak 100": "2,99 €",
+            "Boeing 737 MAX 9": "1,99 €",
+            "Airbus A380": "1,99 €",
+            "Boeing 747-400": "1,99 €",
+            "Boeing 777-300ER": "1,99 €",
+            "Antares 21E": "0,99 €",
+            "Boeing 787-10": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798192527351,
@@ -155958,6 +156043,14 @@
     "history": [
       [
         {
+          "timestamp": 1798277284083,
+          "price": 7.99,
+          "formattedPrice": "7,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1791540411692,
           "price": 3.99,
           "formattedPrice": "3,99 €",
@@ -169083,7 +169176,17 @@
       "White Blitz": "1,99 €",
       "Midnight": "1,99 €",
       "Change Valet": "2,99 €",
-      "Edit Names": "6,99 €"
+      "Edit Names": "6,99 €",
+      "Suit: Aero Racer": "1,99 €",
+      "Racing Silks": "2,99 €",
+      "Suit: Cyber": "1,99 €",
+      "Suit: Ace Pilot": "1,99 €",
+      "Suit: Samurai": "1,99 €",
+      "Suit: Mech Pilot": "1,99 €",
+      "Suit: Ninja": "1,99 €",
+      "Suit: Dragon Knight": "1,99 €",
+      "Suit: Stealth": "1,99 €",
+      "Suit: Armoured Trooper": "1,99 €"
     },
     "minPriceInfo": {
       "price": 6.99,
@@ -169098,9 +169201,38 @@
       "White Blitz": "1,99 €",
       "Midnight": "1,99 €",
       "Change Valet": "2,99 €",
-      "Edit Names": "6,99 €"
+      "Edit Names": "6,99 €",
+      "Suit: Aero Racer": "1,99 €",
+      "Racing Silks": "2,99 €",
+      "Suit: Cyber": "1,99 €",
+      "Suit: Ace Pilot": "1,99 €",
+      "Suit: Samurai": "1,99 €",
+      "Suit: Mech Pilot": "1,99 €",
+      "Suit: Ninja": "1,99 €",
+      "Suit: Dragon Knight": "1,99 €",
+      "Suit: Stealth": "1,99 €",
+      "Suit: Armoured Trooper": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798277284083,
+          "price": 6.99,
+          "formattedPrice": "6,99 €",
+          "inAppPurchases": {
+            "Suit: Aero Racer": "1,99 €",
+            "Racing Silks": "2,99 €",
+            "Suit: Cyber": "1,99 €",
+            "Suit: Ace Pilot": "1,99 €",
+            "Suit: Samurai": "1,99 €",
+            "Suit: Mech Pilot": "1,99 €",
+            "Suit: Ninja": "1,99 €",
+            "Suit: Dragon Knight": "1,99 €",
+            "Suit: Stealth": "1,99 €",
+            "Suit: Armoured Trooper": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797614772528,
@@ -170262,6 +170394,27 @@
           "timestamp": 1798192527351,
           "price": 0.29,
           "formattedPrice": "0,29 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6850436377": {
+    "name": "Equações com balança",
+    "maxPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "2,99 €"
+    },
+    "minPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "2,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798277284083,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
           "inAppPurchases": {}
         }
       ]
