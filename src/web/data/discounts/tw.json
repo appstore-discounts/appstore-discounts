@@ -1,5 +1,86 @@
 [
   {
+    "trackId": 729067952,
+    "region": "tw",
+    "timestamp": 1798305757081,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$60.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $60.00]"
+      }
+    ],
+    "price": 30,
+    "formattedPrice": "$30.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id729067952",
+    "trackName": "Prayers for the Holy Souls",
+    "firstRecordedAt": 1745773328187
+  },
+  {
+    "trackId": 1410742242,
+    "region": "tw",
+    "timestamp": 1798305757081,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$290.00",
+        "to": "$120.00",
+        "range": "[$90.00 ~ $290.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Map Pack 2",
+        "from": "$90.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $90.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Map Pack 1",
+        "from": "$90.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $90.00]"
+      }
+    ],
+    "price": 120,
+    "formattedPrice": "$120.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1410742242",
+    "trackName": "The Castles of Burgundy",
+    "firstRecordedAt": 1782035419414
+  },
+  {
+    "trackId": 1467248737,
+    "region": "tw",
+    "timestamp": 1798305757081,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$290.00",
+        "to": "$120.00",
+        "range": "[$90.00 ~ $290.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Tuscany Essential Edition",
+        "from": "$290.00",
+        "to": "$120.00",
+        "range": "[$120.00 ~ $290.00]"
+      }
+    ],
+    "price": 120,
+    "formattedPrice": "$120.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1467248737",
+    "trackName": "Viticulture",
+    "firstRecordedAt": 1782035419414
+  },
+  {
     "trackId": 1335318686,
     "region": "tw",
     "timestamp": 1798277284083,

@@ -22685,6 +22685,23 @@
     "history": [
       [
         {
+          "timestamp": 1798305757081,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {
+            "Premium Upgrade Pack": "$6.99",
+            "Extreme Map Pack": "$1.99",
+            "Double Cash": "$2.99",
+            "Rank Up +2 Ranks": "$0.99",
+            "Dreadnought": "$0.99",
+            "Healthy Bananas": "$1.99",
+            "Explosive Darts": "$1.99",
+            "Monkey Tycoon": "$0.99",
+            "Frag Bombs": "$0.99",
+            "Crystal Ball": "$0.99"
+          }
+        },
+        {
           "timestamp": 1798277284083,
           "price": 2.99,
           "formattedPrice": "$2.99",
@@ -79442,10 +79459,18 @@
       "formattedPrice": "$1.99"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "$1.99"
+      "price": 0.99,
+      "formattedPrice": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1745773328187,
@@ -151854,6 +151879,24 @@
     "history": [
       [
         {
+          "timestamp": 1798305757081,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "Pile of Gems": "$2.99",
+            "Casket of Gems": "$9.99",
+            "Pile of Coins": "$0.99",
+            "Bag of Coins": "$4.99",
+            "Bag of Gems": "$19.99",
+            "SF2SEPack3": "$2.99",
+            "SF2SEPack10": "$9.99",
+            "Chest of Coins": "$19.99",
+            "SF2SEPack20": "$19.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797614772528,
           "price": 4.99,
           "formattedPrice": "$4.99",
@@ -154236,6 +154279,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798305757081,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Miku": "$9.99",
+            "CAPSO": "$9.99",
+            "ConneR": "$9.99",
+            "Xenon": "$9.99",
+            "9 Characters": "$34.99",
+            "Cherry": "$9.99",
+            "Kizuna AI": "$9.99",
+            "Nora": "$9.99",
+            "Neko": "$9.99",
+            "Battle CHAOS 2019": "$4.99"
+          }
+        },
         {
           "timestamp": 1798277284083,
           "price": 1.99,
@@ -286847,6 +286907,25 @@
     "history": [
       [
         {
+          "timestamp": 1798305757081,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Base Game": "$59.99",
+            "Extra DLC Pack": "$19.99",
+            "Weapon Upgrade Ticket x5 (A)": "$9.99",
+            "Weapon Upgrade Ticket x3 (A)": "$6.99",
+            "Weapon Upgrade Ticket x3 (D)": "$6.99",
+            "Weapon Upgrade Ticket x3 (C)": "$6.99",
+            "Weapon Upgrade Ticket x1 (F)": "$2.99",
+            "Weapon Upgrade Ticket x1 (E)": "$2.99",
+            "Weapon Upgrade Ticket x1 (A)": "$2.99",
+            "Weapon Upgrade Ticket x1 (C)": "$2.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1793137877216,
           "price": 0,
           "formattedPrice": "Free",
@@ -391362,7 +391441,8 @@
       "Ultimate Deluxe": "$39.49",
       "Upgrade to Ultimate": "$11.49",
       "Insider Eye": "$6.49",
-      "Booster Pack": "$19.49"
+      "Booster Pack": "$19.49",
+      "Upgrade to Deluxe": "$14.49"
     },
     "minPriceInfo": {
       "price": 0,
@@ -391380,9 +391460,29 @@
       "Ultimate Deluxe": "$39.49",
       "Upgrade to Ultimate": "$11.49",
       "Insider Eye": "$6.49",
-      "Booster Pack": "$19.49"
+      "Booster Pack": "$19.49",
+      "Upgrade to Deluxe": "$14.49"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {
+            "Starter Set (48h Deal)": "$13.49",
+            "Cash Boost 100k": "$3.49",
+            "Remove Ads": "$8.49",
+            "Real Estate Add-on": "$8.49",
+            "Ultimate Pack": "$24.99",
+            "Gas Station Add-on": "$8.49",
+            "Upgrade to Deluxe": "$14.49",
+            "1M In-Game Cash": "$9.99",
+            "Booster Pack": "$19.49",
+            "Ultimate Deluxe": "$39.49"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798105986081,

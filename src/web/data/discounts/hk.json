@@ -1,5 +1,86 @@
 [
   {
+    "trackId": 729067952,
+    "region": "hk",
+    "timestamp": 1798305757081,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 18.00",
+        "to": "HK$ 8.00",
+        "range": "[HK$ 8.00 ~ HK$ 18.00]"
+      }
+    ],
+    "price": 8,
+    "formattedPrice": "HK$ 8.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id729067952",
+    "trackName": "Prayers for the Holy Souls",
+    "firstRecordedAt": 1745773328187
+  },
+  {
+    "trackId": 1410742242,
+    "region": "hk",
+    "timestamp": 1798305757081,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 68.00",
+        "to": "HK$ 32.00",
+        "range": "[HK$ 22.00 ~ HK$ 68.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Map Pack 1",
+        "from": "HK$ 22.00",
+        "to": "HK$ 8.00",
+        "range": "[HK$ 8.00 ~ HK$ 22.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Map Pack 2",
+        "from": "HK$ 22.00",
+        "to": "HK$ 8.00",
+        "range": "[HK$ 8.00 ~ HK$ 22.00]"
+      }
+    ],
+    "price": 32,
+    "formattedPrice": "HK$ 32.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id1410742242",
+    "trackName": "The Castles of Burgundy",
+    "firstRecordedAt": 1782035419414
+  },
+  {
+    "trackId": 1467248737,
+    "region": "hk",
+    "timestamp": 1798305757081,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 68.00",
+        "to": "HK$ 32.00",
+        "range": "[HK$ 22.00 ~ HK$ 68.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Tuscany Essential Edition",
+        "from": "HK$ 68.00",
+        "to": "HK$ 32.00",
+        "range": "[HK$ 32.00 ~ HK$ 68.00]"
+      }
+    ],
+    "price": 32,
+    "formattedPrice": "HK$ 32.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id1467248737",
+    "trackName": "Viticulture",
+    "firstRecordedAt": 1782035419414
+  },
+  {
     "trackId": 1335318686,
     "region": "hk",
     "timestamp": 1798277284083,

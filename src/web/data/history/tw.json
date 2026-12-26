@@ -71555,10 +71555,18 @@
       "formattedPrice": "$60.00"
     },
     "minPriceInfo": {
-      "price": 60,
-      "formattedPrice": "$60.00"
+      "price": 30,
+      "formattedPrice": "$30.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1745773328187,
@@ -106155,6 +106163,14 @@
       "formattedPrice": "$150.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 320,
+          "formattedPrice": "$320.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797785573097,
@@ -160947,6 +160963,17 @@
     "history": [
       [
         {
+          "timestamp": 1798305757081,
+          "price": 120,
+          "formattedPrice": "$120.00",
+          "inAppPurchases": {
+            "Map Pack 2": "$30.00",
+            "Map Pack 1": "$30.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1791397748865,
           "price": 290,
           "formattedPrice": "$290.00",
@@ -186792,6 +186819,16 @@
     "history": [
       [
         {
+          "timestamp": 1798305757081,
+          "price": 120,
+          "formattedPrice": "$120.00",
+          "inAppPurchases": {
+            "Tuscany Essential Edition": "$120.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1791397748865,
           "price": 290,
           "formattedPrice": "$290.00",
@@ -204077,6 +204114,14 @@
     "history": [
       [
         {
+          "timestamp": 1798305757081,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797535874667,
           "price": 10,
           "formattedPrice": "$10.00",
@@ -220594,6 +220639,14 @@
       "formattedPrice": "$10.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 90,
+          "formattedPrice": "$90.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797535874667,
@@ -301148,6 +301201,14 @@
     "history": [
       [
         {
+          "timestamp": 1798305757081,
+          "price": 90,
+          "formattedPrice": "$90.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1798136449124,
           "price": 30,
           "formattedPrice": "$30.00",
@@ -323789,6 +323850,14 @@
     "history": [
       [
         {
+          "timestamp": 1798305757081,
+          "price": 290,
+          "formattedPrice": "$290.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797785573097,
           "price": 150,
           "formattedPrice": "$150.00",
@@ -342442,6 +342511,25 @@
       "混合 禮包 12": "$290.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {
+            "英雄浮士德促銷": "$190.00",
+            "塔樓貓頭鷹騎士促銷": "$90.00",
+            "塔樓森林精靈大廳促銷": "$120.00",
+            "全英雄禮包": "$790.00",
+            "全塔禮包": "$690.00",
+            "法術死亡裁決促銷": "$90.00",
+            "全法術禮包": "$390.00",
+            "英雄達莉雅促銷": "$90.00",
+            "法術變羊術促銷": "$90.00",
+            "塔 鍊金術師小屋 特惠": "$60.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798277284083,

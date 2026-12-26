@@ -55494,10 +55494,18 @@
       "formattedPrice": "USD 1.99"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "USD 1.99"
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1745773328187,
@@ -80727,6 +80735,14 @@
       "formattedPrice": "USD 4.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 9.99,
+          "formattedPrice": "USD 9.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797785573097,
@@ -119789,6 +119805,17 @@
     "history": [
       [
         {
+          "timestamp": 1798305757081,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
+          "inAppPurchases": {
+            "Map Pack 2": "USD 0.99",
+            "Map Pack 1": "USD 0.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1791397748865,
           "price": 8.99,
           "formattedPrice": "USD 8.99",
@@ -137199,6 +137226,16 @@
     "history": [
       [
         {
+          "timestamp": 1798305757081,
+          "price": 3.99,
+          "formattedPrice": "USD 3.99",
+          "inAppPurchases": {
+            "Tuscany Essential Edition": "USD 3.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1791397748865,
           "price": 8.99,
           "formattedPrice": "USD 8.99",
@@ -147313,6 +147350,14 @@
       "formattedPrice": "USD 0.29"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797535874667,
@@ -160691,6 +160736,14 @@
       "formattedPrice": "USD 0.39"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797535874667,
@@ -198680,6 +198733,14 @@
     "history": [
       [
         {
+          "timestamp": 1798305757081,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1798136449124,
           "price": 0.99,
           "formattedPrice": "USD 0.99",
@@ -212788,6 +212849,14 @@
       "formattedPrice": "USD 4.79"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 7.99,
+          "formattedPrice": "USD 7.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797785573097,

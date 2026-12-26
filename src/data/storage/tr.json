@@ -76892,10 +76892,18 @@
       "formattedPrice": "₺119,99"
     },
     "minPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "price": 59.99,
+      "formattedPrice": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -171214,16 +171222,16 @@
       "Double Exp Package 1": "₺59,99",
       "Flash Sale Star Rune 1": "₺199,99",
       "Black Friday Inferno": "₺999,99",
-      "500 Crystal": "₺249,99",
-      "300 Crystal": "₺149,99",
-      "1000 Crystal": "₺499,99",
-      "3000 Crystal": "₺1.499,99",
-      "5000 Crystal": "₺2.499,99",
-      "Banshee Pet Package": "₺499,99",
-      "Behemoth Pet Package": "₺499,99",
-      "Black Friday Black Death": "₺499,99",
-      "Black Friday Lord Of Shadow": "₺799,99",
-      "Black Weapons Set": "₺149,99",
+      "500 Crystal": "₺299,99",
+      "300 Crystal": "₺199,99",
+      "1000 Crystal": "₺599,99",
+      "3000 Crystal": "₺1.999,99",
+      "5000 Crystal": "₺2.999,99",
+      "Banshee Pet Package": "₺599,99",
+      "Behemoth Pet Package": "₺599,99",
+      "Black Friday Black Death": "₺599,99",
+      "Black Friday Lord Of Shadow": "₺999,99",
+      "Black Weapons Set": "₺199,99",
       "Piggy Bank 5": "₺299,99",
       "Flash Sale Ultimate Essence 2": "₺499,99",
       "Double Exp Package 3": "₺199,99",
@@ -171270,6 +171278,25 @@
       "Black Friday Chaos": "₺999,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "500 Crystal": "₺299,99",
+            "300 Crystal": "₺199,99",
+            "1000 Crystal": "₺599,99",
+            "3000 Crystal": "₺1.999,99",
+            "5000 Crystal": "₺2.999,99",
+            "Banshee Pet Package": "₺599,99",
+            "Behemoth Pet Package": "₺599,99",
+            "Black Friday Black Death": "₺599,99",
+            "Black Friday Lord Of Shadow": "₺999,99",
+            "Black Weapons Set": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -176549,6 +176576,25 @@
       "All Mission Content": "₺0,00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 499,
+          "formattedPrice": "₺499,00",
+          "inAppPurchases": {
+            "Tales of Valor - Spanish": "₺0,00",
+            "Tales of Valor - German": "₺0,00",
+            "Tales of Valor - Russian": "₺0,00",
+            "Tales of Valor - French": "₺0,00",
+            "Tales of Valor": "₺139,00",
+            "Opposing Fronts - French": "₺0,00",
+            "Opposing Fronts - German": "₺0,00",
+            "Opposing Fronts - Russian": "₺0,00",
+            "Opposing Fronts - Spanish": "₺0,00",
+            "Opposing Fronts": "₺139,00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798136449124,

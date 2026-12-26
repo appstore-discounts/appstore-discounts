@@ -28061,6 +28061,23 @@
     "history": [
       [
         {
+          "timestamp": 1798305757081,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "Skatepark: The Factory": "0,99 €",
+            "Skatepark: Mondo Ramp": "0,99 €",
+            "Skatepark of Tampa": "0,99 €",
+            "Skatepark: The Valley": "0,99 €",
+            "SLS 2016 Course Pack": "1,99 €",
+            "Skatepark: The Berrics": "1,99 €",
+            "Skatepark: Havasu": "1,99 €",
+            "Skatepark 6 Pack": "5,99 €",
+            "Skatepark: Schoolyard": "0,99 €",
+            "Skatepark: Inbound": "0,99 €"
+          }
+        },
+        {
           "timestamp": 1798277284083,
           "price": 1.99,
           "formattedPrice": "1,99 €",
@@ -38268,10 +38285,18 @@
       "formattedPrice": "1,99 €"
     },
     "minPriceInfo": {
-      "price": 1.99,
-      "formattedPrice": "1,99 €"
+      "price": 0.99,
+      "formattedPrice": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798305757081,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1761797674362,
@@ -169215,6 +169240,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798305757081,
+          "price": 6.99,
+          "formattedPrice": "6,99 €",
+          "inAppPurchases": {
+            "Edit Names": "6,99 €",
+            "Windmill Whip": "1,99 €",
+            "Ton-ton": "1,99 €",
+            "Maverick": "1,99 €",
+            "Blue Blitz": "1,99 €",
+            "Brushed": "1,99 €",
+            "Teal Blitz": "1,99 €",
+            "Orange Blitz": "1,99 €",
+            "White Blitz": "1,99 €",
+            "Midnight": "1,99 €"
+          }
+        },
         {
           "timestamp": 1798277284083,
           "price": 6.99,
