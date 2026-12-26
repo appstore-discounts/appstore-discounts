@@ -2024,7 +2024,7 @@
 |539|417817520|自动|❌|Tiny Wings|Tiny Wings|Tiny Wings|Tiny Wings|Tiny Wings|Tiny Wings|
 |538|424403441|自动|瑕疵清除器 (Pimple Eraser)|Pimple Eraser|Pimple Eraser|Pimple Eraser|Pimple Eraser|Pimple Eraser|❌|
 |537|430163724|自动|智能风水罗盘-专业版|智能風水羅庚-專業版|智能風水羅庚-專業版|智能風水羅庚-專業版|智能风水罗盘-专业版|智能风水罗盘-专业版|智能风水罗盘-专业版|
-|536|432850619|自动|FL Studio Mobile|FL Studio Mobile|FL Studio Mobile|FL Studio Mobile|FL Studio Mobile|FL Studio Mobile|FL Studio Mobile|
+|536| ~~432850619~~ |自动| ~~FL Studio Mobile~~ | ~~FL Studio Mobile~~ | ~~FL Studio Mobile~~ | ~~FL Studio Mobile~~ | ~~FL Studio Mobile~~ | ~~FL Studio Mobile~~ | ~~FL Studio Mobile~~ |
 |535|433596395|自动|❌|ZOOKEEPER DX|ZOOKEEPER DX|ZOOKEEPER DX|ZOOKEEPER DX|ZOOKEEPER DX|ZOOKEEPER DX|
 |534|449735650|自动|❌|鱷魚小頑皮愛洗澡|鱷魚小頑皮愛洗澡|鱷魚小頑皮愛洗澡|Where's My Water?|Where's My Water?|Where's My Water?|
 |533|450542233|自动|❌|Cut the Rope: Experiments GOLD|Cut the Rope: Experiments GOLD|Cut the Rope: Experiments GOLD|Cut the Rope: Experiments GOLD|Cut the Rope: Experiments GOLD|Cut the Rope: Experiments GOLD|

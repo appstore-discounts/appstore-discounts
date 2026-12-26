@@ -2024,7 +2024,7 @@ So far, we've covered `7` `Countries or Regions` and  `2553` `Apps` <br />Push n
 |539|417817520|Automatic|❌|Tiny Wings|Tiny Wings|Tiny Wings|Tiny Wings|Tiny Wings|Tiny Wings|
 |538|424403441|Automatic|瑕疵清除器 (Pimple Eraser)|Pimple Eraser|Pimple Eraser|Pimple Eraser|Pimple Eraser|Pimple Eraser|❌|
 |537|430163724|Automatic|智能风水罗盘-专业版|智能風水羅庚-專業版|智能風水羅庚-專業版|智能風水羅庚-專業版|智能风水罗盘-专业版|智能风水罗盘-专业版|智能风水罗盘-专业版|
-|536|432850619|Automatic|FL Studio Mobile|FL Studio Mobile|FL Studio Mobile|FL Studio Mobile|FL Studio Mobile|FL Studio Mobile|FL Studio Mobile|
+|536| ~~432850619~~ |Automatic| ~~FL Studio Mobile~~ | ~~FL Studio Mobile~~ | ~~FL Studio Mobile~~ | ~~FL Studio Mobile~~ | ~~FL Studio Mobile~~ | ~~FL Studio Mobile~~ | ~~FL Studio Mobile~~ |
 |535|433596395|Automatic|❌|ZOOKEEPER DX|ZOOKEEPER DX|ZOOKEEPER DX|ZOOKEEPER DX|ZOOKEEPER DX|ZOOKEEPER DX|
 |534|449735650|Automatic|❌|鱷魚小頑皮愛洗澡|鱷魚小頑皮愛洗澡|鱷魚小頑皮愛洗澡|Where's My Water?|Where's My Water?|Where's My Water?|
 |533|450542233|Automatic|❌|Cut the Rope: Experiments GOLD|Cut the Rope: Experiments GOLD|Cut the Rope: Experiments GOLD|Cut the Rope: Experiments GOLD|Cut the Rope: Experiments GOLD|Cut the Rope: Experiments GOLD|
