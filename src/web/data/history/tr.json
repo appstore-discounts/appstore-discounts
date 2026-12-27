@@ -79226,7 +79226,8 @@
       "Free Fun Pack": "₺0,00",
       "X-Men Pack": "₺119,99",
       "Party Time Pack": "₺59,99",
-      "x10 Studs Pack": "₺249,99"
+      "x10 Studs Pack": "₺249,99",
+      "Invincibility Pack": "₺199,99"
     },
     "minPriceInfo": {
       "price": 249.99,
@@ -79240,9 +79241,29 @@
       "Free Fun Pack": "₺0,00",
       "X-Men Pack": "₺99,99",
       "Party Time Pack": "₺49,99",
-      "x10 Studs Pack": "₺199,99"
+      "x10 Studs Pack": "₺199,99",
+      "Invincibility Pack": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798399618685,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Bad Boys Pack": "₺119,99",
+            "Spider-Man Pack": "₺119,99",
+            "X-Men Villains Pack": "₺119,99",
+            "Ultimate Super Hero Pack": "₺599,99",
+            "Avengers Pack": "₺199,99",
+            "Fantastic Four Pack": "₺119,99",
+            "X-Men Pack": "₺119,99",
+            "Free Fun Pack": "₺0,00",
+            "Invincibility Pack": "₺199,99",
+            "Party Time Pack": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -279215,6 +279236,25 @@
       "Airbus A330-300": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798399618685,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "₺249,99",
+            "Airbus A380": "₺119,99",
+            "Global scenery - 12 months": "₺999,99",
+            "Boeing 777-300ER": "₺119,99",
+            "The Aircraft Bundle": "₺1.499,99",
+            "Boeing 737-800": "₺199,99",
+            "Boeing 737 MAX 9": "₺119,99",
+            "Airbus A330-300": "₺249,99",
+            "Boeing 737-900": "₺119,99",
+            "Global scenery - 3 months": "₺399,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798277284083,
