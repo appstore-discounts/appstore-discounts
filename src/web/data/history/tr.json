@@ -46223,6 +46223,23 @@
     "history": [
       [
         {
+          "timestamp": 1798345881827,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Richman4 Paid AC Package": "₺59,99",
+            "Richman4 Paid Monster Package": "₺59,99",
+            "Richman 4 Fun Chinese Paladin package": "₺59,99",
+            "「Japan & Hong Kong Package」": "₺59,99",
+            "Richman 4 Fun Paid FI Package": "₺59,99",
+            "Richman 4 Fun  PARIS & LONDON": "₺59,99",
+            "Richman 4 fun Paradise & Dinosaur Island": "₺59,99",
+            "Taisho Daynight Package": "₺59,99",
+            "Ruins Explorer Package": "₺59,99",
+            "Empire of Angels Package": "₺59,99"
+          }
+        },
+        {
           "timestamp": 1798320335790,
           "price": 119.99,
           "formattedPrice": "₺119,99",
@@ -89616,14 +89633,27 @@
     "maxPriceInfo": {
       "price": 599.99,
       "formattedPrice": "₺599,99",
-      "Donation": "₺299,99"
+      "Donation": "₺299,99",
+      "ProShot Mark II Upgrade": "₺299,99"
     },
     "minPriceInfo": {
       "price": 399.99,
       "formattedPrice": "₺399,99",
-      "Donation": "₺249,99"
+      "Donation": "₺249,99",
+      "ProShot Mark II Upgrade": "₺299,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798345881827,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {
+            "Donation": "₺299,99",
+            "ProShot Mark II Upgrade": "₺299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -110550,6 +110580,14 @@
       "formattedPrice": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798345881827,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797826142463,
@@ -165058,6 +165096,17 @@
     "history": [
       [
         {
+          "timestamp": 1798345881827,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "Map Pack 1": "₺59,99",
+            "Map Pack 2": "₺59,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 599.99,
           "formattedPrice": "₺599,99",
@@ -181900,6 +181949,16 @@
     "history": [
       [
         {
+          "timestamp": 1798345881827,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "Tuscany Essential Edition": "₺249,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 599.99,
           "formattedPrice": "₺599,99",
@@ -182664,8 +182723,8 @@
       "price": 9.99,
       "formattedPrice": "₺9,99",
       "每日英语听力VIP订阅": "₺499,99",
-      "肖维青英文原著精读课-纳尼亚传奇篇": "₺1.499,99",
-      "大学英语_外刊精读 | 2024年度TOP100精选": "₺1.499,99",
+      "肖维青英文原著精读课-纳尼亚传奇篇": "₺1.999,99",
+      "大学英语_外刊精读 | 2024年度TOP100精选": "₺1.999,99",
       "Albert：不走弯路学英语": "₺299,99",
       "聆听诺奖背后的时代之音": "₺799,99",
       "顾悦：如何成为英语学习高手": "₺799,99",
@@ -182727,6 +182786,25 @@
       "《人类简史》英文原版精读课": "₺3.999,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798345881827,
+          "price": 9.99,
+          "formattedPrice": "₺9,99",
+          "inAppPurchases": {
+            "《人类简史》英文原版精读课": "₺4.999,99",
+            "赖世雄中级美语下（视频课）": "₺999,99",
+            "赖世雄中级美语上（视频课）": "₺999,99",
+            "大学英语_外刊精读 | 2025年度TOP100精选": "₺1.999,99",
+            "On Writing Well 英语原版书精读课": "₺3.999,99",
+            "听口直通自由—中高级英语精听": "₺3.999,99",
+            "听口直通自由—口语输出课": "₺2.499,99",
+            "听口直通自由—语音基础": "₺399,99",
+            "肖维青英文原著精读课-纳尼亚传奇篇": "₺1.999,99",
+            "大学英语_外刊精读 | 2024年度TOP100精选": "₺1.999,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -185542,7 +185620,8 @@
       "The Hologram Pack": "₺599,99",
       "Origami Token Sale": "₺149,99",
       "The Kintsugi Pack": "₺2.499,99",
-      "Ultimate Edition Seasonal Sale": "₺1.499,99"
+      "Ultimate Edition Seasonal Sale": "₺1.499,99",
+      "Stained Glass Pack": "₺599,99"
     },
     "minPriceInfo": {
       "price": 229.99,
@@ -185804,9 +185883,29 @@
       "The Hologram Pack": "₺599,99",
       "Origami Token Sale": "₺149,99",
       "The Kintsugi Pack": "₺2.499,99",
-      "Ultimate Edition Seasonal Sale": "₺1.499,99"
+      "Ultimate Edition Seasonal Sale": "₺1.499,99",
+      "Stained Glass Pack": "₺599,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798345881827,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Orient Express": "₺249,99",
+            "Explorer Pack": "₺699,99",
+            "New York 2121 Board": "₺399,99",
+            "Golden Dice": "₺299,99",
+            "Monstropolis Board": "₺399,99",
+            "The Complete Collection": "₺1.999,99",
+            "The Sports Car": "₺199,99",
+            "Stained Glass Pack": "₺599,99",
+            "Victorian London Board": "₺399,99",
+            "The Ultimate Edition Welcome Offer": "₺1.499,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798277284083,
@@ -211211,6 +211310,14 @@
     "history": [
       [
         {
+          "timestamp": 1798345881827,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797552806722,
           "price": 19.99,
           "formattedPrice": "₺19,99",
@@ -233768,6 +233875,14 @@
     "history": [
       [
         {
+          "timestamp": 1798345881827,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797552806722,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -237229,6 +237344,25 @@
       "Banger Racing Car Pack": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798345881827,
+          "price": 169.99,
+          "formattedPrice": "₺169,99",
+          "inAppPurchases": {
+            "Content Bundle 1": "₺169,99",
+            "Getaway Car Pack": "₺49,99",
+            "American All-Stars Car Pack": "₺49,99",
+            "Content Bundle 2": "₺139,99",
+            "Modified Monsters Car Pack": "₺49,99",
+            "Steel & Wheels Pack": "₺29,99",
+            "Off-Road Car Pack": "₺49,99",
+            "Racing Heroes Car Pack": "₺49,99",
+            "Rusty Rats Car Pack": "₺49,99",
+            "Goofy Roofs Pack": "₺19,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797585099531,
@@ -247746,6 +247880,18 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798345881827,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "weekly pro": "₺449,99",
+            "Discounted Monthly Sub": "₺119,99",
+            "Yearly Subscription": "₺899,99",
+            "Discounted Yearly Subscription": "₺2.499,99",
+            "Monthly Subscription": "₺799,99"
+          }
+        },
         {
           "timestamp": 1798320335790,
           "price": 59.99,
@@ -260662,6 +260808,25 @@
       "Weapon Upgrade Ticket x1 (E)": "₺41,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798345881827,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Base Game": "₺2.599,00",
+            "Separate Ways": "₺349,00",
+            "Charm: 'Handgun Ammo'": "₺35,99",
+            "Extra DLC Pack": "₺769,00",
+            "Attaché Case: 'Gold'": "₺35,99",
+            "Charm: 'Green Herb'": "₺35,99",
+            "Weapon Upgrade Ticket x5 (A)": "₺349,00",
+            "Weapon Upgrade Ticket x3 (B)": "₺254,99",
+            "Weapon Upgrade Ticket x3 (A)": "₺254,99",
+            "Attaché Case: 'Classic'": "₺35,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798192527351,
@@ -297292,6 +297457,14 @@
     "history": [
       [
         {
+          "timestamp": 1798345881827,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1798160707195,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -315583,6 +315756,14 @@
     "history": [
       [
         {
+          "timestamp": 1798345881827,
+          "price": 499.99,
+          "formattedPrice": "₺499,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797826142463,
           "price": 249.99,
           "formattedPrice": "₺249,99",
@@ -329707,6 +329888,14 @@
     "history": [
       [
         {
+          "timestamp": 1798345881827,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1798136449124,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -339425,6 +339614,14 @@
     "history": [
       [
         {
+          "timestamp": 1798345881827,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1798136449124,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -341877,6 +342074,14 @@
     "history": [
       [
         {
+          "timestamp": 1798345881827,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1798136449124,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -344039,7 +344244,7 @@
       "15 Ink": "₺39,99",
       "Officer's Case": "₺49,99",
       "40 Ink": "₺89,99",
-      "Night Watch Forever": "₺99,99",
+      "Night Watch Forever": "₺129,99",
       "Senior officer, monthly": "₺59,99"
     },
     "minPriceInfo": {
@@ -344054,6 +344259,22 @@
       "Senior officer, monthly": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798345881827,
+          "price": 29.99,
+          "formattedPrice": "₺29,99",
+          "inAppPurchases": {
+            "Senior officer, monthly": "₺59,99",
+            "Senior officer": "₺29,99",
+            "Night Watch Forever": "₺129,99",
+            "Officer's Case": "₺29,99",
+            "15 Ink": "₺39,99",
+            "40 Ink": "₺89,99",
+            "100 Ink": "₺179,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798136449124,
@@ -344356,7 +344577,13 @@
       "All-in-One Bundle": "₺599,99",
       "Convenience Pack": "₺299,99",
       "Double Cultivation": "₺299,99",
-      "Starter Pack": "₺59,99"
+      "Starter Pack": "₺59,99",
+      "6,480 Jade": "₺5.999,99",
+      "3,280 Jade": "₺2.999,99",
+      "1,980 Jade": "₺1.999,99",
+      "980 Jade": "₺999,99",
+      "300 Jade": "₺299,99",
+      "60 Jade": "₺59,99"
     },
     "minPriceInfo": {
       "price": 19.99,
@@ -344365,9 +344592,34 @@
       "All-in-One Bundle": "₺599,99",
       "Convenience Pack": "₺299,99",
       "Double Cultivation": "₺299,99",
-      "Starter Pack": "₺59,99"
+      "Starter Pack": "₺59,99",
+      "6,480 Jade": "₺5.999,99",
+      "3,280 Jade": "₺2.999,99",
+      "1,980 Jade": "₺1.999,99",
+      "980 Jade": "₺999,99",
+      "300 Jade": "₺299,99",
+      "60 Jade": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798345881827,
+          "price": 19.99,
+          "formattedPrice": "₺19,99",
+          "inAppPurchases": {
+            "6,480 Jade": "₺5.999,99",
+            "3,280 Jade": "₺2.999,99",
+            "1,980 Jade": "₺1.999,99",
+            "980 Jade": "₺999,99",
+            "300 Jade": "₺299,99",
+            "60 Jade": "₺59,99",
+            "Spirit Transformation x5": "₺1.299,99",
+            "All-in-One Bundle": "₺599,99",
+            "Convenience Pack": "₺299,99",
+            "Double Cultivation": "₺299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797439460651,
@@ -344559,10 +344811,18 @@
       "formattedPrice": "₺184,99"
     },
     "minPriceInfo": {
-      "price": 184.99,
-      "formattedPrice": "₺184,99"
+      "price": 0,
+      "formattedPrice": "Free"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798345881827,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797614772528,
@@ -344928,6 +345188,29 @@
           "timestamp": 1798277284083,
           "price": 199.99,
           "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6846708745": {
+    "trackId": 6846708745,
+    "trackName": "Squishy Jigsaw with Cats",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
+    },
+    "minPriceInfo": {
+      "price": 249.99,
+      "formattedPrice": "₺249,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798345881827,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
           "inAppPurchases": {}
         }
       ]

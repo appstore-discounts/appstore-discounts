@@ -1,5 +1,86 @@
 [
   {
+    "trackId": 1410742242,
+    "region": "pt",
+    "timestamp": 1798345881827,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "9,99 €",
+        "to": "3,99 €",
+        "range": "[2,99 € ~ 9,99 €]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Map Pack 1",
+        "from": "2,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 2,99 €]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Map Pack 2",
+        "from": "2,99 €",
+        "to": "0,99 €",
+        "range": "[0,99 € ~ 2,99 €]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "3,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1410742242",
+    "trackName": "The Castles of Burgundy",
+    "firstRecordedAt": 1782035419414
+  },
+  {
+    "trackId": 1467248737,
+    "region": "pt",
+    "timestamp": 1798345881827,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "9,99 €",
+        "to": "3,99 €",
+        "range": "[2,99 € ~ 9,99 €]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Tuscany Essential Edition",
+        "from": "9,99 €",
+        "to": "3,99 €",
+        "range": "[3,99 € ~ 9,99 €]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "3,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1467248737",
+    "trackName": "Viticulture",
+    "firstRecordedAt": 1782035419414
+  },
+  {
+    "trackId": 6844039835,
+    "region": "pt",
+    "timestamp": 1798345881827,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "3,99 €",
+        "to": "Gratuito",
+        "range": "[Gratuito ~ 3,99 €]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Gratuito",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6844039835",
+    "trackName": "Outbreak Colony: Defesa zombie",
+    "firstRecordedAt": 1797614772528
+  },
+  {
     "trackId": 729067952,
     "region": "pt",
     "timestamp": 1798305757081,

@@ -1,5 +1,86 @@
 [
   {
+    "trackId": 1410742242,
+    "region": "tr",
+    "timestamp": 1798345881827,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺599,99",
+        "to": "₺249,99",
+        "range": "[₺149,99 ~ ₺599,99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Map Pack 1",
+        "from": "₺199,99",
+        "to": "₺59,99",
+        "range": "[₺49,99 ~ ₺199,99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Map Pack 2",
+        "from": "₺199,99",
+        "to": "₺59,99",
+        "range": "[₺49,99 ~ ₺199,99]"
+      }
+    ],
+    "price": 249.99,
+    "formattedPrice": "₺249,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1410742242",
+    "trackName": "The Castles of Burgundy",
+    "firstRecordedAt": 1782035419414
+  },
+  {
+    "trackId": 1467248737,
+    "region": "tr",
+    "timestamp": 1798345881827,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺599,99",
+        "to": "₺249,99",
+        "range": "[₺149,99 ~ ₺599,99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Tuscany Essential Edition",
+        "from": "₺599,99",
+        "to": "₺249,99",
+        "range": "[₺199,99 ~ ₺599,99]"
+      }
+    ],
+    "price": 249.99,
+    "formattedPrice": "₺249,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1467248737",
+    "trackName": "Viticulture",
+    "firstRecordedAt": 1782035419414
+  },
+  {
+    "trackId": 6844039835,
+    "region": "tr",
+    "timestamp": 1798345881827,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺184,99",
+        "to": "Free",
+        "range": "[Free ~ ₺184,99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6844039835",
+    "trackName": "Outbreak Colony: Horde Defence",
+    "firstRecordedAt": 1797614772528
+  },
+  {
     "trackId": 432850619,
     "region": "tr",
     "timestamp": 1798320335790,
@@ -19,26 +100,6 @@
     "trackName": "FL Studio Mobile",
     "firstRecordedAt": 1745328692670,
     "notificationDisabled": true
-  },
-  {
-    "trackId": 1621267448,
-    "region": "tr",
-    "timestamp": 1798320335790,
-    "discounts": [
-      {
-        "type": "inAppPurchase",
-        "name": "weekly pro",
-        "from": "₺449,99",
-        "to": "₺99,99",
-        "range": "[₺99,99 ~ ₺449,99]"
-      }
-    ],
-    "price": 59.99,
-    "formattedPrice": "₺59,99",
-    "currency": "TRY",
-    "trackViewUrl": "https://apps.apple.com/tr/app/id1621267448",
-    "trackName": "FormCheck AI: 表格检查",
-    "firstRecordedAt": 1772046909953
   },
   {
     "trackId": 729067952,

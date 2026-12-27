@@ -1,23 +1,84 @@
 [
   {
-    "trackId": 1044950341,
+    "trackId": 1410742242,
     "region": "us",
-    "timestamp": 1798320335790,
+    "timestamp": 1798345881827,
     "discounts": [
       {
-        "type": "inAppPurchase",
-        "name": "Pull Your Weight",
-        "from": "$4.99",
+        "type": "price",
+        "name": "Price",
+        "from": "$8.99",
         "to": "$3.99",
-        "range": "[$3.99 ~ $4.99]"
+        "range": "[$2.99 ~ $8.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Map Pack 1",
+        "from": "$2.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $2.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Map Pack 2",
+        "from": "$2.99",
+        "to": "$0.99",
+        "range": "[$0.99 ~ $2.99]"
       }
     ],
-    "price": 4.99,
-    "formattedPrice": "$4.99",
+    "price": 3.99,
+    "formattedPrice": "$3.99",
     "currency": "USD",
-    "trackViewUrl": "https://apps.apple.com/us/app/id1044950341",
-    "trackName": "Streaks Workout",
-    "firstRecordedAt": 1797327159394
+    "trackViewUrl": "https://apps.apple.com/us/app/id1410742242",
+    "trackName": "The Castles of Burgundy",
+    "firstRecordedAt": 1782035419414
+  },
+  {
+    "trackId": 1467248737,
+    "region": "us",
+    "timestamp": 1798345881827,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$8.99",
+        "to": "$3.99",
+        "range": "[$2.99 ~ $8.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Tuscany Essential Edition",
+        "from": "$8.99",
+        "to": "$3.99",
+        "range": "[$3.99 ~ $8.99]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "$3.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1467248737",
+    "trackName": "Viticulture",
+    "firstRecordedAt": 1782035419414
+  },
+  {
+    "trackId": 6844039835,
+    "region": "us",
+    "timestamp": 1798345881827,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "Free",
+        "range": "[Free ~ $4.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6844039835",
+    "trackName": "Outbreak Colony: Horde Defense",
+    "firstRecordedAt": 1797614772528
   },
   {
     "trackId": 729067952,
