@@ -3156,6 +3156,23 @@
     "history": [
       [
         {
+          "timestamp": 1798375402567,
+          "price": 320,
+          "formattedPrice": "$320.00",
+          "inAppPurchases": {
+            "Guitar & Bass Sweeteners": "$190.00",
+            "Tuning Tools": "$320.00",
+            "Full Discounted Upgrade Pack": "$1,990.00",
+            "Harmonic Tuning": "$690.00",
+            "Orchestral Sweeteners": "$190.00",
+            "Misc Stringed Sweeteners": "$120.00",
+            "Extended Frequency Modes": "$150.00",
+            "Keyboard Sweeteners": "$690.00",
+            "Buzz Feiten Pack": "$190.00",
+            "Steel Guitar Sweeteners": "$490.00"
+          }
+        },
+        {
           "timestamp": 1798345881827,
           "price": 320,
           "formattedPrice": "$320.00",
@@ -43215,6 +43232,48 @@
       ]
     ]
   },
+  "499885330": {
+    "trackId": 499885330,
+    "trackName": "Total War Battles: SHOGUN",
+    "region": "tw",
+    "maxPriceInfo": {
+      "price": 150,
+      "formattedPrice": "$150.00",
+      "10000 EXP": "$320.00",
+      "2000 EXP": "$90.00",
+      "500 EXP": "$30.00",
+      "5000 EXP": "$190.00",
+      "30000 EXP": "$990.00",
+      "20000 EXP": "$590.00"
+    },
+    "minPriceInfo": {
+      "price": 150,
+      "formattedPrice": "$150.00",
+      "10000 EXP": "$320.00",
+      "2000 EXP": "$90.00",
+      "500 EXP": "$30.00",
+      "5000 EXP": "$190.00",
+      "30000 EXP": "$990.00",
+      "20000 EXP": "$590.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798375402567,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {
+            "10000 EXP": "$320.00",
+            "2000 EXP": "$90.00",
+            "500 EXP": "$30.00",
+            "5000 EXP": "$190.00",
+            "30000 EXP": "$990.00",
+            "20000 EXP": "$590.00"
+          }
+        }
+      ]
+    ]
+  },
   "500525356": {
     "trackId": 500525356,
     "trackName": "Roulette Statistics & Tracker",
@@ -81907,14 +81966,27 @@
     "maxPriceInfo": {
       "price": 320,
       "formattedPrice": "$320.00",
-      "捐款": "$150.00"
+      "捐款": "$150.00",
+      "ProShot Mark II 升級": "$150.00"
     },
     "minPriceInfo": {
       "price": 290,
       "formattedPrice": "$290.00",
-      "捐款": "$30.00"
+      "捐款": "$30.00",
+      "ProShot Mark II 升級": "$150.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798375402567,
+          "price": 320,
+          "formattedPrice": "$320.00",
+          "inAppPurchases": {
+            "捐款": "$150.00",
+            "ProShot Mark II 升級": "$150.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798192527351,
@@ -241184,6 +241256,25 @@
       "Mecha Pack": "$150.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798375402567,
+          "price": 150,
+          "formattedPrice": "$150.00",
+          "inAppPurchases": {
+            "護士禮包": "$150.00",
+            "解鎖旁觀者": "$90.00",
+            "解鎖九尾狐": "$90.00",
+            "賽季3戰鬥通行證": "$60.00",
+            "制服禮包": "$120.00",
+            "解鎖巴弗滅": "$90.00",
+            "賽季2戰鬥通行證": "$60.00",
+            "怪物禮包2": "$990.00",
+            "信息禮包": "$390.00",
+            "鍛造禮包": "$220.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795118369176,

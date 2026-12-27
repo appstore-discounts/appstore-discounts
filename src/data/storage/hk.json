@@ -40557,6 +40557,46 @@
       ]
     ]
   },
+  "499885330": {
+    "name": "Total War Battles: SHOGUN",
+    "maxPriceInfo": {
+      "price": 38,
+      "formattedPrice": "HK$ 38.00",
+      "500 EXP": "HK$ 8.00",
+      "5000 EXP": "HK$ 48.00",
+      "2000 EXP": "HK$ 22.00",
+      "10000 EXP": "HK$ 88.00",
+      "20000 EXP": "HK$ 148.00",
+      "30000 EXP": "HK$ 228.00"
+    },
+    "minPriceInfo": {
+      "price": 38,
+      "formattedPrice": "HK$ 38.00",
+      "500 EXP": "HK$ 8.00",
+      "5000 EXP": "HK$ 48.00",
+      "2000 EXP": "HK$ 22.00",
+      "10000 EXP": "HK$ 88.00",
+      "20000 EXP": "HK$ 148.00",
+      "30000 EXP": "HK$ 228.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798375402567,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {
+            "500 EXP": "HK$ 8.00",
+            "5000 EXP": "HK$ 48.00",
+            "2000 EXP": "HK$ 22.00",
+            "10000 EXP": "HK$ 88.00",
+            "20000 EXP": "HK$ 148.00",
+            "30000 EXP": "HK$ 228.00"
+          }
+        }
+      ]
+    ]
+  },
   "500525356": {
     "name": "Roulette Statistics & Tracker",
     "maxPriceInfo": {
@@ -79836,14 +79876,27 @@
     "maxPriceInfo": {
       "price": 88,
       "formattedPrice": "HK$ 88.00",
-      "捐款": "HK$ 38.00"
+      "捐款": "HK$ 38.00",
+      "ProShot Mark II 升級": "HK$ 38.00"
     },
     "minPriceInfo": {
       "price": 58,
       "formattedPrice": "HK$ 58.00",
-      "捐款": "HK$ 8.00"
+      "捐款": "HK$ 8.00",
+      "ProShot Mark II 升級": "HK$ 38.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798375402567,
+          "price": 88,
+          "formattedPrice": "HK$ 88.00",
+          "inAppPurchases": {
+            "捐款": "HK$ 38.00",
+            "ProShot Mark II 升級": "HK$ 38.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798192527351,
@@ -160914,16 +160967,31 @@
       "formattedPrice": "HK$ 32.00",
       "偉大的統治": "HK$ 22.00",
       "邪惡病房": "HK$ 22.00",
-      "異象號": "HK$ 18.00"
+      "異象號": "HK$ 18.00",
+      "风雪难阻": "HK$ 18.00"
     },
     "minPriceInfo": {
       "price": 18,
       "formattedPrice": "HK$ 18.00",
       "偉大的統治": "HK$ 18.00",
       "邪惡病房": "HK$ 22.00",
-      "異象號": "HK$ 18.00"
+      "異象號": "HK$ 18.00",
+      "风雪难阻": "HK$ 18.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798375402567,
+          "price": 32,
+          "formattedPrice": "HK$ 32.00",
+          "inAppPurchases": {
+            "偉大的統治": "HK$ 18.00",
+            "邪惡病房": "HK$ 22.00",
+            "異象號": "HK$ 18.00",
+            "风雪难阻": "HK$ 18.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1765824087672,
@@ -230887,6 +230955,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798375402567,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "All Unit Groups": "HK$ 98.00",
+            "All Heroes": "HK$ 118.00",
+            "Hero Dragon Kosmos": "HK$ 58.00",
+            "Unit Group Jaegers": "HK$ 58.00",
+            "Hero Red Dragon": "HK$ 48.00",
+            "Unit Group Rebooted Ascendii": "HK$ 22.00",
+            "Hero Red Dragon On Sale": "HK$ 32.00",
+            "Hero Zhara": "HK$ 38.00",
+            "Unit Group Planterras": "HK$ 22.00",
+            "Hero Gauntlet": "HK$ 38.00"
+          }
+        },
         {
           "timestamp": 1798345881827,
           "price": 8,
@@ -311787,7 +311872,15 @@
       "CALICO RED/WHITE/BLACK": "HK$ 18.00",
       "HOLOGRAPHIC GHOST": "HK$ 18.00",
       "YELLOW GOLD RYUKIN": "HK$ 18.00",
-      "BLACK RYUKIN": "HK$ 18.00"
+      "BLACK RYUKIN": "HK$ 18.00",
+      "BLACK KITTY FISH": "HK$ 18.00",
+      "ROBO FISH 01": "HK$ 18.00",
+      "ROBO FISH 03": "HK$ 18.00",
+      "ROBO FISH 04": "HK$ 18.00",
+      "ROBO FISH 05": "HK$ 18.00",
+      "ROBO FISH 06": "HK$ 18.00",
+      "WHITE KITTY FISH": "HK$ 18.00",
+      "ORANGE & WHITE KITTY FISH": "HK$ 18.00"
     },
     "minPriceInfo": {
       "price": 12,
@@ -311810,9 +311903,36 @@
       "CALICO RED/WHITE/BLACK": "HK$ 18.00",
       "HOLOGRAPHIC GHOST": "HK$ 18.00",
       "YELLOW GOLD RYUKIN": "HK$ 18.00",
-      "BLACK RYUKIN": "HK$ 18.00"
+      "BLACK RYUKIN": "HK$ 18.00",
+      "BLACK KITTY FISH": "HK$ 18.00",
+      "ROBO FISH 01": "HK$ 18.00",
+      "ROBO FISH 03": "HK$ 18.00",
+      "ROBO FISH 04": "HK$ 18.00",
+      "ROBO FISH 05": "HK$ 18.00",
+      "ROBO FISH 06": "HK$ 18.00",
+      "WHITE KITTY FISH": "HK$ 18.00",
+      "ORANGE & WHITE KITTY FISH": "HK$ 18.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798375402567,
+          "price": 28,
+          "formattedPrice": "HK$ 28.00",
+          "inAppPurchases": {
+            "BLACK KITTY FISH": "HK$ 18.00",
+            "ROBO FISH 02": "HK$ 18.00",
+            "ROBO FISH 01": "HK$ 18.00",
+            "ROBO FISH 03": "HK$ 18.00",
+            "ROBO FISH 04": "HK$ 18.00",
+            "ROBO FISH 05": "HK$ 18.00",
+            "ROBO FISH 06": "HK$ 18.00",
+            "WHITE KITTY FISH": "HK$ 18.00",
+            "ORANGE & WHITE KITTY FISH": "HK$ 18.00",
+            "RED RYUKIN": "HK$ 18.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797785573097,
