@@ -548,7 +548,7 @@
 |2017|6758201392|自动|❌|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|
 |2016|6771400576|自动|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|
 |2015|6444508254|自动|汉末霸业|❌|❌|❌|❌|❌|❌|
-|2014|6760838876|自动|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|
+|2014|6760838876|自动|欧尔迪 Oldi - 复古相机|歐爾迪 Oldi - 復古相機|歐爾迪 Oldi - 復古相機|歐爾迪 Oldi - 復古相機|Oldi - Old Phone Camera|Oldi - Old Phone Camera|Oldi - Câmara retro|
 |2013|6744669583|自动|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|
 |2012|836603095|自动|电磁场探测器射频扫描仪|電磁場探測器射頻掃描儀|電磁場探測器射頻掃描儀|電磁場探測器射頻掃描儀|EMF Field Detector RF Scanner|EMF Field Detector RF Scanner|Scanner RF detector Campo EMF|
 |2011|6742404565|自动|❌|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|

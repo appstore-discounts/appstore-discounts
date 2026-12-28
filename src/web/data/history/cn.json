@@ -152,8 +152,8 @@
     "trackName": "iReal Pro",
     "region": "cn",
     "maxPriceInfo": {
-      "price": 148,
-      "formattedPrice": "¥148.00",
+      "price": 168,
+      "formattedPrice": "¥168.00",
       "蓝调伴奏风格": "¥48.00",
       "萨尔萨伴奏风格": "¥48.00",
       "巴西伴奏风格": "¥48.00"
@@ -166,6 +166,18 @@
       "巴西伴奏风格": "¥38.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798455212014,
+          "price": 168,
+          "formattedPrice": "¥168.00",
+          "inAppPurchases": {
+            "蓝调伴奏风格": "¥48.00",
+            "萨尔萨伴奏风格": "¥48.00",
+            "巴西伴奏风格": "¥48.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1764900364819,
@@ -18252,6 +18264,25 @@
       "Gold Monthly": "¥58.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798455212014,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Birth Chart Report - Full": "¥28.00",
+            "Gold Level Free Trial": "¥0.00",
+            "7-day Trial Astrolocality": "¥0.00",
+            "Predictive Report - Full": "¥28.00",
+            "Relationship Report": "¥28.00",
+            "Astrolocality Maps": "¥168.00",
+            "Gold Monthly": "¥58.00",
+            "Child Report - Full": "¥28.00",
+            "Gold Level lifetime": "¥498.00",
+            "Birthday Report": "¥28.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797766888213,
@@ -247563,6 +247594,14 @@
     "history": [
       [
         {
+          "timestamp": 1798455212014,
+          "price": 22,
+          "formattedPrice": "¥22.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1783221728989,
           "price": 15,
           "formattedPrice": "¥15.00",
@@ -247666,19 +247705,32 @@
   },
   "6760838876": {
     "trackId": 6760838876,
-    "trackName": "Oldi - Phone Camera",
+    "trackName": "欧尔迪 Oldi - 复古相机",
     "region": "cn",
     "maxPriceInfo": {
       "price": 8,
       "formattedPrice": "¥8.00",
-      "Oldi 无限": "¥8.00"
+      "Oldi 无限": "¥8.00",
+      "Oldi 无限 年付": "¥38.00"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Oldi 无限": "¥3.00"
+      "Oldi 无限": "¥3.00",
+      "Oldi 无限 年付": "¥38.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798455212014,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Oldi 无限": "¥8.00",
+            "Oldi 无限 年付": "¥38.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797698076574,

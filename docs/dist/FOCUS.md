@@ -548,7 +548,7 @@ So far, we've covered `7` `Countries or Regions` and  `2555` `Apps` <br />Push n
 |2017|6758201392|Automatic|❌|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|
 |2016|6771400576|Automatic|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|
 |2015|6444508254|Automatic|汉末霸业|❌|❌|❌|❌|❌|❌|
-|2014|6760838876|Automatic|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|
+|2014|6760838876|Automatic|欧尔迪 Oldi - 复古相机|歐爾迪 Oldi - 復古相機|歐爾迪 Oldi - 復古相機|歐爾迪 Oldi - 復古相機|Oldi - Old Phone Camera|Oldi - Old Phone Camera|Oldi - Câmara retro|
 |2013|6744669583|Automatic|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|
 |2012|836603095|Automatic|电磁场探测器射频扫描仪|電磁場探測器射頻掃描儀|電磁場探測器射頻掃描儀|電磁場探測器射頻掃描儀|EMF Field Detector RF Scanner|EMF Field Detector RF Scanner|Scanner RF detector Campo EMF|
 |2011|6742404565|Automatic|❌|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|

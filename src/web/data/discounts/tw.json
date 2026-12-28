@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 443646748,
+    "region": "tw",
+    "timestamp": 1798455212014,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Fitness Buddy Premium",
+        "from": "$1,420.00",
+        "to": "$890.00",
+        "range": "[$890.00 ~ $1,420.00]"
+      }
+    ],
+    "price": 120,
+    "formattedPrice": "$120.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id443646748",
+    "trackName": "健身夥伴+：健身房鍛煉",
+    "firstRecordedAt": 1788900351663
+  },
+  {
+    "trackId": 1631859420,
+    "region": "tw",
+    "timestamp": 1798455212014,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "終極組合包",
+        "from": "$390.00",
+        "to": "$150.00",
+        "range": "[$150.00 ~ $390.00]"
+      }
+    ],
+    "price": 60,
+    "formattedPrice": "$60.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1631859420",
+    "trackName": "劫後公司",
+    "firstRecordedAt": 1745328692670
+  },
+  {
     "trackId": 6844039835,
     "region": "tw",
     "timestamp": 1798345881827,
@@ -1914,7 +1954,7 @@
     "formattedPrice": "免費",
     "currency": "TWD",
     "trackViewUrl": "https://apps.apple.com/tw/app/id6760838876",
-    "trackName": "Oldi - Phone Camera",
+    "trackName": "歐爾迪 Oldi - 復古相機",
     "firstRecordedAt": 1779809260240
   },
   {
