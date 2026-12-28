@@ -87044,6 +87044,14 @@
     "history": [
       [
         {
+          "timestamp": 1798495211633,
+          "price": 35.99,
+          "formattedPrice": "₺35,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797535874667,
           "price": 35.99,
           "formattedPrice": "₺35,99",
@@ -125263,13 +125271,31 @@
     "region": "tr",
     "maxPriceInfo": {
       "price": 119.99,
-      "formattedPrice": "₺119,99"
+      "formattedPrice": "₺119,99",
+      "Lifetime Pro": "₺799,99",
+      "Annual Pro": "₺299,99",
+      "Monthly Pro": "₺59,99"
     },
     "minPriceInfo": {
       "price": 99.99,
-      "formattedPrice": "₺99,99"
+      "formattedPrice": "₺99,99",
+      "Lifetime Pro": "₺799,99",
+      "Annual Pro": "₺299,99",
+      "Monthly Pro": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798495211633,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Lifetime Pro": "₺799,99",
+            "Annual Pro": "₺299,99",
+            "Monthly Pro": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -222850,6 +222876,14 @@
     "history": [
       [
         {
+          "timestamp": 1798495211633,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797918109915,
           "price": 119.99,
           "formattedPrice": "₺119,99",
@@ -302092,6 +302126,18 @@
     "history": [
       [
         {
+          "timestamp": 1798495211633,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Dumb Phone Pro Yearly": "₺799,99",
+            "Dumb Phone Pro Monthly": "₺249,99",
+            "Dumb Phone Pro Weekly": "₺99,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 0,
           "formattedPrice": "Free",
@@ -328995,6 +329041,14 @@
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798495211633,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1798455212014,

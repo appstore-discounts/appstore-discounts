@@ -423,7 +423,7 @@ So far, we've covered `7` `Countries or Regions` and  `2555` `Apps` <br />Push n
 |2142|574641836|Automatic|❌|METAL SLUG 1|METAL SLUG 1|METAL SLUG 1|METAL SLUG 1|METAL SLUG 1|METAL SLUG 1|
 |2141|6785438432|Automatic|❌|東京海運|東京海運|東京海運|Tokyo Shipping!|Tokyo Shipping!|Tokyo Shipping!|
 |2140|6790482210|Automatic|香港海關投考攻略 CustomsReady|香港海關投考攻略 CustomsReady|香港海關投考攻略 CustomsReady|香港海關投考攻略 CustomsReady|香港海關投考攻略 CustomsReady|香港海關投考攻略 CustomsReady|香港海關投考攻略 CustomsReady|
-|2139|6789642793|Automatic|FirstQuake|FirstQuake|FirstQuake|FirstQuake|FirstQuake|FirstQuake|❌|
+|2139|6789642793|Automatic|FirstQuake|FirstQuake|FirstQuake|FirstQuake|FirstQuake|FirstQuake|FirstQuake|
 |2138|1530464858|Automatic|Light Pollution Map|Light Pollution Map|Light Pollution Map|Light Pollution Map|Light Pollution Map|Light Pollution Map|Light Pollution Map|
 |2137|6779987526|Automatic|Parchment: Agenda & Daily Note|Parchment: Agenda & Daily Note|Parchment: Agenda & Daily Note|Parchment: Agenda & Daily Note|Parchment: Agenda & Daily Note|Parchment: Agenda & Daily Note|Parchment: Agenda & Daily Note|
 |2136|6760324367|Automatic|Hearth AI - On-Device AI|Hearth AI - On-Device AI|Hearth AI - On-Device AI|Hearth AI - On-Device AI|Hearth AI - On-Device AI|Hearth AI - On-Device AI|Hearth AI - On-Device AI|
@@ -955,7 +955,7 @@ So far, we've covered `7` `Countries or Regions` and  `2555` `Apps` <br />Push n
 |1610|1524208994|Automatic|证件秘盒 - 为身份证的隐私安全保驾护航|证件秘盒 - 为身份证的隐私安全保驾护航|证件秘盒 - 为身份证的隐私安全保驾护航|证件秘盒 - 为身份证的隐私安全保驾护航|证件秘盒 - 为身份证的隐私安全保驾护航|证件秘盒 - 为身份证的隐私安全保驾护航|证件秘盒 - 为身份证的隐私安全保驾护航|
 |1609|6472636728|Automatic|七政四餘排盤|七政四餘排盤|七政四餘排盤|七政四餘排盤|七政四餘排盤|七政四餘排盤|七政四餘排盤|
 |1608|6754894237|Automatic|❌|CloverPit|CloverPit|CloverPit|CloverPit|CloverPit|CloverPit|
-|1607|1073923311|Automatic|地藏占察轮|地藏占察輪|地藏占察輪|地藏占察輪|Divination|Divination|Divination|
+|1607|1073923311|Automatic|地藏占察轮 观音求签 文殊占卜|地藏占察輪觀音求籤文殊占卜|地藏占察輪觀音求籤文殊占卜|地藏占察輪觀音求籤文殊占卜|Divination|Divination|Divination|
 |1606|536158103|Automatic|Orientation: Compass & Map|Orientation: Compass & Map|Orientation: Compass & Map|Orientation: Compass & Map|Orientation: Compass & Map|Orientation: Compass & Map|Orientation: Compass & Map|
 |1605|6742644783|Automatic|Speed-Tracker|Speed-Tracker|Speed-Tracker|Speed-Tracker|Speed-Tracker|Speed-Tracker|Speed-Tracker|
 |1604|1537060891|Automatic|❌|Titan Quest: Legendary Edition|Titan Quest: Legendary Edition|Titan Quest: Legendary Edition|Titan Quest: Legendary Edition|Titan Quest: Legendary Edition|Titan Quest: Legendary Edition|

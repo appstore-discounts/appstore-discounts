@@ -1,5 +1,59 @@
 [
   {
+    "trackId": 6755290585,
+    "region": "tw",
+    "timestamp": 1798495211633,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Raider Mk. 2",
+        "from": "$390.00",
+        "to": "$150.00",
+        "range": "[$150.00 ~ $390.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Raider Mk. 3",
+        "from": "$690.00",
+        "to": "$220.00",
+        "range": "[$220.00 ~ $690.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "Raider Mk. 1",
+        "from": "$120.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $120.00]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6755290585",
+    "trackName": "Raiders Map",
+    "firstRecordedAt": 1763517683797
+  },
+  {
+    "trackId": 6756866511,
+    "region": "tw",
+    "timestamp": 1798495211633,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$90.00",
+        "to": "$60.00",
+        "range": "[$30.00 ~ $90.00]"
+      }
+    ],
+    "price": 60,
+    "formattedPrice": "$60.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6756866511",
+    "trackName": "IIWII: Analogkamera & Looks",
+    "firstRecordedAt": 1779184723397
+  },
+  {
     "trackId": 443646748,
     "region": "tw",
     "timestamp": 1798455212014,

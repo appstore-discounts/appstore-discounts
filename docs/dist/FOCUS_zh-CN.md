@@ -423,7 +423,7 @@
 |2142|574641836|自动|❌|METAL SLUG 1|METAL SLUG 1|METAL SLUG 1|METAL SLUG 1|METAL SLUG 1|METAL SLUG 1|
 |2141|6785438432|自动|❌|東京海運|東京海運|東京海運|Tokyo Shipping!|Tokyo Shipping!|Tokyo Shipping!|
 |2140|6790482210|自动|香港海關投考攻略 CustomsReady|香港海關投考攻略 CustomsReady|香港海關投考攻略 CustomsReady|香港海關投考攻略 CustomsReady|香港海關投考攻略 CustomsReady|香港海關投考攻略 CustomsReady|香港海關投考攻略 CustomsReady|
-|2139|6789642793|自动|FirstQuake|FirstQuake|FirstQuake|FirstQuake|FirstQuake|FirstQuake|❌|
+|2139|6789642793|自动|FirstQuake|FirstQuake|FirstQuake|FirstQuake|FirstQuake|FirstQuake|FirstQuake|
 |2138|1530464858|自动|Light Pollution Map|Light Pollution Map|Light Pollution Map|Light Pollution Map|Light Pollution Map|Light Pollution Map|Light Pollution Map|
 |2137|6779987526|自动|Parchment: Agenda & Daily Note|Parchment: Agenda & Daily Note|Parchment: Agenda & Daily Note|Parchment: Agenda & Daily Note|Parchment: Agenda & Daily Note|Parchment: Agenda & Daily Note|Parchment: Agenda & Daily Note|
 |2136|6760324367|自动|Hearth AI - On-Device AI|Hearth AI - On-Device AI|Hearth AI - On-Device AI|Hearth AI - On-Device AI|Hearth AI - On-Device AI|Hearth AI - On-Device AI|Hearth AI - On-Device AI|
@@ -955,7 +955,7 @@
 |1610|1524208994|自动|证件秘盒 - 为身份证的隐私安全保驾护航|证件秘盒 - 为身份证的隐私安全保驾护航|证件秘盒 - 为身份证的隐私安全保驾护航|证件秘盒 - 为身份证的隐私安全保驾护航|证件秘盒 - 为身份证的隐私安全保驾护航|证件秘盒 - 为身份证的隐私安全保驾护航|证件秘盒 - 为身份证的隐私安全保驾护航|
 |1609|6472636728|自动|七政四餘排盤|七政四餘排盤|七政四餘排盤|七政四餘排盤|七政四餘排盤|七政四餘排盤|七政四餘排盤|
 |1608|6754894237|自动|❌|CloverPit|CloverPit|CloverPit|CloverPit|CloverPit|CloverPit|
-|1607|1073923311|自动|地藏占察轮|地藏占察輪|地藏占察輪|地藏占察輪|Divination|Divination|Divination|
+|1607|1073923311|自动|地藏占察轮 观音求签 文殊占卜|地藏占察輪觀音求籤文殊占卜|地藏占察輪觀音求籤文殊占卜|地藏占察輪觀音求籤文殊占卜|Divination|Divination|Divination|
 |1606|536158103|自动|Orientation: Compass & Map|Orientation: Compass & Map|Orientation: Compass & Map|Orientation: Compass & Map|Orientation: Compass & Map|Orientation: Compass & Map|Orientation: Compass & Map|
 |1605|6742644783|自动|Speed-Tracker|Speed-Tracker|Speed-Tracker|Speed-Tracker|Speed-Tracker|Speed-Tracker|Speed-Tracker|
 |1604|1537060891|自动|❌|Titan Quest: Legendary Edition|Titan Quest: Legendary Edition|Titan Quest: Legendary Edition|Titan Quest: Legendary Edition|Titan Quest: Legendary Edition|Titan Quest: Legendary Edition|

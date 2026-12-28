@@ -42822,6 +42822,14 @@
     "history": [
       [
         {
+          "timestamp": 1798495211633,
+          "price": 6.99,
+          "formattedPrice": "6,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797535874667,
           "price": 6.99,
           "formattedPrice": "6,99 €",
@@ -58119,6 +58127,23 @@
     "history": [
       [
         {
+          "timestamp": 1798495211633,
+          "price": 7.99,
+          "formattedPrice": "7,99 €",
+          "inAppPurchases": {
+            "Oferta de Pilha de Dinheiro": "3,49 €",
+            "Liberar Torre Totalmente": "5,99 €",
+            "Dinheiro de Macaco": "2,49 €",
+            "XP de Torre": "1,19 €",
+            "Pilha de Dinheiro de Macaco": "5,99 €",
+            "Oferta de Cofre de Dinheiro": "14,99 €",
+            "Liberar Excelência": "5,99 €",
+            "Dinheiro de Macaco Extra": "1,99 €",
+            "Ponto de Conhecimento": "1,19 €",
+            "Modo Dinheiro Dobrado": "21,99 €"
+          }
+        },
+        {
           "timestamp": 1798455212014,
           "price": 7.99,
           "formattedPrice": "7,99 €",
@@ -61564,13 +61589,31 @@
     "name": "Tortoise - Keep Tracking",
     "maxPriceInfo": {
       "price": 1.99,
-      "formattedPrice": "1,99 €"
+      "formattedPrice": "1,99 €",
+      "Lifetime Pro": "14,99 €",
+      "Annual Pro": "5,99 €",
+      "Monthly Pro": "0,99 €"
     },
     "minPriceInfo": {
       "price": 1.99,
-      "formattedPrice": "1,99 €"
+      "formattedPrice": "1,99 €",
+      "Lifetime Pro": "14,99 €",
+      "Annual Pro": "5,99 €",
+      "Monthly Pro": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798495211633,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "Lifetime Pro": "14,99 €",
+            "Annual Pro": "5,99 €",
+            "Monthly Pro": "0,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1761797674362,
@@ -71211,7 +71254,8 @@
       "Kizuna AI Extend 2026": "5,99 €",
       "COLORFUL STAGE!": "5,99 €",
       "Special Pack 02": "5,99 €",
-      "Characters & Song Packs Bundle": "29,99 €"
+      "Characters & Song Packs Bundle": "29,99 €",
+      "PΛFF": "9,99 €"
     },
     "minPriceInfo": {
       "price": 0,
@@ -71249,9 +71293,22 @@
       "Kizuna AI Extend 2026": "5,99 €",
       "COLORFUL STAGE!": "5,99 €",
       "Special Pack 02": "5,99 €",
-      "Characters & Song Packs Bundle": "29,99 €"
+      "Characters & Song Packs Bundle": "24,99 €",
+      "PΛFF": "9,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798495211633,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "PΛFF": "9,99 €",
+            "Special Pack 02": "5,99 €",
+            "Characters & Song Packs Bundle": "24,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793615736419,
@@ -104504,6 +104561,14 @@
     "history": [
       [
         {
+          "timestamp": 1798495211633,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797918109915,
           "price": 1.99,
           "formattedPrice": "1,99 €",
@@ -127836,6 +127901,18 @@
       "Dumb Phone Pro Yearly": "17,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798495211633,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Dumb Phone Pro Monthly": "5,99 €",
+            "Dumb Phone Pro Yearly": "17,99 €",
+            "Dumb Phone Pro Weekly": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794977944693,
@@ -159301,6 +159378,12 @@
     "history": [
       [
         {
+          "timestamp": 1798495211633,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {}
+        },
+        {
           "timestamp": 1798455212014,
           "price": 2.99,
           "formattedPrice": "2,99 €",
@@ -171174,6 +171257,27 @@
           "timestamp": 1798345881827,
           "price": 3.99,
           "formattedPrice": "3,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6789642793": {
+    "name": "FirstQuake",
+    "maxPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "2,99 €"
+    },
+    "minPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "2,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798495211633,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
           "inAppPurchases": {}
         }
       ]
