@@ -2,6 +2,27 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 1438762769,
+      "name": {
+        "mo": "Infectonator 3: Apocalypse"
+      },
+      "addType": "auto"
+    },
+    {
+      "id": 6784084452,
+      "name": {
+        "mo": "PicSlicer"
+      },
+      "addType": "auto"
+    },
+    {
+      "id": 6818700605,
+      "name": {
+        "tw": "亡者之門：Roguelike RPG"
+      },
+      "addType": "auto"
+    },
+    {
       "id": 499885330,
       "name": {
         "mo": "Total War Battles: SHOGUN"
@@ -1616,7 +1637,8 @@
       "name": {
         "hk": "Enchanted Survival: 刷寶RPG"
       },
-      "addType": "auto"
+      "addType": "auto",
+      "allowNotification": false
     },
     {
       "id": 6775430354,
@@ -3533,7 +3555,8 @@
       "name": {
         "tw": "Digline: Cozy Mining"
       },
-      "addType": "auto"
+      "addType": "auto",
+      "allowNotification": false
     },
     {
       "id": 6754315964,

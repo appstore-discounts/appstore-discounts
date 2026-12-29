@@ -83396,6 +83396,29 @@
       ]
     ]
   },
+  "1438762769": {
+    "trackId": 1438762769,
+    "trackName": "Infectonator 3: Apocalypse",
+    "region": "pt",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "5,99 €"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "5,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798563466539,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "1439262206": {
     "trackId": 1439262206,
     "trackName": "Root Board Game",
@@ -107703,6 +107726,25 @@
       "Office Party Mix 5 Pack": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798563466539,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "Lunar New Year & Diwali Bundle": "9,99 €",
+            "Office Party Bundle": "9,99 €",
+            "Lunar New Year & Diwali Mix 6 Pack": "1,99 €",
+            "Lunar New Year & Diwali Mix 5 Pack": "1,99 €",
+            "Lunar New Year & Diwali Mix 4 Pack": "1,99 €",
+            "Lunar New Year & Diwali Mix 3 Pack": "1,99 €",
+            "Lunar New Year & Diwali Mix 2 Pack": "1,99 €",
+            "Lunar New Year & Diwali Mix 1 Pack": "1,99 €",
+            "Office Party Mix 6 Pack": "1,99 €",
+            "Office Party Mix 5 Pack": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798375402567,
@@ -175860,6 +175902,52 @@
           "timestamp": 1798495211633,
           "price": 2.99,
           "formattedPrice": "2,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6784084452": {
+    "trackId": 6784084452,
+    "trackName": "PicSlicer",
+    "region": "pt",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798563466539,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6818700605": {
+    "trackId": 6818700605,
+    "trackName": "Doors of the Dead: Roguelike",
+    "region": "pt",
+    "maxPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "1,99 €"
+    },
+    "minPriceInfo": {
+      "price": 1.99,
+      "formattedPrice": "1,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798563466539,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
           "inAppPurchases": {}
         }
       ]

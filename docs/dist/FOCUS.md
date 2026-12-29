@@ -1,12 +1,15 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2555` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2558` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2558|1438762769|Automatic|❌|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|
+|2557|6784084452|Automatic|PicSlicer|PicSlicer|PicSlicer|PicSlicer|PicSlicer Travel Tickets|PicSlicer Travel Tickets|PicSlicer|
+|2556|6818700605|Automatic|❌|亡者之門：Roguelike RPG|亡者之門：Roguelike RPG|亡者之門：Roguelike RPG|Doors of the Dead: Roguelike|Doors of the Dead: Roguelike|Doors of the Dead: Roguelike|
 |2555|499885330|Automatic|❌|Total War Battles: SHOGUN|Total War Battles: SHOGUN|Total War Battles: SHOGUN|Total War Battles: SHOGUN|Total War Battles: SHOGUN|Total War Battles: SHOGUN|
 |2554|6846708745|Automatic|❌|軟綿綿貓咪拼圖|軟綿綿貓咪拼圖|軟綿綿貓咪拼圖|Squishy Jigsaw with Cats|Squishy Jigsaw with Cats|Quebra-cabeça de gatinhos|
 |2553|430807521|Automatic|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|
@@ -238,7 +241,7 @@ So far, we've covered `7` `Countries or Regions` and  `2555` `Apps` <br />Push n
 |2327|6819276809|Automatic|構造大飯店－建築師考試題庫|構造大飯店－建築師考試題庫|構造大飯店－建築師考試題庫|構造大飯店－建築師考試題庫|構造大飯店－建築師考試題庫|構造大飯店－建築師考試題庫|構造大飯店－建築師考試題庫|
 |2326|1057703608|Automatic|Gyn Cancer Staging Atlas|Gyn Cancer Staging Atlas|Gyn Cancer Staging Atlas|Gyn Cancer Staging Atlas|Gyn Cancer Staging Atlas|Gyn Cancer Staging Atlas|Gyn Cancer Staging Atlas|
 |2325|6762412284|Automatic|时光锚点 Days Anchor - 倒数 纪念 小组件|時光錨點 Days Anchor - 倒數日 紀念日 小工具|時光錨點 Days Anchor - 倒數日 紀念日 小工具|時光錨點 Days Anchor - 倒數日 紀念日 小工具|Days Anchor - Countdown Events|Days Anchor - Countdown Events|Days Anchor - Countdown Events|
-|2324|6812927976|Automatic|❌|Enchanted Survival: 刷寶RPG|Enchanted Survival: 刷寶RPG|Enchanted Survival: 刷寶RPG|Enchanted Survival: Magic RPG|Enchanted Survival: Magic RPG|Enchanted Survival: RPG Loot|
+|2324| ~~6812927976~~ |Automatic| ~~❌~~ | ~~Enchanted Survival: 刷寶RPG~~ | ~~Enchanted Survival: 刷寶RPG~~ | ~~Enchanted Survival: 刷寶RPG~~ | ~~Enchanted Survival: Magic RPG~~ | ~~Enchanted Survival: Magic RPG~~ | ~~Enchanted Survival: RPG Loot~~ |
 |2323|6775430354|Automatic|❌|Preserve: Complete Edition|Preserve: Complete Edition|Preserve: Complete Edition|Preserve: Complete Edition|Preserve: Complete Edition|Preserve: Complete Edition|
 |2322|6780967766|Automatic|❌|❌|❌|❌|❌|❌|Comprato|
 |2321|396351547|Automatic|Where's my MBTA Bus?|Where's my MBTA Bus?|Where's my MBTA Bus?|Where's my MBTA Bus?|Where's my MBTA Bus?|Where's my MBTA Bus?|❌|
@@ -511,7 +514,7 @@ So far, we've covered `7` `Countries or Regions` and  `2555` `Apps` <br />Push n
 |2054|6777231093|Automatic|❌|Road Duty: Traffic Police Sim|Road Duty: Traffic Police Sim|Road Duty: Traffic Police Sim|Road Duty: Traffic Police Sim|Road Duty: Traffic Police Sim|Road Duty: Traffic Police Sim|
 |2053|1464501334|Automatic|24 Hours of Le Mans|24 Hours of Le Mans|24 Hours of Le Mans|24 Hours of Le Mans|24 Hours of Le Mans|24 Hours of Le Mans|24 Hours of Le Mans|
 |2052|1529092958|Automatic|Awesomatix Toolbox|Awesomatix Toolbox|Awesomatix Toolbox|Awesomatix Toolbox|Awesomatix Toolbox|Awesomatix Toolbox|Awesomatix Toolbox|
-|2051|6760948683|Automatic|❌|Digline：療癒挖礦|Digline：療癒挖礦|Digline：療癒挖礦|Digline: Cozy Mining|Digline: Cosy Mining|Digline: Mineração Relaxante|
+|2051| ~~6760948683~~ |Automatic| ~~❌~~ | ~~Digline：療癒挖礦~~ | ~~Digline：療癒挖礦~~ | ~~Digline：療癒挖礦~~ | ~~Digline: Cozy Mining~~ | ~~Digline: Cosy Mining~~ | ~~Digline: Mineração Relaxante~~ |
 |2050|6754315964|Automatic|Plezy: Media Server Client|Plezy: Media Server Client|Plezy: Media Server Client|Plezy: Media Server Client|Plezy: Media Server Client|Plezy: Media Server Client|Plezy: Media Server Client|
 |2049|6759248276|Automatic|SIMHub|esimSubscription|esimSubscription|esimSubscription|esimSubscription|esimSubscription|SIMHub|
 |2048|6777329542|Automatic|❌|强势股雷达学院|强势股雷达学院|强势股雷达学院|Stock Radar Academy|Stock Radar Academy|强势股雷达学院|
@@ -813,7 +816,7 @@ So far, we've covered `7` `Countries or Regions` and  `2555` `Apps` <br />Push n
 |1752|6477541914|Automatic|❌|Parallel Experiment|Parallel Experiment|Parallel Experiment|Parallel Experiment|Parallel Experiment|Parallel Experiment|
 |1751|6752695239|Automatic|❌|飛空艇探險物語|飛空艇探險物語|飛空艇探險物語|Skyship Quest Story|Skyship Quest Story|Skyship Quest Story|
 |1750|6742988247|Automatic|❌|Tomb Raider™|Tomb Raider™|Tomb Raider™|Tomb Raider™|Tomb Raider™|Tomb Raider™|
-|1749|6757187110|Automatic|❌|❌|❌|❌|❌|EKYS Plus|❌|
+|1749|6757187110|Automatic|❌|❌|❌|❌|❌|EKYS Plus: 2027 EKYS Hazırlık|❌|
 |1748|6462841384|Automatic|香港基本法及國安法筆試|香港基本法及國安法筆試|香港基本法及國安法筆試|香港基本法及國安法筆試|香港基本法及國安法筆試|香港基本法及國安法筆試|香港基本法及國安法筆試|
 |1747|536495161|Automatic|Lapse It Pro|Lapse It Pro|Lapse It Pro|Lapse It Pro|Lapse It Pro|Lapse It Pro|Lapse It Pro|
 |1746|1283082051|Automatic|❌|Pepi|Pepi|Pepi|Pepi|Pepi|Pepi|

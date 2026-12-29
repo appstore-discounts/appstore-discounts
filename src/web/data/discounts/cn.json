@@ -1,5 +1,32 @@
 [
   {
+    "trackId": 6743148949,
+    "region": "cn",
+    "timestamp": 1798563466539,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "女帝篇",
+        "from": "¥59.00",
+        "to": "¥53.00",
+        "range": "[¥53.00 ~ ¥59.00]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "媚娘篇",
+        "from": "¥39.00",
+        "to": "¥33.00",
+        "range": "[¥33.00 ~ ¥39.00]"
+      }
+    ],
+    "price": 6,
+    "formattedPrice": "¥6.00",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id6743148949",
+    "trackName": "盛世天下：女王的游戏",
+    "firstRecordedAt": 1757416246562
+  },
+  {
     "trackId": 936694037,
     "region": "cn",
     "timestamp": 1798524101427,

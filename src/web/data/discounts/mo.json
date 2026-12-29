@@ -1,5 +1,94 @@
 [
   {
+    "trackId": 525818839,
+    "region": "mo",
+    "timestamp": 1798563466539,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "瘟疫配套",
+        "from": "USD 12.99",
+        "to": "USD 9.99",
+        "range": "[USD 3.99 ~ USD 12.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "USD 0.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id525818839",
+    "trackName": "Plague Inc. (瘟疫公司)",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 1631859420,
+    "region": "mo",
+    "timestamp": 1798563466539,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "第 1 季組合包",
+        "from": "USD 9.99",
+        "to": "USD 6.99",
+        "range": "[USD 6.99 ~ USD 9.99]"
+      },
+      {
+        "type": "inAppPurchase",
+        "name": "終極組合包",
+        "from": "USD 14.99",
+        "to": "USD 11.99",
+        "range": "[USD 11.99 ~ USD 14.99]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "USD 1.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id1631859420",
+    "trackName": "劫後公司",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 6760948683,
+    "region": "mo",
+    "timestamp": 1798563466539,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 3.99",
+        "to": "USD 0.99",
+        "range": "[USD 0.99 ~ USD 4.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "USD 0.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6760948683",
+    "trackName": "Digline：療癒挖礦",
+    "firstRecordedAt": 1781276299651,
+    "notificationDisabled": true
+  },
+  {
+    "trackId": 6812927976,
+    "region": "mo",
+    "timestamp": 1798563466539,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 3.99",
+        "to": "USD 0.99",
+        "range": "[USD 0.99 ~ USD 3.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "USD 0.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6812927976",
+    "trackName": "Enchanted Survival: 刷寶RPG",
+    "firstRecordedAt": 1791507612931,
+    "notificationDisabled": true
+  },
+  {
     "trackId": 936694037,
     "region": "mo",
     "timestamp": 1798524101427,
@@ -425,7 +514,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6760948683",
     "trackName": "Digline：療癒挖礦",
-    "firstRecordedAt": 1781276299651
+    "firstRecordedAt": 1781276299651,
+    "notificationDisabled": true
   },
   {
     "trackId": 6812927976,
@@ -445,7 +535,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6812927976",
     "trackName": "Enchanted Survival: 刷寶RPG",
-    "firstRecordedAt": 1791507612931
+    "firstRecordedAt": 1791507612931,
+    "notificationDisabled": true
   },
   {
     "trackId": 6814254443,
@@ -3209,7 +3300,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6760948683",
     "trackName": "Digline：療癒挖礦",
-    "firstRecordedAt": 1781276299651
+    "firstRecordedAt": 1781276299651,
+    "notificationDisabled": true
   },
   {
     "trackId": 6759664029,
@@ -3249,7 +3341,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6812927976",
     "trackName": "Enchanted Survival: 刷寶RPG",
-    "firstRecordedAt": 1791507612931
+    "firstRecordedAt": 1791507612931,
+    "notificationDisabled": true
   },
   {
     "trackId": 6808354789,
@@ -3261,7 +3354,7 @@
         "name": "Price",
         "from": "USD 3.99",
         "to": "USD 2.99",
-        "range": "[USD 2.99 ~ USD 3.99]"
+        "range": "[USD 2.99 ~ USD 7.99]"
       }
     ],
     "price": 2.99,
@@ -4212,7 +4305,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6760948683",
     "trackName": "Digline：療癒挖礦",
-    "firstRecordedAt": 1781276299651
+    "firstRecordedAt": 1781276299651,
+    "notificationDisabled": true
   },
   {
     "trackId": 6812927976,
@@ -4232,7 +4326,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6812927976",
     "trackName": "Enchanted Survival: 刷寶RPG",
-    "firstRecordedAt": 1791507612931
+    "firstRecordedAt": 1791507612931,
+    "notificationDisabled": true
   },
   {
     "trackId": 1465288147,
@@ -7124,7 +7219,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6760948683",
     "trackName": "Digline：療癒挖礦",
-    "firstRecordedAt": 1781276299651
+    "firstRecordedAt": 1781276299651,
+    "notificationDisabled": true
   },
   {
     "trackId": 6812927976,
@@ -7144,7 +7240,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6812927976",
     "trackName": "Enchanted Survival: 刷寶RPG",
-    "firstRecordedAt": 1791507612931
+    "firstRecordedAt": 1791507612931,
+    "notificationDisabled": true
   },
   {
     "trackId": 6814254443,
@@ -7504,7 +7601,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6760948683",
     "trackName": "Digline：療癒挖礦",
-    "firstRecordedAt": 1781276299651
+    "firstRecordedAt": 1781276299651,
+    "notificationDisabled": true
   },
   {
     "trackId": 6830479627,
@@ -8404,7 +8502,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6760948683",
     "trackName": "Digline：療癒挖礦",
-    "firstRecordedAt": 1781276299651
+    "firstRecordedAt": 1781276299651,
+    "notificationDisabled": true
   },
   {
     "trackId": 6759970821,
@@ -9159,7 +9258,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6812927976",
     "trackName": "Enchanted Survival: 刷寶RPG",
-    "firstRecordedAt": 1791507612931
+    "firstRecordedAt": 1791507612931,
+    "notificationDisabled": true
   },
   {
     "trackId": 667362389,
@@ -10041,7 +10141,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6812927976",
     "trackName": "Enchanted Survival: 刷寶RPG",
-    "firstRecordedAt": 1791507612931
+    "firstRecordedAt": 1791507612931,
+    "notificationDisabled": true
   },
   {
     "trackId": 725234217,
@@ -10295,7 +10396,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6760948683",
     "trackName": "Digline：療癒挖礦",
-    "firstRecordedAt": 1781276299651
+    "firstRecordedAt": 1781276299651,
+    "notificationDisabled": true
   },
   {
     "trackId": 6449046261,
@@ -11974,7 +12076,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6760948683",
     "trackName": "Digline：療癒挖礦",
-    "firstRecordedAt": 1781276299651
+    "firstRecordedAt": 1781276299651,
+    "notificationDisabled": true
   },
   {
     "trackId": 6786557574,
@@ -15350,7 +15453,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6760948683",
     "trackName": "Digline：療癒挖礦",
-    "firstRecordedAt": 1781276299651
+    "firstRecordedAt": 1781276299651,
+    "notificationDisabled": true
   },
   {
     "trackId": 1309638846,
@@ -19378,7 +19482,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6760948683",
     "trackName": "Digline：療癒挖礦",
-    "firstRecordedAt": 1781276299651
+    "firstRecordedAt": 1781276299651,
+    "notificationDisabled": true
   },
   {
     "trackId": 6758935103,
@@ -20690,7 +20795,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6760948683",
     "trackName": "Digline：療癒挖礦",
-    "firstRecordedAt": 1781276299651
+    "firstRecordedAt": 1781276299651,
+    "notificationDisabled": true
   },
   {
     "trackId": 6756866511,
@@ -22359,7 +22465,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6760948683",
     "trackName": "Digline：療癒挖礦",
-    "firstRecordedAt": 1781276299651
+    "firstRecordedAt": 1781276299651,
+    "notificationDisabled": true
   },
   {
     "trackId": 408854559,

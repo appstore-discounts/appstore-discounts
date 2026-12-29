@@ -20751,9 +20751,9 @@
       "Astrolocality Maps": "₺1.499,99",
       "Predictive Report - No Background": "₺199,99",
       "Birth Chart Report - Untimed": "₺149,99",
-      "Predictive Report - Untimed": "₺149,99",
-      "Lunar Return Report": "₺199,99",
-      "The Big Three Report": "₺199,99",
+      "Predictive Report - Untimed": "₺199,99",
+      "Lunar Return Report": "₺249,99",
+      "The Big Three Report": "₺249,99",
       "Gold Level lifetime": "₺4.999,99",
       "Gold Level Free Trial": "₺0,00",
       "Gold Monthly": "₺349,99",
@@ -20784,6 +20784,25 @@
       "My Pet Report": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798563466539,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Gold Annual": "₺1.799,99",
+            "Gold Monthly": "₺349,99",
+            "Gold Level lifetime": "₺3.999,99",
+            "Gold Level Free Trial": "₺0,00",
+            "Lunar Return Report": "₺249,99",
+            "7-day Trial Astrolocality": "₺0,00",
+            "Astrolocality Maps": "₺1.499,99",
+            "The Big Three Report": "₺249,99",
+            "Relationship Report": "₺249,99",
+            "Predictive Report - Untimed": "₺199,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797585099531,
@@ -168166,6 +168185,29 @@
       ]
     ]
   },
+  "1438762769": {
+    "trackId": 1438762769,
+    "trackName": "Infectonator 3: Apocalypse",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
+    },
+    "minPriceInfo": {
+      "price": 299.99,
+      "formattedPrice": "₺299,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798563466539,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "1439187947": {
     "trackId": 1439187947,
     "trackName": "Rebel Inc.",
@@ -279440,6 +279482,23 @@
     "history": [
       [
         {
+          "timestamp": 1798563466539,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "₺249,99",
+            "Boeing 777-300ER": "₺119,99",
+            "Airbus A380": "₺119,99",
+            "Boeing 737 MAX 9": "₺119,99",
+            "Global scenery - 12 months": "₺999,99",
+            "The Aircraft Bundle": "₺1.499,99",
+            "Airbus A330-300": "₺249,99",
+            "Boeing 737-800": "₺199,99",
+            "Boeing 737-900": "₺119,99",
+            "EC135": "₺59,99"
+          }
+        },
+        {
           "timestamp": 1798524101427,
           "price": 249.99,
           "formattedPrice": "₺249,99",
@@ -316300,7 +316359,7 @@
       "5 ticket": "₺19,99",
       "50000 money": "₺29,99",
       "15 gold": "₺39,99",
-      "20 ticket": "₺39,99",
+      "20 ticket": "₺49,99",
       "ekonomik paket": "₺29,99",
       "100000 money": "₺49,99",
       "25 gold": "₺59,99",
@@ -316344,6 +316403,25 @@
       "50 ticket": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798563466539,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "5 ticket": "₺19,99",
+            "passatb8": "₺59,99",
+            "5 gold": "₺19,99",
+            "sonsuz paket": "₺249,99",
+            "10 gold": "₺29,99",
+            "10 ticket": "₺29,99",
+            "30000 money": "₺19,99",
+            "porches": "₺59,99",
+            "15 gold": "₺39,99",
+            "20 ticket": "₺49,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798455212014,
@@ -322235,17 +322313,25 @@
   },
   "6757187110": {
     "trackId": 6757187110,
-    "trackName": "EKYS Plus",
+    "trackName": "EKYS Plus: 2027 EKYS Hazırlık",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 299.99,
-      "formattedPrice": "₺299,99"
+      "price": 499.99,
+      "formattedPrice": "₺499,99"
     },
     "minPriceInfo": {
       "price": 299.99,
       "formattedPrice": "₺299,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798563466539,
+          "price": 499.99,
+          "formattedPrice": "₺499,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1770893707294,
@@ -330284,6 +330370,14 @@
     "history": [
       [
         {
+          "timestamp": 1798563466539,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1798345881827,
           "price": 249.99,
           "formattedPrice": "₺249,99",
@@ -336861,7 +336955,9 @@
       "MIX OFFER 13": "₺799,99",
       "Hero Osnir Sale": "₺199,99",
       "Spell Zapper Sale": "₺59,99",
-      "Hero Ashbite Sale": "₺299,99"
+      "Hero Ashbite Sale": "₺299,99",
+      "Tower Sniper Sale": "₺249,99",
+      "Tower Alchemist Sale": "₺119,99"
     },
     "minPriceInfo": {
       "SHOWCASE OFFER 07": "₺249,99",
@@ -336917,9 +337013,30 @@
       "MIX OFFER 13": "₺799,99",
       "Hero Osnir Sale": "₺199,99",
       "Spell Zapper Sale": "₺59,99",
-      "Hero Ashbite Sale": "₺299,99"
+      "Hero Ashbite Sale": "₺299,99",
+      "Tower Sniper Sale": "₺249,99",
+      "Tower Alchemist Sale": "₺119,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798563466539,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Tower Hall Sale": "₺249,99",
+            "Tower Sniper Sale": "₺249,99",
+            "Tower Alchemist Sale": "₺119,99",
+            "Hero Ashbite Sale": "₺299,99",
+            "Hero Faustus Sale": "₺339,99",
+            "Gems Pouch": "₺299,99",
+            "Spell Regson Sale": "₺199,99",
+            "ALL HEROES BUNDLE": "₺1.499,99",
+            "ALL TOWERS BUNDLE": "₺1.299,99",
+            "ALL SPELLS BUNDLE": "₺799,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798455212014,
@@ -340027,6 +340144,14 @@
       "formattedPrice": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798563466539,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1798345881827,
@@ -345677,6 +345802,52 @@
           "timestamp": 1798345881827,
           "price": 249.99,
           "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6784084452": {
+    "trackId": 6784084452,
+    "trackName": "PicSlicer Travel Tickets",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 29.99,
+      "formattedPrice": "₺29,99"
+    },
+    "minPriceInfo": {
+      "price": 29.99,
+      "formattedPrice": "₺29,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798563466539,
+          "price": 29.99,
+          "formattedPrice": "₺29,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6818700605": {
+    "trackId": 6818700605,
+    "trackName": "Doors of the Dead: Roguelike",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
+    },
+    "minPriceInfo": {
+      "price": 119.99,
+      "formattedPrice": "₺119,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798563466539,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
           "inAppPurchases": {}
         }
       ]

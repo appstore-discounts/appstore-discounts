@@ -1,12 +1,15 @@
 
 # 关注焦点
-当前已收录 `7` 个 `国家或地区` 和 `2555` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
+当前已收录 `7` 个 `国家或地区` 和 `2558` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
 > 特别说明：下表中 `❌` 表示在当前 `国家或地区` 的 `App Store` 不存在该应用<br/>
 >         如果列表中的某些应用频繁的在打折，吸引你安装使用，你也成功被吸引安装使用了，但最终使用体验却很差卸载了应用。对于类似情况欢迎反馈到 `Issue` ，同一个应用反馈的次数超过 `10` 次，该应用的折扣信息推送极有可能会被禁止<br/>
 >         目前被 ~~删除线~~ 标记的应用表示已被禁止推送通知<br/>
 
 |序号|App ID|添加方式|中国大陆（cn）|中国香港（hk）|中国澳门（mo）|中国台湾（tw）|美国（us）|土耳其（tr）|葡萄牙（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2558|1438762769|自动|❌|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|
+|2557|6784084452|自动|PicSlicer|PicSlicer|PicSlicer|PicSlicer|PicSlicer Travel Tickets|PicSlicer Travel Tickets|PicSlicer|
+|2556|6818700605|自动|❌|亡者之門：Roguelike RPG|亡者之門：Roguelike RPG|亡者之門：Roguelike RPG|Doors of the Dead: Roguelike|Doors of the Dead: Roguelike|Doors of the Dead: Roguelike|
 |2555|499885330|自动|❌|Total War Battles: SHOGUN|Total War Battles: SHOGUN|Total War Battles: SHOGUN|Total War Battles: SHOGUN|Total War Battles: SHOGUN|Total War Battles: SHOGUN|
 |2554|6846708745|自动|❌|軟綿綿貓咪拼圖|軟綿綿貓咪拼圖|軟綿綿貓咪拼圖|Squishy Jigsaw with Cats|Squishy Jigsaw with Cats|Quebra-cabeça de gatinhos|
 |2553|430807521|自动|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|SprintTimer - Photo Finish|
@@ -238,7 +241,7 @@
 |2327|6819276809|自动|構造大飯店－建築師考試題庫|構造大飯店－建築師考試題庫|構造大飯店－建築師考試題庫|構造大飯店－建築師考試題庫|構造大飯店－建築師考試題庫|構造大飯店－建築師考試題庫|構造大飯店－建築師考試題庫|
 |2326|1057703608|自动|Gyn Cancer Staging Atlas|Gyn Cancer Staging Atlas|Gyn Cancer Staging Atlas|Gyn Cancer Staging Atlas|Gyn Cancer Staging Atlas|Gyn Cancer Staging Atlas|Gyn Cancer Staging Atlas|
 |2325|6762412284|自动|时光锚点 Days Anchor - 倒数 纪念 小组件|時光錨點 Days Anchor - 倒數日 紀念日 小工具|時光錨點 Days Anchor - 倒數日 紀念日 小工具|時光錨點 Days Anchor - 倒數日 紀念日 小工具|Days Anchor - Countdown Events|Days Anchor - Countdown Events|Days Anchor - Countdown Events|
-|2324|6812927976|自动|❌|Enchanted Survival: 刷寶RPG|Enchanted Survival: 刷寶RPG|Enchanted Survival: 刷寶RPG|Enchanted Survival: Magic RPG|Enchanted Survival: Magic RPG|Enchanted Survival: RPG Loot|
+|2324| ~~6812927976~~ |自动| ~~❌~~ | ~~Enchanted Survival: 刷寶RPG~~ | ~~Enchanted Survival: 刷寶RPG~~ | ~~Enchanted Survival: 刷寶RPG~~ | ~~Enchanted Survival: Magic RPG~~ | ~~Enchanted Survival: Magic RPG~~ | ~~Enchanted Survival: RPG Loot~~ |
 |2323|6775430354|自动|❌|Preserve: Complete Edition|Preserve: Complete Edition|Preserve: Complete Edition|Preserve: Complete Edition|Preserve: Complete Edition|Preserve: Complete Edition|
 |2322|6780967766|自动|❌|❌|❌|❌|❌|❌|Comprato|
 |2321|396351547|自动|Where's my MBTA Bus?|Where's my MBTA Bus?|Where's my MBTA Bus?|Where's my MBTA Bus?|Where's my MBTA Bus?|Where's my MBTA Bus?|❌|
@@ -511,7 +514,7 @@
 |2054|6777231093|自动|❌|Road Duty: Traffic Police Sim|Road Duty: Traffic Police Sim|Road Duty: Traffic Police Sim|Road Duty: Traffic Police Sim|Road Duty: Traffic Police Sim|Road Duty: Traffic Police Sim|
 |2053|1464501334|自动|24 Hours of Le Mans|24 Hours of Le Mans|24 Hours of Le Mans|24 Hours of Le Mans|24 Hours of Le Mans|24 Hours of Le Mans|24 Hours of Le Mans|
 |2052|1529092958|自动|Awesomatix Toolbox|Awesomatix Toolbox|Awesomatix Toolbox|Awesomatix Toolbox|Awesomatix Toolbox|Awesomatix Toolbox|Awesomatix Toolbox|
-|2051|6760948683|自动|❌|Digline：療癒挖礦|Digline：療癒挖礦|Digline：療癒挖礦|Digline: Cozy Mining|Digline: Cosy Mining|Digline: Mineração Relaxante|
+|2051| ~~6760948683~~ |自动| ~~❌~~ | ~~Digline：療癒挖礦~~ | ~~Digline：療癒挖礦~~ | ~~Digline：療癒挖礦~~ | ~~Digline: Cozy Mining~~ | ~~Digline: Cosy Mining~~ | ~~Digline: Mineração Relaxante~~ |
 |2050|6754315964|自动|Plezy: Media Server Client|Plezy: Media Server Client|Plezy: Media Server Client|Plezy: Media Server Client|Plezy: Media Server Client|Plezy: Media Server Client|Plezy: Media Server Client|
 |2049|6759248276|自动|SIMHub|esimSubscription|esimSubscription|esimSubscription|esimSubscription|esimSubscription|SIMHub|
 |2048|6777329542|自动|❌|强势股雷达学院|强势股雷达学院|强势股雷达学院|Stock Radar Academy|Stock Radar Academy|强势股雷达学院|
@@ -813,7 +816,7 @@
 |1752|6477541914|自动|❌|Parallel Experiment|Parallel Experiment|Parallel Experiment|Parallel Experiment|Parallel Experiment|Parallel Experiment|
 |1751|6752695239|自动|❌|飛空艇探險物語|飛空艇探險物語|飛空艇探險物語|Skyship Quest Story|Skyship Quest Story|Skyship Quest Story|
 |1750|6742988247|自动|❌|Tomb Raider™|Tomb Raider™|Tomb Raider™|Tomb Raider™|Tomb Raider™|Tomb Raider™|
-|1749|6757187110|自动|❌|❌|❌|❌|❌|EKYS Plus|❌|
+|1749|6757187110|自动|❌|❌|❌|❌|❌|EKYS Plus: 2027 EKYS Hazırlık|❌|
 |1748|6462841384|自动|香港基本法及國安法筆試|香港基本法及國安法筆試|香港基本法及國安法筆試|香港基本法及國安法筆試|香港基本法及國安法筆試|香港基本法及國安法筆試|香港基本法及國安法筆試|
 |1747|536495161|自动|Lapse It Pro|Lapse It Pro|Lapse It Pro|Lapse It Pro|Lapse It Pro|Lapse It Pro|Lapse It Pro|
 |1746|1283082051|自动|❌|Pepi|Pepi|Pepi|Pepi|Pepi|Pepi|
