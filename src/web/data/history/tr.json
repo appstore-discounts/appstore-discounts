@@ -93862,6 +93862,14 @@
     "history": [
       [
         {
+          "timestamp": 1798524101427,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 399.99,
           "formattedPrice": "₺399,99",
@@ -125277,14 +125285,24 @@
       "Monthly Pro": "₺59,99"
     },
     "minPriceInfo": {
-      "price": 99.99,
-      "formattedPrice": "₺99,99",
+      "price": 0,
+      "formattedPrice": "Free",
       "Lifetime Pro": "₺799,99",
       "Annual Pro": "₺299,99",
       "Monthly Pro": "₺59,99"
     },
     "history": [
       [
+        {
+          "timestamp": 1798524101427,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Lifetime Pro": "₺799,99",
+            "Annual Pro": "₺299,99",
+            "Monthly Pro": "₺59,99"
+          }
+        },
         {
           "timestamp": 1798495211633,
           "price": 119.99,
@@ -147578,6 +147596,14 @@
       "formattedPrice": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798524101427,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -186036,6 +186062,25 @@
       "Stained Glass Pack": "₺599,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798524101427,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Orient Express": "₺249,99",
+            "Explorer Pack": "₺699,99",
+            "New York 2121 Board": "₺399,99",
+            "Ultimate Edition Seasonal Sale": "₺1.499,99",
+            "The Complete Collection": "₺1.999,99",
+            "Golden Dice": "₺299,99",
+            "Monstropolis Board": "₺399,99",
+            "Snowdrop Valley Board": "₺399,99",
+            "Victorian London Board": "₺399,99",
+            "The Ultimate Edition Welcome Offer": "₺1.499,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798455212014,
@@ -279395,6 +279440,25 @@
     "history": [
       [
         {
+          "timestamp": 1798524101427,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "₺249,99",
+            "Boeing 777-300ER": "₺119,99",
+            "Airbus A380": "₺119,99",
+            "Boeing 737 MAX 9": "₺119,99",
+            "Global scenery - 12 months": "₺999,99",
+            "The Aircraft Bundle": "₺1.499,99",
+            "Airbus A330-300": "₺249,99",
+            "Boeing 737-800": "₺199,99",
+            "Boeing 737-900": "₺119,99",
+            "Boeing 787-10": "₺119,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1798399618685,
           "price": 249.99,
           "formattedPrice": "₺249,99",
@@ -340958,6 +341022,14 @@
     "history": [
       [
         {
+          "timestamp": 1798524101427,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1798074650863,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -344507,6 +344579,14 @@
       "formattedPrice": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798524101427,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1798160707195,

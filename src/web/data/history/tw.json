@@ -87726,6 +87726,14 @@
     "history": [
       [
         {
+          "timestamp": 1798524101427,
+          "price": 120,
+          "formattedPrice": "$120.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1750234674826,
           "price": 190,
           "formattedPrice": "$190.00",
@@ -117910,14 +117918,24 @@
       "月付 Pro": "$30.00"
     },
     "minPriceInfo": {
-      "price": 60,
-      "formattedPrice": "$60.00",
+      "price": 0,
+      "formattedPrice": "免費",
       "永久 Pro": "$390.00",
       "年付 Pro": "$150.00",
       "月付 Pro": "$30.00"
     },
     "history": [
       [
+        {
+          "timestamp": 1798524101427,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "永久 Pro": "$390.00",
+            "年付 Pro": "$150.00",
+            "月付 Pro": "$30.00"
+          }
+        },
         {
           "timestamp": 1798495211633,
           "price": 60,
@@ -139381,6 +139399,14 @@
       "formattedPrice": "$30.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798524101427,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1781710173773,
@@ -200360,6 +200386,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798524101427,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {
+            "Tamer Kit": "$19.00",
+            "Prime Gemma 500": "$89.00",
+            "Prime Dimension DLC": "$125.00",
+            "Zenith Islands DLC": "$89.00",
+            "Master Package": "$355.00",
+            "Starter Package": "$89.00",
+            "Intro Offer (low)": "$89.00",
+            "Hunter Package": "$180.00",
+            "Prime Gemma 1200": "$180.00",
+            "Prime Gemma 2500": "$355.00"
+          }
+        },
         {
           "timestamp": 1798495211633,
           "price": 30,
@@ -290131,6 +290174,23 @@
     "history": [
       [
         {
+          "timestamp": 1798524101427,
+          "price": 120,
+          "formattedPrice": "$120.00",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "$150.00",
+            "Airbus A330-300": "$120.00",
+            "Global scenery - 12 months": "$690.00",
+            "Boeing 777-300ER": "$60.00",
+            "Boeing 787-10": "$60.00",
+            "Airbus A350-1000": "$120.00",
+            "The Aircraft Bundle": "$790.00",
+            "Airbus A380": "$60.00",
+            "UH-60": "$30.00",
+            "Boeing 747-400": "$60.00"
+          }
+        },
+        {
           "timestamp": 1798495211633,
           "price": 120,
           "formattedPrice": "$120.00",
@@ -305584,6 +305644,25 @@
     "history": [
       [
         {
+          "timestamp": 1798524101427,
+          "price": 10,
+          "formattedPrice": "$10.00",
+          "inAppPurchases": {
+            "3.99美元商品2": "$120.00",
+            "12.99美元商品2": "$390.00",
+            "19.99美元商品": "$690.00",
+            "0.99美元商品": "$30.00",
+            "49.99美元商品": "$1,490.00",
+            "99.99美元商品": "$2,990.00",
+            "12.99美元商品": "$390.00",
+            "8.99美元商品": "$290.00",
+            "14.99美元商品": "$490.00",
+            "3.99美元商品": "$120.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1798418244374,
           "price": 10,
           "formattedPrice": "$10.00",
@@ -310595,6 +310674,18 @@
       "Dumb Phone Pro Monthly": "$150.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798524101427,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Dumb Phone Pro Yearly": "$490.00",
+            "Dumb Phone Pro Weekly": "$60.00",
+            "Dumb Phone Pro Monthly": "$150.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794977944693,
