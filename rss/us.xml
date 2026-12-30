@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/appstore-discounts/appstore-discounts/rss/us.xml</id>
     <title>App Store Discounts（US）</title>
-    <updated>2026-12-29T07:50:25.939Z</updated>
+    <updated>2026-12-30T06:53:06.391Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Eyelly wu</name>
@@ -21,7 +21,7 @@ feedId:157008699750812672+userId:73658201673997312
         <title type="html"><![CDATA[🎉 Welcome to subscribe to App Store Discounts]]></title>
         <id>welcomeus</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-12-29T07:50:25.939Z</updated>
+        <updated>2026-12-30T06:53:06.392Z</updated>
         <summary type="html"><![CDATA[Thank you for subscribing to our RSS feed. We are a community-driven project dedicated to bringing the latest App Store discount information to users worldwide. Our goal is to ensure that every user can stay up-to-date with the promotional activities of their favorite apps, whether it's price reductions on the apps themselves or limited-time promotions for in-app purchases. We will cover them all for you!]]></summary>
         <content type="html"><![CDATA[<p>Thank you for subscribing to our RSS feed. We are a community-driven project dedicated to bringing the latest App Store discount information to users worldwide. Our goal is to ensure that every user can stay up-to-date with the promotional activities of their favorite apps, whether it's price reductions on the apps themselves or limited-time promotions for in-app purchases. We will cover them all for you!</p><h1>About our RSS feed</h1><ul>
   <li>Focused on delivering App Store app discount information</li><li>Whenever an app's price drops or in-app purchases go on sale, we will promptly send you a notification</li><li>Each app's discount information is presented in a separate feed</li><li>The RSS feed is completely open-source, allowing you to view, contribute, and add your favorite apps at any time</li>
@@ -29,9 +29,9 @@ feedId:157008699750812672+userId:73658201673997312
     </entry>
     <entry>
         <title type="html"><![CDATA[Statistical Data Report]]></title>
-        <id>rankingusTue, 29 Dec 2026 07:50:25 GMT</id>
+        <id>rankingusWed, 30 Dec 2026 06:53:06 GMT</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-12-29T07:50:25.939Z</updated>
+        <updated>2026-12-30T06:53:06.392Z</updated>
         <summary type="html"><![CDATA[Latest Statistics Data Report]]></summary>
         <content type="html"><![CDATA[<h2>Country or Region Tracked</h2><ol>
   <li>Mainland China(CN)</li><li>Hong Kong, China(HK)</li><li>Macao, China(MO)</li><li>Taiwan, China(TW)</li><li>
@@ -51,16 +51,16 @@ feedId:157008699750812672+userId:73658201673997312
     <tr>
       <td>All</td>
       <td>
-        <b>2555</b>
+        <b>2560</b>
       </td>
       <td>
         <b>209</b>
       </td>
       <td>
-        <b>2346</b>
+        <b>2351</b>
       </td>
       <td>
-        <b>110</b>
+        <b>112</b>
       </td>
     </tr>
     <tr>
@@ -68,16 +68,16 @@ feedId:157008699750812672+userId:73658201673997312
         <b>US</b>
       </td>
       <td>
-        <b>2380</b>
+        <b>2385</b>
       </td>
       <td>
         <b>183</b>
       </td>
       <td>
-        <b>2197</b>
+        <b>2202</b>
       </td>
       <td>
-        <b>92</b>
+        <b>94</b>
       </td>
     </tr>
   </tbody>
@@ -211,7 +211,9 @@ feedId:157008699750812672+userId:73658201673997312
         <b>5</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6812927976?lang=en">Enchanted Survival: Magic RPG</a>
+        <del>
+          <a href="https://appstore-discounts.eyelly.me/us/6812927976?lang=en">Enchanted Survival: Magic RPG</a>
+        </del>
       </td>
       <td>
         <ul>
@@ -228,7 +230,9 @@ feedId:157008699750812672+userId:73658201673997312
         <b>6</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6760948683?lang=en">Digline: Cozy Mining</a>
+        <del>
+          <a href="https://appstore-discounts.eyelly.me/us/6760948683?lang=en">Digline: Cozy Mining</a>
+        </del>
       </td>
       <td>
         <ul>
@@ -361,6 +365,31 @@ feedId:157008699750812672+userId:73658201673997312
         <b>13</b>
       </td>
       <td>
+        <a href="https://appstore-discounts.eyelly.me/us/1631859420?lang=en">After Inc.</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>Total Times</span>：<b>2</b>
+          </li><li>
+            <span>Price</span>：<b>0</b>
+          </li><li>
+            <span>In-App Purchases</span><ol>
+              <li>
+                <i>Ultimate Pack</i>：<b>2</b>
+              </li><li>
+                <i>Season 1 Pack</i>：<b>1</b>
+              </li>
+            </ol>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>14</b>
+      </td>
+      <td>
         <a href="https://appstore-discounts.eyelly.me/us/6814254443?lang=en">Pixel Miner: Cozy Digging Game</a>
       </td>
       <td>
@@ -375,7 +404,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>14</b>
+        <b>15</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6832405958?lang=en">Fingertip Instruments</a>
@@ -392,7 +421,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>15</b>
+        <b>16</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6822574853?lang=en">Earlet - All-Day Watch Agent</a>
@@ -417,7 +446,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>16</b>
+        <b>17</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/328992396?lang=en">Glow Hockey 2 Premium</a>
@@ -434,7 +463,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>17</b>
+        <b>18</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/385902072?lang=en">Guns'n'Glory Premium</a>
@@ -451,7 +480,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>18</b>
+        <b>19</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/396085661?lang=en">Game Dev Story</a>
@@ -468,7 +497,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>19</b>
+        <b>20</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/396101698?lang=en">Dino Rush</a>
@@ -485,7 +514,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>20</b>
+        <b>21</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/424591347?lang=en">FINAL FANTASY III (3D REMAKE)</a>
@@ -502,7 +531,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>21</b>
+        <b>22</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/440666387?lang=en">CHEMIST by THIX</a>
@@ -519,7 +548,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>22</b>
+        <b>23</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/441142802?lang=en">Bass Modes Symmetry School</a>
@@ -536,7 +565,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>23</b>
+        <b>24</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/441179131?lang=en">ibis Paint</a>
@@ -559,7 +588,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>24</b>
+        <b>25</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/451697322?lang=en">Heart Murmurs Pro</a>
@@ -582,7 +611,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>25</b>
+        <b>26</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/459189186?lang=en">Machinarium</a>
@@ -599,7 +628,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>26</b>
+        <b>27</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/479431697?lang=en">CHRONO TRIGGER (Upgrade Ver.)</a>
@@ -616,7 +645,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>27</b>
+        <b>28</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/495937600?lang=en">The Tiny Bang Story</a>
@@ -633,7 +662,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>28</b>
+        <b>29</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/510249014?lang=en">Level HD.</a>
@@ -650,7 +679,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>29</b>
+        <b>30</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/528181527?lang=en">TripREC Dash Cam</a>
@@ -667,7 +696,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>30</b>
+        <b>31</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/550067264?lang=en">Cafeteria Nipponica</a>
@@ -684,7 +713,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>31</b>
+        <b>32</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/625740630?lang=en">Hairtechapp - Cutting Diagrams</a>
@@ -701,7 +730,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>32</b>
+        <b>33</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/645797558?lang=en">Hero Emblems</a>
@@ -718,7 +747,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>33</b>
+        <b>34</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/667362389?lang=en">The Room Two</a>
@@ -735,7 +764,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>34</b>
+        <b>35</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/729067952?lang=en">Prayers for the Holy Souls</a>
@@ -752,7 +781,24 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>35</b>
+        <b>36</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/us/773532397?lang=en">Multiplication Tables 12x12</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>Total Times</span>：<b>1</b>
+          </li><li>
+            <span>Price</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>37</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/847381935?lang=en">DRAGON QUEST IV</a>
@@ -769,7 +815,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>36</b>
+        <b>38</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/857607006?lang=en">Triple A HD - Touch Visualizer</a>
@@ -786,7 +832,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>37</b>
+        <b>39</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/882362024?lang=en">Ace Attorney: Dual Destinies</a>
@@ -813,7 +859,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>38</b>
+        <b>40</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/892279069?lang=en">Star Walk 2 Pro: Sky Map Live</a>
@@ -830,7 +876,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>39</b>
+        <b>41</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/908905093?lang=en">Lumy</a>
@@ -847,7 +893,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>40</b>
+        <b>42</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/911201894?lang=en">DRAGON QUEST</a>
@@ -864,7 +910,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>41</b>
+        <b>43</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/911205290?lang=en">DRAGON QUEST II</a>
@@ -881,7 +927,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>42</b>
+        <b>44</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/911208088?lang=en">DRAGON QUEST III</a>
@@ -898,7 +944,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>43</b>
+        <b>45</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/931188326?lang=en">DayCost Pro - Personal Finance</a>
@@ -915,7 +961,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>44</b>
+        <b>46</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/933113994?lang=en">DRAGON QUEST V</a>
@@ -932,7 +978,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>45</b>
+        <b>47</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/936694037?lang=en">Voice Recorder - Audio Record</a>
@@ -949,7 +995,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>46</b>
+        <b>48</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/944118456?lang=en">EXIF Viewer by Fluntro</a>
@@ -966,7 +1012,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>47</b>
+        <b>49</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/949745100?lang=en">DRAGON QUEST VI</a>
@@ -983,7 +1029,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>48</b>
+        <b>50</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/951627022?lang=en">Photo Scan Plus</a>
@@ -1006,7 +1052,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>49</b>
+        <b>51</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/954982733?lang=en">Tuner T1 Pro</a>
@@ -1023,7 +1069,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>50</b>
+        <b>52</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/966245474?lang=en">Through the Ages</a>
@@ -1040,7 +1086,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>51</b>
+        <b>53</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/983143183?lang=en">Neo Monsters</a>
@@ -1057,7 +1103,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>52</b>
+        <b>54</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/994157520?lang=en">1942 Pacific Front Premium</a>
@@ -1074,7 +1120,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>53</b>
+        <b>55</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/998834675?lang=en">Clouds & Sheep 2 Premium</a>
@@ -1091,7 +1137,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>54</b>
+        <b>56</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1001096601?lang=en">1941 Frozen Front Premium</a>
@@ -1108,7 +1154,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>55</b>
+        <b>57</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1005098334?lang=en">Human Resource Machine</a>
@@ -1125,7 +1171,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>56</b>
+        <b>58</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1012298403?lang=en">Don't Starve: Pocket Edition</a>
@@ -1142,7 +1188,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>57</b>
+        <b>59</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1020541183?lang=en">MovieSpirit - Movie Maker Pro</a>
@@ -1159,7 +1205,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>58</b>
+        <b>60</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1021566244?lang=en">FINAL FANTASY VII</a>
@@ -1176,7 +1222,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>59</b>
+        <b>61</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1027403357?lang=en">One Way: The Elevator</a>
@@ -1193,7 +1239,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>60</b>
+        <b>62</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1039733201?lang=en">LIFE by THIX</a>
@@ -1210,7 +1256,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>61</b>
+        <b>63</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1041260001?lang=en">FINAL FANTASY Ⅸ</a>
@@ -1227,7 +1273,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>62</b>
+        <b>64</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1044671796?lang=en">Le Havre: The Inland Port</a>
@@ -1244,7 +1290,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>63</b>
+        <b>65</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1055650930?lang=en">Codenames: Word Board Game</a>
@@ -1261,7 +1307,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>64</b>
+        <b>66</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1059218666?lang=en">Litchi for DJI Drones</a>
@@ -1278,7 +1324,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>65</b>
+        <b>67</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1059911569?lang=en">Rusty Lake Hotel</a>
@@ -1295,7 +1341,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>66</b>
+        <b>68</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1065599938?lang=en">HARVEST MOON: Seeds Of Memories</a>
@@ -1312,7 +1358,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>67</b>
+        <b>69</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1065791514?lang=en">The Ramen Sensei</a>
@@ -1329,7 +1375,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>68</b>
+        <b>70</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1070462618?lang=en">Hero Emblems II</a>
@@ -1346,7 +1392,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>69</b>
+        <b>71</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1127680609?lang=en">Tortoise - Keep Tracking</a>
@@ -1363,7 +1409,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>70</b>
+        <b>72</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1136993233?lang=en">Apollo Justice Ace Attorney</a>
@@ -1386,7 +1432,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>71</b>
+        <b>73</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1142016085?lang=en">Rusty Lake: Roots</a>
@@ -1403,7 +1449,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>72</b>
+        <b>74</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1147297267?lang=en">Don't Starve: Shipwrecked</a>
@@ -1420,7 +1466,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>73</b>
+        <b>75</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1159700098?lang=en">To the Moon</a>
@@ -1437,7 +1483,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>74</b>
+        <b>76</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1160943124?lang=en">Speech to Text : Voice to Text</a>
@@ -1454,7 +1500,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>75</b>
+        <b>77</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1194938970?lang=en">Miracle行车记录仪-开车必备智能安全助手</a>
@@ -1471,7 +1517,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>76</b>
+        <b>78</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1199912736?lang=en">Carcassonne – Tiles & Tactics</a>
@@ -1488,7 +1534,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>77</b>
+        <b>79</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1239299402?lang=en">Street Fighter IV CE</a>
@@ -1505,7 +1551,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>78</b>
+        <b>80</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1241383990?lang=en">Baby Sensory Signbook</a>
@@ -1522,7 +1568,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>79</b>
+        <b>81</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1271620263?lang=en">ICEY</a>
@@ -1539,7 +1585,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>80</b>
+        <b>82</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1286255182?lang=en">Filmlike Camera</a>
@@ -1556,7 +1602,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>81</b>
+        <b>83</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1287138671?lang=en">Thumper: Pocket Edition</a>
@@ -1573,7 +1619,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>82</b>
+        <b>84</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1298544927?lang=en">My Child Lebensborn</a>
@@ -1590,7 +1636,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>83</b>
+        <b>85</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1321340307?lang=en">Pool Slide Story</a>
@@ -1607,7 +1653,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>84</b>
+        <b>86</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1326740784?lang=en">FINAL FANTASY VIII Remastered</a>
@@ -1624,7 +1670,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>85</b>
+        <b>87</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1335318686?lang=en">IPSW Go</a>
@@ -1641,7 +1687,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>86</b>
+        <b>88</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1353471030?lang=en">Terraforming Mars</a>
@@ -1658,7 +1704,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>87</b>
+        <b>89</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1380582804?lang=en">Mobile Empire</a>
@@ -1675,7 +1721,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>88</b>
+        <b>90</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1410742242?lang=en">The Castles of Burgundy</a>
@@ -1700,7 +1746,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>89</b>
+        <b>91</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1411823462?lang=en">7Days : Backer</a>
@@ -1717,7 +1763,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>90</b>
+        <b>92</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1422480068?lang=en">Nautilus: Web, Word, Annotate</a>
@@ -1740,7 +1786,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>91</b>
+        <b>93</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1424977227?lang=en">Titan Quest HD</a>
@@ -1757,7 +1803,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>92</b>
+        <b>94</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1436481293?lang=en">ISOLAND 3 Dust of the Universe</a>
@@ -1780,7 +1826,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>93</b>
+        <b>95</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1437211990?lang=en">Raid Manager</a>
@@ -1797,7 +1843,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>94</b>
+        <b>96</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1437669537?lang=en">Bendy and the Ink Machine</a>
@@ -1814,7 +1860,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>95</b>
+        <b>97</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1439262206?lang=en">Root Board Game</a>
@@ -1847,7 +1893,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>96</b>
+        <b>98</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1439886655?lang=en">Cultist Simulator</a>
@@ -1864,7 +1910,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>97</b>
+        <b>99</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1450635907?lang=en">Zombie Night Terror</a>
@@ -1881,7 +1927,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>98</b>
+        <b>100</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1453808408?lang=en">Juicy Realm</a>
@@ -1898,7 +1944,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>99</b>
+        <b>101</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1453820315?lang=en">This Is the Police 2</a>
@@ -1915,7 +1961,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>100</b>
+        <b>102</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1465288147?lang=en">ATOM RPG</a>
@@ -1932,7 +1978,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>101</b>
+        <b>103</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1467248737?lang=en">Viticulture</a>
@@ -1955,7 +2001,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>102</b>
+        <b>104</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1472184189?lang=en">The White Door</a>
@@ -1972,7 +2018,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>103</b>
+        <b>105</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1490100895?lang=en">Happy Game :)</a>
@@ -1989,7 +2035,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>104</b>
+        <b>106</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1491530147?lang=en">Slay the Spire</a>
@@ -2006,7 +2052,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>105</b>
+        <b>107</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1492041417?lang=en">FINAL FANTASY IV</a>
@@ -2023,7 +2069,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>106</b>
+        <b>108</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1492041539?lang=en">FINAL FANTASY VI</a>
@@ -2040,7 +2086,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>107</b>
+        <b>109</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1492041611?lang=en">FINAL FANTASY V</a>
@@ -2057,7 +2103,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>108</b>
+        <b>110</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1499001662?lang=en">EvoCreo2: Monster Trainer RPG</a>
@@ -2074,7 +2120,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>109</b>
+        <b>111</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1500126852?lang=en">Chord</a>
@@ -2091,7 +2137,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>110</b>
+        <b>112</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1511788295?lang=en">Crying Suns</a>
@@ -2108,7 +2154,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>111</b>
+        <b>113</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1512838461?lang=en">DayCircle - Day counter</a>
@@ -2125,7 +2171,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>112</b>
+        <b>114</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1516531425?lang=en">JSPS APP</a>
@@ -2142,7 +2188,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>113</b>
+        <b>115</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1517281887?lang=en">Baba Is You</a>
@@ -2159,7 +2205,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>114</b>
+        <b>116</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1523633394?lang=en">SpongeBob SquarePants</a>
@@ -2176,7 +2222,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>115</b>
+        <b>117</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1524418421?lang=en">SessionBand Jazz Fusion</a>
@@ -2193,7 +2239,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>116</b>
+        <b>118</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1530345628?lang=en">Hot Springs Story2</a>
@@ -2210,7 +2256,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>117</b>
+        <b>119</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1534488108?lang=en">SessionBand Jazz 4</a>
@@ -2227,7 +2273,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>118</b>
+        <b>120</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1537362903?lang=en">Neighbours back From Hell</a>
@@ -2244,7 +2290,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>119</b>
+        <b>121</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1538124245?lang=en">where I put it</a>
@@ -2261,7 +2307,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>120</b>
+        <b>122</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1539778232?lang=en">Afterplace</a>
@@ -2278,7 +2324,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>121</b>
+        <b>123</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1552176109?lang=en">Trials of Mana</a>
@@ -2295,7 +2341,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>122</b>
+        <b>124</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1557502285?lang=en">Rush Rally Origins</a>
@@ -2312,7 +2358,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>123</b>
+        <b>125</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1561442623?lang=en">Access Code Zero</a>
@@ -2329,7 +2375,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>124</b>
+        <b>126</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1561849298?lang=en">SessionBand Soul Jazz Funk 3</a>
@@ -2346,7 +2392,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>125</b>
+        <b>127</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1563156209?lang=en">Legend of Mana</a>
@@ -2363,7 +2409,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>126</b>
+        <b>128</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1566275194?lang=en">Forest Camp Story</a>
@@ -2380,7 +2426,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>127</b>
+        <b>129</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1571643809?lang=en">Dungeon and Puzzles</a>
@@ -2397,7 +2443,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>128</b>
+        <b>130</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1575414319?lang=en">Dune: Imperium</a>
@@ -2424,7 +2470,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>129</b>
+        <b>131</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1576521142?lang=en">SOULVARS</a>
@@ -2441,7 +2487,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>130</b>
+        <b>132</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1580629864?lang=en">Clank!</a>
@@ -2466,7 +2512,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>131</b>
+        <b>133</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1586126746?lang=en">Labyrinth City</a>
@@ -2483,7 +2529,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>132</b>
+        <b>134</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1587860402?lang=en">Moncage</a>
@@ -2500,7 +2546,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>133</b>
+        <b>135</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1601194499?lang=en">DRAGON QUEST BUILDERS</a>
@@ -2517,7 +2563,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>134</b>
+        <b>136</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1604675493?lang=en">Descenders</a>
@@ -2534,7 +2580,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>135</b>
+        <b>137</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1610947489?lang=en">Poppy Playtime Chapter 1</a>
@@ -2551,7 +2597,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>136</b>
+        <b>138</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1614771445?lang=en">Rotaeno</a>
@@ -2568,7 +2614,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>137</b>
+        <b>139</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1619867109?lang=en">Finding Paradise</a>
@@ -2585,7 +2631,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>138</b>
+        <b>140</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1620202676?lang=en">Iron Marines Invasion RTS Game</a>
@@ -2602,7 +2648,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>139</b>
+        <b>141</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1621065119?lang=en">Ace Attorney Trilogy</a>
@@ -2619,7 +2665,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>140</b>
+        <b>142</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1625083646?lang=en">Endling</a>
@@ -2636,7 +2682,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>141</b>
+        <b>143</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1630887189?lang=en">20 Minutes Till Dawn:Premium</a>
@@ -2653,32 +2699,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>142</b>
-      </td>
-      <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1631859420?lang=en">After Inc.</a>
-      </td>
-      <td>
-        <ul>
-          <li>
-            <span>Total Times</span>：<b>1</b>
-          </li><li>
-            <span>Price</span>：<b>0</b>
-          </li><li>
-            <span>In-App Purchases</span><ol>
-              <li>
-                <i>Ultimate Pack</i>：<b>1</b>
-              </li><li>
-                <i>Season 1 Pack</i>：<b>1</b>
-              </li>
-            </ol>
-          </li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>143</b>
+        <b>144</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1631867592?lang=en">Jumbo Airport Story</a>
@@ -2695,7 +2716,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>144</b>
+        <b>145</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1633879571?lang=en">Poppy Playtime Chapter 2</a>
@@ -2712,7 +2733,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>145</b>
+        <b>146</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1642601792?lang=en">The Past Within</a>
@@ -2729,7 +2750,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>146</b>
+        <b>147</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1644917705?lang=en">Cyber Manhunt</a>
@@ -2746,7 +2767,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>147</b>
+        <b>148</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1664728315?lang=en">Mutropolis mobile</a>
@@ -2763,7 +2784,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>148</b>
+        <b>149</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1665706687?lang=en">Underground Blossom</a>
@@ -2780,7 +2801,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>149</b>
+        <b>150</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/1668755109?lang=en">Brotato:Premium</a>
@@ -2797,7 +2818,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>150</b>
+        <b>151</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6787626708?lang=en">Car Dealership Tycoon Sim</a>
@@ -2814,7 +2835,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>151</b>
+        <b>152</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6802565793?lang=en">我不想当班主任-班主任工作台&教师工作台&班级管理</a>
@@ -2831,7 +2852,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>152</b>
+        <b>153</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6448928429?lang=en">Parking Mafia: ONLİNE</a>
@@ -2854,7 +2875,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>153</b>
+        <b>154</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6744878177?lang=en">Final Frontier Story</a>
@@ -2871,7 +2892,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>154</b>
+        <b>155</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6503427918?lang=en">Legends of Heropolis DX</a>
@@ -2888,7 +2909,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>155</b>
+        <b>156</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6444109272?lang=en">Kübaj - Hacim Hesaplama</a>
@@ -2905,7 +2926,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>156</b>
+        <b>157</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6468572535?lang=en">Cavern Adventurers</a>
@@ -2922,7 +2943,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>157</b>
+        <b>158</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6737434503?lang=en">將星三國 - 單機開放劇情三國遊戲</a>
@@ -2939,7 +2960,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>158</b>
+        <b>159</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6502623166?lang=en">金武江湖 - 單機金庸群俠傳復刻</a>
@@ -2956,7 +2977,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>159</b>
+        <b>160</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6670749900?lang=en">再戰江湖 - 金庸群俠傳MOD復刻</a>
@@ -2973,7 +2994,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>160</b>
+        <b>161</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6476342802?lang=en">Skel and Defense</a>
@@ -2990,7 +3011,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>161</b>
+        <b>162</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6569254072?lang=en">QuickNotes: Watch Flashcards</a>
@@ -3007,7 +3028,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>162</b>
+        <b>163</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6746944662?lang=en">Voidloop</a>
@@ -3024,7 +3045,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>163</b>
+        <b>164</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6801866888?lang=en">When'd I</a>
@@ -3041,7 +3062,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>164</b>
+        <b>165</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6757846100?lang=en">This Aint Even Poker, Ya Joker</a>
@@ -3058,7 +3079,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>165</b>
+        <b>166</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6760114671?lang=en">Internet Speed Limiter</a>
@@ -3075,7 +3096,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>166</b>
+        <b>167</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6446021269?lang=en">MEGA MAN X DiVE Offline</a>
@@ -3092,7 +3113,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>167</b>
+        <b>168</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6670190133?lang=en">Doraemon Dorayaki Shop Story</a>
@@ -3109,7 +3130,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>168</b>
+        <b>169</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6820324856?lang=en">Take01: Teleprompter Studio</a>
@@ -3126,7 +3147,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>169</b>
+        <b>170</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6817336623?lang=en">LoopTake: Seamless Video Loops</a>
@@ -3143,7 +3164,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>170</b>
+        <b>171</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6477535804?lang=en">Vault of the Void</a>
@@ -3160,7 +3181,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>171</b>
+        <b>172</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6502453075?lang=en">Balatro</a>
@@ -3177,7 +3198,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>172</b>
+        <b>173</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6835441691?lang=en">Mini Three Kingdoms: Conquest</a>
@@ -3194,7 +3215,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>173</b>
+        <b>174</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6752662508?lang=en">TimeTrails: GPS Route Tracker</a>
@@ -3211,7 +3232,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>174</b>
+        <b>175</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6758677190?lang=en">ReefLens: Reef & Scuba Camera</a>
@@ -3228,7 +3249,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>175</b>
+        <b>176</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6801980968?lang=en">Tower & Mercenaries</a>
@@ -3245,7 +3266,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>176</b>
+        <b>177</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6748895212?lang=en">Bluetooth Toolbox-BLE Debugger</a>
@@ -3262,7 +3283,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>177</b>
+        <b>178</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6742404565?lang=en">Minishoot' Adventures</a>
@@ -3279,7 +3300,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>178</b>
+        <b>179</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6572290447?lang=en">Backpack Battles</a>
@@ -3296,7 +3317,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>179</b>
+        <b>180</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6763063611?lang=en">Bills Must Be Paid</a>
@@ -3313,7 +3334,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>180</b>
+        <b>181</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6788134172?lang=en">Poppy Playtime Chapter 5</a>
@@ -3330,7 +3351,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>181</b>
+        <b>182</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6808354789?lang=en">Raid Manager 2</a>
@@ -3347,7 +3368,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>182</b>
+        <b>183</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6759664029?lang=en">Kingdom Rush 6: Genesis TD</a>
@@ -3364,7 +3385,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>183</b>
+        <b>184</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6503954810?lang=en">Poppy Playtime Chapter 3</a>
@@ -3381,7 +3402,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>184</b>
+        <b>185</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6746137187?lang=en">Poppy Playtime Chapter 4</a>
@@ -3398,7 +3419,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>185</b>
+        <b>186</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6747814605?lang=en">Is This Seat Taken?</a>
@@ -3415,7 +3436,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>186</b>
+        <b>187</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6449183990?lang=en">DQM: The Dark Prince</a>
@@ -3432,7 +3453,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>187</b>
+        <b>188</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6444435974?lang=en">VARIOUS DAYLIFE Mobile</a>
@@ -3449,7 +3470,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>188</b>
+        <b>189</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6670199903?lang=en">StreetPro: Driving Simulator</a>
@@ -3466,7 +3487,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>189</b>
+        <b>190</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6786115854?lang=en">No More Slimes!!: Idle Action</a>
@@ -3483,7 +3504,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>190</b>
+        <b>191</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6760401505?lang=en">Fantasy Life i</a>
@@ -3500,7 +3521,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>191</b>
+        <b>192</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6748751735?lang=en">Servant of the Lake</a>
@@ -3517,7 +3538,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>192</b>
+        <b>193</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6740197039?lang=en">Shambles: Sons of Apocalypse</a>
@@ -3534,7 +3555,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>193</b>
+        <b>194</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6742139144?lang=en">Nekopara Love Project Vol.1</a>
@@ -3551,7 +3572,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>194</b>
+        <b>195</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6740755738?lang=en">Lost in Fantaland</a>
@@ -3568,7 +3589,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>195</b>
+        <b>196</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6449046261?lang=en">Crystania Wars 2-Roguelike TD</a>
@@ -3585,7 +3606,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>196</b>
+        <b>197</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6740814979?lang=en">Follow the meaning</a>
@@ -3602,7 +3623,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>197</b>
+        <b>198</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6459738231?lang=en">Lies of P</a>
@@ -3619,27 +3640,10 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>198</b>
-      </td>
-      <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6760838876?lang=en">Oldi - Old Phone Camera</a>
-      </td>
-      <td>
-        <ul>
-          <li>
-            <span>Total Times</span>：<b>1</b>
-          </li><li>
-            <span>Price</span>：<b>1</b>
-          </li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td>
         <b>199</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6504841512?lang=en">Halls of Torment: Premium</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6760838876?lang=en">Oldi - Phone Camera</a>
       </td>
       <td>
         <ul>
@@ -3656,7 +3660,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>200</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6756707224?lang=en">Urban Myth Dissolution Center</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6504841512?lang=en">Halls of Torment: Premium</a>
       </td>
       <td>
         <ul>
@@ -3673,7 +3677,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>201</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6775430354?lang=en">Preserve: Complete Edition</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6756707224?lang=en">Urban Myth Dissolution Center</a>
       </td>
       <td>
         <ul>
@@ -3690,7 +3694,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>202</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6744170498?lang=en">Shotgun King</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6775430354?lang=en">Preserve: Complete Edition</a>
       </td>
       <td>
         <ul>
@@ -3707,7 +3711,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>203</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6742179746?lang=en">Parabellum: Siege of Legends</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6744170498?lang=en">Shotgun King</a>
       </td>
       <td>
         <ul>
@@ -3724,7 +3728,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>204</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6670402289?lang=en">Looking for Aliens</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6742179746?lang=en">Parabellum: Siege of Legends</a>
       </td>
       <td>
         <ul>
@@ -3741,7 +3745,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>205</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6449941289?lang=en">Spirit of the Island</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6670402289?lang=en">Looking for Aliens</a>
       </td>
       <td>
         <ul>
@@ -3758,7 +3762,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>206</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6801113954?lang=en">Booster Pack Heroes</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6449941289?lang=en">Spirit of the Island</a>
       </td>
       <td>
         <ul>
@@ -3775,7 +3779,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>207</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6770101449?lang=en">五道門：文字江湖</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6801113954?lang=en">Booster Pack Heroes</a>
       </td>
       <td>
         <ul>
@@ -3792,7 +3796,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>208</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6758328352?lang=en">Scritchy Scratchy</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6770101449?lang=en">五道門：文字江湖</a>
       </td>
       <td>
         <ul>
@@ -3809,7 +3813,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>209</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6499431452?lang=en">Blasphemous</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6758328352?lang=en">Scritchy Scratchy</a>
       </td>
       <td>
         <ul>
@@ -3824,6 +3828,23 @@ feedId:157008699750812672+userId:73658201673997312
     <tr>
       <td>
         <b>210</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/us/6499431452?lang=en">Blasphemous</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>Total Times</span>：<b>1</b>
+          </li><li>
+            <span>Price</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>211</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6748837351?lang=en">Moment Pro Camera II</a>
@@ -3846,7 +3867,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>211</b>
+        <b>212</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6459581344?lang=en">Art of Rally</a>
@@ -3863,7 +3884,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>212</b>
+        <b>213</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6449233549?lang=en">Ark Nova</a>
@@ -3880,7 +3901,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>213</b>
+        <b>214</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6503088710?lang=en">World of Goo 2</a>
@@ -3897,7 +3918,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>214</b>
+        <b>215</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6479512734?lang=en">NARUTO: Ultimate Ninja STORM</a>
@@ -3914,7 +3935,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>215</b>
+        <b>216</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6817019580?lang=en">Door Kickers 2</a>
@@ -3931,7 +3952,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>216</b>
+        <b>217</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6746699177?lang=en">Lysoniq</a>
@@ -3948,7 +3969,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>217</b>
+        <b>218</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6811795155?lang=en">Keeps: Cost Per Use Tracker</a>
@@ -3971,7 +3992,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>218</b>
+        <b>219</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6817821959?lang=en">Cafe Days</a>
@@ -3988,7 +4009,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>219</b>
+        <b>220</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6767624690?lang=en">Cascadou</a>
@@ -4005,7 +4026,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>220</b>
+        <b>221</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6497948575?lang=en">Way of the Hunter Wild America</a>
@@ -4022,7 +4043,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>221</b>
+        <b>222</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6832769102?lang=en">Survival Days</a>
@@ -4039,7 +4060,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>222</b>
+        <b>223</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6819187251?lang=en">SALT PILGRIM</a>
@@ -4056,7 +4077,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>223</b>
+        <b>224</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6443875944?lang=en">Sands of Salzaar</a>
@@ -4073,7 +4094,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>224</b>
+        <b>225</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6742472194?lang=en">Tale of Immortal</a>
@@ -4098,7 +4119,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>225</b>
+        <b>226</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6451009326?lang=en">LMP - Music Hub</a>
@@ -4115,7 +4136,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>226</b>
+        <b>227</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6844039835?lang=en">Outbreak Colony: Horde Defense</a>
@@ -4132,7 +4153,7 @@ feedId:157008699750812672+userId:73658201673997312
     </tr>
     <tr>
       <td>
-        <b>227</b>
+        <b>228</b>
       </td>
       <td>
         <a href="https://appstore-discounts.eyelly.me/us/6756866511?lang=en">IIWII: Film Simulation Camera</a>
@@ -4162,7 +4183,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>1</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1632719015?lang=en">Guardian OL2</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6812927976?lang=en">Enchanted Survival: Magic RPG</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4171,7 +4192,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>2</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6794760301?lang=en">FileFlip: Convert Files</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1632719015?lang=en">Guardian OL2</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4180,7 +4201,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>3</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6785557805?lang=en">Antizuck Smart Glasses Scanner</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6794760301?lang=en">FileFlip: Convert Files</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4189,7 +4210,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>4</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/330247123?lang=en">Sun Seeker - Sunlight Tracker</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6785557805?lang=en">Antizuck Smart Glasses Scanner</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4198,7 +4219,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>5</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/972927324?lang=en">SweetRing Pro</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6760948683?lang=en">Digline: Cozy Mining</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4207,7 +4228,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>6</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6455495086?lang=en">3D Pinball Space Cadet</a>
+        <a href="https://appstore-discounts.eyelly.me/us/330247123?lang=en">Sun Seeker - Sunlight Tracker</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4216,7 +4237,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>7</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6451352949?lang=en">Fishow - Just a Cast Away</a>
+        <a href="https://appstore-discounts.eyelly.me/us/972927324?lang=en">SweetRing Pro</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4225,7 +4246,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>8</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6754450155?lang=en">Mega Pact: Let's Go!</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6455495086?lang=en">3D Pinball Space Cadet</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4234,7 +4255,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>9</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/401818935?lang=en">Genius Scan Enterprise - PDF</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6451352949?lang=en">Fishow - Just a Cast Away</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4243,7 +4264,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>10</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/807752194?lang=en">Cello Tuner Professional</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6754450155?lang=en">Mega Pact: Let's Go!</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4252,7 +4273,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>11</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/327742738?lang=en">聖經(和合本)(繁體中英對照)</a>
+        <a href="https://appstore-discounts.eyelly.me/us/401818935?lang=en">Genius Scan Enterprise - PDF</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4261,7 +4282,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>12</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/397553707?lang=en">Texas Poker: Pokerist Pro</a>
+        <a href="https://appstore-discounts.eyelly.me/us/807752194?lang=en">Cello Tuner Professional</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4270,7 +4291,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>13</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6754613166?lang=en">Trackless Links Pro</a>
+        <a href="https://appstore-discounts.eyelly.me/us/327742738?lang=en">聖經(和合本)(繁體中英對照)</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4279,7 +4300,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>14</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6753062308?lang=en">Frenzy Match! Dino Showdown</a>
+        <a href="https://appstore-discounts.eyelly.me/us/397553707?lang=en">Texas Poker: Pokerist Pro</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4288,7 +4309,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>15</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6754234559?lang=en">Husha - Echoheart Chat</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6754613166?lang=en">Trackless Links Pro</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4297,7 +4318,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>16</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6741892043?lang=en">Road to Empress</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6753062308?lang=en">Frenzy Match! Dino Showdown</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4306,7 +4327,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>17</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1067575393?lang=en">Image Eraser - Inpaint & heal</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6754234559?lang=en">Husha - Echoheart Chat</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4315,7 +4336,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>18</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6749845582?lang=en">NPD知识普及</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6741892043?lang=en">Road to Empress</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4324,7 +4345,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>19</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6746746394?lang=en">Mayor Card: City Management</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1067575393?lang=en">Image Eraser - Inpaint & heal</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4333,7 +4354,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>20</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6748376912?lang=en">Dragon Hunt: Tribe Within</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6749845582?lang=en">NPD知识普及</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4342,7 +4363,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>21</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1533979882?lang=en">Northgard</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6746746394?lang=en">Mayor Card: City Management</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4351,7 +4372,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>22</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6747758553?lang=en">Grand Agent: It Call</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6748376912?lang=en">Dragon Hunt: Tribe Within</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4360,7 +4381,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>23</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6746355331?lang=en">Stop&Get Away From Me! Defense</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1533979882?lang=en">Northgard</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4369,7 +4390,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>24</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6746683191?lang=en">CASE No: 1937</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6747758553?lang=en">Grand Agent: It Call</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4378,7 +4399,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>25</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6746633753?lang=en">Yōkai Retreat SP Yin Yang-Sama</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6746355331?lang=en">Stop&Get Away From Me! Defense</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4387,7 +4408,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>26</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1551273147?lang=en">Otter - Food Diary</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6746683191?lang=en">CASE No: 1937</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4396,7 +4417,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>27</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6479684285?lang=en">Never Night</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6746633753?lang=en">Yōkai Retreat SP Yin Yang-Sama</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4405,7 +4426,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>28</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/567533074?lang=en">Sonic Jump™</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1551273147?lang=en">Otter - Food Diary</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4414,7 +4435,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>29</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/319295332?lang=en">TuneIn Radio: Music & Sports</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6479684285?lang=en">Never Night</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4423,7 +4444,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>30</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1572719445?lang=en">Hello Tower</a>
+        <a href="https://appstore-discounts.eyelly.me/us/567533074?lang=en">Sonic Jump™</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4432,7 +4453,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>31</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/519561306?lang=en">ATracker PRO Time Tracker</a>
+        <a href="https://appstore-discounts.eyelly.me/us/319295332?lang=en">TuneIn Radio: Music & Sports</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4441,7 +4462,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>32</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6449251957?lang=en">Motorsport Manager 4</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1572719445?lang=en">Hello Tower</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4450,7 +4471,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>33</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1056920931?lang=en">Iron Marines: RTS offline game</a>
+        <a href="https://appstore-discounts.eyelly.me/us/519561306?lang=en">ATracker PRO Time Tracker</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4459,7 +4480,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>34</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1567658979?lang=en">SkySafari 7 Pro</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6449251957?lang=en">Motorsport Manager 4</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4468,7 +4489,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>35</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6466976437?lang=en">OOTP Baseball 26 Go!</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1056920931?lang=en">Iron Marines: RTS offline game</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4477,7 +4498,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>36</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1373057849?lang=en">ThreeKingdoms The Last Warlord</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1567658979?lang=en">SkySafari 7 Pro</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4486,7 +4507,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>37</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6475892753?lang=en">Listenify</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6466976437?lang=en">OOTP Baseball 26 Go!</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4495,7 +4516,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>38</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1038014543?lang=en">Day R Premium: last world war</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1373057849?lang=en">ThreeKingdoms The Last Warlord</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4504,7 +4525,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>39</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1291427111?lang=en">Evoland 2</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6475892753?lang=en">Listenify</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4513,7 +4534,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>40</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1459520638?lang=en">Wingspan: The Board Game</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1038014543?lang=en">Day R Premium: last world war</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4522,7 +4543,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>41</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1423585518?lang=en">Roman: budget weight loss</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1291427111?lang=en">Evoland 2</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4531,7 +4552,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>42</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6738272916?lang=en">NetTV: Watch Global TV</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1459520638?lang=en">Wingspan: The Board Game</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4540,7 +4561,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>43</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6446178861?lang=en">PlayNav - No ads in videos!</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1423585518?lang=en">Roman: budget weight loss</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4549,7 +4570,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>44</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/904737816?lang=en">Kingdom Rush Origins TD</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6738272916?lang=en">NetTV: Watch Global TV</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4558,7 +4579,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>45</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/352247139?lang=en">Calorie Counter PRO MyNetDiary</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6446178861?lang=en">PlayNav - No ads in videos!</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4567,7 +4588,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>46</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/403684733?lang=en">Badoo Premium</a>
+        <a href="https://appstore-discounts.eyelly.me/us/904737816?lang=en">Kingdom Rush Origins TD</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4576,7 +4597,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>47</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/406541444?lang=en">8mm Vintage Camera</a>
+        <a href="https://appstore-discounts.eyelly.me/us/352247139?lang=en">Calorie Counter PRO MyNetDiary</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4585,7 +4606,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>48</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/432850619?lang=en">FL Studio Mobile</a>
+        <a href="https://appstore-discounts.eyelly.me/us/403684733?lang=en">Badoo Premium</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4594,7 +4615,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>49</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/454086751?lang=en">Flick Home Run !</a>
+        <a href="https://appstore-discounts.eyelly.me/us/406541444?lang=en">8mm Vintage Camera</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4603,7 +4624,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>50</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/829581836?lang=en">Driving Theory Test 4 in 1 Kit</a>
+        <a href="https://appstore-discounts.eyelly.me/us/432850619?lang=en">FL Studio Mobile</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4612,7 +4633,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>51</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/904278510?lang=en">Hitman Sniper</a>
+        <a href="https://appstore-discounts.eyelly.me/us/454086751?lang=en">Flick Home Run !</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4621,7 +4642,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>52</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/916976066?lang=en">Phraseboard Keyboard</a>
+        <a href="https://appstore-discounts.eyelly.me/us/829581836?lang=en">Driving Theory Test 4 in 1 Kit</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4630,7 +4651,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>53</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/918609651?lang=en">Money Pro: Personal Finance AR</a>
+        <a href="https://appstore-discounts.eyelly.me/us/904278510?lang=en">Hitman Sniper</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4639,7 +4660,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>54</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1028950091?lang=en">The Greedy Cave</a>
+        <a href="https://appstore-discounts.eyelly.me/us/916976066?lang=en">Phraseboard Keyboard</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4648,7 +4669,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>55</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1094038347?lang=en">Only You Are Here</a>
+        <a href="https://appstore-discounts.eyelly.me/us/918609651?lang=en">Money Pro: Personal Finance AR</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4657,7 +4678,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>56</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1095903651?lang=en">甜蛙-约会附近的人，同城陌生人交友陪玩聊天软件</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1028950091?lang=en">The Greedy Cave</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4666,7 +4687,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>57</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1248033433?lang=en">Kingdom Rush Vengeance TD Game</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1094038347?lang=en">Only You Are Here</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4675,7 +4696,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>58</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1436429074?lang=en">FILCA - Vintage Film Camera</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1095903651?lang=en">甜蛙-约会附近的人，同城陌生人交友陪玩聊天软件</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4684,7 +4705,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>59</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1439187947?lang=en">Rebel Inc.</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1248033433?lang=en">Kingdom Rush Vengeance TD Game</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4693,7 +4714,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>60</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1439881811?lang=en">RadarOmega</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1436429074?lang=en">FILCA - Vintage Film Camera</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4702,7 +4723,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>61</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1444761746?lang=en">RFS - Real Flight Simulator</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1439187947?lang=en">Rebel Inc.</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4711,7 +4732,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>62</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1449893235?lang=en">Earthquake Network</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1439881811?lang=en">RadarOmega</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4720,7 +4741,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>63</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1484622401?lang=en">Religion inc. God Simulator</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1444761746?lang=en">RFS - Real Flight Simulator</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4729,7 +4750,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>64</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1512751689?lang=en">The Game of Life 2</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1449893235?lang=en">Earthquake Network</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4738,7 +4759,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>65</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1622869542?lang=en">Kingdom Rush 5: Alliance TD</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1484622401?lang=en">Religion inc. God Simulator</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4747,7 +4768,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>66</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1659271912?lang=en">Tokyo Train! 2</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1512751689?lang=en">The Game of Life 2</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4756,7 +4777,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>67</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6463616555?lang=en">Ticket to Ride®</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1622869542?lang=en">Kingdom Rush 5: Alliance TD</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4765,7 +4786,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>68</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6505058041?lang=en">Quakeline</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1659271912?lang=en">Tokyo Train! 2</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4774,7 +4795,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>69</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/6740471827?lang=en">Classic Maze Game for Watch</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6463616555?lang=en">Ticket to Ride®</a>
       </td>
       <td>Automatically Added</td>
     </tr>
@@ -4783,25 +4804,25 @@ feedId:157008699750812672+userId:73658201673997312
         <b>70</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1198176727?lang=en">Controller for HomeKit</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6505058041?lang=en">Quakeline</a>
       </td>
-      <td>Artificially Added</td>
+      <td>Automatically Added</td>
     </tr>
     <tr>
       <td>
         <b>71</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1055511498?lang=en">Day One</a>
+        <a href="https://appstore-discounts.eyelly.me/us/6740471827?lang=en">Classic Maze Game for Watch</a>
       </td>
-      <td>Artificially Added</td>
+      <td>Automatically Added</td>
     </tr>
     <tr>
       <td>
         <b>72</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1444383602?lang=en">Goodnotes 6: AI Notes & Docs</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1198176727?lang=en">Controller for HomeKit</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4810,7 +4831,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>73</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1473785373?lang=en">MoneyTrack: Expense & Budget</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1055511498?lang=en">Day One</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4819,7 +4840,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>74</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1610668825?lang=en">FyTube - YouTube Without Ads</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1444383602?lang=en">Goodnotes 6: AI Notes & Docs</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4828,7 +4849,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>75</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/533055404?lang=en">Night Stars</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1473785373?lang=en">MoneyTrack: Expense & Budget</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4837,7 +4858,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>76</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1576004936?lang=en">Chemistry Periodic Table 2026</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1610668825?lang=en">FyTube - YouTube Without Ads</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4846,7 +4867,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>77</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/598581396?lang=en">Kingdom Rush Frontiers TD</a>
+        <a href="https://appstore-discounts.eyelly.me/us/533055404?lang=en">Night Stars</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4855,7 +4876,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>78</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/460661291?lang=en">Safety Note+ Pro</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1576004936?lang=en">Chemistry Periodic Table 2026</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4864,7 +4885,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>79</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/505904421?lang=en">AirDisk Pro</a>
+        <a href="https://appstore-discounts.eyelly.me/us/598581396?lang=en">Kingdom Rush Frontiers TD</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4873,7 +4894,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>80</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1527841661?lang=en">Sandbox Planet</a>
+        <a href="https://appstore-discounts.eyelly.me/us/460661291?lang=en">Safety Note+ Pro</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4882,7 +4903,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>81</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/431033044?lang=en">Phone Drive: File Storage Sync</a>
+        <a href="https://appstore-discounts.eyelly.me/us/505904421?lang=en">AirDisk Pro</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4891,7 +4912,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>82</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/456637671?lang=en">Safety Photo+Video Pro</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1527841661?lang=en">Sandbox Planet</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4900,7 +4921,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>83</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1453318714?lang=en">Vostok — Story Maker</a>
+        <a href="https://appstore-discounts.eyelly.me/us/431033044?lang=en">Phone Drive: File Storage Sync</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4909,7 +4930,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>84</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/818394449?lang=en">Timeline - World history</a>
+        <a href="https://appstore-discounts.eyelly.me/us/456637671?lang=en">Safety Photo+Video Pro</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4918,7 +4939,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>85</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1485101937?lang=en">Juice Watch</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1453318714?lang=en">Vostok — Story Maker</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4927,7 +4948,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>86</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/488674899?lang=en">RAIN RADAR °- sky weather NOAA</a>
+        <a href="https://appstore-discounts.eyelly.me/us/818394449?lang=en">Timeline - World history</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4936,7 +4957,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>87</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1361473095?lang=en">MuseDash</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1485101937?lang=en">Juice Watch</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4945,7 +4966,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>88</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/373454750?lang=en">随手记Pro</a>
+        <a href="https://appstore-discounts.eyelly.me/us/488674899?lang=en">RAIN RADAR °- sky weather NOAA</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4954,7 +4975,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>89</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/866450515?lang=en">Forest: Focus for Productivity</a>
+        <a href="https://appstore-discounts.eyelly.me/us/1361473095?lang=en">MuseDash</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4963,7 +4984,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>90</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/388624839?lang=en">CamScanner + | OCR Scanner</a>
+        <a href="https://appstore-discounts.eyelly.me/us/373454750?lang=en">随手记Pro</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4972,7 +4993,7 @@ feedId:157008699750812672+userId:73658201673997312
         <b>91</b>
       </td>
       <td>
-        <a href="https://appstore-discounts.eyelly.me/us/1659622164?lang=en">VidHub -Video Library & Player</a>
+        <a href="https://appstore-discounts.eyelly.me/us/866450515?lang=en">Forest: Focus for Productivity</a>
       </td>
       <td>Artificially Added</td>
     </tr>
@@ -4981,12 +5002,148 @@ feedId:157008699750812672+userId:73658201673997312
         <b>92</b>
       </td>
       <td>
+        <a href="https://appstore-discounts.eyelly.me/us/388624839?lang=en">CamScanner + | OCR Scanner</a>
+      </td>
+      <td>Artificially Added</td>
+    </tr>
+    <tr>
+      <td>
+        <b>93</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/us/1659622164?lang=en">VidHub -Video Library & Player</a>
+      </td>
+      <td>Artificially Added</td>
+    </tr>
+    <tr>
+      <td>
+        <b>94</b>
+      </td>
+      <td>
         <a href="https://appstore-discounts.eyelly.me/us/1067198688?lang=en">彩云天气Pro</a>
       </td>
       <td>Artificially Added</td>
     </tr>
   </tbody>
 </table>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Multiplication Tables 12x12]]></title>
+        <id>Multiplication Tables 12x12-us-1798607163978</id>
+        <link href="https://appstore-discounts.eyelly.me/us/773532397?lang=en"/>
+        <updated>2026-12-30T05:06:03.978Z</updated>
+        <summary type="html"><![CDATA[Price: $2.99 → Free]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/773532397?lang=en">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/82/bc/2582bcfe-e2ef-4e1b-af0e-a68a956b4d00/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-4.png/60x60bb.jpg" />
+</a><h2>
+  Discount Information（Price：<span>$2.99</span> → <b>
+  <strong>Free</strong>
+</b><span>[Free ~ $2.99]</span>）
+</h2><h2>All Price Information</h2><p>
+  Price：<b>Free</b>
+</p><h2>Application Description</h2><p>
+  Master Multiplication with Fun and Ease!
+
+Unlock the world of multiplication for your child with our innovative app, designed to make learning both effective and enjoyable. Leveraging advanced handwritten digit recognition technology, this app offers a natural and intuitive learning experience, moving beyond traditional multiple-choice formats.
+
+Key Features:
+
+Handwriting Input: Children can write their answers directly on the screen, enhancing engagement and reinforcing handwriting skills.
+
+Comprehensive Coverage: Covers multiplication tables from 1 to 12, ensuring a solid mathematical foundation.
+
+Adaptive Difficulty: The app intelligently adjusts the difficulty level based on the child's progress, providing a personalized learning journey.
+
+Engaging Mini-Games: Five captivating mini-games are integrated to reinforce learning, making practice sessions both fun and educational.
+
+Progress Tracking: Monitor your child's improvement over time with detailed performance insights.
+
+Why Choose Our App?
+
+Designed with children in mind, the handwriting input method offers a seamless transition from traditional pen-and-paper learning to digital education. The adaptive difficulty ensures that each child remains challenged yet not overwhelmed, promoting continuous growth. The inclusion of mini-games breaks the monotony of standard drills, transforming learning into an adventure.
+
+Testimonials:
+
+"I showed this to my son, and he immediately wanted to play! It works great! The review game is enticing and keeps him multiplying for fun! So refreshing to find an app that isn’t multiple-choice! Thank you!!"
+
+Invest in your child's mathematical journey today. With our app, mastering multiplication tables becomes an enjoyable and rewarding experience.
+</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/52/27/51/52275122-8929-afc7-3458-16949a65a061/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/c0/0d/47/c00d47ce-1004-5a91-5819-ccc6bcfee0c3/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/a8/f5/e3/a8f5e316-0854-b3b1-549c-3cb9dc01e523/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/05/b5/67/05b56711-b590-c024-8d30-0c6f4d32581d/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/c6/a6/09/c6a609d8-2a3f-eb30-3d2c-de1fb300c1ea/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/c2/d1/0c/c2d10c5e-7447-85d3-9c74-6cfc13bf3071/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/1b/55/3b/1b553bb8-ed47-7655-92b9-c2a329bf8515/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/34/8f/f0/348ff07f-b9ad-3505-a17d-b3d5e8ecddc8/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/a8/b2/2f/a8b22ffd-c998-e8b1-9ea0-c62c59ad30a9/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/17/01/96/17019664-4b16-84ba-a993-05b4fbee14cd/pr_source.png/406x228bb.png" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/0d/96/a1/0d96a152-f31b-cff3-8a78-25e14518910a/pr_source.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/e8/65/61/e8656152-53d8-c016-6b03-ecb60aa81de4/pr_source.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/1a/00/01/1a000122-f252-464f-0798-47337b2379d5/pr_source.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/f8/cc/ef/f8ccefeb-258e-c170-5fae-2caa53188e0b/pr_source.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/25/10/31/251031cd-c76c-491b-c3a9-5e55b1aef2b0/pr_source.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/30/a8/ad/30a8ad3d-b68f-9799-d6a8-ce4c93334c62/pr_source.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/99/83/ad/9983ad8b-86eb-8225-eb54-b582a4b93d45/pr_source.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/99/93/f0/9993f0b7-5259-d2a8-ba26-1669e9d49e10/pr_source.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/a5/ab/af/a5abaf47-90be-cf1e-875f-87e9736db663/pr_source.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ac/5e/35/ac5e3528-e779-71a1-f0dd-2555edf237d3/pr_source.png/552x414bb.png" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[After Inc.]]></title>
+        <id>After Inc.-us-1798607163978</id>
+        <link href="https://appstore-discounts.eyelly.me/us/1631859420?lang=en"/>
+        <updated>2026-12-30T05:06:03.978Z</updated>
+        <summary type="html"><![CDATA[Ultimate Pack: $11.99 → $4.99]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/1631859420?lang=en">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/3b/4a/3e3b4ac5-4135-78c5-87da-bc72bc2d20e9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg" />
+</a><h2>Discount Information</h2><h3>In-App Purchases</h3><ul>
+  <li>
+    <strong>Ultimate Pack：</strong><span>$11.99</span> → <b>
+  <strong>$4.99</strong>
+</b><span>[$4.99 ~ $14.99]</span>
+  </li>
+</ul><h2>All Price Information</h2><p>
+  Price：<b>$1.99</b>
+</p><h3>In-App Purchases</h3><ul>
+  <li>
+    Ultimate Pack：<b>$4.99</b>
+  </li><li>
+    Season 1 Pack：<b>$6.99</b>
+  </li><li>
+    Beyond the Bunkers：<b>$6.99</b>
+  </li><li>
+    Critical Mass：<b>$6.99</b>
+  </li><li>
+    Cheats & Punishment：<b>$4.99</b>
+  </li><li>
+    New Leaders：<b>$4.99</b>
+  </li><li>
+    Survival Guide：<b>$2.99</b>
+  </li>
+</ul><h2>Application Description</h2><p>
+  Can you rebuild civilization after a zombie apocalypse? From the creator of Plague Inc. comes a unique blend of strategic simulation, survival city builder and ‘mini 4X’.
+
+Decades after the Necroa Virus ravaged humanity, a few survivors emerge. Build a settlement, explore, scavenge resources and expand as you shape your post-apocalyptic society. The world is green and beautiful but danger lurks in the ruins!
+
+After Inc. is the brand new game from the creator of ‘Plague Inc.’ - one of the most popular games ever with over 190 million players. Brilliantly executed with beautiful graphics and critically acclaimed gameplay - After Inc. is engaging and easy to learn. Build multiple settlements and gain abilities in a persistent campaign to lead humanity out of the darkness.
+
+Public Service Announcement: Unlike our other games, I’m pleased to say that After Inc. is not based on any real world situation. No need to start worrying about a real life zombie apocalypse yet… 
+
+◈◈◈ What happens after Plague Inc.? ◈◈◈
+
+Features:
+● Make difficult decisions - Are children an unaffordable luxury? Are dogs pets or a food source? Democracy or Authoritarianism?
+● Explore a beautiful post-apocalyptic United Kingdom
+● Exploit the ruins of the past to scavenge / harvest resources
+● Expand your Settlement with housing, farms, lumberyards and much more
+● Exterminate zombie infestations and defend humanity
+● Uncover old technologies and research new ones
+● Shape your society and provide services to keep your people happy
+● Build multiple settlements in a persistent campaign and level up abilities
+● Ultra realistic modelling of Zombie behaviour based on real life studies… :P
+● Sophisticated narrative algorithms shaped by your decisions
+● 5 unique leaders with radically different abilities
+● Internet connectivity not required
+● No ‘consumable microtransactions. Expansion Packs are ‘buy once, play forever’
+●Will be updated for years to come.
+
+Special sale price to celebrate the launch of the game!
+
+
+◈◈◈
+
+
+I’ve got lots of plans for updates! Get in touch and let me know what you want to see.
+
+James (the designer)
+
+
+Contact me here:
+
+www.ndemiccreations.com/en/1-support
+www.twitter.com/NdemicCreations
+</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/a5/e3/cfa5e39b-dda1-5dde-bbf4-90f9adaf17eb/iPhone_NoCamNotch_Feature.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/7a/dd/337addec-9479-7d48-9acb-683a292dde2f/1.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/25/cc/4525ccc5-00e3-cae1-faf5-4fd07572190b/2.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/82/0e/67820e44-6f35-5a03-3833-d34fb5410e95/3.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/d7/39/97d73939-928f-6abe-c2f8-261ce7445da8/4.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/fd/b3/86fdb328-ff38-f690-73ae-94653cf3a4bd/5.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/eb/1e/81eb1eb8-60e7-29e5-0e1d-3764dbd59d25/6.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/3b/0c/b03b0c69-87d7-b8f0-989e-6ba1096b6336/7.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/69/33/10693319-17b9-7ef4-0106-fc4d0495a17a/9.png/406x228bb.png" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/af/63/5aaf6311-5ea4-608c-ace7-f1da2babcac3/iPad-Feature-E.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/6b/f8/9b6bf88e-1853-a0ee-fa2e-8208dff33d7a/1.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/6b/d2/9c6bd207-bd45-d59d-9f4e-eb4060ac5ef4/2.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/3b/ee/fb3beec3-55fc-d23d-f2ec-09911ad19a05/3.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/bf/0f/13bf0f80-0876-d382-623c-22a86753907f/4.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/16/24/6916249c-6179-14a7-dd28-ab074ea3545e/5.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/38/c8/6c38c839-4484-4ce6-cd26-d5122f68ed28/6.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/68/53/ba6853bd-edfb-39b9-f8d1-eb4adaa97196/7.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/95/16/7f9516cb-69ee-d0b9-4061-451d2e84fee3/8.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/9a/28/279a28f1-4a55-edc3-6b06-9ba93980d662/9.png/360x480bb.jpg" />]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Voice Recorder - Audio Record]]></title>
@@ -5289,350 +5446,5 @@ On supported devices, Streaks Workout accesses the Health app to read and write 
 
 Terms of Use: https://streaksworkout.app/terms/
 </p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/4c/ce/c24cced0-125d-dcd8-fc93-31b811703401/iPhone_18_Pro_Max-005-home.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/8d/b3/088db325-af8a-0939-67c0-46b720c35900/iPhone_18_Pro_Max-010-workout.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/2c/4d/402c4dc5-7fc0-a4f2-b53a-dd4ff3e4486a/iPhone_18_Pro_Max-012-trophies.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/f8/5c/19f85ce8-64b0-e4ca-4a66-1eb4b5d2a6a5/iPhone_18_Pro_Max-014-my_stats.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/a4/07/35a407e3-8a6d-d40d-cf04-7351c491e216/iPhone_18_Pro_Max-016-pack_store.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/d3/ff/4ed3ff8d-1a99-1c84-db72-01bfb31a3957/iPhone_18_Pro_Max-018-pack_detail.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/cf/e7/b0cfe700-521a-685d-d39e-232b139613b0/iPhone_18_Pro_Max-020-exercises.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/b5/68/69b568ac-c893-e6df-8c26-af9f7272689f/iPhone_18_Pro_Max-025-calendar.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/20/43/7220435d-b162-7d14-e621-ba6b523b53c5/iPhone_18_Pro_Max-030-completed_workout.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/3f/8a/c13f8a9b-d76e-9ec4-d268-8a883a43d2df/iPhone_18_Pro_Max-036-custom_workouts_edit.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/a5/25/f4a525fc-7bb2-096a-82bc-0c8f57202e35/iPad_Pro_13-inch__U0028M5_U0029-005-home.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/cf/16/27cf164c-4e5f-5607-9f3b-b3dcd252b9e1/iPad_Pro_13-inch__U0028M5_U0029-010-workout.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/fa/74/f5fa740e-9789-e953-3691-0f21e41b5b67/iPad_Pro_13-inch__U0028M5_U0029-012-trophies.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/da/df/83dadfbc-fac1-06f9-b3f0-272681b49124/iPad_Pro_13-inch__U0028M5_U0029-014-my_stats.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/fa/33/fbfa33f2-9589-accd-72b9-c80e52df546f/iPad_Pro_13-inch__U0028M5_U0029-016-pack_store.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/e6/ac/e6e6ac01-a38e-4d5e-2b1e-a342fe8834b1/iPad_Pro_13-inch__U0028M5_U0029-018-pack_detail.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/80/4c/a7804c5b-31b2-455f-38fa-67fd3ab18dd3/iPad_Pro_13-inch__U0028M5_U0029-020-exercises.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/b4/07/28b40704-7fc3-54c1-3dbf-0fa265ec63a5/iPad_Pro_13-inch__U0028M5_U0029-025-calendar.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/d6/6e/85d66e6f-2281-b97f-a846-07d598ccb2cb/iPad_Pro_13-inch__U0028M5_U0029-030-completed_workout.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/5e/04/e85e04a9-0b86-0acc-b74e-39442f6af6e5/iPad_Pro_13-inch__U0028M5_U0029-036-custom_workouts_edit.png/360x480bb.jpg" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Outbreak Colony: Horde Defense]]></title>
-        <id>Outbreak Colony: Horde Defense-us-1798345881827</id>
-        <link href="https://appstore-discounts.eyelly.me/us/6844039835?lang=en"/>
-        <updated>2026-12-27T04:31:21.827Z</updated>
-        <summary type="html"><![CDATA[Price: $4.99 → Free]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/6844039835?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/84/50/b5845039-8948-5307-8640-b5812dc7a81a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg" />
-</a><h2>
-  Discount Information（Price：<span>$4.99</span> → <b>
-  <strong>Free</strong>
-</b><span>[Free ~ $4.99]</span>）
-</h2><h2>All Price Information</h2><p>
-  Price：<b>Free</b>
-</p><h2>Application Description</h2><p>
-  Your colony starts with a citadel, three squads and the first few infected. The zombie horde keeps growing until thousands of them come at your walls from every side. This is survival strategy for long sessions: a single colony can take hours.
-
-Outbreak Colony is set on a Victorian steampunk frontier where hundreds of infected sleep out in the fog. Noise wakes them, so a silent bow and a loud mortar are different decisions. Ten waves are announced under a darkening sky, each larger than the last, and smaller raids come unannounced in between. The tenth comes from all four sides at once and wakes every infected still asleep on the map.
-
-Base building is half the game. Tents become stone manors, and the town behind the wall needs food, power and workers. There is technology to research and oil to drill for the heavy troops. As the colony grows it elects governors, and every candidate brings a different decree.
-
-The other half is holding the wall, which plays like tower defense with an army attached. You draw walls with a finger. Turrets fire on their own, but watchtowers need your squads, and your army runs from archers to a steam walker. The infected are not all alike, and you will learn the hard way which of them do not stop at a wall. A house that falls turns infected and can take a whole district with it.
-
-There are four lands to settle, from snow that slows the horde to a spore swamp that makes it faster. Every colony gets a newly generated map and sees only some of the governor decrees, so a second colony does not play like the first. You choose how long a colony runs and how large the horde gets. The highest setting sends more than twice the standard horde at you, and an endless mode goes on until your citadel falls.
-
-It is real-time strategy with tactical pause so you can build and issue orders calmly — or disable pause for an extra challenge. Adjust text size to fit your screen and keep your colony in view with the compact build menu. The game saves when you leave the app, so a long siege waits for you.
-
-No ads. Plays offline. 15 languages, each with voiced soldiers and a voiced tutorial.
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/50/aa/5550aaef-0810-8150-7dc1-f184fce776aa/en-US_iphone69_01_horde_wall.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/90/63/16906395-a129-59bb-bb36-d9222f6af872/en-US_iphone69_02_army.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/4a/64/f04a6422-4e4b-08d4-c581-836945d6b179/en-US_iphone69_03_colony_grand.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/87/ba/b887bac6-f139-7e47-78b8-ba45e326a020/en-US_iphone69_04_biomes.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/16/67/6b166772-5a3e-fa12-fd1d-f186b9371bce/en-US_iphone69_05_start_small.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/a2/c6/dba2c67c-db5e-73e9-ffbe-bb5c943ebddd/en-US_iphone69_06_economy.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/82/b1/4282b166-3db2-3d36-86c5-ac7b3304a5d0/en-US_iphone69_07_choices.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/ae/c9/34aec93e-009d-d313-f760-dae0770c5da9/en-US_iphone69_08_defenses.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/dc/e7/efdce799-4c4d-0fe9-b2c6-145964f1f6fc/en-US_iphone69_09_eclipse.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/e7/22/7ee72221-4ff7-2874-b974-5c192ab12c22/en-US_iphone69_10_final_wave.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/10/f7/f410f767-338a-1d38-fc3d-d158b0ce5996/en-US_ipad13_01_horde_wall.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/32/55/373255cb-ba80-a95d-9f17-52b244db3c46/en-US_ipad13_02_army.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/62/95/7262951b-6c25-e6dc-1614-70475997b777/en-US_ipad13_03_colony_grand.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/84/73/e08473a9-01fd-6856-c571-d79e1baadb71/en-US_ipad13_04_biomes.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/e3/52/e2e35240-be64-9a0c-3498-cab6d3d58cbb/en-US_ipad13_05_start_small.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/b7/e3/37b7e359-b00f-8c22-07fc-3715ee73423e/en-US_ipad13_06_economy.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/42/53/1c425367-fe30-9ab5-0f24-1330b0b2beaa/en-US_ipad13_07_choices.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/21/ed/7021ed81-7d8f-bbde-0901-d51e7c172969/en-US_ipad13_08_defenses.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/f9/90/c5f9900d-f8c4-6495-f60b-5984dc7ddd93/en-US_ipad13_09_eclipse.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/fb/ec/5efbecd6-60cb-dcc8-845e-95e95b8f40f9/en-US_ipad13_10_final_wave.png/360x480bb.jpg" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Castles of Burgundy]]></title>
-        <id>The Castles of Burgundy-us-1798345881827</id>
-        <link href="https://appstore-discounts.eyelly.me/us/1410742242?lang=en"/>
-        <updated>2026-12-27T04:31:21.827Z</updated>
-        <summary type="html"><![CDATA[Price: $8.99 → $3.99<br/>Map Pack 1: $2.99 → $0.99<br/>Map Pack 2: $2.99 → $0.99]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/1410742242?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/bc/42/7abc42a8-a16d-0c50-e8b4-5706c6be533f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg" />
-</a><h2>
-  Discount Information（Price：<span>$8.99</span> → <b>
-  <strong>$3.99</strong>
-</b><span>[$2.99 ~ $8.99]</span>）
-</h2><h3>In-App Purchases</h3><ul>
-  <li>
-    <strong>Map Pack 1：</strong><span>$2.99</span> → <b>
-  <strong>$0.99</strong>
-</b><span>[$0.99 ~ $2.99]</span>
-  </li><li>
-    <strong>Map Pack 2：</strong><span>$2.99</span> → <b>
-  <strong>$0.99</strong>
-</b><span>[$0.99 ~ $2.99]</span>
-  </li>
-</ul><h2>All Price Information</h2><p>
-  Price：<b>$3.99</b>
-</p><h3>In-App Purchases</h3><ul>
-  <li>
-    Map Pack 1：<b>$0.99</b>
-  </li><li>
-    Map Pack 2：<b>$0.99</b>
-  </li>
-</ul><h2>Application Description</h2><p>
-  The Loire Valley during the 15th Century. As influential princes, the players devote their efforts to careful trading and building in order to lead their estates to prominence. Two dice set out the action options, but the players always make the final choices. Whether trading or livestock farming, city building or scientific research, many different paths lead to the prosperity and prominence of the players! The many ways to gain victory points in this building game require careful thought round after round along with extensive planning ahead. Thanks to the different estates, the game remains challenging for the players for a long time, as no two games play out alike. The winner is the player with the most victory points at the end of the game.
-Features
-- The easy to follow tutorial guides you through the rules
-- cross-platform play with all opponents
-- ranked and casual games
-- world ladder with GLICKO rating
-- 3 AI opponents (easy, medium and hard)
-- play offline alone or with your friends/spouse
-- asynchronous game with notifications
-- fast ranked games for live experience
-- 10 new quality avatars for your DIGIDICED collection
-- Languages: English, German, French, Spanish, Korean, Chinese (simplified), Japanese, Russian and Italian
-- Map Pack DLCs for purchase to add new maps to your game.
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/5f/a1/71/5fa17144-894e-e530-f431-29b19622b991/pr_source.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/99/05/61/99056107-84d0-e83f-1c1b-3ce6aa62bc21/a2692448-67b0-433b-a767-de89e0c6ae6a_Profile_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/f9/b9/85/f9b985d6-2361-20b8-9f41-10c3907e0aa5/d1b04de8-8ef8-4736-aacc-3e7a49848571_Lobby_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/86/ed/58/86ed582a-2b4e-5b91-d213-5f0ebd19f202/a21ce551-bf53-4b1b-bd63-8f9cb8749ff4_PlayerDetails_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/bf/de/3c/bfde3cef-73e8-5cf9-8f81-a94cdf68309b/68edf733-4cd5-4e02-8dd9-050e00469b02_Description_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/18/c2/34/18c234fa-f464-0755-d816-2b35d7147ce4/7399808a-94ae-4688-9a50-0d55021cf575_Description2_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/2b/f9/51/2bf9518a-1d08-153b-fec6-65e9d6bd2015/df57ef31-687e-46da-b386-5067d4e1537b_Glossary_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/6d/66/e5/6d66e560-f240-174c-cf47-484316f58ef5/b6c16d42-6cdb-4209-98a1-e45840db8c5b_DLCMenu_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/33/b9/a1/33b9a190-3586-c965-5811-8e3127f26de6/d9a5580c-61c8-4b53-9b07-4073a9a9a1de_NewMap10a2_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9b/91/bb/9b91bb89-857c-d73e-a90f-c70d8163be1a/2059c70e-fc8f-461c-8e01-fcbb4c27e09b_NewMap13D2_2208x1242.png/406x228bb.png" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/1f/50/a2/1f50a29b-e3f6-a134-eff0-09af05f00656/pr_source.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/e2/01/08/e201082f-f84f-ea9c-b043-fa3c34127eee/pr_source.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/e0/38/d7/e038d7a2-2569-ff42-a26e-939cf11f96fb/pr_source.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/af/1b/58/af1b58d8-1ccf-bcad-f4ef-1712e37e96d8/pr_source.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/05/60/83/056083ca-77f7-632b-ed9d-592ff617f793/pr_source.png/552x414bb.png" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Viticulture]]></title>
-        <id>Viticulture-us-1798345881827</id>
-        <link href="https://appstore-discounts.eyelly.me/us/1467248737?lang=en"/>
-        <updated>2026-12-27T04:31:21.827Z</updated>
-        <summary type="html"><![CDATA[Price: $8.99 → $3.99<br/>Tuscany Essential Edition: $8.99 → $3.99]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/1467248737?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/e7/8e/dce78ef7-55fb-1463-37ec-5bc2b9801f2f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg" />
-</a><h2>
-  Discount Information（Price：<span>$8.99</span> → <b>
-  <strong>$3.99</strong>
-</b><span>[$2.99 ~ $8.99]</span>）
-</h2><h3>In-App Purchases</h3><ul>
-  <li>
-    <strong>Tuscany Essential Edition：</strong><span>$8.99</span> → <b>
-  <strong>$3.99</strong>
-</b><span>[$3.99 ~ $8.99]</span>
-  </li>
-</ul><h2>All Price Information</h2><p>
-  Price：<b>$3.99</b>
-</p><h3>In-App Purchases</h3><ul>
-  <li>
-    Tuscany Essential Edition：<b>$3.99</b>
-  </li>
-</ul><h2>Application Description</h2><p>
-  You find yourself in rustic, pre-modern Tuscany, where you’ve inherited a meager vineyard. You own a few plots of land, an old crush pad, a tiny cellar, 3 workers…and the dream of owning the best winery in Italy.
-
-Your job is to allocate your workers and helpful visitors to complete various tasks throughout the year. Each season is different on a vineyard, so the workers have different tasks they can take care of in the summer and winter. There’s competition over those tasks, and often the first worker to arrive at each one has an advantage over the rest.
-
-Using those workers and visitors, you can expand your vineyard by building structures, planting vines, and filling wine orders as you work towards the goal of owning the most successful winery in Tuscany.
-
-
-Features:
-
-• 1 to 6 players
-• Family friendly – non violent theme
-• Cross Platform
-• Easy tutorial to learn the game from scratch.
-• Single-player mode with 3 challenging levels of computer opponents.
-• Multiplayer games against your friends in friendly games. 
-• Face players from all over the world in ranked multiplayer games online!
-• Worlwide leaderboard
-• Take your time in asynchronous game mode with push notifications and never miss a turn.
-• Analyze your best games or learn tricks from the best with playback
-• Uses the newest rules of the board game.
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/cf/3c/12/cf3c1258-7042-c41f-4f32-acd6ca799aee/00e2ba58-f32c-4fbe-96bc-945cff4c0615_Start_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/23/99/01/2399019e-58f4-a7c6-917f-5ebedf8b73a6/be230a51-14fb-453e-b8c8-0d7d09f2924a_Profile_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/49/7a/e8/497ae87c-7d9d-ca4c-f44c-a8bd7f81c2d2/d431eeee-d4fb-468d-b623-bcfda4706f84_MamaPapaExtended_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/87/b5/15/87b51562-10cf-9bf1-7769-ee020ec1b213/ad51e8c4-8f32-47b5-b549-df87c396ef1b_PersonalBoard_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/3c/fb/81/3cfb812d-3ba8-db11-3c9d-b48932fb939f/c37c3296-e6ab-444e-bf6b-428fa96e56a7_WakeUp_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/12/55/a6/1255a6b7-2e98-9191-76e4-47fc15f9bbf4/ce5b3bb2-e315-4419-8c91-4e276aa3b943_Summer_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/99/74/ca/9974ca47-5846-e58f-8c14-1a22016ac165/04c30a4c-c6ce-4b36-b95a-8a724bfcdc3c_SeasonChange_2208x1242.png/406x228bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/cc/c8/64/ccc86438-28dc-0524-8b86-74fa8e1ceba3/82cbb765-2b90-4e48-bbef-85b66a63cc32_Winter_2208x1242.png/406x228bb.png" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/1d/42/99/1d4299cb-c446-da1a-3823-029b53a56755/ebac19d7-532d-489f-b653-76336cb50696_Start_2732x2048.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a3/09/42/a30942ea-89e7-d101-6ee2-b8cfc5d7e12a/9b6efdf2-7098-4055-a7d6-0f0e1636b1a5_Profile_2732x2048.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/1f/87/a4/1f87a424-a472-b079-20b4-940e32b98879/4ec9cc1c-33ea-4377-997d-8c202310a731_MamaPapaExtended_2732x2048.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/1a/87/f5/1a87f532-104d-eee4-d146-fa0d905ff77b/782c18b6-02a0-4712-8593-16497d9a0ab6_PersonalBoard_2732x2048.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/7c/10/b0/7c10b0fb-e813-bed0-edc5-b720f635c923/0ac40cea-10e9-4798-909a-7c86d131870f_Screenshot_iPad4.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/c7/4a/55/c74a55eb-ec87-c3c4-9d88-59ed96fe27f2/7f666887-aff1-412d-9829-053c36cbb92e_Screenshot_iPad1.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/5f/29/85/5f298584-3d6a-a989-bc66-40fe29a2b96d/169d2712-927a-4202-b55f-45bcabfbb6cd_Screenshot_iPad2.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/32/87/b3/3287b379-fe5f-93d4-e827-21ca6876da78/08091bc6-2362-434f-8d6f-04a818093610_Screenshot_iPad3.png/552x414bb.png" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Streaks Workout]]></title>
-        <id>Streaks Workout-us-1798320335790</id>
-        <link href="https://appstore-discounts.eyelly.me/us/1044950341?lang=en"/>
-        <updated>2026-12-26T21:25:35.790Z</updated>
-        <summary type="html"><![CDATA[Pull Your Weight: $4.99 → $3.99]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/1044950341?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/ba/b4/fbbab47a-07fd-085c-02be-5d6e3a090e4f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg" />
-</a><h2>Discount Information</h2><h3>In-App Purchases</h3><ul>
-  <li>
-    <strong>Pull Your Weight：</strong><span>$4.99</span> → <b>
-  <strong>$3.99</strong>
-</b><span>[$3.99 ~ $4.99]</span>
-  </li>
-</ul><h2>All Price Information</h2><p>
-  Price：<b>$4.99</b>
-</p><h3>In-App Purchases</h3><ul>
-  <li>
-    Strength Bundle：<b>$9.99</b>
-  </li><li>
-    Core Bundle：<b>$9.99</b>
-  </li><li>
-    Mobility Bundle：<b>$9.99</b>
-  </li><li>
-    Cardio Bundle：<b>$9.99</b>
-  </li><li>
-    Ring Chaser：<b>$2.99</b>
-  </li><li>
-    Mama Strong：<b>$2.99</b>
-  </li><li>
-    Limber Up：<b>$4.99</b>
-  </li><li>
-    Silent but Deadly：<b>$3.99</b>
-  </li><li>
-    Bell Ringer：<b>$4.99</b>
-  </li><li>
-    Pull Your Weight：<b>$3.99</b>
-  </li>
-</ul><h2>Application Description</h2><p>
-  Short home workouts for every fitness level, from the makers of Streaks.
-Pick a workout, press start and follow along on iPhone, iPad, Apple Watch or Apple TV.
-One-time purchase. No subscription.
-
-The app comes with 30 exercises that need no equipment, just a few minutes and a floor. You choose which exercises you want to do, so it works for all ages and abilities.
-
-WORKOUT PACKS
-
-Workout Packs add more workouts and 100 more exercises when you want them. They're optional one-time in-app purchases, and you can use them on all your devices. Three are free.
-
-Some packs add exercises you can use in your own workouts and random workouts, and each comes with workouts of its own. There are packs for calisthenics, kettlebell, yoga, stretching and mobility, plyometrics, core, and HIIT and cardio.
-
-Other packs are ready-made workouts. There are packs for core strength, fat-burning HIIT, lower body, postnatal workouts, and quiet workouts with no jumping. Ring Chaser has workouts with no set length that keep going until your Move and Exercise goals for the day are met. Recharge has six sessions to boost your energy.
-
-The free packs are Fresh Start (beginner workouts), Shake It Out (warm-up moves) and All-Rounder (one exercise from six of the paid packs). Next Level, with harder versions of the basics, comes with the app.
-
-FEATURES
-
-* 4 workout lengths (about 6, 12, 18 or 30 minutes), or set your own
-* Create custom exercises and custom workouts
-* Set the time for each exercise and the rest between exercises and sets, or build interval workouts
-* Up to 1,000 reps per set, or Until Done sets that keep going until you tap
-* Pick any color for a custom workout
-* Voice guidance through your workout, with three coaches to choose from
-* Live heart rate zones during workouts with Apple Watch
-* Trophies for streaks, milestones, exercises and packs
-* My Stats, with best sets, records, trends and a chart for each exercise
-* A home screen with your week, your streak and your best sets
-* Plays workout music (requires Apple Music subscription)
-* Saves workouts to the Health app
-* View your workout history
-* Siri and Shortcuts support
-* Widgets for your Home Screen
-* Syncs your data across iPhone, iPad, Apple Watch and Apple TV
-
-If you have any questions or comments, please contact support@streaksworkout.app
-
-ABOUT HEALTH DATA:
-
-On supported devices, Streaks Workout accesses the Health app to read and write workout data with your permission. All data is accessed in full accordance with the iOS app review rules set by Apple. Please read our privacy policy at https://streaksworkout.app/privacy for more information on our use of data.
-
-Terms of Use: https://streaksworkout.app/terms/
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/4c/ce/c24cced0-125d-dcd8-fc93-31b811703401/iPhone_18_Pro_Max-005-home.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/8d/b3/088db325-af8a-0939-67c0-46b720c35900/iPhone_18_Pro_Max-010-workout.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/2c/4d/402c4dc5-7fc0-a4f2-b53a-dd4ff3e4486a/iPhone_18_Pro_Max-012-trophies.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/f8/5c/19f85ce8-64b0-e4ca-4a66-1eb4b5d2a6a5/iPhone_18_Pro_Max-014-my_stats.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/a4/07/35a407e3-8a6d-d40d-cf04-7351c491e216/iPhone_18_Pro_Max-016-pack_store.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/d3/ff/4ed3ff8d-1a99-1c84-db72-01bfb31a3957/iPhone_18_Pro_Max-018-pack_detail.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/cf/e7/b0cfe700-521a-685d-d39e-232b139613b0/iPhone_18_Pro_Max-020-exercises.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/b5/68/69b568ac-c893-e6df-8c26-af9f7272689f/iPhone_18_Pro_Max-025-calendar.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/20/43/7220435d-b162-7d14-e621-ba6b523b53c5/iPhone_18_Pro_Max-030-completed_workout.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/3f/8a/c13f8a9b-d76e-9ec4-d268-8a883a43d2df/iPhone_18_Pro_Max-036-custom_workouts_edit.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/a5/25/f4a525fc-7bb2-096a-82bc-0c8f57202e35/iPad_Pro_13-inch__U0028M5_U0029-005-home.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/cf/16/27cf164c-4e5f-5607-9f3b-b3dcd252b9e1/iPad_Pro_13-inch__U0028M5_U0029-010-workout.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/fa/74/f5fa740e-9789-e953-3691-0f21e41b5b67/iPad_Pro_13-inch__U0028M5_U0029-012-trophies.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/da/df/83dadfbc-fac1-06f9-b3f0-272681b49124/iPad_Pro_13-inch__U0028M5_U0029-014-my_stats.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/fa/33/fbfa33f2-9589-accd-72b9-c80e52df546f/iPad_Pro_13-inch__U0028M5_U0029-016-pack_store.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/e6/ac/e6e6ac01-a38e-4d5e-2b1e-a342fe8834b1/iPad_Pro_13-inch__U0028M5_U0029-018-pack_detail.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/80/4c/a7804c5b-31b2-455f-38fa-67fd3ab18dd3/iPad_Pro_13-inch__U0028M5_U0029-020-exercises.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/b4/07/28b40704-7fc3-54c1-3dbf-0fa265ec63a5/iPad_Pro_13-inch__U0028M5_U0029-025-calendar.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/d6/6e/85d66e6f-2281-b97f-a846-07d598ccb2cb/iPad_Pro_13-inch__U0028M5_U0029-030-completed_workout.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/5e/04/e85e04a9-0b86-0acc-b74e-39442f6af6e5/iPad_Pro_13-inch__U0028M5_U0029-036-custom_workouts_edit.png/360x480bb.jpg" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Prayers for the Holy Souls]]></title>
-        <id>Prayers for the Holy Souls-us-1798305757081</id>
-        <link href="https://appstore-discounts.eyelly.me/us/729067952?lang=en"/>
-        <updated>2026-12-26T17:22:37.081Z</updated>
-        <summary type="html"><![CDATA[Price: $1.99 → $0.99]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/729067952?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/cc/8b/edcc8b87-a378-8b0c-f46e-f5a22e59ca50/AppIcon-0-1x_U007epad-0-1-85-220-0.png/60x60bb.jpg" />
-</a><h2>
-  Discount Information（Price：<span>$1.99</span> → <b>
-  <strong>$0.99</strong>
-</b><span>[$0.99 ~ $1.99]</span>）
-</h2><h2>All Price Information</h2><p>
-  Price：<b>$0.99</b>
-</p><h2>Application Description</h2><p>
-  We rise to carry forward their unfinished light, actively weaving the names of our parents, children, and silent ancestors into acts of grace, ensuring that even those who walked in doubt are never left behind in the dark.
-
-Every day, countless souls wait in Purgatory—souls who died in the friendship of God, yet still need our prayers to be fully purified and enter Heaven. As Catholics, we are not only invited but obligated by charity to help them.
-
-This app was created so that you can fulfill that duty with consistency and depth.
-
-A Complete 30-Day Devotion for the Holy Souls
-Enter a continuous thirty-day cycle of traditional Catholic meditations drawn from the Saints, the Church Fathers, Sacred Scripture, and the Catechism. Each day includes:
-• A substantial meditation
-• Psalm 130 (De Profundis)
-• A weekday prayer for the Holy Souls
-A gold marker shows the current day of the cycle. You may also open any day at any time to pray or prepare.
-
-Everything You Need in One Place
-• Full listing of all thirty meditations, organized by saint and theme
-• Independent weekday prayers for the Holy Souls
-• Clear teaching on Indulgences and how to gain them for the departed
-• Custom reminders (hourly, daily, weekly, monthly, or yearly) so you never forget
-• The traditional Prayer with Holy Water that can be offered daily for their relief
-
-Why This Matters Now
-The Church has always taught that the first eight days of November are especially powerful for the Holy Souls. But their need does not end on November 8th. They wait every day of the year.
-Do not wait for November. Begin today. Set a reminder. Pray the devotion. Offer the De Profundis. Gain indulgences for those who can no longer help themselves.
-The Holy Souls cannot pray for themselves—but they can pray for you. Every prayer you offer for them becomes a treasury of grace that returns to you a hundredfold.
-Download now and begin the work of mercy that the Church asks of every faithful Catholic.
-St. Clement ePress — Ad-free. No subscriptions. No interruptions. Only prayer.
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/8e/1b/4a8e1b71-b5c1-c9ec-5960-3a6b510b6629/01.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/6f/0b/6b6f0b8a-20bf-05b4-58ba-6475bd6cbadd/02.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/ff/dc/06ffdcd6-c11b-66be-5b9c-ebdb8c3ecc65/03.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/bc/f1/a6bcf18c-4023-a2ce-51f4-b5aa036e8464/04.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/bf/f8/2bbff854-fd32-04d9-4fab-30aab0de6cf5/05.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/ab/19/faab19e3-6335-3e21-51bf-ad7ca7f0f1e8/06.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/9b/11/f39b11b7-4150-1817-eb11-0645983e632f/07.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/ba/87/51ba8794-20a6-f7a5-9c6f-46e0ce0e6c6a/08.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/97/cc/0b97cc39-7deb-a35f-a660-6e89095b8f78/09.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/2d/74/db2d7423-72f7-5bbf-9227-4f0cfd5481d3/10.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/9e/43/af9e432a-293d-57ac-a3a6-19d7953d4c65/01.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/50/00/50500031-d913-35e4-e976-8153171e7111/02.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/40/e8/9140e868-50a2-edcb-14e2-6da2fc9739a2/03.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/a7/c4/7ea7c409-afae-c1d1-0414-e34493926d82/04.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/96/4d/6e964dbe-e2ce-45e1-122d-fae2832856a4/05.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/ab/dc/c7abdc84-6187-ac00-3f2b-b4a338e97d45/06.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/f8/27/7df827e9-7b16-c4fc-16dd-415acfb5abea/07.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/f4/15/0af41593-e59c-5222-ecfa-ea379a646e34/08.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/ca/f8/d6caf8fe-986b-f8a4-1c01-7808b00112f4/09.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/92/fc/af92fc8d-dc08-df13-0b29-b7a058b5b7d4/10.png/360x480bb.jpg" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Triple A HD - Touch Visualizer]]></title>
-        <id>Triple A HD - Touch Visualizer-us-1798277284083</id>
-        <link href="https://appstore-discounts.eyelly.me/us/857607006?lang=en"/>
-        <updated>2026-12-26T09:28:04.083Z</updated>
-        <summary type="html"><![CDATA[Price: $3.99 → $1.99]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/857607006?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/6a/be/d46abe5b-e76f-7028-9715-e33bef859e9a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg" />
-</a><h2>
-  Discount Information（Price：<span>$3.99</span> → <b>
-  <strong>$1.99</strong>
-</b><span>[$1.99 ~ $3.99]</span>）
-</h2><h2>All Price Information</h2><p>
-  Price：<b>$1.99</b>
-</p><h2>Application Description</h2><p>
-  Triple A HD — A Premium Particle & Light Experience
-
-Deeper, richer, more immersive.
-
-Triple A HD is the premium version of Triple A, made for those who want an even fuller visual experience — with more particles, richer motion, and deeper immersion.
-
-Every gesture creates evolving streams of light and moving forms that turn your screen into a soothing space for relaxation, focus, and quiet moments.
-
-Premium Visual Immersion
-
-The HD version delivers higher visual density and smoother flow, ideal for:
-
-• relaxation
-• meditation
-• focus
-• emotional reset
-• calm sensory exploration
-
-5 Visual Worlds
-
-• Particle
-• Wave
-• Gravity
-• Linear
-• Lightning
-
-Inspired by galaxies, vortices, flowers, rainbows, and streams of light.
-
-HD Performance
-
-• Up to 100,000 particles in real time
-• Smooth 60 FPS
-• 5-finger / two-hand multi-touch
-• Adjustable size, count, and length
-• Built-in music by Aden (optional)
-
-Why Choose HD
-
-• No ads
-• 3× more particles
-• Richer visual depth
-• Continuous premium immersion
-
-Best on Large Screens
-
-On tablets and larger displays, Triple A HD reveals even more of its visual depth and immersive power.
-
-Support
-
-If you have any ideas, questions, or feedback, I'd love to hear from you.
-
-sunglab@gmail.com
-http://www.sunglab.com
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/3e/b2/a83eb2ef-d22e-b452-29bb-e6d79544bbcc/mzl.gsdomtva.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/ce/e2/4bcee2ea-dadc-820f-c947-5c21f68ba6c3/mzl.igqtslqp.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/88/df/f988df91-f51a-06d0-a79f-43664db5340e/mzl.qzmuavos.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/1c/1f/7e1c1fc6-ce46-8beb-5e29-dfacfeaff30d/mzl.ebrbouyi.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/4f/0e/9e4f0e8b-a824-213c-3bed-58830498c830/mzl.ymzujgij.jpg/392x696bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/13/dc/4513dcd4-1fda-82f5-24b5-281f6d5f2ea7/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/57/f1/d257f1b7-2c79-efcb-6a6e-6c5a5b30feae/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/9e/63/509e635c-c64f-b199-2332-82c91a1a1fe1/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/3c/12/0d3c12c2-bbbc-4887-d20b-fe8cb0334423/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/7a/b7/eb7ab728-61ea-e9a0-c0ad-1650aae49e46/pr_source.png/576x768bb.png" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[IPSW Go]]></title>
-        <id>IPSW Go-us-1798277284083</id>
-        <link href="https://appstore-discounts.eyelly.me/us/1335318686?lang=en"/>
-        <updated>2026-12-26T09:28:04.083Z</updated>
-        <summary type="html"><![CDATA[Price: $1.99 → $0.99]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/1335318686?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/7f/f5/fb7ff525-0520-cee8-fa7a-25a30ae8f4b7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg" />
-</a><h2>
-  Discount Information（Price：<span>$1.99</span> → <b>
-  <strong>$0.99</strong>
-</b><span>[$0.99 ~ $1.99]</span>）
-</h2><h2>All Price Information</h2><p>
-  Price：<b>$0.99</b>
-</p><h2>Application Description</h2><p>
-  IPSW Go is your ultimate tool for checking and monitoring the firmware signing status for Apple devices (iOS / iPadOS). Whether you are looking to downgrade your system or simply track the latest OS releases, IPSW Go provides you with the most timely and accurate information.
-
-[Key Features]
-
-- Firmware Directory: Quickly browse the latest system versions, release history, and currently signed downgrade firmwares for all iPhone and iPad models.
-- "My Device" Dashboard: Intelligently identifies your current device model and OS version, providing the most relevant upgrade and downgrade firmware information at a glance.
-- Signing Status Monitor: Add your favorite devices to your watchlist, and IPSW Go will automatically monitor their signing status in the background. Receive precise push notifications the moment Apple opens or closes signing for a firmware.
-- Desktop Widgets: Beautifully designed Home Screen and Lock Screen widgets in various sizes, allowing you to check firmware updates without even opening the app.
-- Premium Visual Experience: A fully modernized card-based interface with seamless support for elegant Dark and Light modes, ensuring a smooth and comfortable user experience.
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/fe/00/5efe00cf-2d61-f4a3-5e6e-60c0c9a2e196/Simulator_Screenshot_-_iPhone_18_Pro_-_2026-09-18_at_00.06.00.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/91/7c/65917c03-95cb-a859-b086-d7ef2868263b/IMG_8197.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/1a/ae/fa1aae58-194f-ea7a-789e-0983bf7ea3e6/IMG_8198.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/1d/5c/e91d5c4e-1d91-be18-3b5b-2b0cb7e977ac/Simulator_Screenshot_-_iPhone_18_Pro_-_2026-09-17_at_17.31.49.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/04/95/a7049560-f478-2b8f-2cc7-588b462d3be0/IMG_8201.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/c3/5b/1cc35bf9-66e7-e4ba-625a-49f4a3880093/IMG_8200.PNG/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/d0/43/2fd043ce-05e0-ca54-6383-f31a1b4f8ee1/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_2026-09-18_at_12.11.17.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/9c/a6/ef9ca6f6-f0a7-6da4-f3d7-fbda977dfd7a/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M5_U0029_-_2026-05-06_at_12.33.37.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/62/f3/c062f383-77b4-d15e-4fb7-eda3d422fc23/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M5_U0029_-_2026-05-06_at_12.33.54.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/e3/7e/5ae37ed1-0413-b95f-400f-48ea522b5d74/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M5_U0029_-_2026-05-06_at_12.33.42.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/a3/9a/e2a39abf-427b-1b91-c310-7f7722524e6f/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_2026-09-18_at_12.10.30.png/360x480bb.jpg" />]]></content>
     </entry>
 </feed>

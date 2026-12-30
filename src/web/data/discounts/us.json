@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 773532397,
+    "region": "us",
+    "timestamp": 1798607163978,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "Free",
+        "range": "[Free ~ $2.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id773532397",
+    "trackName": "Multiplication Tables 12x12",
+    "firstRecordedAt": 1788518474386
+  },
+  {
+    "trackId": 1631859420,
+    "region": "us",
+    "timestamp": 1798607163978,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Ultimate Pack",
+        "from": "$11.99",
+        "to": "$4.99",
+        "range": "[$4.99 ~ $14.99]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "$1.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id1631859420",
+    "trackName": "After Inc.",
+    "firstRecordedAt": 1745328692670
+  },
+  {
     "trackId": 936694037,
     "region": "us",
     "timestamp": 1798524101427,
@@ -6214,7 +6254,7 @@
         "name": "Price",
         "from": "$24.00",
         "to": "$19.00",
-        "range": "[$17.00 ~ $24.00]"
+        "range": "[$17.00 ~ $26.00]"
       }
     ],
     "price": 19,
@@ -39621,7 +39661,7 @@
         "name": "Price",
         "from": "$22.00",
         "to": "$17.00",
-        "range": "[$17.00 ~ $24.00]"
+        "range": "[$17.00 ~ $26.00]"
       }
     ],
     "price": 17,
@@ -40077,7 +40117,7 @@
         "name": "Price",
         "from": "$22.00",
         "to": "$17.49",
-        "range": "[$17.00 ~ $24.00]"
+        "range": "[$17.00 ~ $26.00]"
       }
     ],
     "price": 17.49,

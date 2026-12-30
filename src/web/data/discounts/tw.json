@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 6822574853,
+    "region": "tw",
+    "timestamp": 1798607163978,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Take My Money · Monthly",
+        "from": "$4,990.00",
+        "to": "$30.00",
+        "range": "[$30.00 ~ $4,990.00]"
+      }
+    ],
+    "price": 30,
+    "formattedPrice": "$30.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6822574853",
+    "trackName": "小耳 - Watch全天录音智能体（原饭耳App）",
+    "firstRecordedAt": 1796317308606
+  },
+  {
     "trackId": 773532397,
     "region": "tw",
     "timestamp": 1798585702957,
@@ -6511,7 +6531,7 @@
         "name": "Price",
         "from": "$790.00",
         "to": "$590.00",
-        "range": "[$590.00 ~ $790.00]"
+        "range": "[$590.00 ~ $890.00]"
       }
     ],
     "price": 590,
@@ -40451,7 +40471,7 @@
         "name": "Price",
         "from": "$690.00",
         "to": "$590.00",
-        "range": "[$590.00 ~ $790.00]"
+        "range": "[$590.00 ~ $890.00]"
       }
     ],
     "price": 590,

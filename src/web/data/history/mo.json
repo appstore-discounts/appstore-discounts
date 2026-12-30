@@ -185630,14 +185630,22 @@
     "trackName": "Aiko",
     "region": "mo",
     "maxPriceInfo": {
-      "price": 24,
-      "formattedPrice": "USD 24.00"
+      "price": 26,
+      "formattedPrice": "USD 26.00"
     },
     "minPriceInfo": {
       "price": 17,
       "formattedPrice": "USD 17.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798607163978,
+          "price": 26,
+          "formattedPrice": "USD 26.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796075969051,
@@ -193440,6 +193448,12 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798607163978,
+          "price": 5.39,
+          "formattedPrice": "USD 5.39",
+          "inAppPurchases": {}
+        },
         {
           "timestamp": 1798563466539,
           "price": 8.99,
@@ -239121,7 +239135,7 @@
       "Tactly Pro 年訂閱": "USD 39.99",
       "Tactly Pro 季訂閱": "USD 12.99",
       "Tactly Pro 月訂閱": "USD 4.99",
-      "Unlock All Looks": "USD 18.99"
+      "Unlock All Looks": "USD 24.99"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -239136,6 +239150,23 @@
       "Unlock All Looks": "USD 18.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798607163978,
+          "price": 2,
+          "formattedPrice": "USD 2.00",
+          "inAppPurchases": {
+            "36 Cat Cans": "USD 9.99",
+            "Unlock All Looks": "USD 24.99",
+            "12 Cat Cans": "USD 2.99",
+            "3 Cat Cans": "USD 0.99",
+            "Tactly 使用自己的 API": "USD 6.99",
+            "Tactly Pro 年訂閱": "USD 39.99",
+            "Tactly Pro 季訂閱": "USD 12.99",
+            "Tactly Pro 月訂閱": "USD 4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798345881827,
@@ -239194,13 +239225,25 @@
     "region": "mo",
     "maxPriceInfo": {
       "price": 4.69,
-      "formattedPrice": "USD 4.69"
+      "formattedPrice": "USD 4.69",
+      "旅店與商站": "USD 1.89"
     },
     "minPriceInfo": {
       "price": 4.69,
-      "formattedPrice": "USD 4.69"
+      "formattedPrice": "USD 4.69",
+      "旅店與商站": "USD 1.89"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798607163978,
+          "price": 4.69,
+          "formattedPrice": "USD 4.69",
+          "inAppPurchases": {
+            "旅店與商站": "USD 1.89"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797399393801,
