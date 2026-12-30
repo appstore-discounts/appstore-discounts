@@ -21266,6 +21266,25 @@
     "history": [
       [
         {
+          "timestamp": 1798638208731,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "Chapter N": "3,99 €",
+            "Chapter D": "5,99 €",
+            "Chapter L": "9,99 €",
+            "Chapter T": "5,99 €",
+            "Chapter R": "5,99 €",
+            "Chapter 0": "5,99 €",
+            "Chapter K": "5,99 €",
+            "Chapter 10": "5,99 €",
+            "Chapter 9": "5,99 €",
+            "Chapter S": "5,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797482829953,
           "price": 1.99,
           "formattedPrice": "1,99 €",
@@ -24386,6 +24405,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798638208731,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "Unlock Zombies vs Earth": "0,99 €",
+            "Unlock Anti-Vax": "0,99 €",
+            "Alien Chemistry": "0,99 €",
+            "Atmospheric Interference": "0,99 €",
+            "Void Signal": "0,99 €",
+            "Brittle Lattice": "0,99 €",
+            "Quantum Obfuscation": "0,99 €",
+            "Synaptic Pulse": "0,99 €",
+            "Lattice Shedding": "0,99 €",
+            "Crystal Overclock": "0,99 €"
+          }
+        },
         {
           "timestamp": 1798607163978,
           "price": 0.99,
@@ -176314,6 +176350,29 @@
             "+10 anos de vida": "3,99 €",
             "+5 anos de vida": "2,49 €"
           }
+        }
+      ]
+    ]
+  },
+  "6843055847": {
+    "trackId": 6843055847,
+    "trackName": "解图 · 像素还原",
+    "region": "pt",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798638208731,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {}
         }
       ]
     ]

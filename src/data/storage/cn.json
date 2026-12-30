@@ -82719,6 +82719,25 @@
     "history": [
       [
         {
+          "timestamp": 1798638208731,
+          "price": 1,
+          "formattedPrice": "¥1.00",
+          "inAppPurchases": {
+            "周卡": "¥12.00",
+            "少量信用点": "¥6.00",
+            "大月卡": "¥45.00",
+            "小月卡": "¥25.00",
+            "中等信用点": "¥12.00",
+            "福利升级": "¥6.00",
+            "超多信用点": "¥50.00",
+            "海量信用点": "¥108.00",
+            "大量信用点": "¥25.00",
+            "超级多信用点": "¥258.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795835123378,
           "price": 1,
           "formattedPrice": "¥1.00",
@@ -252176,6 +252195,27 @@
           "timestamp": 1798563466539,
           "price": 3,
           "formattedPrice": "¥3.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6843055847": {
+    "name": "解图 · 像素还原",
+    "maxPriceInfo": {
+      "price": 1,
+      "formattedPrice": "¥1.00"
+    },
+    "minPriceInfo": {
+      "price": 1,
+      "formattedPrice": "¥1.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798638208731,
+          "price": 1,
+          "formattedPrice": "¥1.00",
           "inAppPurchases": {}
         }
       ]
