@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 773532397,
+    "region": "tr",
+    "timestamp": 1798585702957,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺199,99",
+        "to": "Free",
+        "range": "[Free ~ ₺199,99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id773532397",
+    "trackName": "Multiplication Tables 12x12",
+    "firstRecordedAt": 1788518474386
+  },
+  {
     "trackId": 6760948683,
     "region": "tr",
     "timestamp": 1798563466539,
@@ -2201,7 +2221,7 @@
     "formattedPrice": "Free",
     "currency": "TRY",
     "trackViewUrl": "https://apps.apple.com/tr/app/id6760838876",
-    "trackName": "Oldi - Old Phone Camera",
+    "trackName": "Oldi - Phone Camera",
     "firstRecordedAt": 1779809260240
   },
   {

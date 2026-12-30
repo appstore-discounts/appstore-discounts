@@ -67943,15 +67943,29 @@
       "price": 17.99,
       "formattedPrice": "$17.99",
       "7-day Trial": "$0.00",
-      "Hairtechapp Pro Lifetime": "$17.99"
+      "Hairtechapp Pro Lifetime": "$17.99",
+      "HairTech Pro (Sale)": "$9.99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
       "7-day Trial": "$0.00",
-      "Hairtechapp Pro Lifetime": "$17.99"
+      "Hairtechapp Pro Lifetime": "$17.99",
+      "HairTech Pro (Sale)": "$9.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "7-day Trial": "$0.00",
+            "HairTech Pro (Sale)": "$9.99",
+            "Hairtechapp Pro Lifetime": "$17.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796846435300,
@@ -94307,7 +94321,8 @@
       "Goat": "$0.99",
       "Horse": "$0.99",
       "Dragon": "$0.99",
-      "Rat": "$0.99"
+      "Rat": "$0.99",
+      "Daddy": "$0.99"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -94336,9 +94351,29 @@
       "Goat": "$0.99",
       "Horse": "$0.99",
       "Dragon": "$0.99",
-      "Rat": "$0.99"
+      "Rat": "$0.99",
+      "Daddy": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "Unlock all stages": "$0.99",
+            "Free Checkpoints": "$0.99",
+            "Atom": "$0.99",
+            "Chloe": "$0.99",
+            "B.I.G.": "$0.99",
+            "Snake": "$0.99",
+            "Tiger": "$0.99",
+            "Large Coin Pack": "$2.99",
+            "Emo": "$0.99",
+            "Daddy": "$0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798105986081,
@@ -133816,6 +133851,27 @@
       ]
     ]
   },
+  "1150984934": {
+    "name": "Repellent Pro: Mosquito & Dog",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "$0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "$0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "1152396902": {
     "name": "凤凰新闻(专业版)-头条新闻阅读平台",
     "maxPriceInfo": {
@@ -144302,6 +144358,18 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798585702957,
+          "price": 12.99,
+          "formattedPrice": "$12.99",
+          "inAppPurchases": {
+            "US$9.99 Chips": "$9.99",
+            "Welcome Pack": "$9.99",
+            "Promotion Discount": "$9.99",
+            "Gem Pack": "$9.99",
+            "US$99.9 Chips": "$99.99"
+          }
+        },
         {
           "timestamp": 1798563466539,
           "price": 12.99,
@@ -271595,6 +271663,22 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Ultimate Pack": "$11.99",
+            "Season 1 Pack": "$6.99",
+            "Beyond the Bunkers": "$6.99",
+            "Critical Mass": "$6.99",
+            "Cheats & Punishment": "$4.99",
+            "New Leaders": "$4.99",
+            "Survival Guide": "$2.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797399393801,
           "price": 1.99,
           "formattedPrice": "$1.99",
@@ -376827,7 +376911,7 @@
     ]
   },
   "6760838876": {
-    "name": "Oldi - Old Phone Camera",
+    "name": "Oldi - Phone Camera",
     "maxPriceInfo": {
       "price": 0.99,
       "formattedPrice": "$0.99",
@@ -390204,6 +390288,58 @@
           "price": 1.99,
           "formattedPrice": "$1.99",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6845085817": {
+    "name": "Real Estate Business Tycoon",
+    "maxPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "$2.99",
+      "100,000 Investor Money": "$2.49",
+      "Booster Bundle": "$18.99",
+      "Turbo Build": "$3.99",
+      "Tax Fox": "$4.99",
+      "Dream Team": "$4.99",
+      "Rent Magnet": "$7.49",
+      "Bargain Hunter": "$7.49",
+      "Golden Key": "$8.99",
+      "+20 Years of Life": "$15.99",
+      "+10 Years of Life": "$10.99"
+    },
+    "minPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "$2.99",
+      "100,000 Investor Money": "$2.49",
+      "Booster Bundle": "$18.99",
+      "Turbo Build": "$3.99",
+      "Tax Fox": "$4.99",
+      "Dream Team": "$4.99",
+      "Rent Magnet": "$7.49",
+      "Bargain Hunter": "$7.49",
+      "Golden Key": "$8.99",
+      "+20 Years of Life": "$15.99",
+      "+10 Years of Life": "$10.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "inAppPurchases": {
+            "100,000 Investor Money": "$2.49",
+            "Booster Bundle": "$18.99",
+            "Turbo Build": "$3.99",
+            "Tax Fox": "$4.99",
+            "Dream Team": "$4.99",
+            "Rent Magnet": "$7.49",
+            "Bargain Hunter": "$7.49",
+            "Golden Key": "$8.99",
+            "+20 Years of Life": "$15.99",
+            "+10 Years of Life": "$10.99"
+          }
         }
       ]
     ]

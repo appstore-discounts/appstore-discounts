@@ -1,12 +1,14 @@
 
 # Focus
-So far, we've covered `7` `Countries or Regions` and  `2558` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
+So far, we've covered `7` `Countries or Regions` and  `2560` `Apps` <br />Push notifications will only be sent when there are discounts for the listed  `Country or Region`  and  `App`  below. If your  `Country or Region`  or favorite  `App`  is not on the list, feel free to add it<br />
 > Special Note:  `❌`  in the table below indicates that the app does not exist in the current  `Country or Region` 's  `App Store` <br/>
 >         If certain apps in the list frequently offer discounts to attract you to install and use them, and you successfully get attracted to install and use them, but end up uninstalling the app due to poor user experience. For such cases, feedback is welcome via  `Issue` . If an app receives more than  `10`  complaints, its discount information push notifications are likely to be banned<br/>
 >         The app currently marked by  ~~Strikethrough~~  indicates that it has been banned from push notifications<br/>
 
 |No.|App ID|Add Method|Mainland China（cn）|Hong Kong, China（hk）|Macao, China（mo）|Taiwan, China（tw）|United States（us）|Türkiye（tr）|Portugal（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2560|1150984934|Automatic|Repellent Pro: 驱蚊驱狗|Repellent Pro: 驅蚊驅狗|Repellent Pro: 驅蚊驅狗|Repellent Pro: 驅蚊驅狗|Repellent Pro: Mosquito & Dog|Repellent Pro: Mosquito & Dog|Repellent Pro: Anti-Mosquitos|
+|2559|6845085817|Automatic|❌|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|
 |2558|1438762769|Automatic|❌|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|
 |2557|6784084452|Automatic|PicSlicer|PicSlicer|PicSlicer|PicSlicer|PicSlicer Travel Tickets|PicSlicer Travel Tickets|PicSlicer|
 |2556|6818700605|Automatic|❌|亡者之門：Roguelike RPG|亡者之門：Roguelike RPG|亡者之門：Roguelike RPG|Doors of the Dead: Roguelike|Doors of the Dead: Roguelike|Doors of the Dead: Roguelike|
@@ -551,7 +553,7 @@ So far, we've covered `7` `Countries or Regions` and  `2558` `Apps` <br />Push n
 |2017|6758201392|Automatic|❌|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|
 |2016|6771400576|Automatic|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|
 |2015|6444508254|Automatic|汉末霸业|❌|❌|❌|❌|❌|❌|
-|2014|6760838876|Automatic|欧尔迪 Oldi - 复古相机|歐爾迪 Oldi - 復古相機|歐爾迪 Oldi - 復古相機|歐爾迪 Oldi - 復古相機|Oldi - Old Phone Camera|Oldi - Old Phone Camera|Oldi - Câmara retro|
+|2014|6760838876|Automatic|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|
 |2013|6744669583|Automatic|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|
 |2012|836603095|Automatic|电磁场探测器射频扫描仪|電磁場探測器射頻掃描儀|電磁場探測器射頻掃描儀|電磁場探測器射頻掃描儀|EMF Field Detector RF Scanner|EMF Field Detector RF Scanner|Scanner RF detector Campo EMF|
 |2011|6742404565|Automatic|❌|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|
@@ -2518,7 +2520,7 @@ So far, we've covered `7` `Countries or Regions` and  `2558` `Apps` <br />Push n
 |50|6450262949|Manual|Longshot - 截图 & OCR文字识别|Longshot－截圖與 OCR 文字辨識|Longshot－截圖與 OCR 文字辨識|Longshot－截圖與 OCR 文字辨識|Longshot - Screenshot & OCR|Longshot - Screenshot & OCR|Longshot - Captura de tela OCR|
 |49|6451498949|Manual|❌|Stray|Stray|Stray|Stray|Stray|Stray|
 |48|1630403500|Manual|APTV|APTV|APTV|APTV|APTV|APTV|APTV|
-|47|1552536109|Manual|PasteNow - 剪贴板工具|PasteNow - 剪貼簿工具|PasteNow - 剪貼簿工具|PasteNow - 剪貼簿工具|PasteNow - Instant Clipboard|PasteNow - Instant Clipboard|PasteNow - Instant Clipboard|
+|47|1552536109|Manual|PasteNow - 剪贴板工具|PasteNow - 剪貼簿工具|PasteNow - 剪貼簿工具|PasteNow - 剪貼簿工具|PasteNow - Instant Clipboard|PasteNow - Instant Clipboard|PasteNow – Copiar e colar|
 |46|1558391784|Manual|Filebar|Filebar|Filebar|Filebar|Filebar - media player|Filebar - media player|Filebar|
 |45|1548711022|Manual|Barbee - 清理您的菜单栏图标|Barbee - Hide Menu Bar Items|Barbee - Hide Menu Bar Items|Barbee - Hide Menu Bar Items|Barbee - Hide Menu Bar Items|Barbee - Hide Menu Bar Items|Barbee - Hide Menu Bar Items|
 |44|1575588022|Manual|MenubarX - 强大的菜单栏浏览器|MenubarX - 強大的選單列瀏覽器|MenubarX - 強大的選單列瀏覽器|MenubarX - 強大的選單列瀏覽器|MenubarX - Floating Browser|MenubarX - Floating Browser|MenubarX - Floating Browser|

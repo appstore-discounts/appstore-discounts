@@ -1,30 +1,23 @@
 [
   {
-    "trackId": 6743148949,
+    "trackId": 773532397,
     "region": "cn",
-    "timestamp": 1798563466539,
+    "timestamp": 1798585702957,
     "discounts": [
       {
-        "type": "inAppPurchase",
-        "name": "女帝篇",
-        "from": "¥59.00",
-        "to": "¥53.00",
-        "range": "[¥53.00 ~ ¥59.00]"
-      },
-      {
-        "type": "inAppPurchase",
-        "name": "媚娘篇",
-        "from": "¥39.00",
-        "to": "¥33.00",
-        "range": "[¥33.00 ~ ¥39.00]"
+        "type": "price",
+        "name": "Price",
+        "from": "¥22.00",
+        "to": "免费",
+        "range": "[免费 ~ ¥22.00]"
       }
     ],
-    "price": 6,
-    "formattedPrice": "¥6.00",
+    "price": 0,
+    "formattedPrice": "免费",
     "currency": "CNY",
-    "trackViewUrl": "https://apps.apple.com/cn/app/id6743148949",
-    "trackName": "盛世天下：女王的游戏",
-    "firstRecordedAt": 1757416246562
+    "trackViewUrl": "https://apps.apple.com/cn/app/id773532397",
+    "trackName": "乘法表 12x12",
+    "firstRecordedAt": 1788518474386
   },
   {
     "trackId": 936694037,
@@ -683,7 +676,7 @@
     "formattedPrice": "免费",
     "currency": "CNY",
     "trackViewUrl": "https://apps.apple.com/cn/app/id6760838876",
-    "trackName": "欧尔迪 Oldi - 复古相机",
+    "trackName": "Oldi - Phone Camera",
     "firstRecordedAt": 1779809260240
   },
   {

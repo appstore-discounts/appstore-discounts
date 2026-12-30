@@ -62816,15 +62816,29 @@
       "price": 148,
       "formattedPrice": "HK$ 148.00",
       "7-day Trial": "HK$ 0.00",
-      "Hairtechapp Pro Lifetime": "HK$ 148.00"
+      "Hairtechapp Pro Lifetime": "HK$ 148.00",
+      "HairTech Pro (Sale)": "HK$ 88.00"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免費",
       "7-day Trial": "HK$ 0.00",
-      "Hairtechapp Pro Lifetime": "HK$ 148.00"
+      "Hairtechapp Pro Lifetime": "HK$ 148.00",
+      "HairTech Pro (Sale)": "HK$ 88.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "HairTech Pro (Sale)": "HK$ 88.00",
+            "7-day Trial": "HK$ 0.00",
+            "Hairtechapp Pro Lifetime": "HK$ 148.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796846435300,
@@ -71593,10 +71607,18 @@
       "formattedPrice": "HK$ 22.00"
     },
     "minPriceInfo": {
-      "price": 22,
-      "formattedPrice": "HK$ 22.00"
+      "price": 0,
+      "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1788518474386,
@@ -120925,6 +120947,29 @@
           "timestamp": 1758243424851,
           "price": 148,
           "formattedPrice": "HK$ 148.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1150984934": {
+    "trackId": 1150984934,
+    "trackName": "Repellent Pro: 驅蚊驅狗",
+    "region": "hk",
+    "maxPriceInfo": {
+      "price": 8,
+      "formattedPrice": "HK$ 8.00"
+    },
+    "minPriceInfo": {
+      "price": 8,
+      "formattedPrice": "HK$ 8.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
           "inAppPurchases": {}
         }
       ]
@@ -255965,6 +256010,25 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 58,
+          "formattedPrice": "HK$ 58.00",
+          "inAppPurchases": {
+            "自創地圖": "HK$ 32.00",
+            "重振漢室": "HK$ 22.00",
+            "江山美人": "HK$ 22.00",
+            "自創武將": "HK$ 22.00",
+            "群雄爭霸": "HK$ 22.00",
+            "五子良將": "HK$ 48.00",
+            "戰國七雄": "HK$ 48.00",
+            "自創武將朝代特色兵種補丁": "HK$ 58.00",
+            "楚漢爭霸": "HK$ 48.00",
+            "無雙戰神": "HK$ 48.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1798418244374,
           "price": 58,
           "formattedPrice": "HK$ 58.00",
@@ -273124,6 +273188,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798585702957,
+          "price": 2,
+          "formattedPrice": "HK$ 2.00",
+          "inAppPurchases": {
+            "每年": "HK$ 88.00",
+            "每月": "HK$ 18.00",
+            "招財": "HK$ 18.00",
+            "Blue Sky Theme": "HK$ 18.00",
+            "City Night Theme": "HK$ 18.00",
+            "辛巴": "HK$ 18.00",
+            "Calico Theme": "HK$ 18.00",
+            "Siamese Theme": "HK$ 18.00",
+            "2025 Spring Flower Theme": "HK$ 18.00",
+            "Civet Theme": "HK$ 18.00"
+          }
+        },
         {
           "timestamp": 1798563466539,
           "price": 2,
@@ -323103,7 +323184,7 @@
   },
   "6760838876": {
     "trackId": 6760838876,
-    "trackName": "歐爾迪 Oldi - 復古相機",
+    "trackName": "Oldi - Phone Camera",
     "region": "hk",
     "maxPriceInfo": {
       "price": 8,
@@ -337734,6 +337815,60 @@
           "price": 18,
           "formattedPrice": "HK$ 18.00",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6845085817": {
+    "trackId": 6845085817,
+    "trackName": "Real Estate Business Tycoon",
+    "region": "hk",
+    "maxPriceInfo": {
+      "price": 22,
+      "formattedPrice": "HK$ 22.00",
+      "加成組合包": "HK$ 128.00",
+      "極速施工": "HK$ 28.00",
+      "節稅高手": "HK$ 38.00",
+      "夢幻團隊": "HK$ 38.00",
+      "租金磁鐵": "HK$ 48.00",
+      "撿便宜高手": "HK$ 48.00",
+      "黃金鑰匙": "HK$ 58.00",
+      "壽命+20年": "HK$ 108.00",
+      "壽命+10年": "HK$ 68.00",
+      "壽命+5年": "HK$ 38.00"
+    },
+    "minPriceInfo": {
+      "price": 22,
+      "formattedPrice": "HK$ 22.00",
+      "加成組合包": "HK$ 128.00",
+      "極速施工": "HK$ 28.00",
+      "節稅高手": "HK$ 38.00",
+      "夢幻團隊": "HK$ 38.00",
+      "租金磁鐵": "HK$ 48.00",
+      "撿便宜高手": "HK$ 48.00",
+      "黃金鑰匙": "HK$ 58.00",
+      "壽命+20年": "HK$ 108.00",
+      "壽命+10年": "HK$ 68.00",
+      "壽命+5年": "HK$ 38.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
+          "inAppPurchases": {
+            "加成組合包": "HK$ 128.00",
+            "極速施工": "HK$ 28.00",
+            "節稅高手": "HK$ 38.00",
+            "夢幻團隊": "HK$ 38.00",
+            "租金磁鐵": "HK$ 48.00",
+            "撿便宜高手": "HK$ 48.00",
+            "黃金鑰匙": "HK$ 58.00",
+            "壽命+20年": "HK$ 108.00",
+            "壽命+10年": "HK$ 68.00",
+            "壽命+5年": "HK$ 38.00"
+          }
         }
       ]
     ]

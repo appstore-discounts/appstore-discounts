@@ -34884,15 +34884,29 @@
       "price": 19.99,
       "formattedPrice": "19,99 €",
       "7-day Trial": "0,00 €",
-      "Hairtechapp Pro Lifetime": "19,99 €"
+      "Hairtechapp Pro Lifetime": "19,99 €",
+      "HairTech Pro (Sale)": "9,99 €"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Gratuito",
       "7-day Trial": "0,00 €",
-      "Hairtechapp Pro Lifetime": "19,99 €"
+      "Hairtechapp Pro Lifetime": "19,99 €",
+      "HairTech Pro (Sale)": "9,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "HairTech Pro (Sale)": "9,99 €",
+            "7-day Trial": "0,00 €",
+            "Hairtechapp Pro Lifetime": "19,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796846435300,
@@ -36022,6 +36036,14 @@
       "formattedPrice": "0,49 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797464801014,
@@ -39713,10 +39735,18 @@
       "formattedPrice": "2,99 €"
     },
     "minPriceInfo": {
-      "price": 2.99,
-      "formattedPrice": "2,99 €"
+      "price": 0,
+      "formattedPrice": "Gratuito"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1788518474386,
@@ -49817,6 +49847,20 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
+          "inAppPurchases": {
+            "1400 GEMAS": "89,99 €",
+            "650 GEMAS": "49,99 €",
+            "250 GEMAS": "17,99 €",
+            "120 GEMAS": "8,99 €",
+            "50 GEMAS": "3,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797464801014,
           "price": 0.99,
           "formattedPrice": "0,99 €",
@@ -51678,6 +51722,14 @@
       "formattedPrice": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797987784146,
@@ -63522,6 +63574,27 @@
       ]
     ]
   },
+  "1150984934": {
+    "name": "Repellent Pro: Anti-Mosquitos",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "0,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "1152396902": {
     "name": "凤凰新闻专业版",
     "maxPriceInfo": {
@@ -66299,6 +66372,20 @@
       "Winter and Gingerbread Man": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {
+            "The River": "1,99 €",
+            "Inns & Cathedrals Expansion": "2,99 €",
+            "Traders and Builders": "2,99 €",
+            "The Princess and the Dragon": "2,99 €",
+            "Winter and Gingerbread Man": "2,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797987784146,
@@ -76496,6 +76583,21 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {
+            "Terraforming Mars - Prelude": "3,99 €",
+            "Hellas & Elysium": "3,99 €",
+            "Venus Next": "3,99 €",
+            "Colonies": "3,99 €",
+            "Original Promo Pack": "2,99 €",
+            "Big Box Promo Pack": "4,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797987784146,
           "price": 1.99,
           "formattedPrice": "1,99 €",
@@ -80227,6 +80329,19 @@
       "Eternal Embers DLC": "4,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {
+            "Immortal Throne DLC": "4,99 €",
+            "Ragnarök DLC": "4,99 €",
+            "Atlantis DLC": "4,99 €",
+            "Eternal Embers DLC": "4,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797464801014,
@@ -84367,6 +84482,14 @@
       "formattedPrice": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 7.99,
+          "formattedPrice": "7,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797464801014,
@@ -100756,6 +100879,14 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 4.99,
+          "formattedPrice": "4,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797464801014,
           "price": 1.99,
           "formattedPrice": "1,99 €",
@@ -102592,7 +102723,7 @@
     ]
   },
   "1552536109": {
-    "name": "PasteNow - Instant Clipboard",
+    "name": "PasteNow – Copiar e colar",
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "Gratuito",
@@ -105209,6 +105340,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798585702957,
+          "price": 1.99,
+          "formattedPrice": "1,99 €",
+          "inAppPurchases": {
+            "Midnight Deck": "9,99 €",
+            "Unlock Taboo Premium": "2,99 €",
+            "Mystery Mix Pack 1": "1,99 €",
+            "Fun & Games Sports Mix Pack 1": "1,99 €",
+            "Celebrity Musicians Pack": "1,99 €",
+            "Wild World Adventure Pack": "1,99 €",
+            "Midnight Bedroom Pack": "2,99 €",
+            "Word Bonanza Bundle": "19,99 €",
+            "Lunar New Year & Diwali Bundle": "9,99 €",
+            "Office Party Bundle": "9,99 €"
+          }
+        },
         {
           "timestamp": 1798563466539,
           "price": 1.99,
@@ -113470,6 +113618,14 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796786228216,
           "price": 3.99,
           "formattedPrice": "3,99 €",
@@ -114856,6 +115012,25 @@
       "Hero Dragon Kosmos On Sale": "5,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
+          "inAppPurchases": {
+            "Unit Group Rebooted Ascendii": "2,99 €",
+            "Hero Dragon Kosmos": "7,99 €",
+            "Hero Zhara": "2,99 €",
+            "Special Daily Pack7": "1,99 €",
+            "All Unit Groups": "14,99 €",
+            "All Heroes": "17,99 €",
+            "Unit Group Jaegers": "7,99 €",
+            "Unit Group Ascendii On Sale": "0,99 €",
+            "pack 21": "8,99 €",
+            "Special Daily Pack20": "2,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798399618685,
@@ -138762,6 +138937,14 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 7.99,
+          "formattedPrice": "7,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797140977354,
           "price": 4.79,
           "formattedPrice": "4,79 €",
@@ -159869,7 +160052,7 @@
     ]
   },
   "6760838876": {
-    "name": "Oldi - Câmara retro",
+    "name": "Oldi - Phone Camera",
     "maxPriceInfo": {
       "price": 0.99,
       "formattedPrice": "0,99 €",
@@ -165682,6 +165865,23 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 7.99,
+          "formattedPrice": "7,99 €",
+          "inAppPurchases": {
+            "BOLSA de Gemas": "5,99 €",
+            "BARRIL de Gemas": "9,99 €",
+            "PUNHADO de Gemas": "2,99 €",
+            "BAÚ de Gemas": "22,99 €",
+            "Torre Salão dos Elfos Sale": "3,99 €",
+            "Herói DRAKKAN": "7,99 €",
+            "Herói IGNUS": "2,99 €",
+            "Herói ASHBITE": "7,99 €",
+            "PACOTE TODAS AS TORRES": "22,99 €",
+            "Torre CAÇADORAS": "5,99 €"
+          }
+        },
+        {
           "timestamp": 1798524101427,
           "price": 5.99,
           "formattedPrice": "5,99 €",
@@ -167374,6 +167574,21 @@
       "1,000 Diamonds": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 8.99,
+          "formattedPrice": "8,99 €",
+          "inAppPurchases": {
+            "48,000 Diamonds": "24,99 €",
+            "26,000 Diamonds": "14,99 €",
+            "12,000 Diamonds": "9,99 €",
+            "8,000 Diamonds": "6,99 €",
+            "3,600 Diamonds": "2,99 €",
+            "1,000 Diamonds": "0,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797464801014,
@@ -170097,6 +170312,25 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 6.99,
+          "formattedPrice": "6,99 €",
+          "inAppPurchases": {
+            "Suit: Aero Racer": "1,99 €",
+            "Racing Silks": "2,99 €",
+            "Suit: Cyber": "1,99 €",
+            "Suit: Ace Pilot": "1,99 €",
+            "Suit: Samurai": "1,99 €",
+            "Suit: Mech Pilot": "1,99 €",
+            "Suit: Ninja": "1,99 €",
+            "Suit: Dragon Knight": "1,99 €",
+            "Suit: Stealth": "1,99 €",
+            "Suit: Armoured Trooper": "1,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1798305757081,
           "price": 6.99,
           "formattedPrice": "6,99 €",
@@ -170738,13 +170972,25 @@
     "name": "Ember Outpost: Colony Sim",
     "maxPriceInfo": {
       "price": 3.99,
-      "formattedPrice": "3,99 €"
+      "formattedPrice": "3,99 €",
+      "Pousada e Posto Comercial": "1,59 €"
     },
     "minPriceInfo": {
       "price": 3.99,
-      "formattedPrice": "3,99 €"
+      "formattedPrice": "3,99 €",
+      "Pousada e Posto Comercial": "1,59 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {
+            "Pousada e Posto Comercial": "1,59 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797399393801,
@@ -171481,6 +171727,58 @@
           "price": 1.99,
           "formattedPrice": "1,99 €",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6845085817": {
+    "name": "Real Estate Business Tycoon",
+    "maxPriceInfo": {
+      "price": 1.39,
+      "formattedPrice": "1,39 €",
+      "Pacote de boosters": "6,99 €",
+      "Obra turbo": "1,49 €",
+      "Mago dos impostos": "1,99 €",
+      "Time dos sonhos": "1,99 €",
+      "Ímã de aluguel": "2,99 €",
+      "Caçador de pechinchas": "2,99 €",
+      "Chave de ouro": "3,49 €",
+      "+20 anos de vida": "5,99 €",
+      "+10 anos de vida": "3,99 €",
+      "+5 anos de vida": "2,49 €"
+    },
+    "minPriceInfo": {
+      "price": 1.39,
+      "formattedPrice": "1,39 €",
+      "Pacote de boosters": "6,99 €",
+      "Obra turbo": "1,49 €",
+      "Mago dos impostos": "1,99 €",
+      "Time dos sonhos": "1,99 €",
+      "Ímã de aluguel": "2,99 €",
+      "Caçador de pechinchas": "2,99 €",
+      "Chave de ouro": "3,49 €",
+      "+20 anos de vida": "5,99 €",
+      "+10 anos de vida": "3,99 €",
+      "+5 anos de vida": "2,49 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 1.39,
+          "formattedPrice": "1,39 €",
+          "inAppPurchases": {
+            "Pacote de boosters": "6,99 €",
+            "Obra turbo": "1,49 €",
+            "Mago dos impostos": "1,99 €",
+            "Time dos sonhos": "1,99 €",
+            "Ímã de aluguel": "2,99 €",
+            "Caçador de pechinchas": "2,99 €",
+            "Chave de ouro": "3,49 €",
+            "+20 anos de vida": "5,99 €",
+            "+10 anos de vida": "3,99 €",
+            "+5 anos de vida": "2,49 €"
+          }
         }
       ]
     ]

@@ -49821,15 +49821,29 @@
       "price": 17.99,
       "formattedPrice": "USD 17.99",
       "7-day Trial": "USD 0.00",
-      "Hairtechapp Pro Lifetime": "USD 17.99"
+      "Hairtechapp Pro Lifetime": "USD 17.99",
+      "HairTech Pro (Sale)": "USD 9.99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免費",
       "7-day Trial": "USD 0.00",
-      "Hairtechapp Pro Lifetime": "USD 17.99"
+      "Hairtechapp Pro Lifetime": "USD 17.99",
+      "HairTech Pro (Sale)": "USD 9.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "HairTech Pro (Sale)": "USD 9.99",
+            "7-day Trial": "USD 0.00",
+            "Hairtechapp Pro Lifetime": "USD 17.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796846435300,
@@ -57102,10 +57116,18 @@
       "formattedPrice": "USD 2.99"
     },
     "minPriceInfo": {
-      "price": 2.99,
-      "formattedPrice": "USD 2.99"
+      "price": 0,
+      "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1788518474386,
@@ -93174,6 +93196,27 @@
           "timestamp": 1758243424851,
           "price": 17.99,
           "formattedPrice": "USD 17.99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1150984934": {
+    "name": "Repellent Pro: 驅蚊驅狗",
+    "maxPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "minPriceInfo": {
+      "price": 0.99,
+      "formattedPrice": "USD 0.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0.99,
+          "formattedPrice": "USD 0.99",
           "inAppPurchases": {}
         }
       ]
@@ -175405,6 +175448,23 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 1.99,
+          "formattedPrice": "USD 1.99",
+          "inAppPurchases": {
+            "終極組合包": "USD 14.99",
+            "第 1 季組合包": "USD 9.99",
+            "The Cure": "USD 6.99",
+            "Custom Scenarios": "USD 6.99",
+            "希望之種": "USD 6.99",
+            "Season 2 Pass (Full)": "USD 19.99",
+            "Season 2 Pass (Discount)": "USD 6.99",
+            "Season 2 Pass": "USD 9.99",
+            "往昔之影": "USD 6.99",
+            "地堡之外": "USD 6.99"
+          }
+        },
+        {
           "timestamp": 1798563466539,
           "price": 1.99,
           "formattedPrice": "USD 1.99",
@@ -223221,7 +223281,7 @@
     ]
   },
   "6760838876": {
-    "name": "歐爾迪 Oldi - 復古相機",
+    "name": "Oldi - Phone Camera",
     "maxPriceInfo": {
       "price": 0.99,
       "formattedPrice": "USD 0.99",
@@ -235120,6 +235180,58 @@
           "price": 1.99,
           "formattedPrice": "USD 1.99",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6845085817": {
+    "name": "Real Estate Business Tycoon",
+    "maxPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "USD 2.99",
+      "加成組合包": "USD 13.99",
+      "極速施工": "USD 2.99",
+      "節稅高手": "USD 3.99",
+      "夢幻團隊": "USD 3.99",
+      "租金磁鐵": "USD 5.99",
+      "撿便宜高手": "USD 5.99",
+      "黃金鑰匙": "USD 6.49",
+      "壽命+20年": "USD 11.99",
+      "壽命+10年": "USD 8.49",
+      "壽命+5年": "USD 4.99"
+    },
+    "minPriceInfo": {
+      "price": 2.99,
+      "formattedPrice": "USD 2.99",
+      "加成組合包": "USD 13.99",
+      "極速施工": "USD 2.99",
+      "節稅高手": "USD 3.99",
+      "夢幻團隊": "USD 3.99",
+      "租金磁鐵": "USD 5.99",
+      "撿便宜高手": "USD 5.99",
+      "黃金鑰匙": "USD 6.49",
+      "壽命+20年": "USD 11.99",
+      "壽命+10年": "USD 8.49",
+      "壽命+5年": "USD 4.99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {
+            "加成組合包": "USD 13.99",
+            "極速施工": "USD 2.99",
+            "節稅高手": "USD 3.99",
+            "夢幻團隊": "USD 3.99",
+            "租金磁鐵": "USD 5.99",
+            "撿便宜高手": "USD 5.99",
+            "黃金鑰匙": "USD 6.49",
+            "壽命+20年": "USD 11.99",
+            "壽命+10年": "USD 8.49",
+            "壽命+5年": "USD 4.99"
+          }
         }
       ]
     ]

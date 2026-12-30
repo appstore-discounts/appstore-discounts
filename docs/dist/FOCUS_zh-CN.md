@@ -1,12 +1,14 @@
 
 # 关注焦点
-当前已收录 `7` 个 `国家或地区` 和 `2558` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
+当前已收录 `7` 个 `国家或地区` 和 `2560` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
 > 特别说明：下表中 `❌` 表示在当前 `国家或地区` 的 `App Store` 不存在该应用<br/>
 >         如果列表中的某些应用频繁的在打折，吸引你安装使用，你也成功被吸引安装使用了，但最终使用体验却很差卸载了应用。对于类似情况欢迎反馈到 `Issue` ，同一个应用反馈的次数超过 `10` 次，该应用的折扣信息推送极有可能会被禁止<br/>
 >         目前被 ~~删除线~~ 标记的应用表示已被禁止推送通知<br/>
 
 |序号|App ID|添加方式|中国大陆（cn）|中国香港（hk）|中国澳门（mo）|中国台湾（tw）|美国（us）|土耳其（tr）|葡萄牙（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2560|1150984934|自动|Repellent Pro: 驱蚊驱狗|Repellent Pro: 驅蚊驅狗|Repellent Pro: 驅蚊驅狗|Repellent Pro: 驅蚊驅狗|Repellent Pro: Mosquito & Dog|Repellent Pro: Mosquito & Dog|Repellent Pro: Anti-Mosquitos|
+|2559|6845085817|自动|❌|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|
 |2558|1438762769|自动|❌|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|
 |2557|6784084452|自动|PicSlicer|PicSlicer|PicSlicer|PicSlicer|PicSlicer Travel Tickets|PicSlicer Travel Tickets|PicSlicer|
 |2556|6818700605|自动|❌|亡者之門：Roguelike RPG|亡者之門：Roguelike RPG|亡者之門：Roguelike RPG|Doors of the Dead: Roguelike|Doors of the Dead: Roguelike|Doors of the Dead: Roguelike|
@@ -551,7 +553,7 @@
 |2017|6758201392|自动|❌|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|
 |2016|6771400576|自动|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|
 |2015|6444508254|自动|汉末霸业|❌|❌|❌|❌|❌|❌|
-|2014|6760838876|自动|欧尔迪 Oldi - 复古相机|歐爾迪 Oldi - 復古相機|歐爾迪 Oldi - 復古相機|歐爾迪 Oldi - 復古相機|Oldi - Old Phone Camera|Oldi - Old Phone Camera|Oldi - Câmara retro|
+|2014|6760838876|自动|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|
 |2013|6744669583|自动|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|
 |2012|836603095|自动|电磁场探测器射频扫描仪|電磁場探測器射頻掃描儀|電磁場探測器射頻掃描儀|電磁場探測器射頻掃描儀|EMF Field Detector RF Scanner|EMF Field Detector RF Scanner|Scanner RF detector Campo EMF|
 |2011|6742404565|自动|❌|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|
@@ -2518,7 +2520,7 @@
 |50|6450262949|手动|Longshot - 截图 & OCR文字识别|Longshot－截圖與 OCR 文字辨識|Longshot－截圖與 OCR 文字辨識|Longshot－截圖與 OCR 文字辨識|Longshot - Screenshot & OCR|Longshot - Screenshot & OCR|Longshot - Captura de tela OCR|
 |49|6451498949|手动|❌|Stray|Stray|Stray|Stray|Stray|Stray|
 |48|1630403500|手动|APTV|APTV|APTV|APTV|APTV|APTV|APTV|
-|47|1552536109|手动|PasteNow - 剪贴板工具|PasteNow - 剪貼簿工具|PasteNow - 剪貼簿工具|PasteNow - 剪貼簿工具|PasteNow - Instant Clipboard|PasteNow - Instant Clipboard|PasteNow - Instant Clipboard|
+|47|1552536109|手动|PasteNow - 剪贴板工具|PasteNow - 剪貼簿工具|PasteNow - 剪貼簿工具|PasteNow - 剪貼簿工具|PasteNow - Instant Clipboard|PasteNow - Instant Clipboard|PasteNow – Copiar e colar|
 |46|1558391784|手动|Filebar|Filebar|Filebar|Filebar|Filebar - media player|Filebar - media player|Filebar|
 |45|1548711022|手动|Barbee - 清理您的菜单栏图标|Barbee - Hide Menu Bar Items|Barbee - Hide Menu Bar Items|Barbee - Hide Menu Bar Items|Barbee - Hide Menu Bar Items|Barbee - Hide Menu Bar Items|Barbee - Hide Menu Bar Items|
 |44|1575588022|手动|MenubarX - 强大的菜单栏浏览器|MenubarX - 強大的選單列瀏覽器|MenubarX - 強大的選單列瀏覽器|MenubarX - 強大的選單列瀏覽器|MenubarX - Floating Browser|MenubarX - Floating Browser|MenubarX - Floating Browser|

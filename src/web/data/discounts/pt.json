@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 773532397,
+    "region": "pt",
+    "timestamp": 1798585702957,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "2,99 €",
+        "to": "Gratuito",
+        "range": "[Gratuito ~ 2,99 €]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Gratuito",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id773532397",
+    "trackName": "Tabelas de Multiplicação 12x12",
+    "firstRecordedAt": 1788518474386
+  },
+  {
     "trackId": 936694037,
     "region": "pt",
     "timestamp": 1798524101427,
@@ -58,26 +78,6 @@
     "trackViewUrl": "https://apps.apple.com/pt/app/id1286255182",
     "trackName": "Filmlike Camera",
     "firstRecordedAt": 1761797674362
-  },
-  {
-    "trackId": 6759664029,
-    "region": "pt",
-    "timestamp": 1798524101427,
-    "discounts": [
-      {
-        "type": "price",
-        "name": "Price",
-        "from": "7,99 €",
-        "to": "5,99 €",
-        "range": ""
-      }
-    ],
-    "price": 5.99,
-    "formattedPrice": "5,99 €",
-    "currency": "EUR",
-    "trackViewUrl": "https://apps.apple.com/pt/app/id6759664029",
-    "trackName": "Kingdom Rush 6: Genesis TD",
-    "firstRecordedAt": 1790197705213
   },
   {
     "trackId": 1410742242,
@@ -1897,7 +1897,7 @@
     "formattedPrice": "Gratuito",
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id6760838876",
-    "trackName": "Oldi - Câmara retro",
+    "trackName": "Oldi - Phone Camera",
     "firstRecordedAt": 1779809260240
   },
   {

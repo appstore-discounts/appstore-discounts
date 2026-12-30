@@ -35512,15 +35512,29 @@
       "price": 128,
       "formattedPrice": "¥128.00",
       "7-day Trial": "¥0.00",
-      "Hairtechapp Pro Lifetime": "¥128.00"
+      "Hairtechapp Pro Lifetime": "¥128.00",
+      "HairTech Pro (Sale)": "¥68.00"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
       "7-day Trial": "¥0.00",
-      "Hairtechapp Pro Lifetime": "¥128.00"
+      "Hairtechapp Pro Lifetime": "¥128.00",
+      "HairTech Pro (Sale)": "¥68.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "7-day Trial": "¥0.00",
+            "HairTech Pro (Sale)": "¥68.00",
+            "Hairtechapp Pro Lifetime": "¥128.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796846435300,
@@ -40807,10 +40821,18 @@
       "formattedPrice": "¥22.00"
     },
     "minPriceInfo": {
-      "price": 22,
-      "formattedPrice": "¥22.00"
+      "price": 0,
+      "formattedPrice": "免费"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1788518474386,
@@ -78559,6 +78581,27 @@
       ]
     ]
   },
+  "1150984934": {
+    "name": "Repellent Pro: 驱蚊驱狗",
+    "maxPriceInfo": {
+      "price": 8,
+      "formattedPrice": "¥8.00"
+    },
+    "minPriceInfo": {
+      "price": 8,
+      "formattedPrice": "¥8.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 8,
+          "formattedPrice": "¥8.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "1152396902": {
     "name": "凤凰新闻专业版",
     "maxPriceInfo": {
@@ -104626,6 +104669,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798585702957,
+          "price": 1,
+          "formattedPrice": "¥1.00",
+          "inAppPurchases": {
+            "1408钻石": "¥88.00",
+            "2688钻石": "¥168.00",
+            "96钻石": "¥6.00",
+            "传说角色经济包": "¥198.00",
+            "传说级角色奢华包": "¥648.00",
+            "贝利亚电弧礼包": "¥648.00",
+            "超值成长大礼包": "¥60.00",
+            "六星直升礼包": "¥258.00",
+            "买10368钻石送10368钻石": "¥648.00",
+            "买10368钻石送3072钻石": "¥648.00"
+          }
+        },
         {
           "timestamp": 1798563466539,
           "price": 1,
@@ -219320,6 +219380,20 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 6,
+          "formattedPrice": "¥6.00",
+          "inAppPurchases": {
+            "媚娘篇": "¥39.00",
+            "盛世全集": "¥82.00",
+            "女帝篇": "¥59.00",
+            "6000朵赞花": "¥6.00",
+            "6元鲜花补给": "¥6.00",
+            "30元鲜花补给": "¥30.00",
+            "30000朵赞花": "¥30.00"
+          }
+        },
+        {
           "timestamp": 1798563466539,
           "price": 6,
           "formattedPrice": "¥6.00",
@@ -245530,7 +245604,7 @@
     ]
   },
   "6760838876": {
-    "name": "欧尔迪 Oldi - 复古相机",
+    "name": "Oldi - Phone Camera",
     "maxPriceInfo": {
       "price": 8,
       "formattedPrice": "¥8.00",

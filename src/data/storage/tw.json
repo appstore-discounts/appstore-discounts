@@ -64649,15 +64649,29 @@
       "price": 590,
       "formattedPrice": "$590.00",
       "7-day Trial": "$0.00",
-      "Hairtechapp Pro Lifetime": "$590.00"
+      "Hairtechapp Pro Lifetime": "$590.00",
+      "HairTech Pro (Sale)": "$320.00"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免費",
       "7-day Trial": "$0.00",
-      "Hairtechapp Pro Lifetime": "$590.00"
+      "Hairtechapp Pro Lifetime": "$590.00",
+      "HairTech Pro (Sale)": "$320.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Hairtechapp Pro Lifetime": "$590.00",
+            "HairTech Pro (Sale)": "$320.00",
+            "7-day Trial": "$0.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796846435300,
@@ -72526,10 +72540,18 @@
       "formattedPrice": "$90.00"
     },
     "minPriceInfo": {
-      "price": 90,
-      "formattedPrice": "$90.00"
+      "price": 0,
+      "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1788518474386,
@@ -119268,6 +119290,27 @@
           "timestamp": 1758243424851,
           "price": 590,
           "formattedPrice": "$590.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1150984934": {
+    "name": "Repellent Pro: 驅蚊驅狗",
+    "maxPriceInfo": {
+      "price": 30,
+      "formattedPrice": "$30.00"
+    },
+    "minPriceInfo": {
+      "price": 30,
+      "formattedPrice": "$30.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 30,
+          "formattedPrice": "$30.00",
           "inAppPurchases": {}
         }
       ]
@@ -328912,6 +328955,25 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 190,
+          "formattedPrice": "$190.00",
+          "inAppPurchases": {
+            "深淵開拓者": "$320.00",
+            "魔界擴充通行證": "$190.00",
+            "尼奧貝希摩斯": "$60.00",
+            "超越精華": "$990.00",
+            "隱月造型套裝": "$320.00",
+            "新的統治者": "$190.00",
+            "時間旅行者": "$190.00",
+            "永恆方舟": "$990.00",
+            "魔界通行證1": "$90.00",
+            "訓練記憶": "$590.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797826142463,
           "price": 190,
           "formattedPrice": "$190.00",
@@ -332593,7 +332655,7 @@
     ]
   },
   "6760838876": {
-    "name": "歐爾迪 Oldi - 復古相機",
+    "name": "Oldi - Phone Camera",
     "maxPriceInfo": {
       "price": 30,
       "formattedPrice": "$30.00",
@@ -338843,6 +338905,23 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 220,
+          "formattedPrice": "$220.00",
+          "inAppPurchases": {
+            "英雄浮士德促銷": "$190.00",
+            "塔樓森林精靈大廳促銷": "$120.00",
+            "法術死亡裁決促銷": "$90.00",
+            "全塔禮包": "$690.00",
+            "全英雄禮包": "$790.00",
+            "塔樓貓頭鷹騎士促銷": "$90.00",
+            "全法術禮包": "$390.00",
+            "英雄達莉雅促銷": "$90.00",
+            "塔 奧術鍛造匠 特惠": "$90.00",
+            "英雄奧斯尼爾促銷": "$90.00"
+          }
+        },
+        {
           "timestamp": 1798563466539,
           "price": 220,
           "formattedPrice": "$220.00",
@@ -344742,6 +344821,17 @@
     "history": [
       [
         {
+          "timestamp": 1798585702957,
+          "price": 30,
+          "formattedPrice": "$30.00",
+          "inAppPurchases": {
+            "Take My Money · Once": "$30.00",
+            "Take My Money · Monthly": "$4,990.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797826142463,
           "price": 30,
           "formattedPrice": "$30.00",
@@ -346357,6 +346447,58 @@
           "price": 60,
           "formattedPrice": "$60.00",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6845085817": {
+    "name": "Real Estate Business Tycoon",
+    "maxPriceInfo": {
+      "price": 90,
+      "formattedPrice": "$90.00",
+      "加成組合包": "$390.00",
+      "極速施工": "$70.00",
+      "節稅高手": "$100.00",
+      "夢幻團隊": "$100.00",
+      "租金磁鐵": "$150.00",
+      "撿便宜高手": "$150.00",
+      "黃金鑰匙": "$170.00",
+      "壽命+20年": "$290.00",
+      "壽命+10年": "$190.00",
+      "壽命+5年": "$120.00"
+    },
+    "minPriceInfo": {
+      "price": 90,
+      "formattedPrice": "$90.00",
+      "加成組合包": "$390.00",
+      "極速施工": "$70.00",
+      "節稅高手": "$100.00",
+      "夢幻團隊": "$100.00",
+      "租金磁鐵": "$150.00",
+      "撿便宜高手": "$150.00",
+      "黃金鑰匙": "$170.00",
+      "壽命+20年": "$290.00",
+      "壽命+10年": "$190.00",
+      "壽命+5年": "$120.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798585702957,
+          "price": 90,
+          "formattedPrice": "$90.00",
+          "inAppPurchases": {
+            "加成組合包": "$390.00",
+            "極速施工": "$70.00",
+            "節稅高手": "$100.00",
+            "夢幻團隊": "$100.00",
+            "租金磁鐵": "$150.00",
+            "撿便宜高手": "$150.00",
+            "黃金鑰匙": "$170.00",
+            "壽命+20年": "$290.00",
+            "壽命+10年": "$190.00",
+            "壽命+5年": "$120.00"
+          }
         }
       ]
     ]
