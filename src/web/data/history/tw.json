@@ -163213,6 +163213,16 @@
     "history": [
       [
         {
+          "timestamp": 1798693797504,
+          "price": 90,
+          "formattedPrice": "$90.00",
+          "inAppPurchases": {
+            "30,000鑽石": "$790.00",
+            "5,000鑽石": "$150.00",
+            "15,000鑽石": "$390.00"
+          }
+        },
+        {
           "timestamp": 1798674333237,
           "price": 250,
           "formattedPrice": "$250.00",
@@ -337096,7 +337106,7 @@
   },
   "6760838876": {
     "trackId": 6760838876,
-    "trackName": "Oldi - Phone Camera",
+    "trackName": "Oldi - 舊款手機復古相機",
     "region": "tw",
     "maxPriceInfo": {
       "price": 30,
@@ -351665,7 +351675,7 @@
   },
   "6843055847": {
     "trackId": 6843055847,
-    "trackName": "解图 · 像素还原",
+    "trackName": "解圖 · 像素還原",
     "region": "tw",
     "maxPriceInfo": {
       "price": 30,

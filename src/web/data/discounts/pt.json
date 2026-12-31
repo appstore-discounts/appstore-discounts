@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 1437211990,
+    "region": "pt",
+    "timestamp": 1798693797504,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "7,99 €",
+        "to": "2,99 €",
+        "range": "[0,99 € ~ 7,99 €]"
+      }
+    ],
+    "price": 2.99,
+    "formattedPrice": "2,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1437211990",
+    "trackName": "Raid Manager",
+    "firstRecordedAt": 1761797674362
+  },
+  {
     "trackId": 640364616,
     "region": "pt",
     "timestamp": 1798674333237,
@@ -2078,7 +2098,7 @@
     "formattedPrice": "Gratuito",
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id6760838876",
-    "trackName": "Oldi - Phone Camera",
+    "trackName": "Oldi - Câmera vintage",
     "firstRecordedAt": 1779809260240
   },
   {

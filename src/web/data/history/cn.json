@@ -217108,6 +217108,14 @@
     "history": [
       [
         {
+          "timestamp": 1798693797504,
+          "price": 15,
+          "formattedPrice": "¥15.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1791540411692,
           "price": 18,
           "formattedPrice": "¥18.00",
@@ -228124,6 +228132,16 @@
       "DLC：海外行动": "¥4.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798693797504,
+          "price": 9,
+          "formattedPrice": "¥9.00",
+          "inAppPurchases": {
+            "DLC：海外行动": "¥4.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1782379275820,
@@ -248224,7 +248242,7 @@
   },
   "6760838876": {
     "trackId": 6760838876,
-    "trackName": "Oldi - Phone Camera",
+    "trackName": "Oldi - 旧款手机相机",
     "region": "cn",
     "maxPriceInfo": {
       "price": 8,

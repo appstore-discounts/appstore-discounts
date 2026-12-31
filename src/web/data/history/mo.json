@@ -124578,6 +124578,16 @@
     "history": [
       [
         {
+          "timestamp": 1798693797504,
+          "price": 2.99,
+          "formattedPrice": "USD 2.99",
+          "inAppPurchases": {
+            "5,000鑽石": "USD 4.99",
+            "15,000鑽石": "USD 11.99",
+            "30,000鑽石": "USD 23.99"
+          }
+        },
+        {
           "timestamp": 1798674333237,
           "price": 6.99,
           "formattedPrice": "USD 6.99",
@@ -177578,6 +177588,23 @@
     "history": [
       [
         {
+          "timestamp": 1798693797504,
+          "price": 0.29,
+          "formattedPrice": "USD 0.29",
+          "inAppPurchases": {
+            "自建武将皮肤4": "USD 3.99",
+            "自建武将皮肤3": "USD 9.99",
+            "自建武将皮肤2": "USD 3.99",
+            "自创武将皮肤1": "USD 9.99",
+            "一袋碎片": "USD 49.99",
+            "一堆碎片": "USD 3.99",
+            "自定义武将席位6": "USD 3.99",
+            "自定义武将席位4": "USD 3.99",
+            "自定义武将席位5": "USD 3.99",
+            "自定义武将席位3": "USD 3.99"
+          }
+        },
+        {
           "timestamp": 1798674333237,
           "price": 0.29,
           "formattedPrice": "USD 0.29",
@@ -227662,7 +227689,7 @@
   },
   "6760838876": {
     "trackId": 6760838876,
-    "trackName": "Oldi - Phone Camera",
+    "trackName": "Oldi - 舊款手機復古相機",
     "region": "mo",
     "maxPriceInfo": {
       "price": 0.99,

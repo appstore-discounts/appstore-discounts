@@ -7,7 +7,7 @@
 
 |序号|App ID|添加方式|中国大陆（cn）|中国香港（hk）|中国澳门（mo）|中国台湾（tw）|美国（us）|土耳其（tr）|葡萄牙（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
-|2561|6843055847|自动|解图 · 像素还原|解图 · 像素还原|解图 · 像素还原|解图 · 像素还原|解图 · 像素还原|解图 · 像素还原|解图 · 像素还原|
+|2561|6843055847|自动|解图 · 像素还原|解图 · 像素还原|解图 · 像素还原|解圖 · 像素還原|Depixelate · Pixel Restore|Depixelate · Pixel Restore|解图 · 像素还原|
 |2560|1150984934|自动|Repellent Pro: 驱蚊驱狗|Repellent Pro: 驅蚊驅狗|Repellent Pro: 驅蚊驅狗|Repellent Pro: 驅蚊驅狗|Repellent Pro: Mosquito & Dog|Repellent Pro: Mosquito & Dog|Repellent Pro: Anti-Mosquitos|
 |2559|6845085817|自动|❌|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|
 |2558|1438762769|自动|❌|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|
@@ -554,7 +554,7 @@
 |2017|6758201392|自动|❌|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|Slime Rancher|
 |2016|6771400576|自动|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|Baby Food Cookbook|
 |2015|6444508254|自动|汉末霸业|❌|❌|❌|❌|❌|❌|
-|2014|6760838876|自动|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|Oldi - Phone Camera|
+|2014|6760838876|自动|Oldi - 旧款手机相机|Oldi - 舊款手機復古相機|Oldi - 舊款手機復古相機|Oldi - 舊款手機復古相機|Oldi - Old Phone Camera|Oldi - Old Phone Camera|Oldi - Câmera vintage|
 |2013|6744669583|自动|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|樱花动漫-动漫大全|
 |2012|836603095|自动|电磁场探测器射频扫描仪|電磁場探測器射頻掃描儀|電磁場探測器射頻掃描儀|電磁場探測器射頻掃描儀|EMF Field Detector RF Scanner|EMF Field Detector RF Scanner|Scanner RF detector Campo EMF|
 |2011|6742404565|自动|❌|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|Minishoot' Adventures|
@@ -2383,7 +2383,7 @@
 |188| ~~1198176727~~ |手动| ~~Controller for HomeKit~~ | ~~Controller for HomeKit~~ | ~~Controller for HomeKit~~ | ~~Controller for HomeKit~~ | ~~Controller for HomeKit~~ | ~~Controller for HomeKit~~ | ~~❌~~ |
 |187|904280696|手动|Things 3|Things 3|Things 3|Things 3|Things 3|Things 3|Things 3|
 |186| ~~1055511498~~ |手动| ~~Day One Journal~~ | ~~Day One Journal~~ | ~~Day One Journal~~ | ~~Day One Journal~~ | ~~Day One~~ | ~~Day One~~ | ~~❌~~ |
-|185|1208145167|手动|Picsew - 滚动截图 & 长图拼接|Picsew - 捲動截圖 & 長圖拼接|Picsew - 捲動截圖 & 長圖拼接|Picsew - 捲動截圖 & 長圖拼接|Picsew - Screenshot Stitching|Picsew - Screenshot Stitching|Picsew - Screenshot Stitching|
+|185|1208145167|手动|Picsew - 滚动截图 & 长图拼接|Picsew - 捲動截圖 & 長圖拼接|Picsew - 捲動截圖 & 長圖拼接|Picsew - 捲動截圖 & 長圖拼接|Picsew - Screenshot Stitching|Picsew - Screenshot Stitching|Picsew - Captura de ecrã longa|
 |184|1444636541|手动|Photomator|Photomator|Photomator|Photomator|Photomator – Photo Editor|Photomator|Photomator – Photo Editor|
 |183| ~~1444383602~~ |手动| ~~Goodnotes 6：笔记，PDF，AI~~ | ~~Goodnotes 6：筆記，PDF，AI~~ | ~~Goodnotes 6：筆記，PDF，AI~~ | ~~Goodnotes 6：筆記，PDF，AI~~ | ~~Goodnotes 6: AI Notes & Docs~~ | ~~Goodnotes 6: AI Notes & Docs~~ | ~~❌~~ |
 |182| ~~1473785373~~ |手动| ~~钱迹记账-无广告自动记账软件 & 预算 & 资产管理~~ | ~~錢跡記帳: 無廣告超簡潔 & 資產管理 & 預算~~ | ~~錢跡記帳: 無廣告超簡潔 & 資產管理 & 預算~~ | ~~錢跡記帳: 無廣告超簡潔 & 資產管理 & 預算~~ | ~~MoneyTrack: Expense & Budget~~ | ~~MoneyTrack: Expense & Budget~~ | ~~❌~~ |
