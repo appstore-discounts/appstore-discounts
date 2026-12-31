@@ -11449,6 +11449,25 @@
     "history": [
       [
         {
+          "timestamp": 1798751557454,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Birth Chart Report - Full": "3,99 €",
+            "Birth Chart Report - Untimed": "2,99 €",
+            "Birthday Report": "3,99 €",
+            "Child Report - Full": "3,99 €",
+            "Child Report - Untimed": "2,99 €",
+            "My Pet Report": "1,99 €",
+            "Predictive Report - Full": "3,99 €",
+            "Predictive Report - No Background": "2,99 €",
+            "Predictive Report - Untimed": "2,99 €",
+            "Relationship Report": "3,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1793265912561,
           "price": 0,
           "formattedPrice": "Gratuito",
@@ -48408,7 +48427,9 @@
       "购买8个宝石": "1,99 €",
       "购买 60 个宝石": "7,99 €",
       "购买 26 个宝石": "3,99 €",
-      "购买 12 个宝石": "1,99 €"
+      "购买 12 个宝石": "1,99 €",
+      "购买3500金币": "1,99 €",
+      "购买8000金币": "2,99 €"
     },
     "minPriceInfo": {
       "price": 0.99,
@@ -48422,9 +48443,30 @@
       "购买8个宝石": "1,99 €",
       "购买 60 个宝石": "7,99 €",
       "购买 26 个宝石": "3,99 €",
-      "购买 12 个宝石": "1,99 €"
+      "购买 12 个宝石": "1,99 €",
+      "购买3500金币": "1,99 €",
+      "购买8000金币": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "购买1500金币": "0,99 €",
+            "购买3500金币": "1,99 €",
+            "购买8000金币": "2,99 €",
+            "购买 12 个宝石": "1,99 €",
+            "购买 26 个宝石": "3,99 €",
+            "购买 60 个宝石": "7,99 €",
+            "购买8个宝石": "1,99 €",
+            "购买35个宝石": "7,99 €",
+            "购买140个宝石": "22,99 €",
+            "购买500个宝石": "69,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793265912561,
@@ -121178,15 +121220,30 @@
       "price": 5.99,
       "formattedPrice": "5,99 €",
       "Yearly": "69,99 €",
-      "Monthly": "8,99 €"
+      "Monthly": "8,99 €",
+      "UnTrap Pro anual": "39,99 €",
+      "UnTrap Pro mensal": "3,99 €"
     },
     "minPriceInfo": {
       "price": 3.99,
       "formattedPrice": "3,99 €",
       "Yearly": "39,99 €",
-      "Monthly": "3,99 €"
+      "Monthly": "3,99 €",
+      "UnTrap Pro anual": "39,99 €",
+      "UnTrap Pro mensal": "3,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {
+            "UnTrap Pro anual": "39,99 €",
+            "UnTrap Pro mensal": "3,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1789772536425,
@@ -131597,7 +131654,11 @@
       "Dumb Phone Pro Lifetime": "89,99 €",
       "Dumb Phone Pro Monthly": "5,99 €",
       "Dumb Phone Pro Weekly": "1,99 €",
-      "Dumb Phone Pro Yearly": "17,99 €"
+      "Dumb Phone Pro Yearly": "17,99 €",
+      "Dumb Phone Pro mensal": "5,99 €",
+      "Pro anual (oferta inicial)": "17,99 €",
+      "Dumb Phone Pro semanal": "1,99 €",
+      "Dumb Phone Pro anual": "17,99 €"
     },
     "minPriceInfo": {
       "price": 0,
@@ -131609,9 +131670,26 @@
       "Dumb Phone Pro Lifetime": "89,99 €",
       "Dumb Phone Pro Monthly": "5,99 €",
       "Dumb Phone Pro Weekly": "1,99 €",
-      "Dumb Phone Pro Yearly": "17,99 €"
+      "Dumb Phone Pro Yearly": "17,99 €",
+      "Dumb Phone Pro mensal": "5,99 €",
+      "Pro anual (oferta inicial)": "17,99 €",
+      "Dumb Phone Pro semanal": "1,99 €",
+      "Dumb Phone Pro anual": "17,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Dumb Phone Pro mensal": "5,99 €",
+            "Pro anual (oferta inicial)": "17,99 €",
+            "Dumb Phone Pro semanal": "1,99 €",
+            "Dumb Phone Pro anual": "17,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798495211633,
@@ -173030,13 +173108,31 @@
     "region": "pt",
     "maxPriceInfo": {
       "price": 0.99,
-      "formattedPrice": "0,99 €"
+      "formattedPrice": "0,99 €",
+      "Patrono": "2,99 €",
+      "Benfeitor": "9,99 €",
+      "Apoiador": "0,99 €"
     },
     "minPriceInfo": {
       "price": 0.99,
-      "formattedPrice": "0,99 €"
+      "formattedPrice": "0,99 €",
+      "Patrono": "2,99 €",
+      "Benfeitor": "9,99 €",
+      "Apoiador": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "Patrono": "2,99 €",
+            "Benfeitor": "9,99 €",
+            "Apoiador": "0,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793297052912,

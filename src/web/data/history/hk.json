@@ -368,12 +368,23 @@
       "Airports Pro Monthly": "HK$ 22.00"
     },
     "minPriceInfo": {
-      "price": 68,
-      "formattedPrice": "HK$ 68.00",
+      "price": 0,
+      "formattedPrice": "免費",
       "Airports Pro Yearly": "HK$ 188.00",
       "Airports Pro Monthly": "HK$ 22.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Airports Pro Yearly": "HK$ 188.00",
+            "Airports Pro Monthly": "HK$ 22.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795762516171,
@@ -78389,6 +78400,23 @@
     "history": [
       [
         {
+          "timestamp": 1798751557454,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
+          "inAppPurchases": {
+            "Star Walk 2: 完整版. 所有額外內容": "HK$ 22.00",
+            "3D星座和關於他們的神話": "HK$ 8.00",
+            "深天空物體 在天上": "HK$ 8.00",
+            "太陽系對象在天空中": "HK$ 8.00",
+            "在夜空中看衛星": "HK$ 8.00",
+            "Constellations of Avengers": "HK$ 0.00",
+            "太陽系行星的探索": "HK$ 8.00",
+            "教育性有關太陽系的電影為孩子們": "HK$ 8.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1798136449124,
           "price": 2,
           "formattedPrice": "HK$ 2.00",
@@ -81608,6 +81636,14 @@
       "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796586852015,
@@ -131803,6 +131839,14 @@
     "history": [
       [
         {
+          "timestamp": 1798751557454,
+          "price": 32,
+          "formattedPrice": "HK$ 32.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1798051348812,
           "price": 0,
           "formattedPrice": "免費",
@@ -137077,6 +137121,14 @@
       "formattedPrice": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1798051348812,
@@ -163553,6 +163605,14 @@
       "formattedPrice": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797785573097,
@@ -242640,15 +242700,30 @@
       "price": 38,
       "formattedPrice": "HK$ 38.00",
       "Yearly": "HK$ 488.00",
-      "Monthly": "HK$ 58.00"
+      "Monthly": "HK$ 58.00",
+      "UnTrap Pro 年度訂閱": "HK$ 288.00",
+      "UnTrap Pro 每月訂閱": "HK$ 32.00"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免費",
       "Yearly": "HK$ 288.00",
-      "Monthly": "HK$ 32.00"
+      "Monthly": "HK$ 32.00",
+      "UnTrap Pro 年度訂閱": "HK$ 288.00",
+      "UnTrap Pro 每月訂閱": "HK$ 32.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {
+            "UnTrap Pro 年度訂閱": "HK$ 288.00",
+            "UnTrap Pro 每月訂閱": "HK$ 32.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1789746868566,
@@ -281364,6 +281439,17 @@
     "history": [
       [
         {
+          "timestamp": 1798751557454,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {
+            "Supporter Pack": "HK$ 8.00",
+            "The Boglands DLC": "HK$ 22.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797614772528,
           "price": 18,
           "formattedPrice": "HK$ 18.00",
@@ -298085,7 +298171,11 @@
       "Dumb Phone Pro Weekly": "HK$ 18.00",
       "Dumb Phone Pro Yearly": "HK$ 118.00",
       "Dumb Phone Pro Lifetime": "HK$ 588.00",
-      "Dumb Phone Pro Monthly": "HK$ 38.00"
+      "Dumb Phone Pro Monthly": "HK$ 38.00",
+      "Dumb Phone Pro 年度訂閱（首次訂閱優惠）": "HK$ 118.00",
+      "Dumb Phone Pro 每週訂閱": "HK$ 18.00",
+      "Dumb Phone Pro 年度訂閱": "HK$ 118.00",
+      "Dumb Phone Pro 每月訂閱": "HK$ 38.00"
     },
     "minPriceInfo": {
       "price": 0,
@@ -298097,9 +298187,26 @@
       "Dumb Phone Pro Weekly": "HK$ 18.00",
       "Dumb Phone Pro Yearly": "HK$ 118.00",
       "Dumb Phone Pro Lifetime": "HK$ 588.00",
-      "Dumb Phone Pro Monthly": "HK$ 38.00"
+      "Dumb Phone Pro Monthly": "HK$ 38.00",
+      "Dumb Phone Pro 年度訂閱（首次訂閱優惠）": "HK$ 118.00",
+      "Dumb Phone Pro 每週訂閱": "HK$ 18.00",
+      "Dumb Phone Pro 年度訂閱": "HK$ 118.00",
+      "Dumb Phone Pro 每月訂閱": "HK$ 38.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 0,
+          "formattedPrice": "免費",
+          "inAppPurchases": {
+            "Dumb Phone Pro 年度訂閱（首次訂閱優惠）": "HK$ 118.00",
+            "Dumb Phone Pro 每週訂閱": "HK$ 18.00",
+            "Dumb Phone Pro 年度訂閱": "HK$ 118.00",
+            "Dumb Phone Pro 每月訂閱": "HK$ 38.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798524101427,
@@ -298776,6 +298883,14 @@
       "formattedPrice": "HK$ 58.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 88,
+          "formattedPrice": "HK$ 88.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797785573097,
@@ -300973,6 +301088,14 @@
     "history": [
       [
         {
+          "timestamp": 1798751557454,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797535874667,
           "price": 18,
           "formattedPrice": "HK$ 18.00",
@@ -302579,6 +302702,14 @@
       "formattedPrice": "HK$ 28.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 32,
+          "formattedPrice": "HK$ 32.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796075969051,
@@ -319980,6 +320111,25 @@
     "history": [
       [
         {
+          "timestamp": 1798751557454,
+          "price": 48,
+          "formattedPrice": "HK$ 48.00",
+          "inAppPurchases": {
+            "魔界擴充通行證": "HK$ 48.00",
+            "深淵開拓者": "HK$ 88.00",
+            "尼奧貝希摩斯": "HK$ 18.00",
+            "隱月造型套裝": "HK$ 88.00",
+            "新的統治者": "HK$ 48.00",
+            "永恆方舟": "HK$ 228.00",
+            "超越精華": "HK$ 228.00",
+            "婚禮造型套裝": "HK$ 88.00",
+            "魔界通行證1": "HK$ 22.00",
+            "訓練記憶": "HK$ 148.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1798074650863,
           "price": 48,
           "formattedPrice": "HK$ 48.00",
@@ -328205,6 +328355,18 @@
     "history": [
       [
         {
+          "timestamp": 1798751557454,
+          "price": 88,
+          "formattedPrice": "HK$ 88.00",
+          "inAppPurchases": {
+            "Koro已解鎖！": "HK$ 18.00",
+            "Akane已解鎖！": "HK$ 18.00",
+            "「Akane」與「Koro」已解鎖！": "HK$ 22.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797535874667,
           "price": 48,
           "formattedPrice": "HK$ 48.00",
@@ -334400,13 +334562,31 @@
     "region": "hk",
     "maxPriceInfo": {
       "price": 8,
-      "formattedPrice": "HK$ 8.00"
+      "formattedPrice": "HK$ 8.00",
+      "贊助人": "HK$ 22.00",
+      "恩人": "HK$ 88.00",
+      "支持者": "HK$ 8.00"
     },
     "minPriceInfo": {
       "price": 8,
-      "formattedPrice": "HK$ 8.00"
+      "formattedPrice": "HK$ 8.00",
+      "贊助人": "HK$ 22.00",
+      "恩人": "HK$ 88.00",
+      "支持者": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 8,
+          "formattedPrice": "HK$ 8.00",
+          "inAppPurchases": {
+            "贊助人": "HK$ 22.00",
+            "恩人": "HK$ 88.00",
+            "支持者": "HK$ 8.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793297052912,
@@ -335864,6 +336044,14 @@
     "history": [
       [
         {
+          "timestamp": 1798751557454,
+          "price": 45,
+          "formattedPrice": "HK$ 45.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797439460651,
           "price": 38,
           "formattedPrice": "HK$ 38.00",
@@ -336509,6 +336697,14 @@
       "formattedPrice": "HK$ 68.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 88,
+          "formattedPrice": "HK$ 88.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797972085622,
@@ -337806,6 +338002,14 @@
       "formattedPrice": "免費"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1798345881827,

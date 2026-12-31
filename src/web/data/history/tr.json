@@ -253064,15 +253064,30 @@
       "price": 299.99,
       "formattedPrice": "₺299,99",
       "Yearly": "₺2.999,99",
-      "Monthly": "₺399,99"
+      "Monthly": "₺399,99",
+      "UnTrap Pro Monthly": "₺199,99",
+      "UnTrap Pro Yearly": "₺1.999,99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
       "Yearly": "₺1.499,99",
-      "Monthly": "₺179,99"
+      "Monthly": "₺179,99",
+      "UnTrap Pro Monthly": "₺199,99",
+      "UnTrap Pro Yearly": "₺1.999,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "UnTrap Pro Monthly": "₺199,99",
+            "UnTrap Pro Yearly": "₺1.999,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -302929,7 +302944,8 @@
       "Dumb Phone Pro Weekly": "₺99,99",
       "Dumb Phone Pro Yearly": "₺799,99",
       "Dumb Phone Pro Monthly": "₺249,99",
-      "Dumb Phone Pro Lifetime": "₺4.999,99"
+      "Dumb Phone Pro Lifetime": "₺4.999,99",
+      "Dumb Phone Pro Yearly (Intro)": "₺799,99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -302941,9 +302957,23 @@
       "Dumb Phone Pro Weekly": "₺99,99",
       "Dumb Phone Pro Yearly": "₺799,99",
       "Dumb Phone Pro Monthly": "₺249,99",
-      "Dumb Phone Pro Lifetime": "₺3.999,99"
+      "Dumb Phone Pro Lifetime": "₺3.999,99",
+      "Dumb Phone Pro Yearly (Intro)": "₺799,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Dumb Phone Pro Yearly": "₺799,99",
+            "Dumb Phone Pro Monthly": "₺249,99",
+            "Dumb Phone Pro Weekly": "₺99,99",
+            "Dumb Phone Pro Yearly (Intro)": "₺799,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798495211633,
@@ -342859,13 +342889,31 @@
     "region": "tr",
     "maxPriceInfo": {
       "price": 59.99,
-      "formattedPrice": "₺59,99"
+      "formattedPrice": "₺59,99",
+      "Patron": "₺199,99",
+      "Benefactor": "₺599,99",
+      "Supporter": "₺59,99"
     },
     "minPriceInfo": {
       "price": 49.99,
-      "formattedPrice": "₺49,99"
+      "formattedPrice": "₺49,99",
+      "Patron": "₺199,99",
+      "Benefactor": "₺599,99",
+      "Supporter": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Patron": "₺199,99",
+            "Benefactor": "₺599,99",
+            "Supporter": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,

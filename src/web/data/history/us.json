@@ -277364,15 +277364,30 @@
       "price": 4.99,
       "formattedPrice": "$4.99",
       "Monthly": "$7.99",
-      "Yearly": "$59.99"
+      "Yearly": "$59.99",
+      "UnTrap Pro Monthly": "$3.99",
+      "UnTrap Pro Yearly": "$35.99"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
       "Monthly": "$3.99",
-      "Yearly": "$35.99"
+      "Yearly": "$35.99",
+      "UnTrap Pro Monthly": "$3.99",
+      "UnTrap Pro Yearly": "$35.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "UnTrap Pro Monthly": "$3.99",
+            "UnTrap Pro Yearly": "$35.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1789787996372,
@@ -326202,6 +326217,23 @@
     "history": [
       [
         {
+          "timestamp": 1798751557454,
+          "price": 3.99,
+          "formattedPrice": "$3.99",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "$4.99",
+            "Global scenery - 12 months": "$19.99",
+            "The Aircraft Bundle": "$24.99",
+            "Global scenery - 3 months": "$7.99",
+            "Airbus A380": "$1.99",
+            "Boeing 777-300ER": "$1.99",
+            "Boeing 737 MAX 9": "$1.99",
+            "Boeing 787-10": "$1.99",
+            "Airbus A330-300": "$3.99",
+            "Airbus A350-1000": "$3.99"
+          }
+        },
+        {
           "timestamp": 1798725395048,
           "price": 3.99,
           "formattedPrice": "$3.99",
@@ -348637,7 +348669,8 @@
       "Dumb Phone Pro Weekly": "$1.99",
       "Dumb Phone Pro Yearly": "$14.99",
       "Dumb Phone Pro Monthly": "$4.99",
-      "Dumb Phone Pro Lifetime": "$79.99"
+      "Dumb Phone Pro Lifetime": "$79.99",
+      "Dumb Phone Pro Yearly (Intro)": "$14.99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -348649,9 +348682,23 @@
       "Dumb Phone Pro Weekly": "$1.99",
       "Dumb Phone Pro Yearly": "$14.99",
       "Dumb Phone Pro Monthly": "$4.99",
-      "Dumb Phone Pro Lifetime": "$79.99"
+      "Dumb Phone Pro Lifetime": "$79.99",
+      "Dumb Phone Pro Yearly (Intro)": "$14.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Dumb Phone Pro Yearly": "$14.99",
+            "Dumb Phone Pro Yearly (Intro)": "$14.99",
+            "Dumb Phone Pro Weekly": "$1.99",
+            "Dumb Phone Pro Monthly": "$4.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798495211633,
@@ -388221,6 +388268,23 @@
     "history": [
       [
         {
+          "timestamp": 1798751557454,
+          "price": 6.99,
+          "formattedPrice": "$6.99",
+          "inAppPurchases": {
+            "Hero Faustus Sale": "$5.99",
+            "ALL TOWERS BUNDLE": "$19.99",
+            "Tower Hall Sale": "$3.99",
+            "ALL HEROES BUNDLE": "$24.99",
+            "Tower Owl Sale": "$2.99",
+            "Tower Sniper Sale": "$3.99",
+            "Hero Ashbite Sale": "$4.99",
+            "Hero Drakkan Sale": "$4.99",
+            "ALL SPELLS BUNDLE": "$12.99",
+            "Hero Ashbite": "$6.99"
+          }
+        },
+        {
           "timestamp": 1798725395048,
           "price": 6.99,
           "formattedPrice": "$6.99",
@@ -391985,13 +392049,31 @@
     "region": "us",
     "maxPriceInfo": {
       "price": 0.99,
-      "formattedPrice": "$0.99"
+      "formattedPrice": "$0.99",
+      "Patron": "$2.99",
+      "Benefactor": "$9.99",
+      "Supporter": "$0.99"
     },
     "minPriceInfo": {
       "price": 0.99,
-      "formattedPrice": "$0.99"
+      "formattedPrice": "$0.99",
+      "Patron": "$2.99",
+      "Benefactor": "$9.99",
+      "Supporter": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798751557454,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {
+            "Patron": "$2.99",
+            "Benefactor": "$9.99",
+            "Supporter": "$0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793297052912,

@@ -1,5 +1,65 @@
 [
   {
+    "trackId": 299117180,
+    "region": "mo",
+    "timestamp": 1798751557454,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 12.99",
+        "to": "免費",
+        "range": "[免費 ~ USD 12.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id299117180",
+    "trackName": "Airports",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 931188326,
+    "region": "mo",
+    "timestamp": 1798751557454,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 2.99",
+        "to": "免費",
+        "range": "[免費 ~ USD 2.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "免費",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id931188326",
+    "trackName": "DayCost Pro - Personal Finance",
+    "firstRecordedAt": 1722784406759
+  },
+  {
+    "trackId": 6478572512,
+    "region": "mo",
+    "timestamp": 1798751557454,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 4.99",
+        "to": "USD 3.99",
+        "range": "[USD 3.89 ~ USD 4.99]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "USD 3.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6478572512",
+    "trackName": "迷你空管：高級版",
+    "firstRecordedAt": 1752221868417
+  },
+  {
     "trackId": 6480058345,
     "region": "mo",
     "timestamp": 1798725395048,
