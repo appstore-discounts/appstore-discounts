@@ -1,5 +1,166 @@
 [
   {
+    "trackId": 640364616,
+    "region": "pt",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "5,99 €",
+        "to": "2,99 €",
+        "range": "[2,99 € ~ 5,99 €]"
+      }
+    ],
+    "price": 2.99,
+    "formattedPrice": "2,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id640364616",
+    "trackName": "Terraria",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 1435461053,
+    "region": "pt",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "7,99 €",
+        "to": "1,99 €",
+        "range": "[0,99 € ~ 7,99 €]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "1,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1435461053",
+    "trackName": "This is the Police",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 1438091392,
+    "region": "pt",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "5,99 €",
+        "to": "2,99 €",
+        "range": "[2,99 € ~ 5,99 €]"
+      }
+    ],
+    "price": 2.99,
+    "formattedPrice": "2,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1438091392",
+    "trackName": "Human Fall Flat",
+    "firstRecordedAt": 1775070838694
+  },
+  {
+    "trackId": 1537060891,
+    "region": "pt",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "19,99 €",
+        "to": "7,99 €",
+        "range": "[7,99 € ~ 19,99 €]"
+      }
+    ],
+    "price": 7.99,
+    "formattedPrice": "7,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id1537060891",
+    "trackName": "Titan Quest: Legendary Edition",
+    "firstRecordedAt": 1765910485546
+  },
+  {
+    "trackId": 6743115658,
+    "region": "pt",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "4,59 €",
+        "to": "3,19 €",
+        "range": "[2,29 € ~ 4,59 €]"
+      }
+    ],
+    "price": 3.19,
+    "formattedPrice": "3,19 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6743115658",
+    "trackName": "TABS Pocket Edition",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 6449748961,
+    "region": "pt",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "39,99 €",
+        "to": "22,99 €",
+        "range": "[19,99 € ~ 39,99 €]"
+      }
+    ],
+    "price": 22.99,
+    "formattedPrice": "22,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6449748961",
+    "trackName": "DEATH STRANDING DIRECTOR'S CUT",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 6773620703,
+    "region": "pt",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "2,99 €",
+        "to": "1,99 €",
+        "range": "[1,99 € ~ 2,99 €]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "1,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6773620703",
+    "trackName": "安尼姆的无尽旅途",
+    "firstRecordedAt": 1786078453943
+  },
+  {
+    "trackId": 6828960722,
+    "region": "pt",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "3,99 €",
+        "to": "0,29 €",
+        "range": "[0,29 € ~ 3,99 €]"
+      }
+    ],
+    "price": 0.29,
+    "formattedPrice": "0,29 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6828960722",
+    "trackName": "Grounds Up: Jogo de Gestão",
+    "firstRecordedAt": 1794462892032,
+    "notificationDisabled": true
+  },
+  {
     "trackId": 6502453075,
     "region": "pt",
     "timestamp": 1798607163978,
@@ -3462,7 +3623,8 @@
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id6828960722",
     "trackName": "Grounds Up: Jogo de Gestão",
-    "firstRecordedAt": 1794462892032
+    "firstRecordedAt": 1794462892032,
+    "notificationDisabled": true
   },
   {
     "trackId": 6835441691,
@@ -5329,7 +5491,8 @@
     "currency": "EUR",
     "trackViewUrl": "https://apps.apple.com/pt/app/id6828960722",
     "trackName": "Grounds Up: Jogo de Gestão",
-    "firstRecordedAt": 1794462892032
+    "firstRecordedAt": 1794462892032,
+    "notificationDisabled": true
   },
   {
     "trackId": 6834208556,

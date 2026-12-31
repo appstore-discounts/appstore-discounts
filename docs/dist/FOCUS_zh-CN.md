@@ -164,7 +164,7 @@
 |2407|1233326914|自动|ParKing P - 我的车在哪里？|ParKing P - Find My Parked Car|ParKing P - Find My Parked Car|ParKing P - Find My Parked Car|ParKing P - Find My Parked Car|ParKing P - Find My Parked Car|ParKing P Onde está meu carro?|
 |2406|1462754972|自动|MONG LI|MONG LI|MONG LI|MONG LI|MONG LI|MONG LI|MONG LI|
 |2405|6788134172|自动|❌|Poppy Playtime Chapter 5|Poppy Playtime Chapter 5|Poppy Playtime Chapter 5|Poppy Playtime Chapter 5|Poppy Playtime Chapter 5|Poppy Playtime Chapter 5|
-|2404|6828960722|自动|❌|Grounds Up: Business Tycoon|Grounds Up: Business Tycoon|Grounds Up: Business Tycoon|Grounds Up: Business Tycoon|Grounds Up: Business Tycoon|Grounds Up: Jogo de Gestão|
+|2404| ~~6828960722~~ |自动| ~~❌~~ | ~~Grounds Up: Business Tycoon~~ | ~~Grounds Up: Business Tycoon~~ | ~~Grounds Up: Business Tycoon~~ | ~~Grounds Up: Business Tycoon~~ | ~~Grounds Up: Business Tycoon~~ | ~~Grounds Up: Jogo de Gestão~~ |
 |2403|6762192063|自动|❌|Absolum|Absolum|Absolum|Absolum|Absolum|Absolum|
 |2402|408625926|自动|GPS 2 IP|GPS 2 IP|GPS 2 IP|GPS 2 IP|GPS 2 IP|GPS 2 IP|GPS 2 IP|
 |2401|6827745244|自动|❌|Vize: Yaşam Simülasyonu|Vize: Yaşam Simülasyonu|Vize: Yaşam Simülasyonu|Vize: Yaşam Simülasyonu|Vize: Yaşam Simülasyonu|Vize: Yaşam Simülasyonu|
@@ -326,7 +326,7 @@
 |2245|1601114348|自动|❌|Siralim Ultimate|Siralim Ultimate|Siralim Ultimate|Siralim Ultimate|Siralim Ultimate|Siralim Ultimate|
 |2244|1669418935|自动|❌|如何  釣魚  模擬器|如何  釣魚  模擬器|如何  釣魚  模擬器|How To Catch A Fish Simulator|How To Catch a Fish Simulator|How to Catch a Fish Simulator|
 |2243|1242654932|自动|放置江湖：隐世门派现武林|放置江湖：隐世门派现武林|放置江湖：隐世门派现武林|放置江湖：隐世门派现武林|放置江湖：隐世门派现武林|放置江湖：隐世门派现武林|放置江湖：隐世门派现武林|
-|2242|1382755469|自动|X Air Controller|X Air Controller|X Air Controller|X Air Controller|X Air Controller|X Air Controller|❌|
+|2242|1382755469|自动|X Air Controller|X Air Controller|X Air Controller|X Air Controller|X Air Controller|X Air Controller|X Air Controller|
 |2241|6747186679|自动|女巫的毒药|女巫的毒药|女巫的毒药|女巫的毒药|女巫的毒药|女巫的毒药|女巫的毒药|
 |2240|6760446039|自动|般若心灯|般若心灯|般若心灯|般若心灯|般若心灯|般若心灯|般若心灯|
 |2239|1322914367|自动|心动回忆 - 男生超爱的真人视频恋爱游戏|心動回憶|心動回憶|心動回憶|心動回憶|心動回憶|心动回忆 - 男生超爱的真人视频恋爱游戏|

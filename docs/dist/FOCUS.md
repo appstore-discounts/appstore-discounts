@@ -164,7 +164,7 @@ So far, we've covered `7` `Countries or Regions` and  `2561` `Apps` <br />Push n
 |2407|1233326914|Automatic|ParKing P - 我的车在哪里？|ParKing P - Find My Parked Car|ParKing P - Find My Parked Car|ParKing P - Find My Parked Car|ParKing P - Find My Parked Car|ParKing P - Find My Parked Car|ParKing P Onde está meu carro?|
 |2406|1462754972|Automatic|MONG LI|MONG LI|MONG LI|MONG LI|MONG LI|MONG LI|MONG LI|
 |2405|6788134172|Automatic|❌|Poppy Playtime Chapter 5|Poppy Playtime Chapter 5|Poppy Playtime Chapter 5|Poppy Playtime Chapter 5|Poppy Playtime Chapter 5|Poppy Playtime Chapter 5|
-|2404|6828960722|Automatic|❌|Grounds Up: Business Tycoon|Grounds Up: Business Tycoon|Grounds Up: Business Tycoon|Grounds Up: Business Tycoon|Grounds Up: Business Tycoon|Grounds Up: Jogo de Gestão|
+|2404| ~~6828960722~~ |Automatic| ~~❌~~ | ~~Grounds Up: Business Tycoon~~ | ~~Grounds Up: Business Tycoon~~ | ~~Grounds Up: Business Tycoon~~ | ~~Grounds Up: Business Tycoon~~ | ~~Grounds Up: Business Tycoon~~ | ~~Grounds Up: Jogo de Gestão~~ |
 |2403|6762192063|Automatic|❌|Absolum|Absolum|Absolum|Absolum|Absolum|Absolum|
 |2402|408625926|Automatic|GPS 2 IP|GPS 2 IP|GPS 2 IP|GPS 2 IP|GPS 2 IP|GPS 2 IP|GPS 2 IP|
 |2401|6827745244|Automatic|❌|Vize: Yaşam Simülasyonu|Vize: Yaşam Simülasyonu|Vize: Yaşam Simülasyonu|Vize: Yaşam Simülasyonu|Vize: Yaşam Simülasyonu|Vize: Yaşam Simülasyonu|
@@ -326,7 +326,7 @@ So far, we've covered `7` `Countries or Regions` and  `2561` `Apps` <br />Push n
 |2245|1601114348|Automatic|❌|Siralim Ultimate|Siralim Ultimate|Siralim Ultimate|Siralim Ultimate|Siralim Ultimate|Siralim Ultimate|
 |2244|1669418935|Automatic|❌|如何  釣魚  模擬器|如何  釣魚  模擬器|如何  釣魚  模擬器|How To Catch A Fish Simulator|How To Catch a Fish Simulator|How to Catch a Fish Simulator|
 |2243|1242654932|Automatic|放置江湖：隐世门派现武林|放置江湖：隐世门派现武林|放置江湖：隐世门派现武林|放置江湖：隐世门派现武林|放置江湖：隐世门派现武林|放置江湖：隐世门派现武林|放置江湖：隐世门派现武林|
-|2242|1382755469|Automatic|X Air Controller|X Air Controller|X Air Controller|X Air Controller|X Air Controller|X Air Controller|❌|
+|2242|1382755469|Automatic|X Air Controller|X Air Controller|X Air Controller|X Air Controller|X Air Controller|X Air Controller|X Air Controller|
 |2241|6747186679|Automatic|女巫的毒药|女巫的毒药|女巫的毒药|女巫的毒药|女巫的毒药|女巫的毒药|女巫的毒药|
 |2240|6760446039|Automatic|般若心灯|般若心灯|般若心灯|般若心灯|般若心灯|般若心灯|般若心灯|
 |2239|1322914367|Automatic|心动回忆 - 男生超爱的真人视频恋爱游戏|心動回憶|心動回憶|心動回憶|心動回憶|心動回憶|心动回忆 - 男生超爱的真人视频恋爱游戏|

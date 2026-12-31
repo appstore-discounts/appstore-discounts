@@ -1,5 +1,166 @@
 [
   {
+    "trackId": 1435461053,
+    "region": "tw",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$270.00",
+        "to": "$55.00",
+        "range": "[$30.00 ~ $270.00]"
+      }
+    ],
+    "price": 55,
+    "formattedPrice": "$55.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1435461053",
+    "trackName": "This Is the Police",
+    "firstRecordedAt": 1745375383677
+  },
+  {
+    "trackId": 1518385711,
+    "region": "tw",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$30.00",
+        "to": "$10.00",
+        "range": "[$10.00 ~ $30.00]"
+      }
+    ],
+    "price": 10,
+    "formattedPrice": "$10.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1518385711",
+    "trackName": "Mindcell",
+    "firstRecordedAt": 1795476365275
+  },
+  {
+    "trackId": 1537060891,
+    "region": "tw",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$630.00",
+        "to": "$270.00",
+        "range": "[$220.00 ~ $630.00]"
+      }
+    ],
+    "price": 270,
+    "formattedPrice": "$270.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1537060891",
+    "trackName": "Titan Quest: Legendary Edition",
+    "firstRecordedAt": 1765910485546
+  },
+  {
+    "trackId": 1580067723,
+    "region": "tw",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$90.00",
+        "to": "$30.00",
+        "range": "[$10.00 ~ $90.00]"
+      }
+    ],
+    "price": 30,
+    "formattedPrice": "$30.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id1580067723",
+    "trackName": "Wall of insanity",
+    "firstRecordedAt": 1745614934030
+  },
+  {
+    "trackId": 6449748961,
+    "region": "tw",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$1,290.00",
+        "to": "$690.00",
+        "range": "[$590.00 ~ $1,290.00]"
+      }
+    ],
+    "price": 690,
+    "formattedPrice": "$690.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6449748961",
+    "trackName": "DEATH STRANDING DIRECTOR'S CUT",
+    "firstRecordedAt": 1725636889563
+  },
+  {
+    "trackId": 6743115658,
+    "region": "tw",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$100.00",
+        "to": "$70.00",
+        "range": "[$50.00 ~ $100.00]"
+      }
+    ],
+    "price": 70,
+    "formattedPrice": "$70.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6743115658",
+    "trackName": "TABS Pocket Edition",
+    "firstRecordedAt": 1754651512534
+  },
+  {
+    "trackId": 6773620703,
+    "region": "tw",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$90.00",
+        "to": "$60.00",
+        "range": "[$60.00 ~ $90.00]"
+      }
+    ],
+    "price": 60,
+    "formattedPrice": "$60.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6773620703",
+    "trackName": "安尼姆的无尽旅途",
+    "firstRecordedAt": 1786078453943
+  },
+  {
+    "trackId": 6828960722,
+    "region": "tw",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$120.00",
+        "to": "$10.00",
+        "range": "[$10.00 ~ $120.00]"
+      }
+    ],
+    "price": 10,
+    "formattedPrice": "$10.00",
+    "currency": "TWD",
+    "trackViewUrl": "https://apps.apple.com/tw/app/id6828960722",
+    "trackName": "Grounds Up: Business Tycoon",
+    "firstRecordedAt": 1794044344582,
+    "notificationDisabled": true
+  },
+  {
     "trackId": 6822574853,
     "region": "tw",
     "timestamp": 1798607163978,
@@ -3843,7 +4004,8 @@
     "currency": "TWD",
     "trackViewUrl": "https://apps.apple.com/tw/app/id6828960722",
     "trackName": "Grounds Up: Business Tycoon",
-    "firstRecordedAt": 1794044344582
+    "firstRecordedAt": 1794044344582,
+    "notificationDisabled": true
   },
   {
     "trackId": 6502453075,
@@ -5798,7 +5960,8 @@
     "currency": "TWD",
     "trackViewUrl": "https://apps.apple.com/tw/app/id6828960722",
     "trackName": "Grounds Up: Business Tycoon",
-    "firstRecordedAt": 1794044344582
+    "firstRecordedAt": 1794044344582,
+    "notificationDisabled": true
   },
   {
     "trackId": 6834208556,

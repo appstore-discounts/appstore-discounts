@@ -1,5 +1,166 @@
 [
   {
+    "trackId": 1435461053,
+    "region": "mo",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 7.49",
+        "to": "USD 1.59",
+        "range": "[USD 0.90 ~ USD 7.49]"
+      }
+    ],
+    "price": 1.59,
+    "formattedPrice": "USD 1.59",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id1435461053",
+    "trackName": "This Is the Police",
+    "firstRecordedAt": 1745375383677
+  },
+  {
+    "trackId": 1518385711,
+    "region": "mo",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 0.99",
+        "to": "USD 0.29",
+        "range": "[USD 0.29 ~ USD 0.99]"
+      }
+    ],
+    "price": 0.29,
+    "formattedPrice": "USD 0.29",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id1518385711",
+    "trackName": "Mindcell",
+    "firstRecordedAt": 1795476365275
+  },
+  {
+    "trackId": 1537060891,
+    "region": "mo",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 17.99",
+        "to": "USD 7.49",
+        "range": "[USD 6.29 ~ USD 17.99]"
+      }
+    ],
+    "price": 7.49,
+    "formattedPrice": "USD 7.49",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id1537060891",
+    "trackName": "Titan Quest: Legendary Edition",
+    "firstRecordedAt": 1765910485546
+  },
+  {
+    "trackId": 1580067723,
+    "region": "mo",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 2.99",
+        "to": "USD 0.99",
+        "range": "[USD 0.39 ~ USD 2.99]"
+      }
+    ],
+    "price": 0.99,
+    "formattedPrice": "USD 0.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id1580067723",
+    "trackName": "Wall of insanity",
+    "firstRecordedAt": 1745614934030
+  },
+  {
+    "trackId": 6449748961,
+    "region": "mo",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 39.99",
+        "to": "USD 19.99",
+        "range": "[USD 17.99 ~ USD 39.99]"
+      }
+    ],
+    "price": 19.99,
+    "formattedPrice": "USD 19.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6449748961",
+    "trackName": "DEATH STRANDING DIRECTOR'S CUT",
+    "firstRecordedAt": 1725636889563
+  },
+  {
+    "trackId": 6743115658,
+    "region": "mo",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 4.99",
+        "to": "USD 3.49",
+        "range": "[USD 2.49 ~ USD 4.99]"
+      }
+    ],
+    "price": 3.49,
+    "formattedPrice": "USD 3.49",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6743115658",
+    "trackName": "TABS Pocket Edition",
+    "firstRecordedAt": 1754651512534
+  },
+  {
+    "trackId": 6773620703,
+    "region": "mo",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 2.99",
+        "to": "USD 1.99",
+        "range": "[USD 1.99 ~ USD 2.99]"
+      }
+    ],
+    "price": 1.99,
+    "formattedPrice": "USD 1.99",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6773620703",
+    "trackName": "安尼姆的无尽旅途",
+    "firstRecordedAt": 1786078453943
+  },
+  {
+    "trackId": 6828960722,
+    "region": "mo",
+    "timestamp": 1798674333237,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "USD 3.99",
+        "to": "USD 0.29",
+        "range": "[USD 0.29 ~ USD 3.99]"
+      }
+    ],
+    "price": 0.29,
+    "formattedPrice": "USD 0.29",
+    "currency": "MOP",
+    "trackViewUrl": "https://apps.apple.com/mo/app/id6828960722",
+    "trackName": "Grounds Up: Business Tycoon",
+    "firstRecordedAt": 1794044344582,
+    "notificationDisabled": true
+  },
+  {
     "trackId": 773532397,
     "region": "mo",
     "timestamp": 1798585702957,
@@ -3596,7 +3757,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6828960722",
     "trackName": "Grounds Up: Business Tycoon",
-    "firstRecordedAt": 1794044344582
+    "firstRecordedAt": 1794044344582,
+    "notificationDisabled": true
   },
   {
     "trackId": 6502453075,
@@ -5542,7 +5704,8 @@
     "currency": "MOP",
     "trackViewUrl": "https://apps.apple.com/mo/app/id6828960722",
     "trackName": "Grounds Up: Business Tycoon",
-    "firstRecordedAt": 1794044344582
+    "firstRecordedAt": 1794044344582,
+    "notificationDisabled": true
   },
   {
     "trackId": 6834208556,
