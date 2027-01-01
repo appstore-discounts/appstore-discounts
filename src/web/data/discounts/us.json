@@ -1,5 +1,65 @@
 [
   {
+    "trackId": 299117180,
+    "region": "us",
+    "timestamp": 1798781643846,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$12.99",
+        "to": "Free",
+        "range": "[Free ~ $12.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id299117180",
+    "trackName": "Airports",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 931188326,
+    "region": "us",
+    "timestamp": 1798781643846,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$2.99",
+        "to": "Free",
+        "range": "[Free ~ $2.99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id931188326",
+    "trackName": "DayCost Pro - Personal Finance",
+    "firstRecordedAt": 1722784406759
+  },
+  {
+    "trackId": 6478572512,
+    "region": "us",
+    "timestamp": 1798781643846,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "$4.99",
+        "to": "$3.99",
+        "range": "[$3.89 ~ $4.99]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "$3.99",
+    "currency": "USD",
+    "trackViewUrl": "https://apps.apple.com/us/app/id6478572512",
+    "trackName": "Mini Airways:Premium",
+    "firstRecordedAt": 1752221868417
+  },
+  {
     "trackId": 6480058345,
     "region": "us",
     "timestamp": 1798725395048,

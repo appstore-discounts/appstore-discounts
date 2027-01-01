@@ -1,5 +1,125 @@
 [
   {
+    "trackId": 299117180,
+    "region": "tr",
+    "timestamp": 1798781643846,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺799,99",
+        "to": "Free",
+        "range": "[Free ~ ₺799,99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id299117180",
+    "trackName": "Airports",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 924438909,
+    "region": "tr",
+    "timestamp": 1798781643846,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Donation",
+        "from": "₺299,99",
+        "to": "₺59,99",
+        "range": "[₺59,99 ~ ₺299,99]"
+      }
+    ],
+    "price": 599.99,
+    "formattedPrice": "₺599,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id924438909",
+    "trackName": "ProShot",
+    "firstRecordedAt": 1777050395660
+  },
+  {
+    "trackId": 931188326,
+    "region": "tr",
+    "timestamp": 1798781643846,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺199,99",
+        "to": "Free",
+        "range": "[Free ~ ₺199,99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id931188326",
+    "trackName": "DayCost Pro - Personal Finance",
+    "firstRecordedAt": 1730693617795
+  },
+  {
+    "trackId": 1631859420,
+    "region": "tr",
+    "timestamp": 1798781643846,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Ultimate Pack",
+        "from": "₺799,99",
+        "to": "₺299,99",
+        "range": "[₺299,99 ~ ₺999,99]"
+      }
+    ],
+    "price": 119.99,
+    "formattedPrice": "₺119,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1631859420",
+    "trackName": "After Inc.",
+    "firstRecordedAt": 1745328692670
+  },
+  {
+    "trackId": 6478572512,
+    "region": "tr",
+    "timestamp": 1798781643846,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺299,99",
+        "to": "₺249,99",
+        "range": "[₺199,99 ~ ₺299,99]"
+      }
+    ],
+    "price": 249.99,
+    "formattedPrice": "₺249,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6478572512",
+    "trackName": "Mini Airways:Premium",
+    "firstRecordedAt": 1752221868417
+  },
+  {
+    "trackId": 6811795155,
+    "region": "tr",
+    "timestamp": 1798781643846,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Keeps Pro Monthly",
+        "from": "₺199,99",
+        "to": "₺59,99",
+        "range": "[₺59,99 ~ ₺199,99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id6811795155",
+    "trackName": "Keeps: Cost Per Use Tracker",
+    "firstRecordedAt": 1790094096914
+  },
+  {
     "trackId": 6480058345,
     "region": "tr",
     "timestamp": 1798725395048,
@@ -4676,7 +4796,7 @@
         "name": "Keeps Pro Yearly",
         "from": "₺499,99",
         "to": "₺1.299,99",
-        "range": "[₺499,99 ~ ₺1.299,99]"
+        "range": "[₺389,99 ~ ₺1.299,99]"
       }
     ],
     "price": 0,

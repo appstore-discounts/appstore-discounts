@@ -700,12 +700,23 @@
       "Airports Pro Monthly": "₺149,99"
     },
     "minPriceInfo": {
-      "price": 399.99,
-      "formattedPrice": "₺399,99",
+      "price": 0,
+      "formattedPrice": "Free",
       "Airports Pro Yearly": "₺1.299,99",
       "Airports Pro Monthly": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Airports Pro Yearly": "₺1.299,99",
+            "Airports Pro Monthly": "₺149,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -31175,7 +31186,7 @@
       "Locksmith - All Allie Locks": "₺119,99",
       "Mystery Duck Sale Pack": "₺59,99",
       "Cranky Sale Pack": "₺49,99",
-      "Allie Sale Pack": "₺49,99"
+      "Allie Sale Pack": "₺59,99"
     },
     "minPriceInfo": {
       "price": 99.99,
@@ -31194,6 +31205,25 @@
       "Allie Sale Pack": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Cranky's Story": "₺199,99",
+            "Locksmith - All Swampy Locks": "₺299,99",
+            "Locksmith - All Cranky Locks": "₺119,99",
+            "Locksmith - All Mystery Locks": "₺299,99",
+            "Mystery Duck": "₺199,99",
+            "Locksmith - One Lock": "₺59,99",
+            "Sale Pack": "₺249,99",
+            "Allie's Story": "₺59,99",
+            "Locksmith - All Allie Locks": "₺119,99",
+            "Allie Sale Pack": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -32034,9 +32064,9 @@
       "Magnetic Stars Grand Pack": "₺799,99",
       "Magnetic Stars Large Pack": "₺399,99",
       "Superpower Unlimited": "₺1.499,99",
-      "Unlock \"Sticky Steps\" level pack": "₺99,99",
-      "Unlock \"Shooting the candy\" level pack": "₺99,99",
-      "Unlock \"Handy сandy\" level pack": "₺99,99"
+      "Unlock \"Sticky Steps\" level pack": "₺119,99",
+      "Unlock \"Shooting the candy\" level pack": "₺119,99",
+      "Unlock \"Handy сandy\" level pack": "₺119,99"
     },
     "minPriceInfo": {
       "price": 39.99,
@@ -32062,6 +32092,25 @@
       "Unlock \"Handy сandy\" level pack": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Superpower 10": "₺119,99",
+            "Superpower 20": "₺249,99",
+            "Superpower 50": "₺499,99",
+            "Superpower 500": "₺999,99",
+            "Unlock all level packs including future updates": "₺249,99",
+            "Superpower Unlimited": "₺1.499,99",
+            "Unlock \"Sticky Steps\" level pack": "₺119,99",
+            "Unlock \"Shooting the candy\" level pack": "₺119,99",
+            "Unlock \"Rocket Science\" level pack": "₺119,99",
+            "Unlock \"Handy сandy\" level pack": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798018598376,
@@ -43681,16 +43730,16 @@
       "Chapter 8": "₺299,99",
       "Chapter 10": "₺299,99",
       "Chapter 9": "₺249,99",
-      "Holy Knight": "₺49,99",
-      "Dino": "₺49,99",
-      "Majestic Phoenix": "₺49,99",
-      "Sleepless Jasmine": "₺49,99",
-      "Chocological": "₺49,99",
-      "Recollections": "₺49,99",
-      "Total Sphere": "₺49,99",
-      "Just a trip": "₺49,99",
-      "Zauberkugel": "₺49,99",
-      "Dragon Warrior": "₺49,99",
+      "Holy Knight": "₺59,99",
+      "Dino": "₺59,99",
+      "Majestic Phoenix": "₺59,99",
+      "Sleepless Jasmine": "₺59,99",
+      "Chocological": "₺59,99",
+      "Recollections": "₺59,99",
+      "Total Sphere": "₺59,99",
+      "Just a trip": "₺59,99",
+      "Zauberkugel": "₺59,99",
+      "Dragon Warrior": "₺59,99",
       "Chapter 7": "₺249,99"
     },
     "minPriceInfo": {
@@ -43720,6 +43769,25 @@
       "Chapter 7": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Holy Knight": "₺59,99",
+            "Dino": "₺59,99",
+            "Majestic Phoenix": "₺59,99",
+            "Sleepless Jasmine": "₺59,99",
+            "Chocological": "₺59,99",
+            "Recollections": "₺59,99",
+            "Total Sphere": "₺59,99",
+            "Just a trip": "₺59,99",
+            "Zauberkugel": "₺59,99",
+            "Dragon Warrior": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -46315,6 +46383,25 @@
       "Taisho Daynight Package": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Richman 4 Fun US Adventure": "₺59,99",
+            "「Japan & Hong Kong Package」": "₺59,99",
+            "Richman 4 Fun Chinese Paladin package": "₺59,99",
+            "Richman 4 fun korea package": "₺59,99",
+            "Richman 4 fun SWD package": "₺59,99",
+            "300,000 Yuanbao": "₺119,99",
+            "900,000 Yuanbao": "₺299,99",
+            "Richman 4 Fun ChinesePaladin5 package": "₺59,99",
+            "Richman 4 fun Paradise & Dinosaur Island": "₺59,99",
+            "Richman 4 Fun  Hawaii & South Pole Island": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798345881827,
@@ -52132,11 +52219,11 @@
       "Strategic Fundraiser": "₺39,99",
       "Unlock Genetic Mimic gene": "₺39,99",
       "Outbreak": "₺199,99",
-      "Unlock Parasite": "₺49,99",
-      "Unlock Fungus": "₺49,99",
-      "Unlock Prion": "₺49,99",
-      "Unlock NanoVirus": "₺49,99",
-      "Unlock Bio Weapon": "₺49,99",
+      "Unlock Parasite": "₺59,99",
+      "Unlock Fungus": "₺59,99",
+      "Unlock Prion": "₺59,99",
+      "Unlock NanoVirus": "₺59,99",
+      "Unlock Bio Weapon": "₺59,99",
       "Alien Chemistry": "₺49,99",
       "Atmospheric Interference": "₺49,99",
       "Void Signal": "₺49,99",
@@ -52192,6 +52279,25 @@
       "Unlock Anti-Vax": "₺49,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 59.99,
+          "formattedPrice": "₺59,99",
+          "inAppPurchases": {
+            "Unlock Parasite": "₺59,99",
+            "Unlock Virus": "₺59,99",
+            "Unlock Fungus": "₺59,99",
+            "Unlock Prion": "₺59,99",
+            "Unlock NanoVirus": "₺59,99",
+            "Unlock Bio Weapon": "₺59,99",
+            "Unlock 7 Standard Plagues": "₺199,99",
+            "Unlock Cheats": "₺599,99",
+            "Neurax Worm Expansion Pack": "₺119,99",
+            "Unlock All Genes": "₺499,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -85630,6 +85736,23 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {
+            "Star Tracker AR: Full Version": "₺199,99",
+            "The Constellations App": "₺59,99",
+            "Satellite Tracker in Night Sky": "₺59,99",
+            "Solar System Objects 3D": "₺59,99",
+            "Deep Space Objects Explorer": "₺59,99",
+            "Planet Finder and Explorer": "₺59,99",
+            "Astronomy Cartoons for Kids": "₺59,99",
+            "Constellations of Avengers": "₺0,00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1798160707195,
           "price": 29.99,
           "formattedPrice": "₺29,99",
@@ -89869,10 +89992,21 @@
     "minPriceInfo": {
       "price": 399.99,
       "formattedPrice": "₺399,99",
-      "Donation": "₺249,99",
+      "Donation": "₺59,99",
       "ProShot Mark II Upgrade": "₺299,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {
+            "Donation": "₺59,99",
+            "ProShot Mark II Upgrade": "₺299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798345881827,
@@ -90446,6 +90580,14 @@
       "formattedPrice": "Free"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796609814373,
@@ -94796,6 +94938,17 @@
       "Restore photo credits": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Photomyne account": "₺2.999,99",
+            "Photomyne membership": "₺899,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797652771009,
@@ -139282,6 +139435,14 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1798074650863,
           "price": 0,
           "formattedPrice": "Free",
@@ -147928,6 +148089,14 @@
       "formattedPrice": "₺39,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1798074650863,
@@ -168004,6 +168173,14 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797826142463,
           "price": 59.99,
           "formattedPrice": "₺59,99",
@@ -186479,6 +186656,25 @@
       "Ultimate Edition Welcome Offer": "₺1.499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Orient Express": "₺249,99",
+            "Explorer Pack": "₺699,99",
+            "New York 2121 Board": "₺399,99",
+            "The Sports Car": "₺199,99",
+            "The Complete Collection": "₺1.999,99",
+            "Ultimate Edition Seasonal Sale": "₺1.499,99",
+            "Golden Dice": "₺299,99",
+            "Victorian London Board": "₺399,99",
+            "The Ultimate Edition Welcome Offer": "₺1.499,99",
+            "Welcome Offer": "₺1.299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798725395048,
@@ -224239,6 +224435,25 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 19.99,
+          "formattedPrice": "₺19,99",
+          "inAppPurchases": {
+            "Midnight Deck": "₺599,99",
+            "Midnight Night Out Pack": "₺199,99",
+            "Welcome Offer": "₺599,99",
+            "Midnight Bedroom Pack": "₺199,99",
+            "Holiday Christmas Pack": "₺119,99",
+            "Fun & Games Sports Mix Pack 1": "₺119,99",
+            "Midnight Mix Pack 1": "₺199,99",
+            "Word Bonanza Bundle": "₺1.299,99",
+            "Mystery Mix Pack 1": "₺119,99",
+            "Midnight Mix Pack 2": "₺199,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1798455212014,
           "price": 19.99,
           "formattedPrice": "₺19,99",
@@ -250786,6 +251001,22 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 119.99,
+          "formattedPrice": "₺119,99",
+          "inAppPurchases": {
+            "Ultimate Pack": "₺299,99",
+            "Season 1 Pack": "₺399,99",
+            "Critical Mass": "₺399,99",
+            "Beyond the Bunkers": "₺399,99",
+            "Cheats & Punishment": "₺299,99",
+            "New Leaders": "₺299,99",
+            "Survival Guide": "₺199,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797918109915,
           "price": 119.99,
           "formattedPrice": "₺119,99",
@@ -257914,7 +258145,7 @@
   },
   "1661136258": {
     "trackId": 1661136258,
-    "trackName": "Minifigures Scan & Track",
+    "trackName": "Minifigures Tracker",
     "region": "tr",
     "maxPriceInfo": {
       "price": 199.99,
@@ -278532,6 +278763,17 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {
+            "Supporter Pack": "₺59,99",
+            "The Boglands DLC": "₺199,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797652771009,
           "price": 149.99,
           "formattedPrice": "₺149,99",
@@ -280079,7 +280321,7 @@
       "UH-60": "₺59,99",
       "Boeing 787-10": "₺119,99",
       "EC135": "₺59,99",
-      "Boeing 737": "₺49,99",
+      "Boeing 737": "₺59,99",
       "Concorde": "₺119,99",
       "Robin DR400": "₺49,99",
       "Boeing 777F": "₺99,99",
@@ -280137,6 +280379,25 @@
       "Airbus A330-300": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {
+            "Global scenery - 1 month": "₺249,99",
+            "Airbus A380": "₺119,99",
+            "Boeing 777-300ER": "₺119,99",
+            "Boeing 737 MAX 9": "₺119,99",
+            "The Aircraft Bundle": "₺1.499,99",
+            "Global scenery - 12 months": "₺999,99",
+            "Airbus A330-300": "₺249,99",
+            "Boeing 737-900": "₺119,99",
+            "EC135": "₺59,99",
+            "Boeing 737": "₺59,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798725395048,
@@ -298257,6 +298518,25 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 19.99,
+          "formattedPrice": "₺19,99",
+          "inAppPurchases": {
+            "Jingle": "₺199,99",
+            "Yearly": "₺499,99",
+            "Monthly": "₺79,99",
+            "Moonnight": "₺199,99",
+            "Sky": "₺199,99",
+            "Forest": "₺199,99",
+            "Loki": "₺119,99",
+            "Coco": "₺119,99",
+            "Lucky": "₺119,99",
+            "Simba": "₺119,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796317308606,
           "price": 0,
           "formattedPrice": "Free",
@@ -303714,6 +303994,14 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797826142463,
           "price": 399.99,
           "formattedPrice": "₺399,99",
@@ -306251,6 +306539,14 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 299.99,
+          "formattedPrice": "₺299,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797552806722,
           "price": 129.99,
           "formattedPrice": "₺129,99",
@@ -308089,6 +308385,14 @@
       "formattedPrice": "₺199,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796317308606,
@@ -317158,6 +317462,25 @@
       "50 ticket": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "5 ticket": "₺19,99",
+            "5 gold": "₺19,99",
+            "passatb8": "₺59,99",
+            "30000 money": "₺19,99",
+            "sonsuz paket": "₺249,99",
+            "10 gold": "₺29,99",
+            "10 ticket": "₺29,99",
+            "15 gold": "₺39,99",
+            "porches": "₺59,99",
+            "100000 money": "₺49,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798607163978,
@@ -335736,6 +336059,18 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {
+            "Koro Unlocked!": "₺119,99",
+            "Akane Unlocked!": "₺119,99",
+            "Unlocked! “Akane” & “Koro”": "₺199,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797552806722,
           "price": 299.99,
           "formattedPrice": "₺299,99",
@@ -337249,10 +337584,22 @@
       "price": 0,
       "formattedPrice": "Free",
       "Keeps Pro": "₺29,00",
-      "Keeps Pro Yearly": "₺499,99",
-      "Keeps Pro Monthly": "₺99,99"
+      "Keeps Pro Yearly": "₺389,99",
+      "Keeps Pro Monthly": "₺59,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Keeps Pro Yearly": "₺389,99",
+            "Keeps Pro Monthly": "₺59,99",
+            "Keeps Pro": "₺779,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796702378510,
@@ -344687,6 +345034,14 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 249.99,
+          "formattedPrice": "₺249,99",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797464801014,
           "price": 199.99,
           "formattedPrice": "₺199,99",
@@ -345366,6 +345721,14 @@
       "formattedPrice": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 599.99,
+          "formattedPrice": "₺599,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797987784146,
@@ -346410,6 +346773,14 @@
       "formattedPrice": "Free"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 184.99,
+          "formattedPrice": "₺184,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1798345881827,

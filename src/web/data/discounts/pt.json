@@ -1,5 +1,65 @@
 [
   {
+    "trackId": 299117180,
+    "region": "pt",
+    "timestamp": 1798781643846,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "14,99 €",
+        "to": "Gratuito",
+        "range": "[Gratuito ~ 14,99 €]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Gratuito",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id299117180",
+    "trackName": "Airports",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 931188326,
+    "region": "pt",
+    "timestamp": 1798781643846,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "2,99 €",
+        "to": "Gratuito",
+        "range": "[Gratuito ~ 2,99 €]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Gratuito",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id931188326",
+    "trackName": "DayCost Pro - Personal Finance",
+    "firstRecordedAt": 1761797674362
+  },
+  {
+    "trackId": 6478572512,
+    "region": "pt",
+    "timestamp": 1798781643846,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "5,99 €",
+        "to": "3,99 €",
+        "range": "[3,99 € ~ 5,99 €]"
+      }
+    ],
+    "price": 3.99,
+    "formattedPrice": "3,99 €",
+    "currency": "EUR",
+    "trackViewUrl": "https://apps.apple.com/pt/app/id6478572512",
+    "trackName": "Mini Airways:Premium",
+    "firstRecordedAt": 1761797674362
+  },
+  {
     "trackId": 6480058345,
     "region": "pt",
     "timestamp": 1798725395048,

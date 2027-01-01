@@ -39,6 +39,18 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {
+            "RadarScope Pro Subscription": "9,99 €",
+            "Pro Tier 1": "9,99 €",
+            "Pro Tier 2": "99,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1794703649883,
           "price": 9.99,
           "formattedPrice": "9,99 €",
@@ -416,12 +428,23 @@
       "Airports Pro Monthly": "2,99 €"
     },
     "minPriceInfo": {
-      "price": 9.99,
-      "formattedPrice": "9,99 €",
+      "price": 0,
+      "formattedPrice": "Gratuito",
       "Airports Pro Yearly": "29,99 €",
       "Airports Pro Monthly": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Airports Pro Yearly": "29,99 €",
+            "Airports Pro Monthly": "2,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1795762516171,
@@ -11117,6 +11140,25 @@
       "My Pet Report": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {
+            "Birth Chart Report - Full": "3,99 €",
+            "Predictive Report - Full": "3,99 €",
+            "Gold Level Free Trial": "0,00 €",
+            "Birthday Report": "3,99 €",
+            "Gold Monthly": "8,99 €",
+            "Relationship Report": "3,99 €",
+            "Child Report - Full": "3,99 €",
+            "Predictive Report - No Background": "2,99 €",
+            "7-day Trial Astrolocality": "0,00 €",
+            "Gold Level lifetime": "79,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798751557454,
@@ -42435,6 +42477,23 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 2.99,
+          "formattedPrice": "2,99 €",
+          "inAppPurchases": {
+            "Mapa do céu: versão completa": "2,99 €",
+            "Modelos 3D de constelações": "0,99 €",
+            "Satélites 3D no céu noturno": "0,99 €",
+            "Ver objetos do sistema solar": "0,99 €",
+            "Planetas do sistema solar 3D": "0,99 €",
+            "Ver objetos do espaço profundo": "0,99 €",
+            "Constellations of Avengers": "0,00 €",
+            "Desenhos animados sobre espaço": "0,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1798160707195,
           "price": 0.49,
           "formattedPrice": "0,49 €",
@@ -44744,6 +44803,14 @@
       "formattedPrice": "Gratuito"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 0,
+          "formattedPrice": "Gratuito",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796609814373,
@@ -47352,6 +47419,25 @@
       "购买8000金币": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 0.99,
+          "formattedPrice": "0,99 €",
+          "inAppPurchases": {
+            "购买500个宝石": "69,99 €",
+            "购买20000金币": "11,99 €",
+            "购买5000金币": "3,99 €",
+            "购买1500金币": "0,99 €",
+            "购买140个宝石": "22,99 €",
+            "购买35个宝石": "7,99 €",
+            "购买8个宝石": "1,99 €",
+            "购买 60 个宝石": "7,99 €",
+            "购买 26 个宝石": "3,99 €",
+            "购买 12 个宝石": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798751557454,
@@ -68006,6 +68092,14 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 4.99,
+          "formattedPrice": "4,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1798074650863,
           "price": 0,
           "formattedPrice": "Gratuito",
@@ -69948,7 +70042,8 @@
       "SF2SEPack40": "44,99 €",
       "SF2SEPack38": "39,99 €",
       "SF2SEPack23": "24,99 €",
-      "SF2SEPack9": "9,99 €"
+      "SF2SEPack9": "9,99 €",
+      "SF2SEPack5": "5,99 €"
     },
     "minPriceInfo": {
       "price": 5.99,
@@ -69988,9 +70083,29 @@
       "SF2SEPack40": "44,99 €",
       "SF2SEPack38": "39,99 €",
       "SF2SEPack23": "24,99 €",
-      "SF2SEPack9": "9,99 €"
+      "SF2SEPack9": "9,99 €",
+      "SF2SEPack5": "5,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {
+            "Pilha de Gemas": "2,99 €",
+            "SF2SEPack2": "1,99 €",
+            "SF2SEPack5": "5,99 €",
+            "Baú de Gemas": "9,99 €",
+            "Pilha de Moedas": "0,99 €",
+            "Bolsa de Moedas": "5,99 €",
+            "Bolsa de Gemas": "22,99 €",
+            "Bau de Moedas": "22,99 €",
+            "SF2SEPack3": "2,99 €",
+            "SF2SEPack120": "129,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798160707195,
@@ -71354,6 +71469,14 @@
       "formattedPrice": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1798074650863,
@@ -81481,6 +81604,14 @@
       "formattedPrice": "0,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797826142463,
@@ -120779,7 +120910,7 @@
     ]
   },
   "1661136258": {
-    "name": "Minifigures Scan & Track",
+    "name": "Minifigures Tracker",
     "maxPriceInfo": {
       "price": 2.99,
       "formattedPrice": "2,99 €",
@@ -126048,6 +126179,14 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796135398116,
           "price": 5.99,
           "formattedPrice": "5,99 €",
@@ -127198,6 +127337,14 @@
       "formattedPrice": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797552806722,
@@ -128413,6 +128560,14 @@
       "formattedPrice": "7,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797826142463,
@@ -131099,6 +131254,25 @@
       "Jingle": "1,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 0.29,
+          "formattedPrice": "0,29 €",
+          "inAppPurchases": {
+            "Jingle": "2,99 €",
+            "Yearly": "12,99 €",
+            "Monthly": "1,99 €",
+            "Moonnight": "2,99 €",
+            "Sky": "2,99 €",
+            "Forest": "2,99 €",
+            "Loki": "1,99 €",
+            "Coco": "1,99 €",
+            "Lucky": "1,99 €",
+            "Simba": "1,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1791966321053,
@@ -137891,6 +138065,17 @@
       "The Boglands DLC": "2,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {
+            "Supporter Pack": "0,99 €",
+            "The Boglands DLC": "2,99 €"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797652771009,
@@ -164710,6 +164895,18 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {
+            "Koro Unlocked!": "1,99 €",
+            "Akane Unlocked!": "1,99 €",
+            "Unlocked! “Akane” & “Koro”": "2,99 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1797552806722,
           "price": 6.99,
           "formattedPrice": "6,99 €",
@@ -170201,6 +170398,14 @@
     "history": [
       [
         {
+          "timestamp": 1798781643846,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1797464801014,
           "price": 4.99,
           "formattedPrice": "4,99 €",
@@ -170684,6 +170889,14 @@
       "formattedPrice": "8,99 €"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1797987784146,
@@ -171815,6 +172028,14 @@
       "formattedPrice": "Gratuito"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798781643846,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1798345881827,
