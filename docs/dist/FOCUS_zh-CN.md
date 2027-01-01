@@ -581,7 +581,7 @@
 |1999|1043877923|自动|❌|服裝進銷存管理 ClothingStore - 生意記帳工具|服裝進銷存管理 ClothingStore - 生意記帳工具|服裝進銷存管理 ClothingStore - 生意記帳工具|Shoes Clothing Store Master|Shoes Clothing Store Master|Shoes Clothing Store Master|
 |1998|982717032|自动|生意记账DailySales - 进销存管理系统多仓库盘点|生意記帳Daily Sales - 進銷存管理系統多倉庫盤點|生意記帳Daily Sales - 進銷存管理系統多倉庫盤點|生意記帳Daily Sales - 進銷存管理系統多倉庫盤點|Daily Sales Tracker-Inventory|Daily Sales Tracker-Inventory|Daily Sales Tracker-Inventory|
 |1997|6745770352|自动|声波防晕车|聲波防暈車|聲波防暈車|聲波防暈車|Not Dizzy: Motion Sickness|Not Dizzy: Motion Sickness|声波防晕车|
-|1996|6756866511|自动|IIWII: Analogkamera & Looks|IIWII: Analogkamera & Looks|IIWII: Analogkamera & Looks|IIWII: Analogkamera & Looks|IIWII: Film Simulation Camera|IIWII: Film Simulation Camera|IIWII: Câmera analógica|
+|1996|6756866511|自动|IIWII: Analogkamera & Looks|IIWII: Analogkamera & Looks|IIWII: Film Simulation Camera|IIWII: Film Simulation Camera|IIWII: Film Simulation Camera|IIWII: Film Simulation Camera|IIWII: Câmera analógica|
 |1995|6748056918|自动|❌|Farming Simulator 26 Mobile|Farming Simulator 26 Mobile|Farming Simulator 26 Mobile|Farming Simulator 26 Mobile|Farming Simulator 26 Mobile|Farming Simulator 26 Mobile|
 |1994|6767835460|自动|❌|Pompacı Simülatör|Pompacı Simülatör|Pompacı Simülatör|Pompacı Simülatör|Pompacı Simülatör|Pompacı Simülatör|
 |1993|880614385|自动|Cognitive Tap Test|Cognitive Tap Test|Cognitive Tap Test|Cognitive Tap Test|Cognitive Tap Test|Cognitive Tap Test|Cognitive Tap Test|

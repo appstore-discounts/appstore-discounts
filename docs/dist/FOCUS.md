@@ -581,7 +581,7 @@ So far, we've covered `7` `Countries or Regions` and  `2570` `Apps` <br />Push n
 |1999|1043877923|Automatic|❌|服裝進銷存管理 ClothingStore - 生意記帳工具|服裝進銷存管理 ClothingStore - 生意記帳工具|服裝進銷存管理 ClothingStore - 生意記帳工具|Shoes Clothing Store Master|Shoes Clothing Store Master|Shoes Clothing Store Master|
 |1998|982717032|Automatic|生意记账DailySales - 进销存管理系统多仓库盘点|生意記帳Daily Sales - 進銷存管理系統多倉庫盤點|生意記帳Daily Sales - 進銷存管理系統多倉庫盤點|生意記帳Daily Sales - 進銷存管理系統多倉庫盤點|Daily Sales Tracker-Inventory|Daily Sales Tracker-Inventory|Daily Sales Tracker-Inventory|
 |1997|6745770352|Automatic|声波防晕车|聲波防暈車|聲波防暈車|聲波防暈車|Not Dizzy: Motion Sickness|Not Dizzy: Motion Sickness|声波防晕车|
-|1996|6756866511|Automatic|IIWII: Analogkamera & Looks|IIWII: Analogkamera & Looks|IIWII: Analogkamera & Looks|IIWII: Analogkamera & Looks|IIWII: Film Simulation Camera|IIWII: Film Simulation Camera|IIWII: Câmera analógica|
+|1996|6756866511|Automatic|IIWII: Analogkamera & Looks|IIWII: Analogkamera & Looks|IIWII: Film Simulation Camera|IIWII: Film Simulation Camera|IIWII: Film Simulation Camera|IIWII: Film Simulation Camera|IIWII: Câmera analógica|
 |1995|6748056918|Automatic|❌|Farming Simulator 26 Mobile|Farming Simulator 26 Mobile|Farming Simulator 26 Mobile|Farming Simulator 26 Mobile|Farming Simulator 26 Mobile|Farming Simulator 26 Mobile|
 |1994|6767835460|Automatic|❌|Pompacı Simülatör|Pompacı Simülatör|Pompacı Simülatör|Pompacı Simülatör|Pompacı Simülatör|Pompacı Simülatör|
 |1993|880614385|Automatic|Cognitive Tap Test|Cognitive Tap Test|Cognitive Tap Test|Cognitive Tap Test|Cognitive Tap Test|Cognitive Tap Test|Cognitive Tap Test|

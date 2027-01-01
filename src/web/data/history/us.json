@@ -40127,6 +40127,23 @@
     "history": [
       [
         {
+          "timestamp": 1798839340224,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Chapter D": "$4.99",
+            "Chapter R": "$4.99",
+            "Chapter 0": "$4.99",
+            "Chapter L": "$9.99",
+            "Chapter T": "$4.99",
+            "Chapter K": "$4.99",
+            "Chapter N": "$3.99",
+            "Chapter S": "$4.99",
+            "Chapter 8": "$4.99",
+            "Chapter 10": "$4.99"
+          }
+        },
+        {
           "timestamp": 1798814033397,
           "price": 1.99,
           "formattedPrice": "$1.99",
@@ -137147,10 +137164,18 @@
       "formattedPrice": "$2.99"
     },
     "minPriceInfo": {
-      "price": 2.99,
-      "formattedPrice": "$2.99"
+      "price": 0.99,
+      "formattedPrice": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798839340224,
+          "price": 0.99,
+          "formattedPrice": "$0.99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1767877273523,
@@ -220793,7 +220818,8 @@
       "+444! Triple-Four Booster Pack": "$2.29",
       "Full scenarios": "$4.99",
       "Buy Premium": "$0.99",
-      "Passive skills": "$1.99"
+      "Passive skills": "$1.99",
+      "All in One": "$0.99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -220806,9 +220832,26 @@
       "+444! Triple-Four Booster Pack": "$2.00",
       "Full scenarios": "$0.99",
       "Buy Premium": "$0.99",
-      "Passive skills": "$1.99"
+      "Passive skills": "$1.99",
+      "All in One": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798839340224,
+          "price": 0.29,
+          "formattedPrice": "$0.29",
+          "inAppPurchases": {
+            "Buy Premium": "$0.99",
+            "+100 boosters ECO-Initiative!": "$1.00",
+            "+2026 boosters ECO-Initiative!": "$4.29",
+            "Full scenarios": "$4.99",
+            "+444! Triple-Four Booster Pack": "$2.00",
+            "Passive skills": "$1.99",
+            "All in One": "$0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796215950620,
@@ -236935,6 +236978,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798839340224,
+          "price": 4.99,
+          "formattedPrice": "$4.99",
+          "inAppPurchases": {
+            "Tribes of Twilight": "$4.99",
+            "Buy the devs a coffee": "$4.99",
+            "Death of Divinity": "$4.99",
+            "Infinitum Support Banner": "$3.99",
+            "Masks of Misery": "$4.99",
+            "Catalyst Support Pack": "$4.99",
+            "Siege of Shadows": "$4.99",
+            "Dawncaster Mega Bundle": "$12.99",
+            "Dawncaster Origins Bundle": "$4.99",
+            "Eclypse Supporter Pack": "$3.99"
+          }
+        },
         {
           "timestamp": 1798814033397,
           "price": 4.99,
@@ -288700,6 +288760,23 @@
     },
     "history": [
       [
+        {
+          "timestamp": 1798839340224,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Base Game": "$59.99",
+            "Separate Ways": "$9.99",
+            "Extra DLC Pack": "$19.99",
+            "Weapon Upgrade Ticket x5 (A)": "$9.99",
+            "Attaché Case: 'Gold'": "$0.99",
+            "Weapon Upgrade Ticket x3 (A)": "$6.99",
+            "Charm: 'Handgun Ammo'": "$0.99",
+            "Charm: 'Green Herb'": "$0.99",
+            "Weapon Upgrade Ticket x1 (A)": "$2.99",
+            "Attaché Case: 'Classic'": "$0.99"
+          }
+        },
         {
           "timestamp": 1798814033397,
           "price": 0,
@@ -392400,8 +392477,8 @@
     "trackName": "Sky Routes: Airline Simulator",
     "region": "us",
     "maxPriceInfo": {
-      "price": 0.99,
-      "formattedPrice": "$0.99",
+      "price": 1.99,
+      "formattedPrice": "$1.99",
       "Patron": "$2.99",
       "Benefactor": "$9.99",
       "Supporter": "$0.99"
@@ -392414,6 +392491,18 @@
       "Supporter": "$0.99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798839340224,
+          "price": 1.99,
+          "formattedPrice": "$1.99",
+          "inAppPurchases": {
+            "Patron": "$2.99",
+            "Benefactor": "$9.99",
+            "Supporter": "$0.99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798751557454,
