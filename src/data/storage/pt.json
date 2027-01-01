@@ -39,6 +39,16 @@
     "history": [
       [
         {
+          "timestamp": 1798814033397,
+          "price": 9.99,
+          "formattedPrice": "9,99 €",
+          "inAppPurchases": {
+            "Pro Tier 1": "9,99 €",
+            "Pro Tier 2": "14,99 €",
+            "RadarScope Pro Subscription": "9,99 €"
+          }
+        },
+        {
           "timestamp": 1798781643846,
           "price": 9.99,
           "formattedPrice": "9,99 €",
@@ -112532,6 +112542,25 @@
     "history": [
       [
         {
+          "timestamp": 1798814033397,
+          "price": 14.49,
+          "formattedPrice": "14,49 €",
+          "inAppPurchases": {
+            "German Audio": "0,00 €",
+            "Tales of Valor - Russian": "0,00 €",
+            "Tales of Valor": "0,00 €",
+            "Tales of Valor - Spanish": "0,00 €",
+            "Opposing Fronts - French": "0,00 €",
+            "Opposing Fronts - Spanish": "0,00 €",
+            "Tales of Valor - French": "0,00 €",
+            "Invasion of Normandy 6-10": "0,00 €",
+            "High-Quality Models": "0,00 €",
+            "French Audio": "0,00 €"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1793382301850,
           "price": 14.49,
           "formattedPrice": "14,49 €",
@@ -172623,6 +172652,113 @@
           "price": 6.99,
           "formattedPrice": "6,99 €",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6496281889": {
+    "name": "Grim God of War",
+    "maxPriceInfo": {
+      "price": 0.29,
+      "formattedPrice": "0,29 €",
+      "$12.99 item No.2": "14,99 €",
+      "$39.99 item": "44,99 €",
+      "$12.99 item": "14,99 €",
+      "$3.99 item No.2": "3,99 €",
+      "$99.99 item": "99,99 €",
+      "$29.99 item": "34,99 €",
+      "$49.99 item": "59,99 €",
+      "$14.99 item": "17,99 €",
+      "$8.99 item": "9,99 €",
+      "$3.99 item No.1": "3,99 €"
+    },
+    "minPriceInfo": {
+      "price": 0.29,
+      "formattedPrice": "0,29 €",
+      "$12.99 item No.2": "14,99 €",
+      "$39.99 item": "44,99 €",
+      "$12.99 item": "14,99 €",
+      "$3.99 item No.2": "3,99 €",
+      "$99.99 item": "99,99 €",
+      "$29.99 item": "34,99 €",
+      "$49.99 item": "59,99 €",
+      "$14.99 item": "17,99 €",
+      "$8.99 item": "9,99 €",
+      "$3.99 item No.1": "3,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798814033397,
+          "price": 0.29,
+          "formattedPrice": "0,29 €",
+          "inAppPurchases": {
+            "$12.99 item No.2": "14,99 €",
+            "$39.99 item": "44,99 €",
+            "$12.99 item": "14,99 €",
+            "$3.99 item No.2": "3,99 €",
+            "$99.99 item": "99,99 €",
+            "$29.99 item": "34,99 €",
+            "$49.99 item": "59,99 €",
+            "$14.99 item": "17,99 €",
+            "$8.99 item": "9,99 €",
+            "$3.99 item No.1": "3,99 €"
+          }
+        }
+      ]
+    ]
+  },
+  "6847752391": {
+    "name": "RunePack: Mochila RPG",
+    "maxPriceInfo": {
+      "price": 3.99,
+      "formattedPrice": "3,99 €"
+    },
+    "minPriceInfo": {
+      "price": 3.99,
+      "formattedPrice": "3,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798814033397,
+          "price": 3.99,
+          "formattedPrice": "3,99 €",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6801609003": {
+    "name": "Submission Saga",
+    "maxPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "5,99 €",
+      "130 de Ouro": "7,99 €",
+      "60 de Ouro": "3,99 €",
+      "33 de Ouro": "1,99 €",
+      "10 de Ouro": "0,99 €"
+    },
+    "minPriceInfo": {
+      "price": 5.99,
+      "formattedPrice": "5,99 €",
+      "130 de Ouro": "7,99 €",
+      "60 de Ouro": "3,99 €",
+      "33 de Ouro": "1,99 €",
+      "10 de Ouro": "0,99 €"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798814033397,
+          "price": 5.99,
+          "formattedPrice": "5,99 €",
+          "inAppPurchases": {
+            "130 de Ouro": "7,99 €",
+            "60 de Ouro": "3,99 €",
+            "33 de Ouro": "1,99 €",
+            "10 de Ouro": "0,99 €"
+          }
         }
       ]
     ]

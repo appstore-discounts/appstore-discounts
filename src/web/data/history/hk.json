@@ -171811,6 +171811,25 @@
     "history": [
       [
         {
+          "timestamp": 1798814033397,
+          "price": 2,
+          "formattedPrice": "HK$ 2.00",
+          "inAppPurchases": {
+            "68金玉": "HK$ 78.00",
+            "30金玉": "HK$ 38.00",
+            "6金玉": "HK$ 8.00",
+            "禮包7": "HK$ 110.00",
+            "198金玉": "HK$ 238.00",
+            "648金玉": "HK$ 788.00",
+            "禮包9": "HK$ 238.00",
+            "一鍵買斷禮包": "HK$ 38.00",
+            "尊享月俸": "HK$ 38.00",
+            "328金玉": "HK$ 398.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796470288106,
           "price": 2,
           "formattedPrice": "HK$ 2.00",
@@ -316476,7 +316495,17 @@
       "Worship Drum Kit 3": "HK$ 8.00",
       "Worship Drum Kit 2": "HK$ 8.00",
       "Worship Drum Kit 1": "HK$ 8.00",
-      "Live Loops": "HK$ 48.00"
+      "Live Loops": "HK$ 48.00",
+      "StageLab": "HK$ 48.00",
+      "Pad Mix Pro": "HK$ 18.00",
+      "Pad Pulse Pro": "HK$ 18.00",
+      "Arp Pro": "HK$ 18.00",
+      "Sequencer Pro": "HK$ 22.00",
+      "Worship Pad": "HK$ 8.00",
+      "Analog Pad 2": "HK$ 8.00",
+      "Atmospheric Pad EFX": "HK$ 8.00",
+      "Haze Pad EFX": "HK$ 8.00",
+      "Pad Wind EFX": "HK$ 8.00"
     },
     "minPriceInfo": {
       "price": 12,
@@ -316491,9 +316520,38 @@
       "Worship Drum Kit 3": "HK$ 8.00",
       "Worship Drum Kit 2": "HK$ 8.00",
       "Worship Drum Kit 1": "HK$ 8.00",
-      "Live Loops": "HK$ 48.00"
+      "Live Loops": "HK$ 48.00",
+      "StageLab": "HK$ 48.00",
+      "Pad Mix Pro": "HK$ 18.00",
+      "Pad Pulse Pro": "HK$ 18.00",
+      "Arp Pro": "HK$ 18.00",
+      "Sequencer Pro": "HK$ 22.00",
+      "Worship Pad": "HK$ 8.00",
+      "Analog Pad 2": "HK$ 8.00",
+      "Atmospheric Pad EFX": "HK$ 8.00",
+      "Haze Pad EFX": "HK$ 8.00",
+      "Pad Wind EFX": "HK$ 8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798814033397,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
+          "inAppPurchases": {
+            "StageLab": "HK$ 48.00",
+            "Pad Mix Pro": "HK$ 18.00",
+            "Pad Pulse Pro": "HK$ 18.00",
+            "Arp Pro": "HK$ 18.00",
+            "Sequencer Pro": "HK$ 22.00",
+            "Worship Pad": "HK$ 8.00",
+            "Analog Pad 2": "HK$ 8.00",
+            "Atmospheric Pad EFX": "HK$ 8.00",
+            "Haze Pad EFX": "HK$ 8.00",
+            "Pad Wind EFX": "HK$ 8.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796075969051,
@@ -338612,6 +338670,167 @@
           "price": 48,
           "formattedPrice": "HK$ 48.00",
           "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6496281889": {
+    "trackId": 6496281889,
+    "trackName": "末世戰神",
+    "region": "hk",
+    "maxPriceInfo": {
+      "price": 2,
+      "formattedPrice": "HK$ 2.00",
+      "0.99美元商品": "HK$ 8.00",
+      "3.99美元商品": "HK$ 32.00",
+      "12.99美元商品": "HK$ 98.00",
+      "8.99美元商品": "HK$ 68.00",
+      "14.99美元商品": "HK$ 118.00",
+      "39.99美元商品": "HK$ 288.00",
+      "99.99美元商品": "HK$ 788.00",
+      "12.99美元商品 No.2": "HK$ 98.00",
+      "29.99美元商品": "HK$ 228.00"
+    },
+    "minPriceInfo": {
+      "price": 2,
+      "formattedPrice": "HK$ 2.00",
+      "0.99美元商品": "HK$ 8.00",
+      "3.99美元商品": "HK$ 32.00",
+      "12.99美元商品": "HK$ 98.00",
+      "8.99美元商品": "HK$ 68.00",
+      "14.99美元商品": "HK$ 118.00",
+      "39.99美元商品": "HK$ 288.00",
+      "99.99美元商品": "HK$ 788.00",
+      "12.99美元商品 No.2": "HK$ 98.00",
+      "29.99美元商品": "HK$ 228.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798814033397,
+          "price": 2,
+          "formattedPrice": "HK$ 2.00",
+          "inAppPurchases": {
+            "0.99美元商品": "HK$ 8.00",
+            "3.99美元商品": "HK$ 32.00",
+            "12.99美元商品": "HK$ 98.00",
+            "8.99美元商品": "HK$ 68.00",
+            "14.99美元商品": "HK$ 118.00",
+            "39.99美元商品": "HK$ 288.00",
+            "99.99美元商品": "HK$ 788.00",
+            "12.99美元商品 No.2": "HK$ 98.00",
+            "29.99美元商品": "HK$ 228.00"
+          }
+        }
+      ]
+    ]
+  },
+  "6451335942": {
+    "trackId": 6451335942,
+    "trackName": "流沙之城",
+    "region": "hk",
+    "maxPriceInfo": {
+      "price": 2,
+      "formattedPrice": "HK$ 2.00",
+      "充值680紫晶": "HK$ 68.00",
+      "流放之证": "HK$ 32.00",
+      "首充60紫晶": "HK$ 8.00",
+      "首充3280紫晶": "HK$ 288.00",
+      "120紫晶": "HK$ 18.00",
+      "15000紫晶": "HK$ 588.00",
+      "400紫晶": "HK$ 32.00",
+      "5500紫晶": "HK$ 288.00",
+      "1000紫晶": "HK$ 68.00"
+    },
+    "minPriceInfo": {
+      "price": 2,
+      "formattedPrice": "HK$ 2.00",
+      "充值680紫晶": "HK$ 68.00",
+      "流放之证": "HK$ 32.00",
+      "首充60紫晶": "HK$ 8.00",
+      "首充3280紫晶": "HK$ 288.00",
+      "120紫晶": "HK$ 18.00",
+      "15000紫晶": "HK$ 588.00",
+      "400紫晶": "HK$ 32.00",
+      "5500紫晶": "HK$ 288.00",
+      "1000紫晶": "HK$ 68.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798814033397,
+          "price": 2,
+          "formattedPrice": "HK$ 2.00",
+          "inAppPurchases": {
+            "充值680紫晶": "HK$ 68.00",
+            "流放之证": "HK$ 32.00",
+            "首充60紫晶": "HK$ 8.00",
+            "首充3280紫晶": "HK$ 288.00",
+            "120紫晶": "HK$ 18.00",
+            "15000紫晶": "HK$ 588.00",
+            "400紫晶": "HK$ 32.00",
+            "5500紫晶": "HK$ 288.00",
+            "1000紫晶": "HK$ 68.00"
+          }
+        }
+      ]
+    ]
+  },
+  "6847752391": {
+    "trackId": 6847752391,
+    "trackName": "符文行囊：異形背包肉鴿",
+    "region": "hk",
+    "maxPriceInfo": {
+      "price": 32,
+      "formattedPrice": "HK$ 32.00"
+    },
+    "minPriceInfo": {
+      "price": 32,
+      "formattedPrice": "HK$ 32.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798814033397,
+          "price": 32,
+          "formattedPrice": "HK$ 32.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "6801609003": {
+    "trackId": 6801609003,
+    "trackName": "Submission Saga",
+    "region": "hk",
+    "maxPriceInfo": {
+      "price": 38,
+      "formattedPrice": "HK$ 38.00",
+      "130 Gold": "HK$ 88.00",
+      "60 Gold": "HK$ 38.00",
+      "33 Gold": "HK$ 22.00",
+      "10 Gold": "HK$ 8.00"
+    },
+    "minPriceInfo": {
+      "price": 38,
+      "formattedPrice": "HK$ 38.00",
+      "130 Gold": "HK$ 88.00",
+      "60 Gold": "HK$ 38.00",
+      "33 Gold": "HK$ 22.00",
+      "10 Gold": "HK$ 8.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798814033397,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {
+            "130 Gold": "HK$ 88.00",
+            "60 Gold": "HK$ 38.00",
+            "33 Gold": "HK$ 22.00",
+            "10 Gold": "HK$ 8.00"
+          }
         }
       ]
     ]

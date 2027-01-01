@@ -1,18 +1,22 @@
 
 # 关注焦点
-当前已收录 `7` 个 `国家或地区` 和 `2566` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
+当前已收录 `7` 个 `国家或地区` 和 `2570` 个 `应用` <br />只有下面罗列出的 `国家或地区` 的 `应用` 有折扣信息时，才会有推送，如果你所在 `国家或地区` 或喜欢的 `应用` 不在列表中，欢迎补充<br />
 > 特别说明：下表中 `❌` 表示在当前 `国家或地区` 的 `App Store` 不存在该应用<br/>
 >         如果列表中的某些应用频繁的在打折，吸引你安装使用，你也成功被吸引安装使用了，但最终使用体验却很差卸载了应用。对于类似情况欢迎反馈到 `Issue` ，同一个应用反馈的次数超过 `10` 次，该应用的折扣信息推送极有可能会被禁止<br/>
 >         目前被 ~~删除线~~ 标记的应用表示已被禁止推送通知<br/>
 
 |序号|App ID|添加方式|中国大陆（cn）|中国香港（hk）|中国澳门（mo）|中国台湾（tw）|美国（us）|土耳其（tr）|葡萄牙（pt）|
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
+|2570|6496281889|自动|❌|末世戰神|末世戰神|末世戰神|Grim God of War|Grim God of War|Grim God of War|
+|2569|6451335942|自动|❌|流沙之城|流沙之城|流沙之城|❌|❌|❌|
+|2568|6847752391|自动|❌|符文行囊：異形背包肉鴿|符文行囊：異形背包肉鴿|符文行囊：異形背包肉鴿|RunePack: Bag Roguelike RPG|RunePack: Bag Roguelike RPG|RunePack: Mochila RPG|
+|2567|6801609003|自动|❌|Submission Saga|Submission Saga|Submission Saga|Submission Saga|Submission Saga|Submission Saga|
 |2566|1554606485|自动|Objet - 贴贴拼图美化编辑器|Objet - Cut mask collage maker|Objet - Cut mask collage maker|Objet - Cut mask collage maker|Objet - Cut mask collage maker|Objet - Cut mask collage maker|Objet - Cut mask collage maker|
 |2565|6786938491|自动|神战三国-全新超高颜值不肝不氪国风卡牌|❌|❌|❌|❌|❌|❌|
 |2564|6670385039|自动|三国英雄传奇-Q萌大乱斗|❌|❌|❌|❌|❌|❌|
 |2563|6847216906|自动|❌|灰燼遠征|灰燼遠征|灰燼遠征|Cinder Vigil|Cinder Vigil|Cinder Vigil|
 |2562|6815303248|自动|Overtone: 乐器练习|Overtone: 樂器練習|Overtone: 樂器練習|Overtone: 樂器練習|Overtone: Music Practice|Overtone: Music Practice|Overtone: Estudo de Música|
-|2561|6843055847|自动|解图 · 像素还原|解圖 · 像素還原|解圖 · 像素還原|解圖 · 像素還原|Depixelate · Pixel Restore|Depixelate · Pixel Restore|解图 · 像素还原|
+|2561|6843055847|自动|解图 · 像素还原|解圖 · 像素還原|解圖 · 像素還原|解圖 · 像素還原|Unscramble · Pixel Restore|Unscramble · Pixel Restore|解图 · 像素还原|
 |2560|1150984934|自动|Repellent Pro: 驱蚊驱狗|Repellent Pro: 驅蚊驅狗|Repellent Pro: 驅蚊驅狗|Repellent Pro: 驅蚊驅狗|Repellent Pro: Mosquito & Dog|Repellent Pro: Mosquito & Dog|Repellent Pro: Anti-Mosquitos|
 |2559|6845085817|自动|❌|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|Real Estate Business Tycoon|
 |2558|1438762769|自动|❌|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|Infectonator 3: Apocalypse|
