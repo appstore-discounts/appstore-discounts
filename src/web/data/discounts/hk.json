@@ -1,5 +1,45 @@
 [
   {
+    "trackId": 951627022,
+    "region": "hk",
+    "timestamp": 1798865915112,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Photomyne membership",
+        "from": "HK$ 488.00",
+        "to": "HK$ 148.00",
+        "range": "[HK$ 148.00 ~ HK$ 488.00]"
+      }
+    ],
+    "price": 18,
+    "formattedPrice": "HK$ 18.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id951627022",
+    "trackName": "照片掃描儀加強版",
+    "firstRecordedAt": 1794977944693
+  },
+  {
+    "trackId": 6792524904,
+    "region": "hk",
+    "timestamp": 1798865915112,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "HK$ 38.00",
+        "to": "HK$ 30.00",
+        "range": "[HK$ 28.00 ~ HK$ 38.00]"
+      }
+    ],
+    "price": 30,
+    "formattedPrice": "HK$ 30.00",
+    "currency": "HKD",
+    "trackViewUrl": "https://apps.apple.com/hk/app/id6792524904",
+    "trackName": "ScreenCommand：大螢幕上網",
+    "firstRecordedAt": 1794977944693
+  },
+  {
     "trackId": 1163338854,
     "region": "hk",
     "timestamp": 1798839340224,
@@ -399,7 +439,7 @@
     "formattedPrice": "HK$ 18.00",
     "currency": "HKD",
     "trackViewUrl": "https://apps.apple.com/hk/app/id6756866511",
-    "trackName": "IIWII: Analogkamera & Looks",
+    "trackName": "IIWII: Film Simulation Camera",
     "firstRecordedAt": 1779184723397
   },
   {
@@ -21204,7 +21244,7 @@
     "formattedPrice": "HK$ 8.00",
     "currency": "HKD",
     "trackViewUrl": "https://apps.apple.com/hk/app/id6756866511",
-    "trackName": "IIWII: Analogkamera & Looks",
+    "trackName": "IIWII: Film Simulation Camera",
     "firstRecordedAt": 1779184723397
   },
   {
