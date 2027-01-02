@@ -189477,7 +189477,8 @@
       "Crystal Werewolf": "HK$ 28.00",
       "Shiny Ruby Dice": "HK$ 38.00",
       "Shiny Ruby Trireme": "HK$ 28.00",
-      "Ultimate Edition Welcome Offer": "HK$ 188.00"
+      "Ultimate Edition Welcome Offer": "HK$ 188.00",
+      "Ultimate Edition Seasonal Sale": "HK$ 188.00"
     },
     "minPriceInfo": {
       "price": 38,
@@ -189716,9 +189717,29 @@
       "Crystal Werewolf": "HK$ 28.00",
       "Shiny Ruby Dice": "HK$ 38.00",
       "Shiny Ruby Trireme": "HK$ 28.00",
-      "Ultimate Edition Welcome Offer": "HK$ 188.00"
+      "Ultimate Edition Welcome Offer": "HK$ 188.00",
+      "Ultimate Edition Seasonal Sale": "HK$ 188.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798895091625,
+          "price": 38,
+          "formattedPrice": "HK$ 38.00",
+          "inAppPurchases": {
+            "The Ultimate Edition Welcome Offer": "HK$ 188.00",
+            "Welcome Offer": "HK$ 148.00",
+            "Ultimate Edition Welcome Offer": "HK$ 188.00",
+            "Ultimate Edition Seasonal Sale": "HK$ 188.00",
+            "City Break": "HK$ 22.00",
+            "Orient Express": "HK$ 32.00",
+            "The Ultimate Edition Sale": "HK$ 188.00",
+            "Speed Die": "HK$ 118.00",
+            "Diamond Bundle": "HK$ 98.00",
+            "Theme Collection": "HK$ 148.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1798725395048,
@@ -242417,6 +242438,29 @@
           "timestamp": 1745334141417,
           "price": 48,
           "formattedPrice": "HK$ 48.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
+  "1635093929": {
+    "trackId": 1635093929,
+    "trackName": "Down in Bermuda (逃出百慕達)",
+    "region": "hk",
+    "maxPriceInfo": {
+      "price": 22,
+      "formattedPrice": "HK$ 22.00"
+    },
+    "minPriceInfo": {
+      "price": 22,
+      "formattedPrice": "HK$ 22.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798895091625,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
           "inAppPurchases": {}
         }
       ]
@@ -321842,6 +321886,24 @@
     "history": [
       [
         {
+          "timestamp": 1798895091625,
+          "price": 22,
+          "formattedPrice": "HK$ 22.00",
+          "inAppPurchases": {
+            "基础月会员": "HK$ 8.00",
+            "黄金会员月度": "HK$ 18.00",
+            "拒签分析报告解锁": "HK$ 32.00",
+            "完整版": "HK$ 22.00",
+            "Gold 6-Month": "HK$ 118.00",
+            "黄金会员月": "HK$ 18.00",
+            "普通会员买断": "HK$ 188.00",
+            "黄金会员买断": "HK$ 288.00",
+            "黄金年会员": "HK$ 228.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795226323946,
           "price": 0,
           "formattedPrice": "免費",
@@ -330669,7 +330731,8 @@
       "英雄 德拉坎 特惠": "HK$ 38.00",
       "混合 禮包 14": "HK$ 88.00",
       "法術死亡裁決": "HK$ 32.00",
-      "塔 鍊金術師小屋 特惠": "HK$ 18.00"
+      "塔 鍊金術師小屋 特惠": "HK$ 18.00",
+      "塔 鐵木樹人": "HK$ 58.00"
     },
     "minPriceInfo": {
       "price": 38,
@@ -330724,10 +330787,28 @@
       "英雄 德拉坎 特惠": "HK$ 38.00",
       "混合 禮包 14": "HK$ 88.00",
       "法術死亡裁決": "HK$ 32.00",
-      "塔 鍊金術師小屋 特惠": "HK$ 18.00"
+      "塔 鍊金術師小屋 特惠": "HK$ 18.00",
+      "塔 鐵木樹人": "HK$ 58.00"
     },
     "history": [
       [
+        {
+          "timestamp": 1798895091625,
+          "price": 58,
+          "formattedPrice": "HK$ 58.00",
+          "inAppPurchases": {
+            "全塔禮包": "HK$ 148.00",
+            "全英雄禮包": "HK$ 188.00",
+            "全法術禮包": "HK$ 98.00",
+            "英雄 阿什彼特": "HK$ 58.00",
+            "英雄 德拉坎": "HK$ 58.00",
+            "英雄浮士德促銷": "HK$ 48.00",
+            "混合 禮包 13": "HK$ 88.00",
+            "塔樓森林精靈大廳促銷": "HK$ 32.00",
+            "英雄 伊格納斯": "HK$ 22.00",
+            "塔 鐵木樹人": "HK$ 58.00"
+          }
+        },
         {
           "timestamp": 1798839340224,
           "price": 58,

@@ -130824,6 +130824,25 @@
     "history": [
       [
         {
+          "timestamp": 1798895091625,
+          "price": 19.99,
+          "formattedPrice": "₺19,99",
+          "inAppPurchases": {
+            "Buy 100 Gems": "₺59,99",
+            "Fistful of Gems": "₺299,99",
+            "Pouch of Gems": "₺599,99",
+            "A Chest of Gems": "₺2.999,99",
+            "Wagon of Gems": "₺5.999,99",
+            "A Large Bag of Gems": "₺1.299,99",
+            "Double Bonus": "₺119,99",
+            "Boxer Big Deal Pack": "₺119,99",
+            "Genius Big Deal Pack": "₺119,99",
+            "Double backpack slots": "₺119,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1798638208731,
           "price": 19.99,
           "formattedPrice": "₺19,99",
@@ -253103,6 +253122,29 @@
       ]
     ]
   },
+  "1635093929": {
+    "trackId": 1635093929,
+    "trackName": "Down in Bermuda",
+    "region": "tr",
+    "maxPriceInfo": {
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
+    },
+    "minPriceInfo": {
+      "price": 199.99,
+      "formattedPrice": "₺199,99"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1798895091625,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {}
+        }
+      ]
+    ]
+  },
   "1636342413": {
     "trackId": 1636342413,
     "trackName": "SSH Term Pro",
@@ -328988,8 +329030,8 @@
     "trackName": "Afu Visa Check & Checklist",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 149.99,
-      "formattedPrice": "₺149,99",
+      "price": 199.99,
+      "formattedPrice": "₺199,99",
       "黄金会员月度": "₺99,99",
       "黄金会员月": "₺99,99",
       "普通会员买断": "₺1.499,99",
@@ -329036,6 +329078,24 @@
       "拒签分析报告解锁": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1798895091625,
+          "price": 199.99,
+          "formattedPrice": "₺199,99",
+          "inAppPurchases": {
+            "完整版": "₺199,99",
+            "Gold 6-Month": "₺799,99",
+            "黄金会员月度": "₺99,99",
+            "黄金会员月": "₺99,99",
+            "普通会员买断": "₺1.499,99",
+            "黄金会员买断": "₺2.499,99",
+            "黄金年会员": "₺1.499,99",
+            "黄金月会员": "₺199,99",
+            "基础月会员": "₺49,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1797698076574,
